@@ -391,7 +391,16 @@
             <p class="w3-large" style="margin: 5px 0;"><strong>100 Lifehack Principles</strong> - The Lindy Effect, The Golem Effect, Salience Bias... </p>
             <p><a href="{% url 'principles' %}" class="w3-button w3-black"><i class="fa fa-th"> </i> Learn More Principles</a></p>
             <p class="w3-large" style="margin: 5px 0;">"If you don't know where you are going, any road can take you there." - Alice's Adventures in Wonderland</p>
-            <p><a href="{% url 'read' %}" class="w3-button w3-black"><i class="fa fa-th"> </i> Read The Children Classics</a></p>
+ <!-- Classics Buttons -->
+            <p>
+                <a href="{% url 'read' %}" class="w3-button w3-black" style="margin-right:8px;">
+                    <i class="fa fa-th"></i> Children Classics
+                </a>
+
+                <a href="/reading/classic" class="w3-button w3-black">
+                    <i class="fa fa-book"></i> 80 Classics
+                </a>
+            </p>
         </div>
     </div>
 </div>

@@ -1,11 +1,23 @@
-<!-- Affiliate Section -->
-<div style="text-align: center;">
-    <p class="w3-large"><strong>Ready to dive deeper into this fascinating book? Click <a href="https://www.amazon.com.au/books-store/b?ie=UTF8&node=4851626051&linkCode=sl2&tag=wordier09-22&linkId=c6394f6cae2026488532f3bc55a0425c&language=en_AU&ref_=as_li_ss_tl" target="_blank">here</a> to explore it on Amazon or Audible and make it yours today!</strong></p>
-</div>
-<!-- Audio Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <a href="https://amzn.to/48PuyN6" target="_blank">
-        <img class="w3-image w3-large w3-hide-small" src="/static/audio.png" alt="audio">
-        <img class="w3-image w3-large w3-hide-large w3-hide-medium" src="/static/audio-s.png" alt="audio-s">
+{% load static %}
+<!-- templates/includes/banner1.html -->
+<section class="reading-cta-section" aria-label="Book affiliate and audio promotion">
+  <div class="site-shell">
+    <div class="reading-affiliate-card">
+      <div>
+        <span class="eyebrow"><i class="fa fa-amazon" aria-hidden="true"></i> Continue reading</span>
+        <h2>Ready to dive deeper into this book?</h2>
+        <p>Explore the full book on Amazon or Audible and continue learning beyond the Wordier summary.</p>
+      </div>
+      <a class="btn btn-dark" href="https://www.amazon.com.au/books-store/b?ie=UTF8&node=4851626051&linkCode=sl2&tag=wordier09-22&linkId=c6394f6cae2026488532f3bc55a0425c&language=en_AU&ref_=as_li_ss_tl" target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-external-link" aria-hidden="true"></i> Explore on Amazon
+      </a>
+    </div>
+
+    <a class="reading-ad-link" href="https://amzn.to/48PuyN6" target="_blank" rel="noopener noreferrer" aria-label="Explore audio books on Amazon or Audible">
+      <picture>
+        <source media="(max-width: 720px)" srcset="{% static 'audio-s.png' %}">
+        <img src="{% static 'audio.png' %}" alt="Audio books promotion">
+      </picture>
     </a>
-</div>
+  </div>
+</section>

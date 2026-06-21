@@ -1,12 +1,31 @@
+{% load static %}
 <!-- templates/includes/header.html -->
-<header class="bgimg-3 w3-display-container" id="book">
-    <div class="w3-display-left w3-text-white" style="padding:20px 20px 20px 48px">
-        <span class="w3-large"></span><br><br>
-        <span class="w3-xxlarge w3-hide-small">Micro Learning: One Book A Day, Bite-sized Reads with Audio</span><br>
-        <span class="w3-large w3-hide-large w3-hide-medium">Micro Learning: A Book A Day for 250 Days</span><br>
-        <span class="w3-xlarge w3-hide-small">Download Wordier</span>
-        <span class="w3-large w3-hide-large w3-hide-medium">Download Wordier Free </span><br>
-        <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank"><i class="fa fa-apple w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-        <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank"><i class="fa fa-android w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
+<section class="reading-hero" id="book" aria-label="Wordier book summaries hero">
+  <div class="site-shell reading-hero-grid">
+    <div class="reading-hero-copy">
+      <span class="eyebrow"><i class="fa fa-headphones" aria-hidden="true"></i> Book summaries with audio</span>
+      <h1 class="reading-hero-title">One big idea. One short read. Every day.</h1>
+      <p>Explore Wordier’s microlearning library: clear book summaries, key study points, useful concepts and audio for learning while you read, walk or commute.</p>
+      <div class="reading-hero-actions" aria-label="Reading hero actions">
+        <a class="btn btn-primary" href="{% url 'book' %}"><i class="fa fa-book" aria-hidden="true"></i> Explore 350 books</a>
+        <a class="btn btn-secondary" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Download Wordier</a>
+      </div>
     </div>
-</header>
+
+    <aside class="reading-hero-card" aria-label="Wordier reading highlights">
+      <div class="reading-card-icons" aria-hidden="true">
+        <span><i class="fa fa-book"></i></span>
+        <span><i class="fa fa-volume-up"></i></span>
+        <span><i class="fa fa-lightbulb-o"></i></span>
+      </div>
+      <p class="reading-card-kicker">Microlearning library</p>
+      <h2>350+ summaries built for daily growth.</h2>
+      <p>Designed for fast reading, easier recall and a smoother mobile experience.</p>
+      <div class="reading-metric-row" aria-label="Reading benefits">
+        <div class="reading-metric"><strong>Read</strong><span>Key ideas</span></div>
+        <div class="reading-metric"><strong>Listen</strong><span>MP3 audio</span></div>
+        <div class="reading-metric"><strong>Learn</strong><span>Daily habit</span></div>
+      </div>
+    </aside>
+  </div>
+</section>

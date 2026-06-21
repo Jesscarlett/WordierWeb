@@ -336,8 +336,7 @@ urlpatterns = [
     path('the_epigenetics_revolution', views.the_epigenetics_revolution, name='the_epigenetics_revolution'),
     path('the_greatest_killer', views.the_greatest_killer, name='the_greatest_killer'),
     # Classic Books Index Page
-    path("classic", views.classic, name="classic"),
-
+    path("classic/", views.classic, name="classic"),
     # Classic Book Dynamic Loader
     path(
         "classic-books/<str:book_name>/",

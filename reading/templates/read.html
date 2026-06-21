@@ -1,165 +1,875 @@
 {% extends 'base.html' %}
-
 {% load static %}
 
-{% block content %}
+{% block extra_head %}
+<style>
+/* Page-only styles for reading/templates/read.html. No base.html changes needed. */
+.classic-read-page {
+  --read-ink: var(--ink, #0f172a);
+  --read-ink-soft: var(--ink-soft, #334155);
+  --read-muted: var(--muted, #64748b);
+  --read-line: var(--line, rgba(15, 23, 42, 0.10));
+  --read-brand: var(--brand, #7c3aed);
+  --read-brand-dark: var(--brand-dark, #5b21b6);
+  --read-brand-soft: var(--brand-soft, #ede9fe);
+  --read-aqua: var(--aqua, #06b6d4);
+  --read-pink: var(--pink, #ec4899);
+  --read-paper: var(--paper, #ffffff);
+  --read-paper-soft: var(--paper-soft, #f8fafc);
+  --read-shadow: var(--shadow-card, 0 14px 38px rgba(15, 23, 42, 0.08));
+  position: relative;
+  overflow: hidden;
+  padding-bottom: clamp(1rem, 3vw, 2.5rem);
+}
 
-<!-- Header with full-height image -->
-<header class="bgimg-2 w3-display-container" id="home">
-    <div class="w3-display-left w3-text-white" style="padding:20px 20px 20px 48px">
-        <span class="w3-large"></span><br><br>
-        <span class="w3-xxlarge w3-hide-small">Reading comprehension with classic.</span><br>
-        <span class="w3-xlarge w3-hide-large w3-hide-medium">Reading comprehension with classic.</span><br>
-        <span class="w3-xlarge w3-hide-small">Download in app store today </span>
-        <span class="w3-large w3-hide-large w3-hide-medium">Download in app store today </span><br>
-        <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank"><i class="fa fa-apple w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-        <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank"><i class="fa fa-android w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-    </div>
-</header>
+.classic-read-page .site-shell {
+  width: min(var(--max, 1180px), calc(100% - 32px));
+  margin-inline: auto;
+}
 
-<!-- Audio Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <a href="https://amzn.to/48PuyN6" target="_blank">
-        <img class="w3-image w3-large w3-hide-small" src="/static/audio.png" alt="audio">
-        <img class="w3-image w3-large w3-hide-large w3-hide-medium" src="/static/audio-s.png" alt="audio-s">
-    </a>
-</div>
+.classic-read-page .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 48px;
+  padding: 0.78rem 1.15rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-weight: 850;
+  line-height: 1;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
 
-<!-- Alice Section -->
-<div class="w3-row-padding" style="padding:30px 25px">
-    <div class="w3-half w3-margin-bottom">
-          <img class="w3-image w3-round-large" src="/static/alice1.png" alt="quotes" style="width:100%;">
-          <div class="w3-container w3-white">
-            <p style="padding-left: 24px;">
-                <a href="{% url 'alice_one' %}">CHAPTER I. Down the Rabbit-Hole</a><br>
-                <a href="{% url 'alice_two' %}">CHAPTER II. The Pool of Tears</a><br>
-                <a href="{% url 'alice_three' %}">CHAPTER III. A Caucus-Race and a Long Tale</a><br>
-                <a href="{% url 'alice_four' %}">CHAPTER IV. The Rabbit Sends in a Little Bill</a><br>
-                <a href="{% url 'alice_five' %}">CHAPTER V. Advice from a Caterpillar</a><br>
-                <a href="{% url 'alice_six' %}">CHAPTER VI. Pig and Pepper</a><br>
-                <a href="{% url 'alice_seven' %}">CHAPTER VII. A Mad Tea-Party</a><br>
-                <a href="{% url 'alice_eight' %}">CHAPTER VIII. The Queen’s Croquet-Ground</a><br>
-                <a href="{% url 'alice_nine' %}">CHAPTER IX. The Mock Turtle’s Story</a><br>
-                <a href="{% url 'alice_ten' %}">CHAPTER X. The Lobster Quadrille</a><br>
-                <a href="{% url 'alice_eleven' %}">CHAPTER XI. Who Stole the Tarts?</a><br>
-                <a href="{% url 'alice_twelve' %}">CHAPTER XII. Alice’s Evidence</a><br>
-            </p>
-            <a a href="{% url 'alice_one' %}" class="w3-button w3-light-grey w3-block">Start Now</a>
-          </div>
-    </div>
-    <div class="w3-half w3-margin-bottom">
-          <img class="w3-image w3-round-large" src="/static/alice2.png" alt="conversation" style="width:100%;">
-          <div class="w3-container w3-white" >
-            <p style="padding-left: 24px;">
-                <a href="{% url 'glass_one' %}">CHAPTER I. Looking-Glass house</a><br>
-                <a href="{% url 'glass_two' %}">CHAPTER II. The Garden of Live Flowers</a><br>
-                <a href="{% url 'glass_three' %}">CHAPTER III. Looking-Glass Insects</a><br>
-                <a href="{% url 'glass_four' %}">CHAPTER IV. Tweedledum And Tweedledee</a><br>
-                <a href="{% url 'glass_five' %}">CHAPTER V. Wool and Water</a><br>
-                <a href="{% url 'glass_six' %}">CHAPTER VI. Humpty Dumpty</a><br>
-                <a href="{% url 'glass_seven' %}">CHAPTER VII. The Lion and the Unicorn</a><br>
-                <a href="{% url 'glass_eight' %}">CHAPTER VIII. 'It's my own Invention'</a><br>
-                <a href="{% url 'glass_nine' %}">CHAPTER IX. Queen Alice</a><br>
-                <a href="{% url 'glass_ten' %}">CHAPTER X. Shaking</a><br>
-                <a href="{% url 'glass_ten' %} ">CHAPTER XI. Waking</a>
-            </p>
-            <a href="{% url 'glass_one' %}" class="w3-button w3-light-grey w3-block">Start Now</a>
-          </div>
-    </div>
-</div>
+.classic-read-page .btn:hover {
+  transform: translateY(-1px);
+}
 
-<!-- Children Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <a href="https://amzn.to/48KnlO0" target="_blank">
-        <img class="w3-image w3-large w3-hide-small" src="/static/children.png" alt="children">
-        <img class="w3-image w3-large w3-hide-large w3-hide-medium" src="/static/children-s.png" alt="children-s">
-    </a>
-</div>
+.classic-read-page .btn-primary {
+  color: #fff;
+  background: linear-gradient(135deg, var(--read-brand), var(--read-pink));
+  box-shadow: 0 18px 36px rgba(124, 58, 237, 0.25);
+}
 
-<!-- Treasure Island Section -->
-<div class="w3-row-padding" style="padding:30px 25px">
-    <div class="w3-half w3-margin-bottom">
-          <img class="w3-image w3-round-large" src="/static/treasure.png" alt="quotes" style="width:100%;">
-          <div class="w3-container w3-white">
-            <p style="padding-left: 24px;">
-                <a href="{% url 'treasure_one' %}">Part I. The Old Buccaneer</a><br>
-                <a href="{% url 'treasure_two' %}">Part II. The Sea Cook</a><br>
-                <a href="{% url 'treasure_three' %}">Part III. My Shore Adventure</a><br>
-                <a href="{% url 'treasure_four' %}">Part IV. The Stockade</a><br>
-                <a href="{% url 'treasure_five' %}">Part V. My Sea Adventure</a><br>
-                <a href="{% url 'treasure_six' %}">Part VI. Captain Silver</a><br>
-            </p>
-            <a a href="{% url 'treasure_one' %}" class="w3-button w3-light-grey w3-block">Start Now</a>
-          </div>
-    </div>
-    <div class="w3-half w3-margin-bottom">
-          <img class="w3-image w3-round-large" src="/static/pan.png" alt="conversation" style="width:100%;">
-          <div class="w3-container w3-white" >
-            <p style="padding-left: 24px;">
-                <a href="{% url 'peter_one' %}">Chapter 1 Peter Breaks Through, Chapter 2, 3</a><br>
-                <a href="{% url 'peter_two' %}">Chapter 4 The Flight, Chapter 5, 6</a><br>
-                <a href="{% url 'peter_three' %}">Chapter 7 The Home Under The Ground, Chapter 8, 9</a><br>
-                <a href="{% url 'peter_four' %}">Chapter 10 The Happy Home, Chapter 11, 12</a><br>
-                <a href="{% url 'peter_five' %}">Chapter 13 Do you Believe in Fairies, Chapter 14, 15</a><br>
-                <a href="{% url 'peter_six' %}">Chapter 16 The Return Home, Chapter 17</a><br>
-            </p>
-            <a href="{% url 'peter_one' %}" class="w3-button w3-light-grey w3-block">Start Now</a>
-          </div>
-    </div>
-</div>
+.classic-read-page .btn-primary:hover {
+  color: #fff;
+}
 
-<!-- Black Beauty Section -->
-<div class="w3-row-padding" style="padding:30px 25px">
-    <div class="w3-half w3-margin-bottom">
-          <img class="w3-image w3-round-large" src="/static/black.png" alt="quotes" style="width:100%;">
-          <div class="w3-container w3-white">
-            <p style="padding-left: 24px;">
-                <a href="{% url 'black_one' %}">Chapter 1 - 5 My Early Home</a><br>
-                <a href="{% url 'black_two' %}">Chapter 6 - 10 Liberty</a><br>
-                <a href="{% url 'black_three' %}">Chapter 11 - 15 Plain Speaking</a><br>
-                <a href="{% url 'black_four' %}">Chapter 16 - 20 The Fire</a><br>
-                <a href="{% url 'black_five' %}">Chapter 21 - 25 The Parting</a><br>
-                <a href="{% url 'black_six' %}">Chapter 26 - 30 How it Ended</a><br>
-                <a href="{% url 'black_seven' %}">Chapter 31 - 35 A Humbug</a><br>
-                <a href="{% url 'black_eight' %}">Chapter 36 - 40 The Sunday Cab</a><br>
-                <a href="{% url 'black_nine' %}">Chapter 41 - 45 The Butcher</a><br>
-                <a href="{% url 'black_ten' %}">Chapter 46 - 49 Jakes and the Lady</a><br>
-            </p>
-            <a a href="{% url 'black_one' %}" class="w3-button w3-light-grey w3-block">Start Now</a>
-          </div>
-    </div>
-    <div class="w3-half w3-margin-bottom">
-          <img class="w3-image w3-round-large" src="/static/andersen.png" alt="conversation" style="width:100%;">
-          <div class="w3-container w3-white" >
-            <p style="padding-left: 24px;">
-                <a href="{% url 'fairy_one' %}">The Emperor's New Clothes | The Swineherd | The Real Princess</a><br>
-                <a href="{% url 'fairy_two' %}">The Shoes of Fortune Part I</a><br>
-                <a href="{% url 'fairy_three' %}">The Shoes of Fortune Part II</a><br>
-                <a href="{% url 'fairy_four' %}">The Fir Tree | The Snow Queen </a><br>
-                <a href="{% url 'fairy_five' %}">The Leap-Frog | The Elderbush | The Bell | The Old House</a><br>
-                <a href="{% url 'fairy_six' %}">The Happy Family | The Story of a Mother | The False Collar</a><br>
-                <a href="{% url 'fairy_seven' %}">The Shadow | The Little Match Girl | The Dream of Little Tuk</a><br>
-                <a href="{% url 'fairy_eight' %}">The Naughty Boy | The Red Shoes</a><br>
-            </p>
-            <a href="{% url 'fairy_one' %}" class="w3-button w3-light-grey w3-block">Start Now</a>
-          </div>
-    </div>
-</div>
+.classic-read-page .btn-secondary {
+  color: var(--read-ink);
+  background: #fff;
+  border-color: var(--read-line);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
+}
 
+.classic-read-page .btn-small {
+  min-height: 42px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.92rem;
+}
 
+.classic-read-page .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  width: fit-content;
+  margin-bottom: 0.9rem;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid rgba(124, 58, 237, 0.18);
+  border-radius: 999px;
+  color: var(--read-brand-dark);
+  background: rgba(237, 233, 254, 0.78);
+  font-size: 0.76rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 
+.classic-read-page .reading-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(3rem, 7vw, 6rem) 0 clamp(2.3rem, 5vw, 4.2rem);
+  color: #fff;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(255, 255, 255, 0.22), transparent 18rem),
+    radial-gradient(circle at 92% 20%, rgba(255, 255, 255, 0.16), transparent 18rem),
+    linear-gradient(135deg, #6d28d9 0%, #7c3aed 44%, #0891b2 100%);
+  isolation: isolate;
+}
+
+.classic-read-page .reading-hero::before,
+.classic-read-page .reading-hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.classic-read-page .reading-hero::before {
+  width: 440px;
+  height: 440px;
+  right: -170px;
+  top: 20px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.classic-read-page .reading-hero::after {
+  width: 320px;
+  height: 320px;
+  left: -140px;
+  bottom: -90px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.classic-read-page .reading-hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
+  gap: clamp(1.6rem, 4vw, 3rem);
+  align-items: center;
+}
+
+.classic-read-page .reading-hero-copy .eyebrow {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.13);
+}
+
+.classic-read-page .reading-hero-title {
+  max-width: 860px;
+  margin: 0;
+  color: #fff;
+  font-family: "Fraunces", "Inter", serif;
+  font-size: clamp(2.6rem, 7vw, 5.7rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 0.98;
+}
+
+.classic-read-page .reading-hero-copy p {
+  max-width: 710px;
+  margin: 1rem 0 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: clamp(1rem, 2vw, 1.22rem);
+}
+
+.classic-read-page .reading-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+}
+
+.classic-read-page .reading-hero-card {
+  position: relative;
+  min-height: 270px;
+  overflow: hidden;
+  padding: clamp(1.2rem, 3vw, 1.6rem);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.20);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.classic-read-page .reading-hero-card::before {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  right: -80px;
+  bottom: -90px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  pointer-events: none;
+}
+
+.classic-read-page .reading-card-icons {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 0.7rem;
+  margin-bottom: 1.1rem;
+}
+
+.classic-read-page .reading-card-icons span {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 16px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.13);
+}
+
+.classic-read-page .reading-card-kicker {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 0.35rem;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.classic-read-page .reading-hero-card h2 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #fff;
+  font-family: "Fraunces", "Inter", serif;
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  letter-spacing: -0.04em;
+  line-height: 1.04;
+}
+
+.classic-read-page .reading-hero-card > p:last-of-type {
+  position: relative;
+  z-index: 1;
+  margin: 0.65rem 0 0;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.classic-read-page .reading-metric-row {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-top: 1.15rem;
+}
+
+.classic-read-page .reading-metric {
+  padding: 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.10);
+}
+
+.classic-read-page .reading-metric strong,
+.classic-read-page .reading-metric span {
+  display: block;
+}
+
+.classic-read-page .reading-metric strong {
+  color: #fff;
+  font-size: 1.08rem;
+  line-height: 1.1;
+}
+
+.classic-read-page .reading-metric span {
+  margin-top: 0.2rem;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.76rem;
+  font-weight: 760;
+  line-height: 1.25;
+}
+
+.classic-read-page .reading-sub-promo {
+  padding: clamp(1.7rem, 3vw, 2.6rem) 0 0;
+}
+
+.classic-read-page .reading-sub-promo-bottom {
+  padding: clamp(1.2rem, 3vw, 2.4rem) 0 clamp(1.4rem, 4vw, 3rem);
+}
+
+.classic-read-page .reading-sub-promo-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 1.6rem);
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid rgba(124, 58, 237, 0.14);
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 8% 20%, rgba(124, 58, 237, 0.13), transparent 16rem),
+    radial-gradient(circle at 92% 24%, rgba(6, 182, 212, 0.14), transparent 16rem),
+    rgba(255, 255, 255, 0.84);
+  box-shadow: 0 16px 42px rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.classic-read-page .reading-sub-promo-card-alt {
+  background:
+    radial-gradient(circle at 8% 20%, rgba(236, 72, 153, 0.12), transparent 16rem),
+    radial-gradient(circle at 92% 24%, rgba(245, 158, 11, 0.12), transparent 16rem),
+    rgba(255, 255, 255, 0.84);
+}
+
+.classic-read-page .reading-sub-promo-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 20px;
+  color: #fff;
+  background: linear-gradient(135deg, var(--read-brand), var(--read-aqua));
+  box-shadow: 0 14px 28px rgba(124, 58, 237, 0.20);
+  font-size: 1.25rem;
+}
+
+.classic-read-page .reading-sub-promo-kicker {
+  margin: 0 0 0.25rem;
+  color: var(--read-brand-dark);
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.classic-read-page .reading-sub-promo-copy h2 {
+  margin: 0;
+  color: var(--read-ink);
+  font-family: "Fraunces", "Inter", serif;
+  font-size: clamp(1.25rem, 2.5vw, 1.8rem);
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+
+.classic-read-page .reading-sub-promo-copy p:last-child {
+  margin: 0.35rem 0 0;
+  color: var(--read-muted);
+}
+
+.classic-read-page .reading-sub-promo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.7rem;
+}
+
+.classic-read-page .classic-library {
+  padding: clamp(2.4rem, 5vw, 4.2rem) 0 clamp(1.3rem, 4vw, 2.4rem);
+}
+
+.classic-read-page .classic-section-heading {
+  max-width: 720px;
+  margin: 0 auto clamp(1.4rem, 3vw, 2rem);
+  text-align: center;
+}
+
+.classic-read-page .classic-section-heading h2 {
+  margin: 0;
+  color: var(--read-ink);
+  font-family: "Fraunces", "Inter", serif;
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.03;
+}
+
+.classic-read-page .classic-section-heading p {
+  margin: 0.6rem auto 0;
+  color: var(--read-muted);
+  font-size: 1.02rem;
+}
+
+.classic-read-page .classic-story-stack {
+  display: grid;
+  gap: clamp(1.05rem, 2.4vw, 1.35rem);
+}
+
+.classic-read-page .classic-story-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(270px, 0.64fr) minmax(0, 1.36fr);
+  overflow: hidden;
+  border: 1px solid var(--read-line);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.90);
+  box-shadow: 0 14px 38px rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.classic-read-page .classic-story-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(124, 58, 237, 0.24);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
+}
+
+.classic-read-page .classic-story-media {
+  position: relative;
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: clamp(1rem, 2vw, 1.25rem);
+  overflow: hidden;
+  color: inherit;
+  background:
+    radial-gradient(circle at 20% 18%, rgba(124, 58, 237, 0.16), transparent 14rem),
+    radial-gradient(circle at 82% 80%, rgba(6, 182, 212, 0.14), transparent 13rem),
+    linear-gradient(135deg, #f5f3ff, #ecfeff);
+  isolation: isolate;
+}
+
+.classic-read-page .classic-story-media::after {
+  content: "";
+  position: absolute;
+  inset: auto -20% -34% auto;
+  width: 210px;
+  height: 210px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.40);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.classic-read-page .classic-story-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 16px 34px rgba(15, 23, 42, 0.13);
+  transition: transform 0.35s ease;
+}
+
+.classic-read-page .classic-story-card:hover .classic-story-media img {
+  transform: scale(1.025);
+}
+
+.classic-read-page .media-badge {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.42rem 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  border-radius: 999px;
+  color: var(--read-brand-dark);
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.classic-read-page .classic-story-content {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.1rem, 2.8vw, 1.65rem);
+}
+
+.classic-read-page .classic-kicker {
+  width: fit-content;
+  margin-bottom: 0.55rem;
+  padding: 0.32rem 0.62rem;
+  border: 1px solid rgba(124, 58, 237, 0.16);
+  border-radius: 999px;
+  color: var(--read-brand-dark);
+  background: var(--read-brand-soft);
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.classic-read-page .classic-story-content h2 {
+  margin: 0;
+  color: var(--read-ink);
+  font-family: "Fraunces", "Inter", serif;
+  font-size: clamp(1.45rem, 3vw, 2.2rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.classic-read-page .classic-story-content p {
+  margin: 0.65rem 0 0;
+  color: var(--read-muted);
+}
+
+.classic-read-page .classic-chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.classic-read-page .classic-chapter-grid a {
+  position: relative;
+  display: block;
+  min-height: 42px;
+  padding: 0.62rem 0.72rem 0.62rem 2rem;
+  border: 1px solid var(--read-line);
+  border-radius: 14px;
+  color: var(--read-ink-soft);
+  background: var(--read-paper-soft);
+  font-size: 0.91rem;
+  font-weight: 740;
+  line-height: 1.32;
+  text-decoration: none;
+}
+
+.classic-read-page .classic-chapter-grid a::before {
+  content: "\f105";
+  position: absolute;
+  left: 0.78rem;
+  top: 0.66rem;
+  color: var(--read-brand);
+  font-family: FontAwesome;
+  font-weight: normal;
+}
+
+.classic-read-page .classic-chapter-grid a:hover {
+  color: var(--read-brand-dark);
+  border-color: rgba(124, 58, 237, 0.25);
+  background: #fff;
+}
+
+.classic-read-page .classic-card-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 1.15rem;
+}
+
+.classic-read-page .classic-card-footer .btn {
+  width: auto;
+  min-width: 158px;
+}
+
+@media (max-width: 980px) {
+  .classic-read-page .reading-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .classic-read-page .reading-hero-card {
+    max-width: 680px;
+  }
+
+  .classic-read-page .reading-sub-promo-card {
+    grid-template-columns: auto 1fr;
+  }
+
+  .classic-read-page .reading-sub-promo-actions {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+
+  .classic-read-page .classic-story-card {
+    grid-template-columns: 1fr;
+  }
+
+  .classic-read-page .classic-story-media {
+    min-height: auto;
+  }
+
+  .classic-read-page .classic-story-media img {
+    max-height: 300px;
+  }
+}
+
+@media (max-width: 720px) {
+  .classic-read-page .site-shell {
+    width: min(100% - 24px, var(--max, 1180px));
+  }
+
+  .classic-read-page .reading-hero {
+    padding-top: 2.3rem;
+    border-radius: 0 0 28px 28px;
+  }
+
+  .classic-read-page .reading-hero-title {
+    font-size: clamp(2.35rem, 12vw, 3.7rem);
+  }
+
+  .classic-read-page .reading-hero-actions,
+  .classic-read-page .reading-hero-actions .btn {
+    width: 100%;
+  }
+
+  .classic-read-page .reading-metric-row {
+    grid-template-columns: 1fr;
+  }
+
+  .classic-read-page .reading-sub-promo-card {
+    grid-template-columns: 1fr;
+    border-radius: 24px;
+  }
+
+  .classic-read-page .reading-sub-promo-actions,
+  .classic-read-page .reading-sub-promo-actions .btn {
+    width: 100%;
+  }
+
+  .classic-read-page .classic-story-card {
+    border-radius: 24px;
+  }
+
+  .classic-read-page .classic-story-media {
+    padding: 0.85rem;
+  }
+
+  .classic-read-page .classic-story-media img {
+    max-height: 220px;
+    border-radius: 18px;
+  }
+
+  .classic-read-page .media-badge {
+    left: 0.8rem;
+    top: 0.8rem;
+  }
+
+  .classic-read-page .classic-chapter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .classic-read-page .classic-card-footer .btn {
+    width: 100%;
+  }
+}
+
+</style>
 {% endblock %}
 
-{% block content1 %}
+{% block content %}
+<div class="classic-read-page classic-read-page-v2">
 
+  <section class="reading-hero classic-read-hero" id="home">
+    <div class="site-shell reading-hero-grid">
+      <div class="reading-hero-copy">
+        <span class="eyebrow"><i class="fa fa-book" aria-hidden="true"></i> Classic reading library</span>
+        <h1 class="reading-hero-title">Read classic stories chapter by chapter.</h1>
+        <p>Build reading comprehension with short classic sections. Choose a story, start with chapter one, and practise reading in a calmer, cleaner layout.</p>
+        <div class="reading-hero-actions">
+          <a class="btn btn-primary" href="#classic-library"><i class="fa fa-arrow-down" aria-hidden="true"></i> Choose a classic</a>
+          <a class="btn btn-secondary" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Wordier App</a>
+        </div>
+      </div>
 
+      <aside class="reading-hero-card" aria-label="Reading comprehension highlights">
+        <div class="reading-card-icons" aria-hidden="true">
+          <span><i class="fa fa-bookmark" aria-hidden="true"></i></span>
+          <span><i class="fa fa-pencil" aria-hidden="true"></i></span>
+          <span><i class="fa fa-lightbulb-o" aria-hidden="true"></i></span>
+        </div>
+        <p class="reading-card-kicker">Children classics</p>
+        <h2>Stories made easier to start.</h2>
+        <p>Use familiar classics to build vocabulary, fluency and confidence.</p>
+        <div class="reading-metric-row">
+          <div class="reading-metric"><strong>6</strong><span>classic sets</span></div>
+          <div class="reading-metric"><strong>55+</strong><span>reading parts</span></div>
+          <div class="reading-metric"><strong>Free</strong><span>web reading</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
 
+  <section class="reading-sub-promo" aria-label="Reading and audio promotion">
+    <div class="site-shell">
+      <div class="reading-sub-promo-card">
+        <span class="reading-sub-promo-icon" aria-hidden="true"><i class="fa fa-headphones"></i></span>
+        <div class="reading-sub-promo-copy">
+          <p class="reading-sub-promo-kicker">Optional audio support</p>
+          <h2>Read first, then listen again to build fluency.</h2>
+          <p>Keep the page theme clean while still linking to listening practice for learners who enjoy audio.</p>
+        </div>
+        <div class="reading-sub-promo-actions">
+          <a class="btn btn-primary" href="#classic-library"><i class="fa fa-play" aria-hidden="true"></i> Start reading</a>
+          <a class="btn btn-secondary" href="https://amzn.to/48PuyN6" target="_blank" rel="noopener noreferrer"><i class="fa fa-volume-up" aria-hidden="true"></i> Audio option</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <section class="section-tight classic-library" id="classic-library">
+    <div class="site-shell">
+      <div class="section-heading-compact classic-section-heading">
+        <span class="eyebrow"><i class="fa fa-compass" aria-hidden="true"></i> Start reading</span>
+        <h2>Choose a classic</h2>
+        <p>Each card groups chapters or reading parts so learners can start quickly.</p>
+      </div>
 
-<script>
+      <div class="classic-story-stack">
 
+        <article class="classic-story-card">
+          <a class="classic-story-media" href="{% url 'alice_one' %}" aria-label="Start Alice's Adventures in Wonderland">
+            <img src="{% static 'alice1.png' %}" alt="Alice's Adventures in Wonderland">
+            <span class="media-badge"><i class="fa fa-magic" aria-hidden="true"></i> 12 chapters</span>
+          </a>
+          <div class="classic-story-content">
+            <span class="classic-kicker">Wonderland classic</span>
+            <h2>Alice’s Adventures in Wonderland</h2>
+            <p>Follow Alice into a strange, playful world of logic, language and imagination.</p>
+            <div class="classic-chapter-grid">
+              <a href="{% url 'alice_one' %}">CHAPTER I. Down the Rabbit-Hole</a>
+              <a href="{% url 'alice_two' %}">CHAPTER II. The Pool of Tears</a>
+              <a href="{% url 'alice_three' %}">CHAPTER III. A Caucus-Race and a Long Tale</a>
+              <a href="{% url 'alice_four' %}">CHAPTER IV. The Rabbit Sends in a Little Bill</a>
+              <a href="{% url 'alice_five' %}">CHAPTER V. Advice from a Caterpillar</a>
+              <a href="{% url 'alice_six' %}">CHAPTER VI. Pig and Pepper</a>
+              <a href="{% url 'alice_seven' %}">CHAPTER VII. A Mad Tea-Party</a>
+              <a href="{% url 'alice_eight' %}">CHAPTER VIII. The Queen’s Croquet-Ground</a>
+              <a href="{% url 'alice_nine' %}">CHAPTER IX. The Mock Turtle’s Story</a>
+              <a href="{% url 'alice_ten' %}">CHAPTER X. The Lobster Quadrille</a>
+              <a href="{% url 'alice_eleven' %}">CHAPTER XI. Who Stole the Tarts?</a>
+              <a href="{% url 'alice_twelve' %}">CHAPTER XII. Alice’s Evidence</a>
+            </div>
+            <div class="classic-card-footer">
+              <a href="{% url 'alice_one' %}" class="btn btn-primary btn-small"><i class="fa fa-play" aria-hidden="true"></i> Start reading</a>
+            </div>
+          </div>
+        </article>
 
-</script>
+        <article class="classic-story-card">
+          <a class="classic-story-media" href="{% url 'glass_one' %}" aria-label="Start Through the Looking-Glass">
+            <img src="{% static 'alice2.png' %}" alt="Through the Looking-Glass">
+            <span class="media-badge"><i class="fa fa-clone" aria-hidden="true"></i> 11 chapters</span>
+          </a>
+          <div class="classic-story-content">
+            <span class="classic-kicker">Mirror world classic</span>
+            <h2>Through the Looking-Glass</h2>
+            <p>Step through the mirror into a chessboard world of poems, puzzles and curious characters.</p>
+            <div class="classic-chapter-grid">
+              <a href="{% url 'glass_one' %}">CHAPTER I. Looking-Glass House</a>
+              <a href="{% url 'glass_two' %}">CHAPTER II. The Garden of Live Flowers</a>
+              <a href="{% url 'glass_three' %}">CHAPTER III. Looking-Glass Insects</a>
+              <a href="{% url 'glass_four' %}">CHAPTER IV. Tweedledum And Tweedledee</a>
+              <a href="{% url 'glass_five' %}">CHAPTER V. Wool and Water</a>
+              <a href="{% url 'glass_six' %}">CHAPTER VI. Humpty Dumpty</a>
+              <a href="{% url 'glass_seven' %}">CHAPTER VII. The Lion and the Unicorn</a>
+              <a href="{% url 'glass_eight' %}">CHAPTER VIII. 'It's my own Invention'</a>
+              <a href="{% url 'glass_nine' %}">CHAPTER IX. Queen Alice</a>
+              <a href="{% url 'glass_ten' %}">CHAPTER X. Shaking</a>
+              <a href="{% url 'glass_ten' %}">CHAPTER XI. Waking</a>
+            </div>
+            <div class="classic-card-footer">
+              <a href="{% url 'glass_one' %}" class="btn btn-primary btn-small"><i class="fa fa-play" aria-hidden="true"></i> Start reading</a>
+            </div>
+          </div>
+        </article>
 
+        <article class="classic-story-card">
+          <a class="classic-story-media" href="{% url 'treasure_one' %}" aria-label="Start Treasure Island">
+            <img src="{% static 'treasure.png' %}" alt="Treasure Island">
+            <span class="media-badge"><i class="fa fa-map" aria-hidden="true"></i> 6 parts</span>
+          </a>
+          <div class="classic-story-content">
+            <span class="classic-kicker">Adventure classic</span>
+            <h2>Treasure Island</h2>
+            <p>A fast-moving adventure of maps, ships, courage and pirates.</p>
+            <div class="classic-chapter-grid">
+              <a href="{% url 'treasure_one' %}">Part I. The Old Buccaneer</a>
+              <a href="{% url 'treasure_two' %}">Part II. The Sea Cook</a>
+              <a href="{% url 'treasure_three' %}">Part III. My Shore Adventure</a>
+              <a href="{% url 'treasure_four' %}">Part IV. The Stockade</a>
+              <a href="{% url 'treasure_five' %}">Part V. My Sea Adventure</a>
+              <a href="{% url 'treasure_six' %}">Part VI. Captain Silver</a>
+            </div>
+            <div class="classic-card-footer">
+              <a href="{% url 'treasure_one' %}" class="btn btn-primary btn-small"><i class="fa fa-play" aria-hidden="true"></i> Start reading</a>
+            </div>
+          </div>
+        </article>
 
+        <article class="classic-story-card">
+          <a class="classic-story-media" href="{% url 'peter_one' %}" aria-label="Start Peter Pan">
+            <img src="{% static 'pan.png' %}" alt="Peter Pan">
+            <span class="media-badge"><i class="fa fa-paper-plane" aria-hidden="true"></i> 6 parts</span>
+          </a>
+          <div class="classic-story-content">
+            <span class="classic-kicker">Imagination classic</span>
+            <h2>Peter Pan</h2>
+            <p>Fly to Neverland for adventure, friendship and imagination.</p>
+            <div class="classic-chapter-grid">
+              <a href="{% url 'peter_one' %}">Chapter 1 Peter Breaks Through, Chapter 2, 3</a>
+              <a href="{% url 'peter_two' %}">Chapter 4 The Flight, Chapter 5, 6</a>
+              <a href="{% url 'peter_three' %}">Chapter 7 The Home Under The Ground, Chapter 8, 9</a>
+              <a href="{% url 'peter_four' %}">Chapter 10 The Happy Home, Chapter 11, 12</a>
+              <a href="{% url 'peter_five' %}">Chapter 13 Do you Believe in Fairies, Chapter 14, 15</a>
+              <a href="{% url 'peter_six' %}">Chapter 16 The Return Home, Chapter 17</a>
+            </div>
+            <div class="classic-card-footer">
+              <a href="{% url 'peter_one' %}" class="btn btn-primary btn-small"><i class="fa fa-play" aria-hidden="true"></i> Start reading</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="classic-story-card">
+          <a class="classic-story-media" href="{% url 'black_one' %}" aria-label="Start Black Beauty">
+            <img src="{% static 'black.png' %}" alt="Black Beauty">
+            <span class="media-badge"><i class="fa fa-heart" aria-hidden="true"></i> 10 parts</span>
+          </a>
+          <div class="classic-story-content">
+            <span class="classic-kicker">Kindness classic</span>
+            <h2>Black Beauty</h2>
+            <p>A gentle classic about kindness, hardship and seeing the world through another life.</p>
+            <div class="classic-chapter-grid">
+              <a href="{% url 'black_one' %}">Chapter 1 - 5 My Early Home</a>
+              <a href="{% url 'black_two' %}">Chapter 6 - 10 Liberty</a>
+              <a href="{% url 'black_three' %}">Chapter 11 - 15 Plain Speaking</a>
+              <a href="{% url 'black_four' %}">Chapter 16 - 20 The Fire</a>
+              <a href="{% url 'black_five' %}">Chapter 21 - 25 The Parting</a>
+              <a href="{% url 'black_six' %}">Chapter 26 - 30 How it Ended</a>
+              <a href="{% url 'black_seven' %}">Chapter 31 - 35 A Humbug</a>
+              <a href="{% url 'black_eight' %}">Chapter 36 - 40 The Sunday Cab</a>
+              <a href="{% url 'black_nine' %}">Chapter 41 - 45 The Butcher</a>
+              <a href="{% url 'black_ten' %}">Chapter 46 - 49 Jakes and the Lady</a>
+            </div>
+            <div class="classic-card-footer">
+              <a href="{% url 'black_one' %}" class="btn btn-primary btn-small"><i class="fa fa-play" aria-hidden="true"></i> Start reading</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="classic-story-card">
+          <a class="classic-story-media" href="{% url 'fairy_one' %}" aria-label="Start Andersen's Fairy Tales">
+            <img src="{% static 'andersen.png' %}" alt="Andersen's Fairy Tales">
+            <span class="media-badge"><i class="fa fa-star" aria-hidden="true"></i> 8 parts</span>
+          </a>
+          <div class="classic-story-content">
+            <span class="classic-kicker">Fairy tale collection</span>
+            <h2>Andersen’s Fairy Tales</h2>
+            <p>Read memorable fairy tales with simple chapter groupings.</p>
+            <div class="classic-chapter-grid">
+              <a href="{% url 'fairy_one' %}">The Emperor's New Clothes | The Swineherd | The Real Princess</a>
+              <a href="{% url 'fairy_two' %}">The Shoes of Fortune Part I</a>
+              <a href="{% url 'fairy_three' %}">The Shoes of Fortune Part II</a>
+              <a href="{% url 'fairy_four' %}">The Fir Tree | The Snow Queen</a>
+              <a href="{% url 'fairy_five' %}">The Leap-Frog | The Elderbush | The Bell | The Old House</a>
+              <a href="{% url 'fairy_six' %}">The Happy Family | The Story of a Mother | The False Collar</a>
+              <a href="{% url 'fairy_seven' %}">The Shadow | The Little Match Girl | The Dream of Little Tuk</a>
+              <a href="{% url 'fairy_eight' %}">The Naughty Boy | The Red Shoes</a>
+            </div>
+            <div class="classic-card-footer">
+              <a href="{% url 'fairy_one' %}" class="btn btn-primary btn-small"><i class="fa fa-play" aria-hidden="true"></i> Start reading</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="reading-sub-promo reading-sub-promo-bottom" aria-label="Children reading promotion">
+    <div class="site-shell">
+      <div class="reading-sub-promo-card reading-sub-promo-card-alt">
+        <span class="reading-sub-promo-icon" aria-hidden="true"><i class="fa fa-child"></i></span>
+        <div class="reading-sub-promo-copy">
+          <p class="reading-sub-promo-kicker">More young reader ideas</p>
+          <h2>Support reading time with classic stories and gentle practice.</h2>
+          <p>Use the chapter links above for web reading, or explore children’s books for extra home reading.</p>
+        </div>
+        <div class="reading-sub-promo-actions">
+          <a class="btn btn-secondary" href="https://amzn.to/48KnlO0" target="_blank" rel="noopener noreferrer"><i class="fa fa-external-link" aria-hidden="true"></i> Children books</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
 {% endblock %}

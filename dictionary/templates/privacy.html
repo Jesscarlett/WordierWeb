@@ -1,26 +1,32 @@
 {% extends 'base.html' %}
-
 {% load static %}
 
+{% block title %}Privacy Policy | Wordier{% endblock %}
+
 {% block content %}
+<section class="inner-hero">
+  <div class="site-shell inner-hero-grid">
+    <div>
+      <span class="eyebrow"><i class="fa fa-shield" aria-hidden="true"></i> Privacy</span>
+      <h1 class="inner-title">Privacy Policy for Wordier and Wordier Jr.</h1>
+      <p class="inner-copy">How Wordier explains information collection, use and privacy rights for the app and website.</p>
+      <div class="btn-row inner-actions">
+        <a class="btn btn-primary" href="#privacy-policy"><i class="fa fa-file-text-o" aria-hidden="true"></i> Read policy</a>
+        <a class="btn btn-secondary" href="{% url 'home' %}"><i class="fa fa-home" aria-hidden="true"></i> Back home</a>
+      </div>
+    </div>
 
-<!-- Header with full-height image -->
-<header class="bgimg-1 w3-display-container w3-grayscale-min" id="home">
-  <div class="w3-display-left w3-text-white" style="padding:20px 20px 20px 48px">
-    <span class="w3-large"></span><br><br>
-    <span class="w3-xxlarge w3-hide-small">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-large w3-hide-medium">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-small">Download in app store today </span>
-    <span class="w3-large w3-hide-large w3-hide-medium">Download in app store today </span><br>
-    <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank"><i class="fa fa-apple w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-    <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank"><i class="fa fa-android w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
+    <aside class="inner-highlight">
+      <span class="feature-icon"><i class="fa fa-lock" aria-hidden="true"></i></span>
+      <h2>Last updated: April 2, 2025.</h2>
+      <p>This page covers Wordier, previously known as VOCGO, and Wordier Jr.</p>
+    </aside>
   </div>
-</header>
+</section>
 
-<!-- about Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <p class="w3-xlarge">Privacy Policy for Wordier (previous known as VOCGO) and Wordier Jr (Junior)</p>
-    <div class="w3-row-padding" style="margin-top:15px; text-align: justify; padding: 0 20px;">
+<section class="section-tight" id="privacy-policy">
+  <div class="site-shell">
+      <div class="inner-long-copy">
         <p><strong>Privacy Policy</strong></p>
         <p>Last updated: April 2, 2025</p>
         <p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.</p>
@@ -107,7 +113,7 @@
         <p><strong>Contact Us</strong></p>
         <p>If you have any questions about this Privacy Policy, You can contact us:</p>
         <p>By email: vocabugo@gmail.com</p>
-    </div>
-</div>
-
+      </div>
+  </div>
+</section>
 {% endblock %}

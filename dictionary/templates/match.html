@@ -1,153 +1,272 @@
 {% extends 'base.html' %}
-
 {% load static %}
 
+{% block title %}Word Quest Game | Wordier{% endblock %}
+
+{% block extra_head %}
+<style>
+  .word-quest-panel {
+    text-align: center;
+  }
+
+  .word-quest-panel #match_cell {
+    width: 100%;
+    margin: 0.9rem auto 0.65rem;
+    text-align: center;
+    letter-spacing: 0.08em;
+  }
+
+  .word-quest-panel #meaning {
+    max-width: 760px;
+    margin: 0 auto 1.35rem;
+    text-align: center;
+  }
+
+  .word-quest-panel #letters-container {
+    justify-content: center;
+    margin-inline: auto;
+  }
+
+  .quest-status-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.55rem;
+    margin-top: 1.2rem;
+  }
+
+  .quest-status-row .eyebrow {
+    margin-bottom: 0;
+  }
+
+  .quest-score {
+    margin: 1.15rem auto 0.65rem;
+    text-align: center;
+  }
+
+  .quest-lives {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    margin: 0.75rem auto 1.1rem;
+  }
+
+  .life-heart {
+    width: 42px;
+    height: 42px;
+    display: inline-grid;
+    place-items: center;
+    border: 1px solid rgba(239, 68, 68, 0.38);
+    border-radius: 999px;
+    color: #ef4444;
+    background: #fff;
+    font-size: 1.25rem;
+    line-height: 1;
+    box-shadow: 0 10px 22px rgba(239, 68, 68, 0.10);
+  }
+
+  .quest-button-row {
+    justify-content: center;
+    margin-top: 1.4rem;
+  }
+
+  .quest-button-row .btn {
+    min-width: 150px;
+  }
+
+  @media (max-width: 720px) {
+    .word-quest-panel #match_cell {
+      font-size: clamp(2rem, 11vw, 3.4rem);
+      letter-spacing: 0.04em;
+    }
+
+    .quest-button-row .btn {
+      width: min(100%, 260px) !important;
+      margin-inline: auto;
+    }
+
+    .life-heart {
+      width: 38px;
+      height: 38px;
+      font-size: 1.1rem;
+    }
+  }
+</style>
+{% endblock %}
+
 {% block content %}
+<section class="inner-hero">
+  <div class="site-shell inner-hero-grid">
+    <div>
+      <span class="eyebrow"><i class="fa fa-rocket" aria-hidden="true"></i> Word Quest</span>
+      <h1 class="inner-title">Guess the word from its meaning.</h1>
+      <p class="inner-copy">Build the hidden word from the available letters. Keep your lives, grow your score and move through new words.</p>
+      <div class="btn-row inner-actions">
+        <a class="btn btn-primary" href="#word-quest"><i class="fa fa-arrow-down" aria-hidden="true"></i> Start game</a>
+        <a class="btn btn-secondary" href="/fivehundredwords"><i class="fa fa-list" aria-hidden="true"></i> Word lists</a>
+      </div>
+    </div>
 
-<!-- Header with full-height image -->
-<header class="bgimg-1 w3-display-container w3-grayscale-min" id="home">
-  <div class="w3-display-left w3-text-white" style="padding:20px 20px 20px 48px">
-    <span class="w3-large"></span><br><br>
-    <span class="w3-xxlarge w3-hide-small">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-large w3-hide-medium">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-small">Download in app store today </span>
-    <span class="w3-large w3-hide-large w3-hide-medium">Download in app store today </span><br>
-    <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank"><i class="fa fa-apple w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-    <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank"><i class="fa fa-android w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
+    <aside class="inner-highlight">
+      <span class="feature-icon"><i class="fa fa-gamepad" aria-hidden="true"></i></span>
+      <h2>5 lives.</h2>
+      <p>Use each guess carefully. A wrong word costs one heart.</p>
+    </aside>
   </div>
-</header>
+</section>
 
-<!-- Matching Section -->
-<div class="w3-row-padding w3-center" style="margin-top:10px">
+<section class="section-tight" id="word-quest">
+  <div class="site-shell">
+    <div class="learning-panel word-quest-panel">
+      <span class="eyebrow"><i class="fa fa-keyboard-o" aria-hidden="true"></i> Build the answer</span>
+      <p class="inner-title" id="match_cell"><strong></strong></p>
+      <p class="inner-copy" id="meaning"></p>
 
-    <div class="w3-row-padding" style="margin-top:15px">
-        <p class="w3-xxlarge" id="match_cell"><strong></strong></p>
-        <div id="letters-container" class="w3-xlarge !important"></div>
-        <p class="w3-large" id="meaning"></p>
-        <p class="w3-xlarge" id="congrats" style="display: none"><strong>Bingo!</strong></p>
-        <p class="w3-xlarge" id="wrong" style="display: none"><strong>Try Again</strong></p>
-        <p class="w3-xlarge" id="gameover" style="color:#D20062; display: none;"><strong>Game Over</strong></p>
-        <p class="w3-large" id="score" style="color:#D20062"></p>
-        <p class="w3-xlarge" id="lives" style="color:#D20062"></p>
-        <p class="w3-xlarge" id="gameover" style="color:#D20062; display: none;">Game Over</p>
-        <p class="w3-medium" id="result-message"><strong></strong></p>
+      <div id="letters-container" class="icon-actions" aria-label="Letter choices"></div>
+
+      <div class="quest-status-row" aria-live="polite">
+        <p class="eyebrow" id="congrats" hidden><i class="fa fa-check" aria-hidden="true"></i> Bingo!</p>
+        <p class="eyebrow" id="wrong" hidden><i class="fa fa-repeat" aria-hidden="true"></i> Try again</p>
+        <p class="eyebrow" id="gameover" hidden><i class="fa fa-exclamation-triangle" aria-hidden="true"></i> Game over</p>
+      </div>
+
+      <p class="inner-copy quest-score" id="score"></p>
+      <div class="quest-lives" id="lives" role="status" aria-label="Lives remaining"></div>
+      <p class="inner-copy" id="result-message"><strong></strong></p>
+
+      <div class="btn-row inner-actions quest-button-row">
+        <button class="btn btn-secondary" type="button" onclick="clear_answer(); location.hash='word-quest';"><i class="fa fa-reply" aria-hidden="true"></i> Clear Word</button>
+        <button class="btn btn-primary" type="button" onclick="next_word(); location.hash='word-quest';"><i class="fa fa-arrow-circle-right" aria-hidden="true"></i> Next Word</button>
+        <button class="btn btn-secondary" type="button" onclick="location.hash='word-quest'; location.reload();"><i class="fa fa-dot-circle-o" aria-hidden="true"></i> New Game</button>
+      </div>
     </div>
-    <div class="button-container">
-        <p><a href="#" onclick="clear_answer();" class="w3-button w3-light-grey"><i class="fa fa-reply"></i> Clear Word</a></p>
-        <p><a href="#" onclick="next_word();" class="w3-button w3-light-grey"><i class="fa fa-arrow-circle-right"></i> Next Word</a></p>
-    </div>
-    <p><a href="#" onclick="location.reload();" class="w3-button w3-center w3-light-grey"><i class="fa fa-dot-circle-o"> </i> New Game</a></p>
-</div>
 
-<div class="w3-row-padding" style="margin-top:15px">
-    <p class="w3-tiny w3-text-white" id="answer" style="font-size: 1px"></p>
-    <p class="w3-tiny w3-text-white" id="guess" style="font-size: 1px">{{ wrong_guess }}</p>
-</div>
+    <p id="answer" hidden></p>
+    <p id="guess" hidden>{{ wrong_guess }}</p>
+  </div>
+</section>
 
-<!-- Audio Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <a href="https://amzn.to/48PuyN6" target="_blank">
-        <img class="w3-image w3-large w3-hide-small" src="/static/audio.png" alt="audio">
-        <img class="w3-image w3-large w3-hide-large w3-hide-medium" src="/static/audio-s.png" alt="audio-s">
+<section class="section-tight promo-section">
+  <div class="site-shell">
+    <a class="promo-link" href="https://amzn.to/48PuyN6" target="_blank" rel="noopener noreferrer">
+      <picture>
+        <source media="(max-width: 720px)" srcset="{% static 'audio-s.png' %}">
+        <img src="{% static 'audio.png' %}" alt="Audio learning promotion">
+      </picture>
     </a>
-</div>
+  </div>
+</section>
 
 <script>
-
 function compare_letter(letter) {
     var match_answer = document.getElementById("answer").textContent.toLowerCase();
     var match_cell = document.getElementById("match_cell").textContent;
-    var wrong_guess = document.getElementById("guess").textContent;
     var score = document.getElementById("score").textContent;
     var parts = score.split(" - ");
     var numbers = parts[1].split(" out of ");
-    var x = parseInt(numbers[0]); // Convert the first number to an integer
-    var y = parseInt(numbers[1]); // Convert the second number to an integer
+    var x = parseInt(numbers[0]);
+    var y = parseInt(numbers[1]);
     letter = letter.toLowerCase();
-    console.log("match_answer: " + match_answer);
-    console.log("match_cell: " + match_cell);
-    var i;
-    var letterFound = false;
-    var meaning = document.getElementById("meaning").textContent;
-    console.log("meaning: " + meaning);
+
     var index = match_cell.indexOf("__");
     if (index !== -1) {
-        var match_cell = match_cell.substr(0, index) + letter + "  " + match_cell.substr(index + 3);
-        } else {
-        }
+        match_cell = match_cell.substr(0, index) + letter + "  " + match_cell.substr(index + 3);
+    }
 
     document.getElementById("match_cell").textContent = match_cell;
-    if (match_cell.indexOf("_") < 0 ) {
+
+    if (match_cell.indexOf("_") < 0) {
         if (match_cell.replace(/\s/g, '') === match_answer) {
-            document.getElementById("congrats").style.color = "green";
-            document.querySelector('#congrats').style.display = "block";
+            document.getElementById("congrats").hidden = false;
+            document.getElementById("wrong").hidden = true;
             x = x + 1;
             y = y + 1;
-            document.getElementById("score").textContent = "Score - " + x + " out of " + y
+            document.getElementById("score").textContent = "Score - " + x + " out of " + y;
         } else {
-            document.getElementById("wrong").style.color = "#D20062"
-            document.querySelector('#wrong').style.display = "block";
+            document.getElementById("wrong").hidden = false;
+            document.getElementById("congrats").hidden = true;
             y = y + 1;
-            document.getElementById("score").textContent = "Score - " + x + " out of " + y
-            var index = document.getElementById("lives").textContent.indexOf(" ♥ ");
-            // If " ♥ " is found, remove it
-            if (index !== -1) {
-                var newText = document.getElementById("lives").textContent.substring(0, index) +
-                              document.getElementById("lives").textContent.substring(index + 3);
-                document.getElementById("lives").textContent = newText;
-                console.log(newText)
-                }
-            }
+            document.getElementById("score").textContent = "Score - " + x + " out of " + y;
+            removeLife();
         }
-    if (document.getElementById("lives").textContent === ""){
-       document.getElementById("gameover").style.display = "block"
-       document.querySelector('#wrong').style.display = "none"
     }
+
+    if (document.getElementById("lives").querySelectorAll(".life-heart").length === 0) {
+       document.getElementById("gameover").hidden = false;
+       document.getElementById("wrong").hidden = true;
+    }
+}
+
+function renderLives(count) {
+    var lives = document.getElementById("lives");
+    lives.innerHTML = "";
+    for (var i = 0; i < count; i++) {
+        var heart = document.createElement("span");
+        heart.className = "life-heart";
+        heart.textContent = "♥";
+        heart.setAttribute("aria-hidden", "true");
+        lives.appendChild(heart);
+    }
+    lives.setAttribute("aria-label", count + " lives remaining");
+}
+
+function removeLife() {
+    var lives = document.getElementById("lives");
+    var hearts = lives.querySelectorAll(".life-heart");
+    if (hearts.length > 0) {
+        hearts[hearts.length - 1].remove();
+    }
+    var remaining = lives.querySelectorAll(".life-heart").length;
+    lives.setAttribute("aria-label", remaining + " lives remaining");
 }
 
 function clear_answer() {
     var match_answer = document.getElementById("answer").textContent.toLowerCase();
     var match_cell = "";
-        // Loop through each character in match_answer
     for (var i = 0; i < match_answer.length; i++) {
             match_cell += "__ ";
-        }
+    }
     document.getElementById("match_cell").textContent = match_cell;
-    document.querySelector('#wrong').style.display = "none";
-    document.querySelector('#congrats').style.display = "none";
+    document.getElementById("wrong").hidden = true;
+    document.getElementById("congrats").hidden = true;
+    document.getElementById("gameover").hidden = true;
 }
 
-function next_word(){
+function next_word() {
     var xhr = new XMLHttpRequest();
     xhr.open("GET", "{% url 'get_next_word' %}", true);
     xhr.onreadystatechange = function () {
         if (xhr.readyState === 4 && xhr.status === 200) {
             var response = JSON.parse(xhr.responseText);
             document.getElementById("match_cell").textContent = response.match_cell;
-            console.log(response.match_answer)
-            document.getElementById("answer").textContent = response.match_answer
+            document.getElementById("answer").textContent = response.match_answer;
             document.getElementById("meaning").textContent = response.meaning;
-            document.getElementById("letters-container").innerHTML = ""; // Clear existing letters
+            document.getElementById("letters-container").innerHTML = "";
             response.letters.forEach(function(letter) {
                 var button = document.createElement("button");
-                button.className = "w3-button w3-large";
+                button.className = "circle-action";
+                button.type = "button";
                 button.textContent = letter;
+                button.setAttribute("aria-label", "Choose letter " + letter);
                 button.onclick = function() { compare_letter(letter); };
                 document.getElementById("letters-container").appendChild(button);
             });
         }
     };
-    document.querySelector('#wrong').style.display = "none";
-    document.querySelector('#congrats').style.display = "none";
-    document.querySelector('#gameover').style.display = "none";
+    document.getElementById("wrong").hidden = true;
+    document.getElementById("congrats").hidden = true;
+    document.getElementById("gameover").hidden = true;
     xhr.send();
 }
 
-window.onload = function() {
+window.addEventListener('load', function() {
     next_word();
-    document.getElementById("score").textContent = "Score - 0 out of 0"
-    document.getElementById("lives").textContent = " ♥ " + " ♥ " + " ♥ " + " ♥ " + " ♥ "
-};
+    document.getElementById("score").textContent = "Score - 0 out of 0";
+    renderLives(5);
+});
 </script>
 {% endblock %}
-

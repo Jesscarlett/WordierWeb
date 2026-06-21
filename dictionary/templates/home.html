@@ -1,495 +1,1382 @@
 {% extends 'base.html' %}
-
 {% load static %}
 
-{% block content %}
+{% block title %}Wordier | AI Vocabulary, Reading, Writing & Word Games{% endblock %}
 
+{% block extra_head %}
 <style>
-    .carousel-container {
-        position: relative;
-        overflow: hidden;
-        height: 80vh;
-        width: 100%;
-        max-height: 800px;
-        margin-bottom: -130px; /* Adjust this negative value (20% of 800px) */
-        position: relative;
-        z-index: 0;
+  .home-hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(1.5rem, 3vw, 3rem) 0 clamp(2.5rem, 5vw, 4.5rem);
+  }
+
+  .home-hero::before,
+  .home-hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    pointer-events: none;
+    filter: blur(4px);
+  }
+
+  .home-hero::before {
+    width: 420px;
+    height: 420px;
+    right: -160px;
+    top: 30px;
+    background: rgba(124, 58, 237, 0.14);
+  }
+
+  .home-hero::after {
+    width: 280px;
+    height: 280px;
+    left: -110px;
+    bottom: 40px;
+    background: rgba(6, 182, 212, 0.15);
+  }
+
+  .hero-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.02fr) minmax(340px, 0.98fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+  }
+
+  .display-title {
+    max-width: 750px;
+    font-size: clamp(3.1rem, 8vw, 6.7rem);
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, var(--brand), var(--pink) 52%, var(--aqua));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .hero-copy {
+    margin: 1.25rem 0 0;
+    max-width: 650px;
+    color: var(--muted);
+    font-size: clamp(1.08rem, 2vw, 1.32rem);
+  }
+
+  .hero-actions {
+    margin-top: 1.8rem;
+  }
+
+  .store-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    margin-top: 1rem;
+  }
+
+  .store-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-height: 44px;
+    padding: 0.65rem 0.9rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--ink-soft);
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+    font-weight: 800;
+  }
+
+  .store-link:hover {
+    color: var(--brand-dark);
+    background: #fff;
+  }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.85rem;
+    margin-top: 2rem;
+    max-width: 680px;
+  }
+
+  .stat-card {
+    position: relative;
+    display: block;
+    min-height: 128px;
+    padding: 1rem;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    color: var(--ink);
+    background: rgba(255, 255, 255, 0.76);
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .stat-card::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 4px;
+    margin-bottom: 0.9rem;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--brand), var(--pink), var(--aqua));
+  }
+
+  .stat-card:hover {
+    color: var(--ink);
+    border-color: rgba(124, 58, 237, 0.22);
+    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.10);
+    transform: translateY(-2px);
+  }
+
+  .stat-copy {
+    display: block;
+  }
+
+  .stat-card strong {
+    display: block;
+    color: var(--ink);
+    font-size: clamp(1.35rem, 3vw, 2rem);
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+
+  .stat-description {
+    display: block;
+    margin-top: 0.45rem;
+    color: var(--muted);
+    font-size: 0.86rem;
+    font-weight: 750;
+    line-height: 1.35;
+  }
+
+  .stat-icon {
+    display: none;
+  }
+
+  .hero-showcase {
+    position: relative;
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .product-carousel {
+    position: relative;
+    width: min(100%, 570px);
+    overflow: hidden;
+    padding: 0.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.68);
+    border-radius: 34px;
+    background: rgba(255, 255, 255, 0.74);
+    box-shadow: var(--shadow-soft);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+
+  .product-carousel::before {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    right: -90px;
+    top: -90px;
+    border-radius: 999px;
+    background: rgba(124, 58, 237, 0.16);
+    pointer-events: none;
+  }
+
+  .product-carousel::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    left: -90px;
+    bottom: -90px;
+    border-radius: 999px;
+    background: rgba(6, 182, 212, 0.16);
+    pointer-events: none;
+  }
+
+  .product-carousel-top {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.15rem 0.15rem 0.75rem;
+  }
+
+  .live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 34px;
+    padding: 0.42rem 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--ink-soft);
+    background: rgba(255, 255, 255, 0.78);
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+  }
+
+  .live-pill::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--green);
+    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.12);
+  }
+
+  .carousel-controls {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .carousel-button {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--ink-soft);
+    background: rgba(255, 255, 255, 0.84);
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+  }
+
+  .carousel-button:hover,
+  .carousel-button:focus-visible {
+    color: var(--brand-dark);
+    background: #fff;
+    transform: translateY(-2px);
+  }
+
+  .product-carousel-viewport {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    border-radius: 28px;
+  }
+
+  .product-carousel-track {
+    display: flex;
+    transition: transform 0.68s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+  }
+
+  .product-slide {
+    position: relative;
+    min-width: 100%;
+    display: grid;
+    grid-template-rows: minmax(275px, 320px) auto;
+    gap: 0;
+    padding: 0.78rem;
+    overflow: hidden;
+    border-radius: 28px;
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.11), rgba(6, 182, 212, 0.10));
+    isolation: isolate;
+  }
+
+  .product-slide::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.9;
+  }
+
+  .product-slide.slide-jr::before {
+    background: radial-gradient(circle at 22% 18%, rgba(236, 72, 153, 0.20), transparent 16rem), linear-gradient(135deg, #fff7ed, #eef2ff);
+  }
+
+  .product-slide.slide-books::before {
+    background: radial-gradient(circle at 18% 18%, rgba(245, 158, 11, 0.22), transparent 16rem), linear-gradient(135deg, #fffbeb, #ecfeff);
+  }
+
+  .product-slide.slide-app::before {
+    background: radial-gradient(circle at 75% 12%, rgba(6, 182, 212, 0.20), transparent 16rem), linear-gradient(135deg, #eef2ff, #fdf2f8);
+  }
+
+  .slide-art {
+    position: relative;
+    overflow: hidden;
+    border-radius: 24px;
+    background: #fff;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.72), 0 16px 34px rgba(15, 23, 42, 0.12);
+  }
+
+  .slide-art::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 55%, rgba(15, 23, 42, 0.12));
+    pointer-events: none;
+  }
+
+  .slide-art img {
+    width: 100%;
+    height: 100%;
+    min-height: 275px;
+    object-fit: cover;
+    transform: scale(1.02);
+  }
+
+  .product-slide.is-active .slide-art img {
+    animation: showcaseFloat 6s ease-in-out infinite;
+  }
+
+  .slide-content {
+    position: relative;
+    z-index: 1;
+    padding: 1.1rem 0.35rem 0.35rem;
+  }
+
+  .slide-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 32px;
+    padding: 0.38rem 0.68rem;
+    border-radius: 999px;
+    color: var(--brand-dark);
+    background: rgba(255, 255, 255, 0.74);
+    font-size: 0.8rem;
+    font-weight: 900;
+  }
+
+  .slide-content h2 {
+    margin: 0.75rem 0 0.45rem;
+    font-size: clamp(1.55rem, 4vw, 2.25rem);
+    line-height: 1.02;
+    letter-spacing: -0.055em;
+  }
+
+  .slide-content p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.98rem;
+  }
+
+  .slide-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 1rem;
+  }
+
+  .btn.btn-small {
+    min-height: 40px;
+    padding: 0.55rem 0.82rem;
+    font-size: 0.9rem;
+  }
+
+  .promo-switcher {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+    margin-top: 0.8rem;
+  }
+
+  .promo-dot {
+    display: grid;
+    gap: 0.16rem;
+    min-height: 72px;
+    padding: 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    color: var(--ink-soft);
+    background: rgba(255, 255, 255, 0.62);
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+  }
+
+  .promo-dot:hover,
+  .promo-dot.is-active {
+    color: var(--ink);
+    border-color: rgba(124, 58, 237, 0.28);
+    background: #fff;
+    transform: translateY(-2px);
+  }
+
+  .promo-dot strong {
+    font-size: 0.86rem;
+    line-height: 1.05;
+  }
+
+  .promo-dot span {
+    color: var(--muted);
+    font-size: 0.73rem;
+    line-height: 1.25;
+  }
+
+  .carousel-progress {
+    position: relative;
+    z-index: 2;
+    height: 4px;
+    margin: 0.85rem 0.15rem 0;
+    overflow: hidden;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.08);
+  }
+
+  .carousel-progress span {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--brand), var(--pink), var(--aqua));
+    transform-origin: left center;
+    animation: carouselProgress 5.6s linear infinite;
+  }
+
+  .product-carousel:hover .carousel-progress span,
+  .product-carousel:focus-within .carousel-progress span {
+    animation-play-state: paused;
+  }
+
+  @keyframes showcaseFloat {
+    0%, 100% { transform: scale(1.02) translateY(0); }
+    50% { transform: scale(1.055) translateY(-8px); }
+  }
+
+  @keyframes carouselProgress {
+    0% { transform: scaleX(0); }
+    100% { transform: scaleX(1); }
+  }
+
+  .quick-launch {
+    padding: 0 0 clamp(2.5rem, 5vw, 4rem);
+  }
+
+  .quick-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .quick-card {
+    position: relative;
+    min-height: 235px;
+    padding: 1.25rem;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.80);
+    box-shadow: var(--shadow-card);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .quick-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 24px 52px rgba(15, 23, 42, 0.12);
+    color: var(--ink);
+  }
+
+  .quick-card .feature-icon { margin-bottom: 1.1rem; }
+
+  .quick-card h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.18rem;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+  }
+
+  .quick-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+
+  .quick-card .arrow {
+    position: absolute;
+    right: 1.2rem;
+    bottom: 1.1rem;
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--brand-dark);
+    background: var(--brand-soft);
+  }
+
+  .promo-banner {
+    padding: clamp(0.8rem, 1.5vw, 1.2rem) 0;
+  }
+
+  .promo-banner a {
+    display: block;
+    overflow: hidden;
+    border-radius: 30px;
+    box-shadow: var(--shadow-card);
+  }
+
+  .promo-banner img {
+    width: 100%;
+  }
+
+  .split-section {
+    position: relative;
+  }
+
+  .split-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: clamp(1.5rem, 4vw, 3rem);
+    align-items: center;
+    padding: clamp(1.1rem, 2vw, 1.5rem);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-xl);
+    background: rgba(255, 255, 255, 0.78);
+    box-shadow: var(--shadow-soft);
+  }
+
+  .split-panel.reverse {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  }
+
+  .media-card {
+    overflow: hidden;
+    border-radius: 26px;
+    background: var(--paper-soft);
+  }
+
+  .media-card img {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    object-fit: cover;
+  }
+
+  .content-card {
+    padding: clamp(0.6rem, 2vw, 1.2rem);
+  }
+
+  .content-card h2 {
+    margin: 0;
+    font-family: "Fraunces", "Inter", serif;
+    font-size: clamp(1.55rem, 3vw, 2.55rem);
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+  }
+
+  .content-card p {
+    color: var(--muted);
+    font-size: 1.04rem;
+  }
+
+  .audio-card {
+    display: grid;
+    gap: 0.75rem;
+    margin: 1rem 0 1.25rem;
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    background: var(--paper-soft);
+  }
+
+  .audio-card strong {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .audio-card audio {
+    width: 100%;
+  }
+
+  .learning-paths {
+    background:
+      linear-gradient(135deg, rgba(124, 58, 237, 0.08), rgba(6, 182, 212, 0.07)),
+      transparent;
+  }
+
+  .path-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .path-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 340px;
+    padding: 1.2rem;
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    background: #fff;
+    box-shadow: var(--shadow-card);
+  }
+    .path-card:nth-child(1) {
+      --feature-start: #7c3aed;
+      --feature-end: #06b6d4;
     }
 
-    .w3-row-padding.w3-center {
-          position: relative;
-          z-index: 20;
+    .path-card:nth-child(2) {
+      --feature-start: #ec4899;
+      --feature-end: #f59e0b;
     }
 
-    .carousel-track {
-        display: flex;
-        transition: transform 0.5s ease-in-out;
-        height: 100%;
+    .path-card:nth-child(3) {
+      --feature-start: #10b981;
+      --feature-end: #06b6d4;
+    }
+  .path-card h3 {
+    margin: 1rem 0 0.5rem;
+    font-size: 1.22rem;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+  }
+
+  .path-card p {
+    margin: 0;
+    color: var(--muted);
+  }
+
+  .path-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-top: auto;
+    padding-top: 1.2rem;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    min-height: 34px;
+    padding: 0.45rem 0.7rem;
+    border-radius: 999px;
+    color: var(--ink-soft);
+    background: var(--paper-soft);
+    font-size: 0.86rem;
+    font-weight: 800;
+  }
+
+  .chip:hover {
+    color: var(--brand-dark);
+    background: var(--brand-soft);
+  }
+
+  .word-list {
+    display: grid;
+    gap: 0.8rem;
+    margin: 1.2rem 0;
+  }
+
+  .word-card {
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--paper-soft);
+  }
+
+  .word-card strong {
+    display: block;
+    font-size: 1.05rem;
+  }
+
+  .word-card p {
+    margin: 0.35rem 0 0;
+    font-size: 0.98rem;
+  }
+
+  .quote-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: clamp(1.5rem, 4vw, 3rem);
+    align-items: center;
+    padding: clamp(1.1rem, 2vw, 1.5rem);
+    border-radius: var(--radius-xl);
+    background: #111827;
+    color: #fff;
+    box-shadow: 0 24px 70px rgba(17, 24, 39, 0.28);
+  }
+
+  .quote-panel .media-card {
+    background: rgba(255,255,255,0.08);
+  }
+
+  .quote-panel h2 {
+    margin: 0;
+    font-family: "Fraunces", "Inter", serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    letter-spacing: -0.045em;
+    line-height: 1.02;
+  }
+
+  .quote-panel p { color: rgba(255, 255, 255, 0.76); }
+
+  .joke-list {
+    display: grid;
+    gap: 0.7rem;
+    margin: 1.2rem 0;
+  }
+
+  .joke-item {
+    padding: 0.95rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.07);
+  }
+
+  .joke-item strong {
+    color: #fff;
+  }
+
+  .app-cta {
+    padding: clamp(2.5rem, 6vw, 5rem) 0;
+  }
+
+  .cta-panel {
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 1.5rem;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    border-radius: var(--radius-xl);
+    color: #fff;
+    background:
+      radial-gradient(circle at 88% 15%, rgba(255,255,255,0.24), transparent 18rem),
+      linear-gradient(135deg, #6d28d9, #db2777 55%, #0891b2);
+    box-shadow: 0 24px 70px rgba(124, 58, 237, 0.28);
+  }
+
+  .cta-panel h2 {
+    margin: 0;
+    font-family: "Fraunces", "Inter", serif;
+    font-size: clamp(2rem, 5vw, 4rem);
+    letter-spacing: -0.045em;
+    line-height: 1.02;
+  }
+
+  .cta-panel p {
+    max-width: 690px;
+    margin: 0.85rem 0 0;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 1.05rem;
+  }
+
+  .cta-panel .store-link {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.28);
+    background: rgba(255, 255, 255, 0.13);
+    box-shadow: none;
+  }
+
+  .cta-panel .store-link:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.20);
+  }
+
+  @media (max-width: 1050px) {
+    .hero-grid,
+    .split-panel,
+    .split-panel.reverse,
+    .quote-panel,
+    .cta-panel {
+      grid-template-columns: 1fr;
     }
 
-    .carousel-slide {
-        min-width: 100%;
-        height: 80%;
-        background-size: cover;
-        padding-left: 60px; /* 👈 Add space from left edge */
-        background-position: center;
-        background-repeat: no-repeat;
-        display: flex;
-        align-items: center;
-        justify-content: flex-start;  /* 👈 Align content to the left */
-        position: relative;
+    .hero-showcase {
+      min-height: auto;
+      max-width: 640px;
+      margin-inline: auto;
+      width: 100%;
     }
 
-    .carousel-slide::after {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background: rgba(0,0,0,0.1);
-        z-index: 1;
-        pointer-events: none; /* 👈 allows clicks to go through */
+    .quick-grid,
+    .path-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 720px) {
+    .home-hero {
+      padding-top: 1.5rem;
     }
 
-    .carousel-content {
-        background: rgba(255, 255, 255, 0.9);  /* Slight white overlay */
-        padding: 10px 30px 20px;
-        border-radius: 16px;
-        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-        max-width: 500px;
-        max-height: 350px;           /* Limit height */
-        overflow: hidden;            /* Hide overflow if any */
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: flex-start;  /* 👈 Align text inside box to the left */
-        text-align: center;
-        position: relative;
-        z-index: 2; /* 👈 makes the content (including <a>) clickable */
+    .display-title {
+      font-size: clamp(2.7rem, 14vw, 4.4rem);
     }
 
-    .carousel-content h1 {
-        font-size: 1.8rem;
-        margin-bottom: 5px;
-        color: #000000;
-        font-weight: 700;
+    .hero-stats,
+    .quick-grid,
+    .path-grid {
+      grid-template-columns: 1fr;
     }
 
-    .carousel-content p {
-        font-size: 1.5rem;
-        margin-bottom: 5px;
-        color: #000000;
-        line-height: 1.5;
+    .hero-stats {
+      gap: 0.85rem;
+      margin-top: 1.6rem;
     }
 
-    .cta-btn {
-        display: inline-block;
-        margin-top: 10px;
-        background-color: #808080; /* Grey color */
-        color: white;
-        padding: 15px 30px;
-        text-decoration: none;
-        font-size: 1.2em;
-        border-radius: 30px;
-        transition: all 0.3s;
-        font-weight: 600;
-        border: none;
-        cursor: pointer;
-        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    .stat-card {
+      min-height: auto;
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      align-items: center;
+      column-gap: 0.9rem;
+      padding: 1rem;
+      border-radius: 20px;
     }
 
-    .cta-btn:hover {
-        background-color: #2980b9;
-        transform: translateY(-2px);
-        box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    .stat-card::before {
+      display: none;
     }
 
-    .carousel-btn {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        background-color: rgba(255,255,255,0.8);
-        color: #2c3e50;
-        border: none;
-        font-size: 1.5em;
-        padding: 10px;
-        cursor: pointer;
-        z-index: 10;
-        border-radius: 50%;
-        width: 50px;
-        height: 50px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        transition: all 0.3s;
+    .stat-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      font-size: 1.4rem;
+      line-height: 1;
     }
 
-    .carousel-btn:hover {
-        background-color: white;
-        transform: translateY(-50%) scale(1.1);
+    .stat-icon i {
+      line-height: 1;
     }
 
-    .prev {
-        left: 30px;
+    .stat-icon-hangman {
+      color: #6d28d9;
+      background: rgba(124, 58, 237, 0.12);
     }
 
-    .next {
-        right: 30px;
-    }
-    /* Styles for larger screens (applied when max-width is NOT met) */
-    .button-container {
-        display: flex; /* Use flexbox to easily control spacing */
-        justify-content: center; /* Center the buttons horizontally within the container */
-        align-items: center; /* Vertically align items if needed */
+    .stat-icon-books {
+      color: #b45309;
+      background: rgba(245, 158, 11, 0.16);
     }
 
-    .button-container .wide-button {
-        margin: 0 10px; /* Add horizontal margin to both sides of each button */
+    .stat-icon-apps {
+      color: #0891b2;
+      background: rgba(6, 182, 212, 0.15);
     }
 
-    .button-container .wide-button:first-child {
-        margin-left: 0; /* Remove left margin from the first button */
+    .stat-card strong {
+      font-size: 1.15rem;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
     }
 
-    .button-container .wide-button:last-child {
-        margin-right: 0; /* Remove right margin from the last button */
+    .stat-description {
+      margin-top: 0.25rem;
+      font-size: 0.84rem;
+      line-height: 1.3;
     }
 
-    @media (max-width: 768px) {
-        .carousel-slide {
-            height: 100%; /* Adjust height to 100% on smaller screens */
-        }
-        .carousel-container {
-            height: 70vh;
-            margin-bottom: 0px; /* Adjust this negative value (20% of 800px) */
-
-        }
-
-        .carousel-content {
-            padding: 16px 20px;    /* Less padding */
-            max-height: none;      /* Allow height to adjust naturally */
-
-        }
-
-        .carousel-content h1 {
-            font-size: 2rem;
-        }
-
-        .carousel-content p {
-            font-size: 1.2rem;
-        }
-
-        .cta-btn {
-            padding: 10px 20px;
-            font-size: 1em;
-        }
-
-        .carousel-btn {
-            width: 40px;
-            height: 40px;
-        }
-
-        .w3-hide-large.w3-center .small-screen-button {
-            display: block; /* Make them block-level elements */
-            width: 100%; /* Take up the full width of the parent */
-            margin-top: 10px; /* Add space between the buttons */
-        }
-
-        /* Remove top margin from the first button to avoid extra space at the top */
-        .w3-hide-large.w3-center .small-screen-button:first-child {
-            margin-top: 0;
-        }
+    .store-row,
+    .store-link {
+      width: 100%;
     }
 
-    @media (max-width: 480px) {
-        .carousel-container {
-            height: 60vh;
-            margin-bottom: 0; /* prevent overlap */
-        }
-
-        .carousel-slide {
-            height: 100%;
-            padding-left: 20px; /* reduce side padding for smaller screens */
-        }
-
-        .carousel-content {
-            padding: 20px;
-            max-width: 90%;
-            border-radius: 12px;
-        }
-
-        .carousel-content h1 {
-            font-size: 1.4rem; /* slightly smaller for narrow screens */
-            margin-bottom: 8px;
-        }
-
-        .carousel-content p {
-            font-size: 1rem;
-            line-height: 1.4;
-        }
-
-        .cta-btn {
-            padding: 10px 20px;
-            font-size: 0.95em;
-            border-radius: 25px;
-            margin-top: 8px;
-        }
-
-        .carousel-btn {
-            width: 36px;
-            height: 36px;
-            font-size: 1.2em;
-        }
-
-        .w3-hide-large.w3-center .small-screen-button {
-            display: block;
-            width: 90%;
-            margin: 8px auto;
-            font-size: 0.95em;
-            padding: 12px;
-        }
-
-        .w3-hide-large.w3-center .small-screen-button:first-child {
-            margin-top: 0;
-        }
+    .store-link {
+      justify-content: center;
     }
+
+    .hero-showcase {
+      min-height: auto;
+    }
+
+    .product-carousel {
+      border-radius: 28px;
+      padding: 0.7rem;
+    }
+
+    .product-carousel-top {
+      align-items: flex-start;
+    }
+
+    .product-slide {
+      grid-template-rows: minmax(210px, 240px) auto;
+      border-radius: 24px;
+    }
+
+    .slide-art {
+      border-radius: 20px;
+    }
+
+    .slide-art img {
+      min-height: 210px;
+    }
+
+    .slide-actions,
+    .slide-actions .btn {
+      width: 100%;
+    }
+
+    .slide-actions .btn {
+      justify-content: center;
+    }
+
+    .promo-switcher {
+      grid-template-columns: 1fr;
+    }
+
+    .promo-dot {
+      min-height: auto;
+    }
+
+    .split-panel,
+    .quote-panel,
+    .cta-panel {
+      border-radius: 26px;
+    }
+
+    .media-card img {
+      min-height: 240px;
+    }
+
+    .promo-banner a {
+      border-radius: 22px;
+    }
+  }
 </style>
+{% endblock %}
 
-<!-- Header with full-height image -->
-<header id="home">
-  <div class="carousel-container">
-    <div class="carousel-track" id="carouselTrack">
-      <!-- Slide 1 -->
-        <div class="carousel-slide" style='background-image: url("{% static "wordierjr.png" %}");'>
-            <div class="carousel-content">
-                <h1>WORDIER Jr App is Here for Early Learners!</h1>
-                <p>Interactive flashcards teaching ABCs, 123s, and first words – all with engaging sounds!</p>
-                <div style="display: flex; align-items: center;">
-                    <a href="https://apps.apple.com/au/app/wordier-jr-early-word-fun/id6744363021" target="_blank" style="font-size: 16px; text-decoration: none;">
-                        <i class="fa fa-apple w3-hover-opacity w3-text-grey w3-xxlarge" style="padding:10px;"></i>
-                    </a>
-                    <a href="https://play.google.com/store/apps/details?id=com.wordier.wordierjr" target="_blank" style="font-size: 16px; text-decoration: none;">
-                        <i class="fa fa-android w3-hover-opacity w3-text-grey w3-xxlarge" style="padding:10px;"></i>
-                    </a>
-                </div>
+{% block content %}
+<section class="home-hero">
+  <div class="site-shell hero-grid">
+    <div>
+      <span class="eyebrow"><i class="fa fa-magic" aria-hidden="true"></i> AI-powered learning hub</span>
+      <h1 class="display-title">Build better <span class="gradient-text">words</span> every day.</h1>
+      <p class="hero-copy">Supercharge vocabulary, reading and writing with Wordier. Play word games, chat with AI, explore classic literature, learn from bite-sized book summaries and laugh while you learn.</p>
 
-            </div>
-        </div>
+      <div class="store-row" aria-label="Download apps">
+        <a class="store-link" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Wordier on iOS</a>
+        <a class="store-link" href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Wordier on Android</a>
+        <a class="store-link" href="https://apps.apple.com/au/app/wordier-jr-early-word-fun/id6744363021" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Wordier Junior</a>
+      </div>
 
-      <!-- Slide 2 -->
-        <div class="carousel-slide" style='background-image: url("{% static "microlearning.png" %}");'>
-            <div class="carousel-content">
-              <h1>Microlearning: 350 Book Summaries</h1>
-              <p>Bite-sized reads and audio clips to boost your knowledge, anytime, anywhere.</p>
-              <a href="{% url 'book' %}" target="_blank" class="cta-btn">
-                  Discover Your First Book
-              </a>
-            </div>
-        </div>
+      <div class="hero-stats" aria-label="Wordier highlights">
+        <a class="stat-card" href="/hangman_junior">
+          <span class="stat-icon stat-icon-hangman" aria-hidden="true">
+            <i class="fa fa-puzzle-piece"></i>
+          </span>
+          <span class="stat-copy">
+            <strong>Hangman</strong>
+            <span class="stat-description">9 chances to guess the word</span>
+          </span>
+        </a>
 
+        <a class="stat-card" href="{% url 'book' %}">
+          <span class="stat-icon stat-icon-books" aria-hidden="true">
+            <i class="fa fa-headphones"></i>
+          </span>
+          <span class="stat-copy">
+            <strong>350 Books</strong>
+            <span class="stat-description">book summaries with audio</span>
+          </span>
+        </a>
 
-      <!-- Slide 3 -->
-        <div class="carousel-slide" style='background-image: url("{% static "wordier.png" %}");'>
-            <div class="carousel-content">
-              <h1>WORDIER: Level Up Your Vocabulary!</h1>
-              <p>Engaging games, word modules, and captivating readings – all in one free app.</p>
-              <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" class="cta-btn">
-                  Download for Free Today
-              </a>
-            </div>
-        </div>
-
+        <a class="stat-card" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer">
+          <span class="stat-icon stat-icon-apps" aria-hidden="true">
+            <i class="fa fa-mobile"></i>
+          </span>
+          <span class="stat-copy">
+            <strong>Apps</strong>
+            <span class="stat-description">games, AI and vocabulary tools</span>
+          </span>
+        </a>
+      </div>
     </div>
 
-    <!-- Navigation buttons -->
-    <button class="carousel-btn prev" onclick="moveSlide(-1)">❮</button>
-    <button class="carousel-btn next" onclick="moveSlide(1)">❯</button>
+    <div class="hero-showcase" aria-label="Wordier flagship promotion">
+      <section class="product-carousel" data-product-carousel aria-roledescription="carousel" aria-label="Wordier products carousel">
+        <div class="product-carousel-top">
+          <span class="live-pill">Rotating spotlight</span>
+          <div class="carousel-controls" aria-label="Carousel controls">
+            <button class="carousel-button" type="button" data-carousel-prev aria-label="Previous promotion"><i class="fa fa-angle-left" aria-hidden="true"></i></button>
+            <button class="carousel-button" type="button" data-carousel-next aria-label="Next promotion"><i class="fa fa-angle-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+
+        <div class="product-carousel-viewport">
+          <div class="product-carousel-track" data-carousel-track>
+            <article class="product-slide slide-jr is-active" data-carousel-slide>
+              <div class="slide-art">
+                <img src="{% static 'wordierjr.png' %}" alt="Wordier Jr early learning app preview">
+              </div>
+              <div class="slide-content">
+                <span class="slide-kicker"><i class="fa fa-child" aria-hidden="true"></i> Wordier Jr</span>
+                <h2>Early word fun for little learners.</h2>
+                <p>Promote ABCs, 123s and first words with a bright app experience designed for young children.</p>
+                <div class="slide-actions">
+                  <a class="btn btn-primary btn-small" href="https://apps.apple.com/au/app/wordier-jr-early-word-fun/id6744363021" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> App Store</a>
+                  <a class="btn btn-secondary btn-small" href="https://play.google.com/store/apps/details?id=com.wordier.wordierjr" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Google Play</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-slide slide-books" data-carousel-slide>
+              <div class="slide-art">
+                <img src="{% static 'microlearning.png' %}" alt="350 book summaries microlearning preview">
+              </div>
+              <div class="slide-content">
+                <span class="slide-kicker"><i class="fa fa-book" aria-hidden="true"></i> 350 Books</span>
+                <h2>Read or listen to one big idea every day.</h2>
+                <p>Showcase 350 non-fiction summaries with MP3 audio, built for fast daily microlearning.</p>
+                <div class="slide-actions">
+                  <a class="btn btn-primary btn-small" href="{% url 'book' %}"><i class="fa fa-headphones" aria-hidden="true"></i> Explore summaries</a>
+                  <a class="btn btn-secondary btn-small" href="{% url 'principles' %}"><i class="fa fa-lightbulb-o" aria-hidden="true"></i> Lifehack principles</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-slide slide-app" data-carousel-slide>
+              <div class="slide-art">
+                <img src="{% static 'wordier.png' %}" alt="Wordier vocabulary app preview">
+              </div>
+              <div class="slide-content">
+                <span class="slide-kicker"><i class="fa fa-mobile" aria-hidden="true"></i> Wordier App</span>
+                <h2>Vocabulary games, AI help and reading tools.</h2>
+                <p>Promote the main Wordier app for learners who want stronger words, better writing and more practice.</p>
+                <div class="slide-actions">
+                  <a class="btn btn-primary btn-small" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Download iOS</a>
+                  <a class="btn btn-secondary btn-small" href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Android app</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="promo-switcher" role="tablist" aria-label="Choose promotion">
+          <button class="promo-dot is-active" type="button" data-carousel-dot="0" aria-label="Show Wordier Jr promotion"><strong>Wordier Jr</strong><span>ABCs, 123s, first words</span></button>
+          <button class="promo-dot" type="button" data-carousel-dot="1" aria-label="Show 350 book summaries promotion"><strong>350 Books</strong><span>Summaries + audio</span></button>
+          <button class="promo-dot" type="button" data-carousel-dot="2" aria-label="Show Wordier app promotion"><strong>Wordier App</strong><span>Games + AI tools</span></button>
+        </div>
+
+        <div class="carousel-progress" aria-hidden="true"><span data-carousel-progress></span></div>
+      </section>
+    </div>
   </div>
-</header>
+</section>
 
-<!--<header class="bgimg w3-display-container w3-grayscale-min" id="home">-->
-<!--    <div class="w3-display-left w3-text-white" style="padding:48px;">-->
-<!--        <span class="w3-large"></span><br><br>-->
-<!--        <span class="w3-xxlarge w3-hide-small">-->
-<!--            Try Wordier's new-->
-<!--            <a href="/alpha" class="w3-text-white w3-hover-text-light-blue">alphabets</a>-->
-<!--            and-->
-<!--            <a href="/firstwords" class="w3-text-white w3-hover-text-light-blue">first 100 words</a>-->
-<!--        </span><br>-->
-<!--        <span class="w3-xlarge w3-hide-large w3-hide-medium">-->
-<!--            Try the new-->
-<!--            <a href="/alpha" class="w3-text-white">alphabets</a>-->
-<!--            and-->
-<!--            <a href="/firstwords" class="w3-text-white">first 100 words</a>-->
-<!--        </span><br>-->
-<!--        <span class="w3-large" >Learn English and Build Vocabulary</span><br>-->
-<!--        <span class="w3-large w3-hide-small" >{{ quote }}</span><br>-->
-<!--&lt;!&ndash;        <span class="w3-large w3-hide-small">Joke - {{ joke }}</span><br>&ndash;&gt;-->
-<!--        <p><a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" class="w3-button w3-white w3-padding-medium w3-large w3-margin-top w3-opacity w3-hover-opacity-off">Download Wordier app today</a></p>-->
-<!--        <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank"><i class="fa fa-apple w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>-->
-<!--        <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank"><i class="fa fa-android w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>-->
-<!--    </div>-->
-
-<!--</header>-->
-
-
-<!-- AI Section -->
-<!--<div class="w3-row-padding w3-center" style="margin-top:10px">-->
-<!--    &lt;!&ndash; Left Column: Buttons &ndash;&gt;-->
-<!--    <div class="w3-hide-small w3-hide-medium button-container">-->
-<!--        <a href="/chat" class="w3-button w3-purple wide-button" type="button">-->
-<!--            <i class="fa fa-cube"> </i>  WordierAI for Primary School-->
-<!--        </a>-->
-<!--        <a href="/hchat" class="w3-button w3-purple wide-button" type="button">-->
-<!--            <i class="fa fa-cubes"> </i>  WordierAI+ for High School-->
-<!--        </a>-->
-<!--    </div>-->
-<!--</div>-->
-<!--<div class="w3-hide-large w3-center" style="margin-top:10px">-->
-<!--    <a href="/chat" class="w3-button w3-purple small-screen-button" type="button">-->
-<!--        <i class="fa fa-cube"> </i>  WordierAI for Primary School-->
-<!--    </a>-->
-<!--    <a href="/hchat" class="w3-button w3-purple small-screen-button" type="button">-->
-<!--        <i class="fa fa-cubes"> </i>  WordierAI+ for High School-->
-<!--    </a>-->
-<!--</div>-->
-
-<!-- Description -->
-<div class="w3-container" style="padding:10px 40px">
-    <p class="w3-large">Supercharge your vocabulary, reading and writing with <b>Wordier (AI-powered)</b>! Play engaging word games, chat with our AI, explore classic literature, develop conversation skills and laugh with jokes & quotes. Learn & improve – it's fun & easy!</p>
-</div>
-
-<!-- Prime Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <a href="{% url 'book' %}" target="_blank">
-        <img class="w3-image w3-large w3-hide-small" src="/static/bookbanner-home.png" alt="prime">
-        <img class="w3-image w3-large w3-hide-large w3-hide-medium" src="/static/bookbanner-home-s.png" alt="prime-s">
+<section class="quick-launch" aria-label="Quick launch">
+  <div class="site-shell quick-grid">
+    <a class="quick-card" href="/#">
+      <span class="feature-icon"><i class="fa fa-cube" aria-hidden="true"></i></span>
+      <h2>Ask WordierAI Coming Soon</h2>
+      <p>Get vocabulary help, sentence ideas and writing practice for primary learners.</p>
+      <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
     </a>
-</div>
 
+    <a class="quick-card" href="/games">
+      <span class="feature-icon"><i class="fa fa-rocket" aria-hidden="true"></i></span>
+      <h2>Play Word Games</h2>
+      <p>Explore spelling, word matching, hangman and vocabulary games in one fun learning space.</p>
+      <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
+    </a>
 
+    <a class="quick-card" href="{% url 'book' %}">
+      <span class="feature-icon"><i class="fa fa-book" aria-hidden="true"></i></span>
+      <h2>350 Book Summaries</h2>
+      <p>Build knowledge with one short non-fiction summary each day.</p>
+      <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
+    </a>
+
+    <a class="quick-card" href="/vocabulary">
+      <span class="feature-icon"><i class="fa fa-graduation-cap" aria-hidden="true"></i></span>
+      <h2>Learn Vocabulary</h2>
+      <p>Choose from different vocabulary levels designed for young learners, primary students and advanced learners.</p>
+      <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
+    </a>
+  </div>
+</section>
+
+<section class="promo-banner" aria-label="Book summary promotion">
+  <div class="site-shell">
+    <a href="{% url 'book' %}">
+      <picture>
+        <source media="(max-width: 700px)" srcset="{% static 'bookbanner-home-s.png' %}">
+        <img src="{% static 'bookbanner-home.png' %}" alt="Start 350 days of microlearning with Wordier book summaries">
+      </picture>
+    </a>
+  </div>
+</section>
 {% endblock %}
 
 {% block content1 %}
-
-
-<!-- Reading Section -->
-<div class="w3-container w3-light-grey" style="padding:30px 25px">
-    <div class="w3-row-padding" style="margin-top:5px">
-        <div class="w3-col m6" style="padding: 20px 10px 0px 10px;">
-            <img class="w3-image w3-round-large" src="/static/classic2.png" alt="book" width="1000" height="394">
-        </div>
-        <div class="w3-col m6" style="padding: 0px 5px">
-            <p class="w3-large" style="margin: 5px 0;"><strong>350 non fiction books' summary, start your 350 days micro-learning!</strong></p>
-            <p class="w3-large" style="margin: 5px 0;">Atomic Habits, Deep Work, Thinking, Fast and Slow ... with audio streaming.</p>
-            <audio controls>
-                <source src="{% static 'atomic_habits.mp3' %}" type="audio/mpeg">
-                Your browser does not support the audio element.
-            </audio>
-            <p><a href="{% url 'book' %}" class="w3-button w3-black"><i class="fa fa-th"> </i> Start with Day 1 Book</a></p>
-            <p class="w3-large" style="margin: 5px 0;"><strong>100 Lifehack Principles</strong> - The Lindy Effect, The Golem Effect, Salience Bias... </p>
-            <p><a href="{% url 'principles' %}" class="w3-button w3-black"><i class="fa fa-th"> </i> Learn More Principles</a></p>
-            <p class="w3-large" style="margin: 5px 0;">"If you don't know where you are going, any road can take you there." - Alice's Adventures in Wonderland</p>
- <!-- Classics Buttons -->
-            <p>
-                <a href="{% url 'read' %}"
-                   class="w3-button w3-black w3-margin-bottom"
-                   style="margin-right:8px;">
-                    <i class="fa fa-th"></i> Children Classics
-                </a>
-
-                <a href="/reading/classic"
-                   class="w3-button w3-black w3-margin-bottom">
-                    <i class="fa fa-book"></i> 80 Classics
-                </a>
-            </p>
-        </div>
+<section class="section split-section" id="microlearning">
+  <div class="site-shell split-panel">
+    <div class="media-card">
+      <img src="{% static 'classic2.png' %}" alt="Book summary and reading preview">
     </div>
-</div>
+    <div class="content-card">
+      <span class="eyebrow"><i class="fa fa-book" aria-hidden="true"></i> Microlearning</span>
+      <h2>350 non-fiction summaries for 350 days of growth.</h2>
+      <p>Explore ideas from books like <strong>Atomic Habits</strong>, <strong>Deep Work</strong> and <strong>Thinking, Fast and Slow</strong>. Listen to audio and build a smarter daily routine.</p>
 
-<!-- Prime Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <a href="https://amzn.to/3O2fOks" target="_blank">
-        <img class="w3-image w3-large w3-hide-small" src="/static/prime.png" alt="prime">
-        <img class="w3-image w3-large w3-hide-large w3-hide-medium" src="/static/prime-s.png" alt="prime-s">
-    </a>
-</div>
+      <div class="audio-card">
+        <strong><i class="fa fa-headphones" aria-hidden="true"></i> Sample audio: Atomic Habits</strong>
+        <audio controls>
+          <source src="{% static 'atomic_habits.mp3' %}" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+      </div>
 
-<!-- Primary Words Section -->
-<div class="w3-container" style="padding:30px 25px">
-  <div class="w3-row-padding" style="margin-top:15px">
-    <div class="w3-col m6">
-        <p><strong>{{ w1 }}</strong></p>
-        <p>{{ m1 }}</p>
-        <p><strong>{{ w2 }}</strong></p>
-        <p>{{ m2 }}</p>
-        <p><a href="/pswords" class="w3-button w3-black"><i class="fa fa-th"> </i> Learn More Words</a></p>
-        <p><a href="/seniorwords" class="w3-button w3-black"><i class="fa fa-th"> </i> Difficult Words</a></p>
-    </div>
-    <div class="w3-col m6">
-        <img class="w3-image w3-round-large" src="/static/primary.png" alt="primary" width="700" height="394">
+      <div class="btn-row">
+        <a href="{% url 'book' %}" class="btn btn-dark"><i class="fa fa-th" aria-hidden="true"></i> Start Day 1 Book</a>
+        <a href="{% url 'principles' %}" class="btn btn-secondary"><i class="fa fa-lightbulb-o" aria-hidden="true"></i> Learn Lifehack Principles</a>
+      </div>
     </div>
   </div>
-</div>
+</section>
 
-<!-- Children Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <a href="https://amzn.to/48KnlO0" target="_blank">
-        <img class="w3-image w3-large w3-hide-small" src="/static/children.png" alt="children">
-        <img class="w3-image w3-large w3-hide-large w3-hide-medium" src="/static/children-s.png" alt="children-s">
-    </a>
-</div>
-
-<!-- Jokes Section -->
-<div class="w3-container w3-light-grey" style="padding:30px 25px">
-    <div class="w3-row-padding" style="margin-top:15px">
-        <div class="w3-col m6" style="padding: 0px 10px">
-            <img class="w3-image w3-round-large" src="/static/jokes.png" alt="jokes" width="1000" height="394">
-        </div>
-        <div class="w3-col m6" style="padding: 0px 10px">
-            <p class="w3-large">"A day without laughter is a day wasted.".</p>
-            <p><strong>{{ jq1 }}</strong>    {{ ja1 }}</p>
-            <p><strong>{{ jq2 }}</strong>    {{ ja2 }}</p>
-            <p><strong>{{ jq3 }}</strong>    {{ ja3 }}</p>
-            <p><strong>{{ jq4 }}</strong>    {{ ja4 }}</p>
-            <p><a href="/jokes_quotes" class="w3-button w3-black"><i class="fa fa-th"> </i> Read More Jokes and Quotes</a></p>
-        </div>
+<section class="section learning-paths" id="paths">
+  <div class="site-shell">
+    <div class="section-heading">
+      <span class="eyebrow"><i class="fa fa-map-signs" aria-hidden="true"></i> Choose a path</span>
+      <h2>One website. Many ways to learn.</h2>
+      <p>Wordier can feel like a learning dashboard instead of a list of links. These cards guide different learner types into the right activity quickly.</p>
     </div>
-</div>
 
-<!-- Audio Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <a href="https://amzn.to/48PuyN6" target="_blank">
-        <img class="w3-image w3-large w3-hide-small" src="/static/audio.png" alt="audio">
-        <img class="w3-image w3-large w3-hide-large w3-hide-medium" src="/static/audio-s.png" alt="audio-s">
+    <div class="path-grid">
+      <article class="path-card">
+        <span class="feature-icon"><i class="fa fa-pencil" aria-hidden="true"></i></span>
+        <h3>Vocabulary & writing</h3>
+        <p>Move from simple words to stronger descriptive writing with staged word modules.</p>
+        <div class="path-links">
+          <a class="chip" href="/fivehundredwords">500 Elementary</a>
+          <a class="chip" href="/sixhundredwords">600 Junior</a>
+          <a class="chip" href="/sevenhundredwords">700 Stage 2</a>
+          <a class="chip" href="/onethousandadj">1000 Adjectives</a>
+          <a class="chip" href="/primary500">500 Primary Writing</a>
+          <a class="chip" href="/high600">600 Advanced Writing</a>
+          <a class="chip" href="/pswords">Words and Meaning</a>
+          <a class="chip" href="/seniorwords">Words and Meaning +</a>
+          <a class="chip" href="/alpha">Alphabets</a>
+          <a class="chip" href="/firstwords">First Words</a>
+        </div>
+      </article>
+
+      <article class="path-card">
+        <span class="feature-icon"><i class="fa fa-gamepad" aria-hidden="true"></i></span>
+        <h3>Games & challenges</h3>
+        <p>Turn vocabulary practice into quick, playful challenges where learners guess words, match meanings, improve spelling and build recall through repeated game-based practice.</p>
+        <div class="path-links">
+          <a class="chip" href="/hangman_junior">Hangman</a>
+          <a class="chip" href="/match">2048 Word Quest</a>
+          <a class="chip" href="/fivehundredgame">500 Scramble</a>
+          <a class="chip" href="/sixhundredgame">600 Scramble</a>
+          <a class="chip" href="/sevenhundredgame">700 Scramble</a>
+          <a class="chip" href="/sixhundredgame">600 Scramble</a>
+        </div>
+      </article>
+
+      <article class="path-card">
+        <span class="feature-icon"><i class="fa fa-comments" aria-hidden="true"></i></span>
+        <h3>Expression & conversation</h3>
+        <p>Develop stronger expression with synonyms, sentence completion, jokes, quotes and prompts that help learners speak and write with confidence.</p>
+        <div class="path-links">
+          <a class="chip" href="/thesaurus">Synonyms</a>
+          <a class="chip" href="/fill_sentence">Fill in Blank</a>
+          <a class="chip" href="/paragraph">Complete Sentence</a>
+          <a class="chip" href="/conversations">Conversation Starters</a>
+          <a class="chip" href="/jokes_quotes">Jokes</a>
+          <a class="chip" href="/quotes">Quotes</a>
+          <a class="chip" href="{% url 'read' %}">Children Classic Reading</a>
+          <a class="chip" href="{% url 'classic' %}">80 Classic Books</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section split-section" id="words">
+  <div class="site-shell split-panel reverse">
+    <div class="content-card">
+      <span class="eyebrow"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Word of the day</span>
+      <h2>Fresh words, clear meanings and quick practice.</h2>
+
+      <div class="word-list">
+        {% if w1 %}
+        <div class="word-card">
+          <strong>{{ w1 }}</strong>
+          <p>{{ m1 }}</p>
+        </div>
+        {% endif %}
+        {% if w2 %}
+        <div class="word-card">
+          <strong>{{ w2 }}</strong>
+          <p>{{ m2 }}</p>
+        </div>
+        {% endif %}
+      </div>
+
+      <div class="btn-row">
+        <a href="/pswords" class="btn btn-dark"><i class="fa fa-th" aria-hidden="true"></i> Learn More Words</a>
+        <a href="/seniorwords" class="btn btn-secondary"><i class="fa fa-line-chart" aria-hidden="true"></i> Difficult Words</a>
+      </div>
+    </div>
+    <div class="media-card">
+      <img src="{% static 'primary.png' %}" alt="Primary vocabulary learning preview">
+    </div>
+  </div>
+</section>
+
+<section class="promo-banner" aria-label="Prime promotion">
+  <div class="site-shell">
+    <a href="https://amzn.to/3O2fOks" target="_blank" rel="noopener noreferrer">
+      <picture>
+        <source media="(max-width: 700px)" srcset="{% static 'prime-s.png' %}">
+        <img src="{% static 'prime.png' %}" alt="Amazon Prime promotion">
+      </picture>
     </a>
-</div>
+  </div>
+</section>
 
+<section class="section" id="jokes">
+  <div class="site-shell quote-panel">
+    <div class="media-card">
+      <img src="{% static 'jokes.png' %}" alt="Jokes and quotes illustration">
+    </div>
+    <div>
+      <span class="eyebrow"><i class="fa fa-smile-o" aria-hidden="true"></i> Jokes & quotes</span>
+      <h2>Make language memorable with humour.</h2>
+      <p>“A day without laughter is a day wasted.” short jokes, quotes and playful word moments.</p>
 
+      <div class="joke-list">
+        {% if jq1 %}<div class="joke-item"><strong>{{ jq1 }}</strong> {{ ja1 }}</div>{% endif %}
+        {% if jq2 %}<div class="joke-item"><strong>{{ jq2 }}</strong> {{ ja2 }}</div>{% endif %}
+      </div>
+
+      <a href="/jokes_quotes" class="btn btn-primary"><i class="fa fa-th" aria-hidden="true"></i> Read More Jokes and Quotes</a>
+    </div>
+  </div>
+</section>
+
+<section class="promo-banner" aria-label="Children books promotion">
+  <div class="site-shell">
+    <a href="https://amzn.to/48KnlO0" target="_blank" rel="noopener noreferrer">
+      <picture>
+        <source media="(max-width: 700px)" srcset="{% static 'children-s.png' %}">
+        <img src="{% static 'children.png' %}" alt="Children reading promotion">
+      </picture>
+    </a>
+  </div>
+</section>
+
+<section class="app-cta" id="apps">
+  <div class="site-shell cta-panel">
+    <div>
+      <span class="eyebrow"><i class="fa fa-mobile" aria-hidden="true"></i> Mobile friendly</span>
+      <h2>Learn on desktop, tablet or phone.</h2>
+      <p>The new layout stacks cleanly on small screens, turns navigation into a drawer, makes buttons thumb-friendly and keeps content cards easy to scan.</p>
+    </div>
+    <div class="store-row">
+      <a class="store-link" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Wordier iOS</a>
+      <a class="store-link" href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Wordier Android</a>
+      <a class="store-link" href="https://play.google.com/store/apps/details?id=com.wordier.wordierjr" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Wordier Jr Android</a>
+    </div>
+  </div>
+</section>
+
+<section class="promo-banner" aria-label="Audio books promotion">
+  <div class="site-shell">
+    <a href="https://amzn.to/48PuyN6" target="_blank" rel="noopener noreferrer">
+      <picture>
+        <source media="(max-width: 700px)" srcset="{% static 'audio-s.png' %}">
+        <img src="{% static 'audio.png' %}" alt="Audio book promotion">
+      </picture>
+    </a>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_scripts %}
 <script>
-  let currentSlide = 0;
-  const slides = document.querySelectorAll('.carousel-slide');
-  const track = document.getElementById('carouselTrack');
-  const totalSlides = slides.length;
+  (function () {
+    const carousel = document.querySelector('[data-product-carousel]');
+    if (!carousel) return;
 
-  function moveSlide(direction) {
-    currentSlide = (currentSlide + direction + totalSlides) % totalSlides;
-    updateSlidePosition();
-  }
+    const track = carousel.querySelector('[data-carousel-track]');
+    const slides = Array.from(carousel.querySelectorAll('[data-carousel-slide]'));
+    const dots = Array.from(carousel.querySelectorAll('[data-carousel-dot]'));
+    const prev = carousel.querySelector('[data-carousel-prev]');
+    const next = carousel.querySelector('[data-carousel-next]');
+    const progress = carousel.querySelector('[data-carousel-progress]');
+    let current = 0;
+    let timer;
+    const delay = 5600;
 
-  function updateSlidePosition() {
-    track.style.transform = `translateX(-${currentSlide * 100}%)`;
-  }
+    function setSlide(index) {
+      if (!track || slides.length === 0) return;
+      current = (index + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + (current * 100) + '%)';
 
-    // Auto-slide every 6 seconds
-  setInterval(() => {
-    moveSlide(1);
-  }, 6000);
+      slides.forEach(function (slide, slideIndex) {
+        const active = slideIndex === current;
+        slide.classList.toggle('is-active', active);
+        slide.setAttribute('aria-hidden', active ? 'false' : 'true');
+      });
 
-    // Initialize first slide position
-  updateSlidePosition();
+      dots.forEach(function (dot, dotIndex) {
+        const active = dotIndex === current;
+        dot.classList.toggle('is-active', active);
+        dot.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+
+      if (progress) {
+        progress.style.animation = 'none';
+        progress.offsetHeight;
+        progress.style.animation = '';
+      }
+    }
+
+    function start() {
+      stop();
+      timer = window.setInterval(function () {
+        setSlide(current + 1);
+      }, delay);
+    }
+
+    function stop() {
+      if (timer) window.clearInterval(timer);
+    }
+
+    prev && prev.addEventListener('click', function () {
+      setSlide(current - 1);
+      start();
+    });
+
+    next && next.addEventListener('click', function () {
+      setSlide(current + 1);
+      start();
+    });
+
+    dots.forEach(function (dot) {
+      dot.addEventListener('click', function () {
+        setSlide(Number(dot.dataset.carouselDot || 0));
+        start();
+      });
+    });
+
+    carousel.addEventListener('mouseenter', stop);
+    carousel.addEventListener('mouseleave', start);
+    carousel.addEventListener('focusin', stop);
+    carousel.addEventListener('focusout', start);
+
+    setSlide(0);
+    start();
+  })();
 </script>
-
-
 {% endblock %}

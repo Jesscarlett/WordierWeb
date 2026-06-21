@@ -1,70 +1,84 @@
 {% extends 'base.html' %}
-
 {% load static %}
 
+{% block title %}Complete the Sentence | Wordier{% endblock %}
+
 {% block content %}
-
-<!-- Header with full-height image -->
-<header class="bgimg-1 w3-display-container w3-grayscale-min" id="home">
-  <div class="w3-display-left w3-text-white" style="padding:20px 20px 20px 48px">
-    <span class="w3-large"></span><br><br>
-    <span class="w3-xxlarge w3-hide-small">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-large w3-hide-medium">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-small">Download in app store today </span>
-    <span class="w3-large w3-hide-large w3-hide-medium">Download in app store today </span><br>
-    <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank"><i class="fa fa-apple w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-    <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank"><i class="fa fa-android w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-  </div>
-</header>
-
-<!-- Thesaurus Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <div class="w3-row-padding" style="margin-top:15px">
-        <p class="w3-large"><strong>{{ para }}</strong></p>
-        <button class="w3-button w3-large" onclick="input_answer('{{ p_word1 }}')">{{ p_word1 }}</button>
-        <button class="w3-button w3-large" onclick="input_answer('{{ p_word2 }}')">{{ p_word2 }}</button>
-        <button class="w3-button w3-large" onclick="input_answer('{{ p_word3 }}')">{{ p_word3 }}</button>
-        <button class="w3-button w3-large" onclick="input_answer('{{ p_word4 }}')">{{ p_word4 }}</button><br>
-        <p class="w3-xlarge" id="result-message"><strong></strong></p>
-        <p class="w3-tiny w3-text-white" id="answer" style="font-size: 1px">{{ p_answer }}</p>
-        <textarea class="w3-xlarge" id="my_answer" rows="1" cols="8"></textarea>
-    </div><br><br>
-    <div class="button-container" style="display: inline-block;">
-        <p><a href="#" onclick="compare_answer('my_answer');" class="w3-button w3-center w3-light-grey"><i class="fa fa-arrow-up"></i> Submit</a></p>
-        <p><a href="#" onclick="location.reload();" class="w3-button w3-center w3-light-grey"><i class="fa fa-refresh"></i> Refresh</a></p>
+<section class="inner-hero">
+  <div class="site-shell inner-hero-grid">
+    <div>
+      <span class="eyebrow"><i class="fa fa-pencil-square-o" aria-hidden="true"></i> Complete sentence</span>
+      <h1 class="inner-title">Build the missing answer from word clues.</h1>
+      <p class="inner-copy">Read the prompt, tap the word choices to collect letters, then submit your answer.</p>
+      <div class="btn-row inner-actions">
+        <a class="btn btn-primary" href="#paragraph-game"><i class="fa fa-arrow-down" aria-hidden="true"></i> Start practice</a>
+        <a class="btn btn-secondary" href="/fill_sentence"><i class="fa fa-check-square-o" aria-hidden="true"></i> Fill in blank</a>
+      </div>
     </div>
-</div>
 
+    <aside class="inner-highlight">
+      <span class="feature-icon"><i class="fa fa-keyboard-o" aria-hidden="true"></i></span>
+      <h2>Letter-by-letter practice.</h2>
+      <p>Choose from the options, build your response and check whether it matches the answer.</p>
+    </aside>
+  </div>
+</section>
 
+<section class="section-tight" id="paragraph-game">
+  <div class="site-shell">
+    <div class="learning-panel">
+      <span class="eyebrow"><i class="fa fa-question-circle" aria-hidden="true"></i> Prompt</span>
+      <p class="inner-copy"><strong>{{ para }}</strong></p>
 
-<div class="w3-row-padding" style="margin-top:15px">
-    <p class="w3-tiny w3-text-white" id="answer" style="font-size: 1px">{{ p_answer }}</p>
-</div>
+      <div class="icon-actions" aria-label="Word choices">
+        <button class="btn btn-secondary" type="button" onclick="input_answer('{{ p_word1 }}')">{{ p_word1 }}</button>
+        <button class="btn btn-secondary" type="button" onclick="input_answer('{{ p_word2 }}')">{{ p_word2 }}</button>
+        <button class="btn btn-secondary" type="button" onclick="input_answer('{{ p_word3 }}')">{{ p_word3 }}</button>
+        <button class="btn btn-secondary" type="button" onclick="input_answer('{{ p_word4 }}')">{{ p_word4 }}</button>
+      </div>
+
+      <div class="inner-content-panel inner-actions">
+        <label class="eyebrow" for="my_answer"><i class="fa fa-pencil" aria-hidden="true"></i> Your answer</label>
+        <textarea id="my_answer" rows="1" cols="8" aria-label="Your answer"></textarea>
+        <p id="answer" hidden>{{ p_answer }}</p>
+        <p class="inner-copy" id="result-message" aria-live="polite"></p>
+
+        <div class="btn-row inner-actions">
+          <button class="btn btn-primary" type="button" onclick="compare_answer('my_answer')">
+            <i class="fa fa-arrow-up" aria-hidden="true"></i> Submit
+          </button>
+          <button class="btn btn-secondary" type="button" onclick="location.reload()">
+            <i class="fa fa-refresh" aria-hidden="true"></i> Refresh
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <script>
 function input_answer(answer) {
     var currentAnswer = document.getElementById("my_answer").value;
-    var selected_letter = answer.charAt(0)
+    var selected_letter = answer.charAt(0);
     currentAnswer += selected_letter;
     document.getElementById("my_answer").value = currentAnswer;
 }
 
-
 function compare_answer(textarea_id) {
     var user_answer = document.getElementById(textarea_id).value;
-    var correct_answer = document.getElementById("answer").textContent;;
+    var correct_answer = document.getElementById("answer").textContent;
+    var result = document.getElementById("result-message");
+
     console.log("user_answer:", user_answer);
     console.log("correct_answer:", correct_answer);
+
     if (user_answer === correct_answer) {
-        // Display "Correct answer!" message in the result-message element
-        document.getElementById("result-message").innerHTML = "Bingo!";
-        document.getElementById("result-message").style.color = "green";
+        result.textContent = "Bingo!";
+        result.style.color = "green";
     } else {
-        // Display "Incorrect answer." message in the result-message element
-        document.getElementById("result-message").innerHTML = "Wrong, try again.";
-        document.getElementById("result-message").style.color = "red";
+        result.textContent = "Wrong, try again.";
+        result.style.color = "red";
     }
 }
-
 </script>
 {% endblock %}

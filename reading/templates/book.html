@@ -18,7 +18,8 @@
 
 
 <!-- Daily Pick Section -->
-<div class="w3-row-padding" style="margin-top:30px; padding-left: 24px; padding-right: 24px;">
+<div class="w3-row-padding">
+    <div class="content inner-content-panel book-index-card">
     <p class="w3-xlarge"><strong>Daily Book Picks<br></strong></p>
     <ul>
         <li><a href="{% url 'the_body' %}">Day 96: The Body: A Guide for Occupants by Bill Bryson</a></li>
@@ -27,11 +28,13 @@
         <li><a href="{% url 'summary_book' book_name='future_self' %}">Day 323: Future Self by Hal Hershfield (2023)</a></li>
         <li><a href="{% url 'summary_book' book_name='great_expectations' %}">Day 347: Great Expectations by Charles Dickens</a></li>
     </ul>
-    <img src="{% static 'daily-books1.png' %}" alt="Daily Book Picks" style="max-width: 100%; height: auto;">
+    <img class="book-index-image" src="{% static 'daily-books1.png' %}" alt="Daily Book Picks">
+    </div>
 </div>
 
 <!-- Book Section -->
-<div class="w3-row-padding" style="margin-top:30px; padding-left: 24px; padding-right: 24px;">
+<div class="w3-row-padding">
+    <div class="content inner-content-panel book-index-card">
     <p class="w3-xlarge"><strong>Science and Nature<br></strong></p>
     <ul>
         <li><a href="{% url 'sapiens' %}">Day 81: Sapiens: A Brief History of Humankind by Yuval Noah Harari</a></li>
@@ -151,29 +154,6 @@
         <li><a href="{% url 'purple_cow' %}">Day 58: Purple Cow by Seth Godin</a></li>
         <li><a href="{% url 'linchpin' %}">Day 59: Linchpin by Seth Godin</a></li>
         <li><a href="{% url 'tribes' %}">Day 60: Tribes by Seth Godin</a></li>
-    </ul>
-        <p class="w3-xlarge"><strong>Psychology and Human Behaviour<br></strong></p>
-    <ul>
-        <li><a href="{% url 'thinking_fast_and_slow' %}">Day 61: Thinking, Fast and Slow by Daniel Kahneman</a></li>
-        <li><a href="{% url 'the_paradox_of_choice' %}">Day 62: The Paradox of Choice by Barry Schwartz</a></li>
-        <li><a href="{% url 'influence_psychology_of_persuasion' %}">Day 63: Influence: The Psychology of Persuasion by Robert B. Cialdini</a></li>
-        <li><a href="{% url 'blink' %}">Day 64: Blink by Malcolm Gladwell</a></li>
-        <li><a href="{% url 'the_tipping_point' %}">Day 65: The Tipping Point by Malcolm Gladwell</a></li>
-        <li><a href="{% url 'outliers' %}">Day 66: Outliers by Malcolm Gladwell</a></li>
-        <li><a href="{% url 'david_and_goliath' %}">Day 67: David and Goliath by Malcolm Gladwell</a></li>
-        <li><a href="{% url 'predictably_irrational' %}">Day 68: Predictably Irrational by Dan Ariely</a></li>
-        <li><a href="{% url 'drive' %}">Day 69: Drive by Daniel H. Pink</a></li>
-        <li><a href="{% url 'the_social_animal' %}">Day 70: The Social Animal by Elliot Aronson</a></li>
-        <li><a href="{% url 'nudge' %}">Day 71: Nudge by Richard H. Thaler & Cass R. Sunstein</a></li>
-        <li><a href="{% url 'the_art_of_choosing' %}">Day 72: The Art of Choosing by Sheena Iyengar</a></li>
-        <li><a href="{% url 'scarcity' %}">Day 73: Scarcity: Why Having Too Little Means So Much by Sendhil Mullainathan & Eldar Shafir</a></li>
-        <li><a href="{% url 'mistakes_were_made' %}">Day 74: Mistakes Were Made (But Not by Me) by Carol Tavris & Elliot Aronson</a></li>
-        <li><a href="{% url 'the_happiness_hypothesis' %}">Day 75: The Happiness Hypothesis by Jonathan Haidt</a></li>
-        <li><a href="{% url 'switch' %}">Day 76: Switch by Chip Heath & Dan Heath</a></li>
-        <li><a href="{% url 'sway' %}">Day 77: Sway by Ori and Rom Brafman</a></li>
-        <li><a href="{% url 'mindwise' %}">Day 78: Mindwise by Nicholas Epley</a></li>
-        <li><a href="{% url 'born_to_be_good' %}">Day 79: Born to Be Good by Dacher Keltner</a></li>
-        <li><a href="{% url 'emotional_intelligence_2_0' %}">Day 80: Emotional Intelligence 2.0 by Travis Bradberry & Jean Greaves</a></li>
     </ul>
         <p class="w3-xlarge"><strong>Psychology and Human Behaviour<br></strong></p>
     <ul>
@@ -439,7 +419,48 @@
         <li><a href="{% url 'summary_book' book_name='a_christmas_carol' %}">Day 348: A Christmas Carol by Charles Dickens</a></li>
         <li><a href="{% url 'summary_book' book_name='oliver_twist' %}">Day 349: Oliver Twist by Charles Dickens</a></li>
         <li><a href="{% url 'summary_book' book_name='les_miserables' %}">Day 350: Les Misérables by Victor Hugo</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_count_of_monte_cristo' %}">Day 351: The Count of Monte Cristo by Alexandre Dumas</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_three_musketeers' %}">Day 352: The Three Musketeers by Alexandre Dumas</a></li>
+        <li><a href="{% url 'summary_book' book_name='frankenstein' %}">Day 353: Frankenstein by Mary Shelley</a></li>
+        <li><a href="{% url 'summary_book' book_name='dracula' %}">Day 354: Dracula by Bram Stoker</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_picture_of_dorian_gray' %}">Day 355: The Picture of Dorian Gray by Oscar Wilde</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_adventures_of_sherlock_holmes' %}">Day 356: The Adventures of Sherlock Holmes by Arthur Conan Doyle</a></li>
+        <li><a href="{% url 'summary_book' book_name='moby_dick' %}">Day 357: Moby-Dick by Herman Melville</a></li>
+        <li><a href="{% url 'summary_book' book_name='little_women' %}">Day 358: Little Women by Louisa May Alcott</a></li>
+        <li><a href="{% url 'summary_book' book_name='anne_of_green_gables' %}">Day 359: Anne of Green Gables by L. M. Montgomery</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_secret_garden' %}">Day 360: The Secret Garden by Frances Hodgson Burnett</a></li>
+        <li><a href="{% url 'summary_book' book_name='heidi' %}">Day 361: Heidi by Johanna Spyri</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_wonderful_wizard_of_oz' %}">Day 362: The Wonderful Wizard of Oz by L. Frank Baum</a></li>
+        <li><a href="{% url 'summary_book' book_name='peter_pan' %}">Day 363: Peter Pan by J. M. Barrie</a></li>
+        <li><a href="{% url 'summary_book' book_name='treasure_island' %}">Day 364: Treasure Island by Robert Louis Stevenson</a></li>
+        <li><a href="{% url 'summary_book' book_name='gullivers_travels' %}">Day 365: Gulliver’s Travels by Jonathan Swift</a></li>
+        <li><a href="{% url 'summary_book' book_name='journey_to_the_center_of_the_earth' %}">Day 366: Journey to the Center of the Earth by Jules Verne</a></li>
+        <li><a href="{% url 'summary_book' book_name='twenty_thousand_leagues_under_the_sea' %}">Day 367: Twenty Thousand Leagues Under the Sea by Jules Verne</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_time_machine' %}">Day 368: The Time Machine by H. G. Wells</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_war_of_the_worlds' %}">Day 369: The War of the Worlds by H. G. Wells</a></li>
+        <li><a href="{% url 'summary_book' book_name='crime_and_punishment' %}">Day 370: Crime and Punishment by Fyodor Dostoevsky</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_brothers_karamazov' %}">Day 371: The Brothers Karamazov by Fyodor Dostoevsky</a></li>
+        <li><a href="{% url 'summary_book' book_name='anna_karenina' %}">Day 372: Anna Karenina by Leo Tolstoy</a></li>
+        <li><a href="{% url 'summary_book' book_name='war_and_peace' %}">Day 373: War and Peace by Leo Tolstoy</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_metamorphosis' %}">Day 374: The Metamorphosis by Franz Kafka</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_stranger' %}">Day 375: The Stranger by Albert Camus</a></li>
+        <li><a href="{% url 'summary_book' book_name='don_quixote' %}">Day 376: Don Quixote by Miguel de Cervantes</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_odyssey' %}">Day 377: The Odyssey by Homer</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_iliad' %}">Day 378: The Iliad by Homer</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_divine_comedy' %}">Day 379: The Divine Comedy by Dante Alighieri</a></li>
+        <li><a href="{% url 'summary_book' book_name='faust' %}">Day 380: Faust by Johann Wolfgang von Goethe</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_tale_of_genji' %}">Day 381: The Tale of Genji by Murasaki Shikibu</a></li>
+        <li><a href="{% url 'summary_book' book_name='aesops_fables' %}">Day 382: Aesop’s Fables by Aesop</a></li>
+        <li><a href="{% url 'summary_book' book_name='andersens_fairy_tales' %}">Day 383: Andersen’s Fairy Tales by Hans Christian Andersen</a></li>
+        <li><a href="{% url 'summary_book' book_name='grimms_fairy_tales' %}">Day 384: Grimm’s Fairy Tales by The Brothers Grimm</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_call_of_the_wild' %}">Day 385: The Call of the Wild by Jack London</a></li>
+        <li><a href="{% url 'summary_book' book_name='white_fang' %}">Day 386: White Fang by Jack London</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_jungle_book' %}">Day 387: The Jungle Book by Rudyard Kipling</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_wind_in_the_willows' %}">Day 388: The Wind in the Willows by Kenneth Grahame</a></li>
+        <li><a href="{% url 'summary_book' book_name='around_the_world_in_80_days' %}">Day 389: Around the World in 80 Days by Jules Verne</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_adventures_of_tom_sawyer' %}">Day 390: The Adventures of Tom Sawyer by Mark Twain</a></li>
     </ul>
+    </div>
 </div>
 
 <!--<div class="w3-row-padding" style="margin-top:30px; padding-left: 24px; padding-right: 24px;">-->

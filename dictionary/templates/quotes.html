@@ -1,68 +1,97 @@
 {% extends 'base.html' %}
-
 {% load static %}
 
+{% block title %}Quotes | Wordier{% endblock %}
+
 {% block content %}
-
-<!-- Header with full-height image -->
-<header class="bgimg-1 w3-display-container w3-grayscale-min" id="home">
-  <div class="w3-display-left w3-text-white" style="padding:20px 20px 20px 48px">
-    <span class="w3-large"></span><br><br>
-    <span class="w3-xxlarge w3-hide-small">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-large w3-hide-medium">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-small">Download in app store today </span>
-    <span class="w3-large w3-hide-large w3-hide-medium">Download in app store today </span><br>
-    <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank"><i class="fa fa-apple w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-    <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank"><i class="fa fa-android w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-  </div>
-</header>
-
-<!-- children section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <a href="https://amzn.to/3JlsLmM" target="_blank">
-        <img class="w3-image w3-large w3-hide-small" src="/static/children.png" alt="children">
-        <img class="w3-image w3-large w3-hide-large w3-hide-medium" src="/static/children-s.png" alt="children-s">
-    </a>
-</div>
-
-<!-- Search Quotes Section -->
-<div class="w3-row-padding w3-center">
-    <p class="w3-center w3-large"><strong>Search Quotes</strong></p>
-    <form method="POST" action="{% url 'quotes' %}">
-    {% csrf_token %}
-        <input type="text" name="key_word" id="key_word">
-        <input type="submit" value="GO">
-    </form>
-    {% if quote1 %}
-    <p>{{ quote1 }}</p>
-    {% endif %}
-    {% if quote2 %}
-    <p>{{ quote2 }}</p>
-    {% endif %}
-    {% if quote3 %}
-    <p>{{ quote3 }}</p>
-    {% endif %}
-    {% if quote4 %}
-    <p>{{ quote4 }}</p>
-    {% endif %}
-    <p>{{ quote5 }}</p>
-</div>
-
-<!-- Quotes Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <p class="w3-xlarge">Inspirational Quotes</p>
-    <div class="w3-row-padding" style="margin-top:15px">
-        <p>{{ q1 }}</p>
-        <p>{{ q2 }}</p>
-        <p>{{ q3 }}</p>
-        <p>{{ q4 }}</p>
-        <p>{{ q5 }}</p>
-        <p>{{ q6 }}</p>
-        <p>{{ q7 }}</p>
-        <p>{{ q8 }}</p>
+<section class="inner-hero">
+  <div class="site-shell inner-hero-grid">
+    <div>
+      <span class="eyebrow"><i class="fa fa-quote-left" aria-hidden="true"></i> Quotes</span>
+      <h1 class="inner-title">Find a quote that says it well.</h1>
+      <p class="inner-copy">Search for inspiring lines, refresh a fresh set of quotes, and use them for writing, speaking or daily reflection.</p>
+      <div class="btn-row inner-actions">
+        <a class="btn btn-primary" href="#quote-search"><i class="fa fa-search" aria-hidden="true"></i> Search quotes</a>
+        <a class="btn btn-secondary" href="/conversations"><i class="fa fa-comments-o" aria-hidden="true"></i> Conversation starters</a>
+      </div>
     </div>
-    <p><a href="#" onclick="location.reload();" class="w3-button w3-center w3-light-grey"><i class="fa fa-refresh"> </i> Refresh</a>
-</div>
 
+    <aside class="inner-highlight">
+      <span class="feature-icon"><i class="fa fa-lightbulb-o" aria-hidden="true"></i></span>
+      <h2>Words worth keeping.</h2>
+      <p>Use quotes to start ideas, support writing and build expressive language.</p>
+    </aside>
+  </div>
+</section>
 
+<section class="section-tight" id="quote-search">
+  <div class="site-shell">
+    <div class="learning-panel" style="text-align: center;">
+      <span class="eyebrow"><i class="fa fa-search" aria-hidden="true"></i> Search</span>
+      <h2 class="inner-title" style="width: 100%; max-width: 760px; margin-left: auto; margin-right: auto; text-align: center;">Search Quotes</h2>
+      <p class="inner-copy" style="width: 100%; max-width: 680px; margin-left: auto; margin-right: auto; text-align: center;">Enter a keyword and Wordier will return matching quotes.</p>
+
+      <form method="POST" action="{% url 'quotes' %}" class="inner-long-copy" style="max-width: 620px; margin: 1.4rem auto 0; text-align: center;">
+        {% csrf_token %}
+        <div style="display: flex; align-items: center; justify-content: center; gap: 0.85rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+          <label for="key_word" style="font-size: 1.15rem; font-weight: 900;"><strong>Keyword</strong></label>
+          <input type="text" name="key_word" id="key_word" autocomplete="off" style="width: min(100%, 380px); min-height: 54px; padding: 0.75rem 1rem; border: 1px solid var(--line); border-radius: 16px; color: var(--ink); background: #fff; font-size: 1.12rem; box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);">
+        </div>
+
+        <div class="btn-row inner-actions" style="justify-content: center;">
+          <button class="btn btn-primary" type="submit"><i class="fa fa-search" aria-hidden="true"></i> Search</button>
+        </div>
+      </form>
+
+      {% if quote1 %}
+      <div class="learning-panel inner-actions" aria-live="polite">
+        <span class="eyebrow"><i class="fa fa-list" aria-hidden="true"></i> Search results</span>
+        <div class="inner-long-copy">
+          <p>{{ quote1 }}</p>
+          {% if quote2 %}<p>{{ quote2 }}</p>{% endif %}
+          {% if quote3 %}<p>{{ quote3 }}</p>{% endif %}
+          {% if quote4 %}<p>{{ quote4 }}</p>{% endif %}
+          {% if quote5 %}<p>{{ quote5 }}</p>{% endif %}
+        </div>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="site-shell">
+    <div class="section-heading">
+      <span class="eyebrow"><i class="fa fa-star" aria-hidden="true"></i> Inspiration</span>
+      <h2>Inspirational Quotes</h2>
+      <p>Refresh the page for another set of short quote prompts.</p>
+    </div>
+
+    <div class="feature-grid">
+      <article class="feature-card"><span class="feature-icon"><i class="fa fa-quote-left" aria-hidden="true"></i></span><p>{{ q1 }}</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="fa fa-quote-left" aria-hidden="true"></i></span><p>{{ q2 }}</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="fa fa-quote-left" aria-hidden="true"></i></span><p>{{ q3 }}</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="fa fa-quote-left" aria-hidden="true"></i></span><p>{{ q4 }}</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="fa fa-quote-left" aria-hidden="true"></i></span><p>{{ q5 }}</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="fa fa-quote-left" aria-hidden="true"></i></span><p>{{ q6 }}</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="fa fa-quote-left" aria-hidden="true"></i></span><p>{{ q7 }}</p></article>
+      <article class="feature-card"><span class="feature-icon"><i class="fa fa-quote-left" aria-hidden="true"></i></span><p>{{ q8 }}</p></article>
+    </div>
+
+    <div class="btn-row inner-actions">
+      <a href="#" onclick="location.reload(); return false;" class="btn btn-primary"><i class="fa fa-refresh" aria-hidden="true"></i> Refresh</a>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight promo-section">
+  <div class="site-shell">
+    <a class="promo-link" href="https://amzn.to/3JlsLmM" target="_blank" rel="noopener noreferrer">
+      <picture>
+        <source media="(max-width: 720px)" srcset="{% static 'children-s.png' %}">
+        <img src="{% static 'children.png' %}" alt="Children reading promotion">
+      </picture>
+    </a>
+  </div>
+</section>
 {% endblock %}

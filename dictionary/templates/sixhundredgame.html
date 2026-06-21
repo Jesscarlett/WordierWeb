@@ -1,131 +1,272 @@
 {% extends 'base.html' %}
-
 {% load static %}
 
+{% block title %}600 Word Scramble | Wordier{% endblock %}
+
+
+{% block extra_head %}
+<style>
+  .scramble-game-panel {
+    text-align: center;
+  }
+
+  .scramble-game-panel .eyebrow,
+  .scramble-game-panel #congrats {
+    margin-inline: auto;
+  }
+
+  .scramble-mixed-word {
+    margin: 1.35rem auto 0.7rem;
+    color: var(--muted);
+    font-size: clamp(1.65rem, 3vw, 2.35rem);
+    font-weight: 900;
+    letter-spacing: 0.24em;
+    line-height: 1.05;
+    text-align: center;
+  }
+
+  .scramble-answer-line {
+    margin: 0 auto 1.1rem;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    letter-spacing: 0.14em;
+    line-height: 1;
+    text-align: center;
+  }
+
+  .scramble-letter-grid {
+    justify-content: center;
+    justify-items: center;
+    margin: 1.15rem auto 1.35rem;
+    max-width: 980px;
+  }
+
+  .scramble-game-panel .circle-action {
+    font-size: 1.1rem;
+    font-weight: 850;
+  }
+
+  .scramble-button-row {
+    justify-content: center;
+    margin-top: 1.25rem;
+  }
+
+  .scramble-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    min-height: 42px;
+    margin: 1rem auto 0;
+    padding: 0.65rem 1rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    font-weight: 900;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .scramble-status-success {
+    color: #047857;
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    background: rgba(16, 185, 129, 0.12);
+  }
+
+  .scramble-status-error {
+    color: #b91c1c;
+    border: 1px solid rgba(239, 68, 68, 0.36);
+    background: rgba(239, 68, 68, 0.12);
+  }
+
+  .scramble-game-panel [hidden],
+  .scramble-result-panel [hidden] {
+    display: none !important;
+  }
+
+  .scramble-result-panel {
+    text-align: center;
+  }
+
+  .scramble-answer-reveal {
+    margin: 0;
+    color: var(--ink);
+    font-size: clamp(2.4rem, 6vw, 4.5rem);
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    line-height: 1.05;
+    text-align: center;
+  }
+
+  @media (max-width: 720px) {
+    .scramble-button-row.btn-row {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .scramble-button-row .btn {
+      width: auto;
+      min-width: 132px;
+    }
+
+    .scramble-letter-grid {
+      max-width: 360px;
+      grid-template-columns: repeat(6, 1fr);
+    }
+  }
+</style>
+{% endblock %}
+
 {% block content %}
+<section class="inner-hero">
+  <div class="site-shell inner-hero-grid">
+    <div>
+      <span class="eyebrow"><i class="fa fa-gamepad" aria-hidden="true"></i> 600 word scramble</span>
+      <h1 class="inner-title">Build stronger words through play.</h1>
+      <p class="inner-copy">Practise junior vocabulary by filling the blanks, checking your answer and moving to the next word.</p>
+      <div class="btn-row inner-actions">
+        <a class="btn btn-primary" href="#600-words"><i class="fa fa-arrow-down" aria-hidden="true"></i> Start game</a>
+        <a class="btn btn-secondary" href="/sixhundredwords"><i class="fa fa-list" aria-hidden="true"></i> 600 word list</a>
+      </div>
+    </div>
 
-<!-- Header with full-height image -->
-<header class="bgimg-1 w3-display-container w3-grayscale-min" id="home">
-  <div class="w3-display-left w3-text-white" style="padding:20px 20px 20px 48px">
-    <span class="w3-large"></span><br><br>
-    <span class="w3-xxlarge w3-hide-small">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-large w3-hide-medium">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-small">Download in app store today </span>
-    <span class="w3-large w3-hide-large w3-hide-medium">Download in app store today </span><br>
-    <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank"><i class="fa fa-apple w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-    <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank"><i class="fa fa-android w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
+    <aside class="inner-highlight">
+      <span class="feature-icon"><i class="fa fa-puzzle-piece" aria-hidden="true"></i></span>
+      <h2>600 Word Scramble</h2>
+      <p>A junior spelling challenge for learners ready for the next level.</p>
+    </aside>
   </div>
-</header>
+</section>
 
-<section id="500-words"></section>
+<section class="section-tight" id="600-words">
+  <div class="site-shell">
+    <div class="learning-panel scramble-game-panel">
+      <span class="eyebrow"><i class="fa fa-keyboard-o" aria-hidden="true"></i> Build the word</span>
+      <p class="scramble-mixed-word" id="fh_gameword"><strong>{{ fh_gameword }}</strong></p>
+      <p class="inner-title scramble-answer-line" id="fh_word_cell"><strong>{{ fh_word_cell }}</strong></p>
+      <div class="icon-actions scramble-letter-grid" aria-label="Letter choices">
+        <button class="circle-action" type="button" onclick="compare_letter('A')" aria-label="Choose letter A">A</button>
+        <button class="circle-action" type="button" onclick="compare_letter('B')" aria-label="Choose letter B">B</button>
+        <button class="circle-action" type="button" onclick="compare_letter('C')" aria-label="Choose letter C">C</button>
+        <button class="circle-action" type="button" onclick="compare_letter('D')" aria-label="Choose letter D">D</button>
+        <button class="circle-action" type="button" onclick="compare_letter('E')" aria-label="Choose letter E">E</button>
+        <button class="circle-action" type="button" onclick="compare_letter('F')" aria-label="Choose letter F">F</button>
+        <button class="circle-action" type="button" onclick="compare_letter('G')" aria-label="Choose letter G">G</button>
+        <button class="circle-action" type="button" onclick="compare_letter('H')" aria-label="Choose letter H">H</button>
+        <button class="circle-action" type="button" onclick="compare_letter('I')" aria-label="Choose letter I">I</button>
+        <button class="circle-action" type="button" onclick="compare_letter('J')" aria-label="Choose letter J">J</button>
+        <button class="circle-action" type="button" onclick="compare_letter('K')" aria-label="Choose letter K">K</button>
+        <button class="circle-action" type="button" onclick="compare_letter('L')" aria-label="Choose letter L">L</button>
+        <button class="circle-action" type="button" onclick="compare_letter('M')" aria-label="Choose letter M">M</button>
+        <button class="circle-action" type="button" onclick="compare_letter('N')" aria-label="Choose letter N">N</button>
+        <button class="circle-action" type="button" onclick="compare_letter('O')" aria-label="Choose letter O">O</button>
+        <button class="circle-action" type="button" onclick="compare_letter('P')" aria-label="Choose letter P">P</button>
+        <button class="circle-action" type="button" onclick="compare_letter('Q')" aria-label="Choose letter Q">Q</button>
+        <button class="circle-action" type="button" onclick="compare_letter('R')" aria-label="Choose letter R">R</button>
+        <button class="circle-action" type="button" onclick="compare_letter('S')" aria-label="Choose letter S">S</button>
+        <button class="circle-action" type="button" onclick="compare_letter('T')" aria-label="Choose letter T">T</button>
+        <button class="circle-action" type="button" onclick="compare_letter('U')" aria-label="Choose letter U">U</button>
+        <button class="circle-action" type="button" onclick="compare_letter('V')" aria-label="Choose letter V">V</button>
+        <button class="circle-action" type="button" onclick="compare_letter('W')" aria-label="Choose letter W">W</button>
+        <button class="circle-action" type="button" onclick="compare_letter('X')" aria-label="Choose letter X">X</button>
+        <button class="circle-action" type="button" onclick="compare_letter('Y')" aria-label="Choose letter Y">Y</button>
+        <button class="circle-action" type="button" onclick="compare_letter('Z')" aria-label="Choose letter Z">Z</button>
+      </div>
 
-<!-- Children Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <a href="https://amzn.to/3JlsLmM" target="_blank">
-        <img class="w3-image w3-large w3-hide-small" src="/static/children.png" alt="children">
-        <img class="w3-image w3-large w3-hide-large w3-hide-medium" src="/static/children-s.png" alt="children-s">
-    </a>
-</div>
+      <p class="scramble-status scramble-status-success" id="congrats" hidden><i class="fa fa-check" aria-hidden="true"></i> Bingo!</p>
+      <p class="scramble-status scramble-status-error" id="try-again" hidden><i class="fa fa-repeat" aria-hidden="true"></i> Try again</p>
+      <p class="inner-copy" id="guess-letter"></p>
+      <p class="inner-copy" id="result-message"><strong></strong></p>
 
-<!-- game Section -->
-<div class="w3-row-padding w3-center" style="margin-top:10px">
-    <div class="w3-row-padding" style="margin-top:15px">
-        <p class="w3-xxlarge" id="fh_gameword"><strong>{{ fh_gameword }}</strong></p>
-        <p class="w3-xxlarge" id="fh_word_cell" style="color:#9C59B5"><strong>{{ fh_word_cell }}</strong></p>
-        <p class="w3-xlarge" id="fh_keysentence" style="display: none">{{ fh_keysentence }}</p>
-        <p class="w3-large" id="fh_answer" style="display: none">{{ fh_gameword }}</p>
-        <button class="w3-button w3-large" onclick="compare_letter('A')">A</button>
-        <button class="w3-button w3-large" onclick="compare_letter('B')">B</button>
-        <button class="w3-button w3-large" onclick="compare_letter('C')">C</button>
-        <button class="w3-button w3-large" onclick="compare_letter('D')">D</button>
-        <button class="w3-button w3-large" onclick="compare_letter('E')">E</button>
-        <button class="w3-button w3-large" onclick="compare_letter('F')">F</button>
-        <button class="w3-button w3-large" onclick="compare_letter('G')">G</button>
-        <button class="w3-button w3-large" onclick="compare_letter('H')">H</button>
-        <button class="w3-button w3-large" onclick="compare_letter('I')">I</button>
-        <button class="w3-button w3-large" onclick="compare_letter('J')">J</button>
-        <button class="w3-button w3-large" onclick="compare_letter('K')">K</button>
-        <button class="w3-button w3-large" onclick="compare_letter('L')">L</button>
-        <button class="w3-button w3-large" onclick="compare_letter('M')">M</button>
-        <button class="w3-button w3-large" onclick="compare_letter('N')">N</button><br>
-        <button class="w3-button w3-large" onclick="compare_letter('O')">O</button>
-        <button class="w3-button w3-large" onclick="compare_letter('P')">P</button>
-        <button class="w3-button w3-large" onclick="compare_letter('Q')">Q</button>
-        <button class="w3-button w3-large" onclick="compare_letter('R')">R</button>
-        <button class="w3-button w3-large" onclick="compare_letter('S')">S</button>
-        <button class="w3-button w3-large" onclick="compare_letter('T')">T</button>
-        <button class="w3-button w3-large" onclick="compare_letter('U')">U</button>
-        <button class="w3-button w3-large" onclick="compare_letter('V')">V</button>
-        <button class="w3-button w3-large" onclick="compare_letter('W')">W</button>
-        <button class="w3-button w3-large" onclick="compare_letter('X')">X</button>
-        <button class="w3-button w3-large" onclick="compare_letter('Y')">Y</button>
-        <button class="w3-button w3-large" onclick="compare_letter('Z')">Z</button><br>
-        <p class="w3-xlarge" id="congrats" style="display: none"><strong>"Bingo!"</strong></p>
-        <p class="w3-large" id="guess-letter"></p>
-        <p class="w3-medium" id="result-message"><strong></strong></p>
-
+      <div class="btn-row inner-actions scramble-button-row">
+        <button class="btn btn-primary" type="button" onclick="compare_word(); location.hash='600-words';"><i class="fa fa-arrow-up" aria-hidden="true"></i> Submit</button>
+        <button class="btn btn-secondary" type="button" onclick="location.hash='600-words'; location.reload();"><i class="fa fa-refresh" aria-hidden="true"></i> Next</button>
+        <button class="btn btn-secondary" type="button" onclick="clear_word(); location.hash='600-words';"><i class="fa fa-eraser" aria-hidden="true"></i> Clear</button>
+        <button class="btn btn-secondary" type="button" onclick="answer_word(); location.hash='600-words';"><i class="fa fa-eye" aria-hidden="true"></i> Answer</button>
+      </div>
     </div>
-    <div class="button-container" style="display: inline-block;">
-        <p><a href="#500-words" onclick="compare_word();" class="w3-button w3-center w3-light-grey" style="width: 110px"><i class="fa fa-arrow-up"></i> Submit</a></p>
-        <p><a href="#500-words" onclick="location.reload();" class="w3-button w3-center w3-light-grey" style="width: 110px"><i class="fa fa-refresh"> </i> Next</a></p>
-    </div><br><br>
-    <div class="button-container" style="display: inline-block;">
-        <p><a href="#700-words" onclick="clear_word();" class="w3-button w3-center w3-light-grey" style="width: 110px"><i class="fa fa-eraser"> </i> Clear</a></p>
-        <p><a href="#700-words" onclick="answer_word();" class="w3-button w3-center w3-light-grey" style="width: 110px"><i class="fa fa-eye"> </i> Answer</a></p>
-    </div>
-</div>
 
-<div class="w3-row-padding" style="margin-top:15px">
-    <p class="w3-tiny w3-text-white" id="answer" style="font-size: 1px">{{ fh_keyword }}</p>
-    <p class="w3-tiny w3-text-white" id="guess" style="font-size: 1px">{{ wrong_guess }}</p>
-</div>
+    <div class="learning-panel scramble-result-panel" id="fh_result_card" hidden>
+      <p class="inner-copy" id="fh_keysentence" hidden>{{ fh_keysentence }}</p>
+      <p class="scramble-answer-reveal" id="fh_answer" hidden>{{ fh_gameword }}</p>
+    </div>
+
+    <p id="answer" hidden>{{ fh_keyword }}</p>
+    <p id="guess" hidden>{{ wrong_guess }}</p>
+  </div>
+</section>
 
 <script>
+function resetResultMessages() {
+    var congrats = document.getElementById("congrats");
+    var tryAgain = document.getElementById("try-again");
+    var resultMessage = document.getElementById("result-message");
+    var sentence = document.getElementById("fh_keysentence");
+    var answer = document.getElementById("fh_answer");
+    var resultCard = document.getElementById("fh_result_card");
+
+    if (congrats) { congrats.hidden = true; }
+    if (tryAgain) { tryAgain.hidden = true; }
+    if (resultMessage) { resultMessage.querySelector('strong').textContent = ""; }
+    if (sentence) { sentence.hidden = true; }
+    if (answer) { answer.hidden = true; }
+    if (resultCard) { resultCard.hidden = true; }
+}
+
+function revealResultCard(type) {
+    var resultCard = document.getElementById("fh_result_card");
+    var sentence = document.getElementById("fh_keysentence");
+    var answer = document.getElementById("fh_answer");
+
+    if (resultCard) { resultCard.hidden = false; }
+    if (type === "sentence" && sentence) { sentence.hidden = false; }
+    if (type === "answer" && answer) { answer.hidden = false; }
+}
 
 function compare_letter(letter) {
-    var word_answer = document.getElementById("fh_gameword").textContent.toLowerCase();
     var word_cell = document.getElementById("fh_word_cell").textContent;
-    var wrong_guess = document.getElementById("guess").textContent;
     letter = letter.toLowerCase();
-    let index = word_cell.indexOf("__");
+    var index = word_cell.indexOf("__");
     if (index !== -1) {
         word_cell = word_cell.slice(0, index) + letter + word_cell.slice(index + 2);
         document.getElementById("fh_word_cell").textContent = word_cell;
-    } else {
     }
-
 }
 
 function compare_word() {
     var word_cell1 = document.getElementById("fh_word_cell").textContent;
     var word_answer = document.getElementById("answer").textContent.toLowerCase();
-    answer = word_answer.replace(/\s/g, '');
+    var answer = word_answer.replace(/\s/g, '');
+
     if (word_cell1.replace(/\s/g, '') === answer) {
-          document.getElementById("congrats").style.color = "green";
-          document.querySelector('#congrats').style.display = "block";
+          document.getElementById("congrats").hidden = false;
+          document.getElementById("try-again").hidden = true;
     } else {
-      word_cell1 = ""
-      for (let i = 0; i < answer.length; i++) {
-          word_cell1 += "__ ";
-        }
-      document.getElementById("fh_word_cell").textContent = word_cell1;
-        }
+      var reset_cell = "";
+      for (var i = 0; i < answer.length; i++) {
+          reset_cell += "__ ";
+      }
+      document.getElementById("fh_word_cell").textContent = reset_cell;
+      document.getElementById("congrats").hidden = true;
+      document.getElementById("try-again").hidden = false;
+    }
 }
 
 function clear_word() {
     var word_answer = document.getElementById("answer").textContent.toLowerCase();
-    answer = word_answer.replace(/\s/g, '');
-    var word_cell1 = ""
-    for (let i = 0; i < answer.length; i++) {
+    var answer = word_answer.replace(/\s/g, '');
+    var word_cell1 = "";
+    for (var i = 0; i < answer.length; i++) {
           word_cell1 += "__ ";
-        }
+    }
     document.getElementById("fh_word_cell").textContent = word_cell1;
+    resetResultMessages();
 }
 
 function answer_word() {
     var word_answer = document.getElementById("answer").textContent.toLowerCase();
+    document.getElementById("congrats").hidden = true;
+    document.getElementById("try-again").hidden = true;
     document.getElementById("fh_answer").textContent = word_answer;
-    document.querySelector('#fh_answer').style.display = "block";
+    revealResultCard("answer");
 }
 </script>
 {% endblock %}

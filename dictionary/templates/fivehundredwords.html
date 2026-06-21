@@ -1,67 +1,83 @@
 {% extends 'base.html' %}
-
 {% load static %}
 
+{% block title %}500 Elementary Words | Wordier{% endblock %}
+
 {% block content %}
+<section class="inner-hero">
+  <div class="site-shell inner-hero-grid">
+    <div>
+      <span class="eyebrow"><i class="fa fa-list-ol" aria-hidden="true"></i> 500 Elementary</span>
+      <h1 class="inner-title">Learn 500 useful everyday words.</h1>
+      <p class="inner-copy">Move through 20 modules of elementary vocabulary. Read the word, reveal a sample sentence and practise spelling in the word scramble game.</p>
+      <div class="btn-row inner-actions">
+        <a class="btn btn-primary" href="#500-words"><i class="fa fa-arrow-down" aria-hidden="true"></i> Start learning</a>
+        <a class="btn btn-secondary" href="/sixhundredwords"><i class="fa fa-arrow-right" aria-hidden="true"></i> Next: 600 Junior</a>
+      </div>
+    </div>
 
-<!-- Header with full-height image -->
-<header class="bgimg-1 w3-display-container w3-grayscale-min" id="home">
-  <div class="w3-display-left w3-text-white" style="padding:20px 20px 20px 48px">
-    <span class="w3-large"></span><br><br>
-    <span class="w3-xxlarge w3-hide-small">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-large w3-hide-medium">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-small">Download in app store today </span>
-    <span class="w3-large w3-hide-large w3-hide-medium">Download in app store today </span><br>
-    <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank"><i class="fa fa-apple w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-    <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank"><i class="fa fa-android w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
+    <aside class="inner-highlight">
+      <span class="feature-icon"><i class="fa fa-leaf" aria-hidden="true"></i></span>
+      <h2>Start simple.</h2>
+      <p>Great for younger learners building confidence with high-frequency words.</p>
+    </aside>
   </div>
-</header>
+</section>
 
+<section class="section-tight">
+  <div class="site-shell">
+    <div class="inner-content-panel">
+      <div class="section-heading-compact">
+        <span class="eyebrow"><i class="fa fa-th" aria-hidden="true"></i> Modules</span>
+        <h2>500 elementary words in 20 modules.</h2>
+        <p>Choose a module, then move through the words with the arrows.</p>
+      </div>
 
-<!-- Module Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <div class="w3-row-padding" style="margin-top:15px">
-        <p class="w3-xlarge"><strong>500 Elementary Words In 20 Modules</strong></p>
-        <button class="w3-button w3-large" onclick="show_module('1')">Module 1</button>
-        <button class="w3-button w3-large" onclick="show_module('2')">Module 2</button>
-        <button class="w3-button w3-large" onclick="show_module('3')">Module 3</button>
-        <button class="w3-button w3-large" onclick="show_module('4')">Module 4</button>
-        <button class="w3-button w3-large" onclick="show_module('5')">Module 5</button>
-        <button class="w3-button w3-large" onclick="show_module('6')">Module 6</button>
-        <button class="w3-button w3-large" onclick="show_module('7')">Module 7</button>
-        <button class="w3-button w3-large" onclick="show_module('8')">Module 8</button>
-        <button class="w3-button w3-large" onclick="show_module('9')">Module 9</button>
-        <button class="w3-button w3-large" onclick="show_module('10')">Module 10</button>
-        <button class="w3-button w3-large" onclick="show_module('11')">Module 11</button>
-        <button class="w3-button w3-large" onclick="show_module('12')">Module 12</button>
-        <button class="w3-button w3-large" onclick="show_module('13')">Module 13</button>
-        <button class="w3-button w3-large" onclick="show_module('14')">Module 14</button>
-        <button class="w3-button w3-large" onclick="show_module('15')">Module 15</button>
-        <button class="w3-button w3-large" onclick="show_module('16')">Module 16</button>
-        <button class="w3-button w3-large" onclick="show_module('17')">Module 17</button>
-        <button class="w3-button w3-large" onclick="show_module('18')">Module 18</button>
-        <button class="w3-button w3-large" onclick="show_module('19')">Module 19</button>
-        <button class="w3-button w3-large" onclick="show_module('20')">Module 20</button>
-
+      <div class="btn-row">
+        <button class="btn btn-secondary" type="button" onclick="show_module('1')">Module 1</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('2')">Module 2</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('3')">Module 3</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('4')">Module 4</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('5')">Module 5</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('6')">Module 6</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('7')">Module 7</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('8')">Module 8</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('9')">Module 9</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('10')">Module 10</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('11')">Module 11</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('12')">Module 12</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('13')">Module 13</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('14')">Module 14</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('15')">Module 15</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('16')">Module 16</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('17')">Module 17</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('18')">Module 18</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('19')">Module 19</button>
+        <button class="btn btn-secondary" type="button" onclick="show_module('20')">Module 20</button>
+      </div>
     </div>
-</div>
+  </div>
+</section>
 
-<section id="500-words"></section>
+<section class="section-tight" id="500-words">
+  <div class="site-shell">
+    <div class="learning-panel">
+      <p class="eyebrow" id="fh_module"><strong>{{ fh_module }}</strong></p>
+      <p class="learning-letter" id="fh_word">{{ fh_word }}</p>
+      <p class="inner-copy" id="fh_sentence" hidden>{{ fh_sentence }}</p>
 
-<!-- 500 Word Section -->
-<div class="w3-row-padding w3-center" style="margin-top:30px">
-    <p class="w3-xlarge" id="fh_module" style="color:#78DE78"><strong>{{ fh_module }}</strong></p>
-    <p class="w3-xxxlarge" id="fh_word">{{ fh_word }}</p>
-    <p class="w3-xlarge" id="fh_sentence" style="color:w3-dark-gray; display: none">{{ fh_sentence }}</p>
-    <div style="display: flex; justify-content: center;">
-        <div class="w3-row-padding w3-center" style="margin-top:15px; display: flex;">
-            <p style="margin: 30;"><a href="#500-words" onclick="last_word()"><i class="fa fa-arrow-circle-left" style="font-size: 30px; color:#78DE78"></i></a></p>
-            <p style="margin: 30;"><a href="#500-words" onclick="next_word()"><i class="fa fa-arrow-circle-right" style="font-size: 30px; color:#78DE78"></i></a></p>
-        </div>
+      <div class="icon-actions" aria-label="500 Elementary controls">
+        <a class="circle-action" href="#500-words" onclick="last_word(); return false;" aria-label="Previous word"><i class="fa fa-arrow-left" aria-hidden="true"></i></a>
+        <a class="circle-action" href="#500-words" onclick="next_word(); return false;" aria-label="Next word"><i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+
+      <div class="btn-row inner-actions">
+        <a class="btn btn-primary" href="#500-words" onclick="show_sentence(); return false;"><i class="fa fa-commenting-o" aria-hidden="true"></i> Sentence</a>
+        <a class="btn btn-secondary" href="/fivehundredgame"><i class="fa fa-gamepad" aria-hidden="true"></i> Word Scramble</a>
+      </div>
     </div>
-    <p><a href="#500-words" onclick="show_sentence();" class="w3-button w3-center w3-light-grey" style="width: 150px">Sentence</a></p>
-    <p><a href="/fivehundredgame" onclick="#" class="w3-button w3-center w3-light-grey" style="width: 150px ">Word Scramble</a></p>
-</div>
+  </div>
+</section>
 
 <script>
 function show_module(selected_module) {
@@ -767,7 +783,7 @@ function last_word() {
     var fh_word = fh_word_dict[fh_word_number];
     document.querySelector('#fh_word').textContent = fh_word;
     console.log("fh_word: " + fh_word);
-    document.querySelector('#fh_sentence').style.display = "none";
+    document.getElementById("fh_sentence").hidden = true;
     }
 
 function next_word() {
@@ -874,7 +890,7 @@ function next_word() {
     document.querySelector('#fh_module strong').textContent = fh_module;
     var fh_word = fh_word_dict[fh_word_number];
     document.querySelector('#fh_word').textContent = fh_word;
-    document.querySelector('#fh_sentence').style.display = "none";
+    document.getElementById("fh_sentence").hidden = true;
     }
 
 function show_sentence() {
@@ -1384,7 +1400,7 @@ function show_sentence() {
     var fh_word = document.getElementById("fh_word").textContent;
     var fh_sentence = fh_dict[fh_word];
     document.getElementById("fh_sentence").textContent = fh_sentence;
-    document.querySelector('#fh_sentence').style.display = "block";
+    document.getElementById("fh_sentence").hidden = false;
     }
 </script>
 {% endblock %}

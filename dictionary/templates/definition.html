@@ -1,28 +1,120 @@
 {% extends 'base.html' %}
-
 {% load static %}
 
+{% block title %}Definition | Wordier{% endblock %}
+
+{% block extra_head %}
+<style>
+  .definition-panel {
+    max-width: 860px;
+  }
+
+  .definition-word {
+    margin: 0 0 1rem;
+    color: var(--brand-dark);
+    font-family: "Fraunces", "Inter", serif;
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-weight: 800;
+    letter-spacing: -0.055em;
+    line-height: 1;
+    text-align: center;
+  }
+
+  .definition-list {
+    display: grid;
+    gap: 0.8rem;
+    margin-top: 1.1rem;
+  }
+
+  .definition-card {
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    background: var(--paper-soft);
+    text-align: left;
+  }
+
+  .definition-card span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2rem;
+    height: 2rem;
+    margin-bottom: 0.55rem;
+    border-radius: 999px;
+    color: #fff;
+    background: linear-gradient(135deg, var(--brand), var(--aqua));
+    font-size: 0.78rem;
+    font-weight: 900;
+  }
+
+  .definition-card p {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 1.04rem;
+  }
+
+  .definition-actions {
+    justify-content: center;
+    margin-top: 1.35rem;
+  }
+</style>
+{% endblock %}
+
 {% block content %}
+<section class="inner-hero">
+  <div class="site-shell inner-hero-grid">
+    <div>
+      <span class="eyebrow"><i class="fa fa-search" aria-hidden="true"></i> Definition</span>
+      <h1 class="inner-title">Understand the word clearly.</h1>
+      <p class="inner-copy">A clean dictionary-style result page for meaning, explanation and learning support.</p>
+      <div class="btn-row inner-actions">
+        <a class="btn btn-primary" href="/chat"><i class="fa fa-cube" aria-hidden="true"></i> Ask WordierAI</a>
+        <a class="btn btn-secondary" href="/thesaurus"><i class="fa fa-exchange" aria-hidden="true"></i> Thesaurus game</a>
+      </div>
+    </div>
 
-<!-- Header with full-height image -->
-<header class="bgimg-1 w3-display-container w3-grayscale-min" id="home">
-  <div class="w3-display-left w3-text-white" style="padding:20px 20px 20px 48px">
-    <span class="w3-large"></span><br><br>
-    <span class="w3-xxlarge w3-hide-small">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-large w3-hide-medium">Learn in games and laughter.</span><br>
-    <span class="w3-xlarge w3-hide-small">Download in app store today </span>
-    <span class="w3-large w3-hide-large w3-hide-medium">Download in app store today </span><br>
-    <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank"><i class="fa fa-apple w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
-    <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank"><i class="fa fa-android w3-hover-opacity w3-text-white w3-xxlarge" style="padding:10px 10px"></i></a>
+    <aside class="inner-highlight">
+      <span class="feature-icon"><i class="fa fa-book" aria-hidden="true"></i></span>
+      <h2>Word meaning.</h2>
+      <p>Use the result below to build vocabulary and improve reading confidence.</p>
+    </aside>
   </div>
-</header>
+</section>
 
-<!-- dictionary Section -->
-<div class="w3-row-padding w3-center" style="margin-top:64px">
-    <p class="w3-center w3-xlarge">{{ word }}</p>
-    <p class="w3-center w3-large">{{ result1 }}</p>
-    <p class="w3-center w3-large">{{ result2 }}</p>
-    <p class="w3-center w3-large">{{ result3 }}</p>
-</div>
+<section class="section-tight">
+  <div class="site-shell">
+    <div class="inner-content-panel definition-panel">
+      <p class="definition-word">{{ word }}</p>
 
+      <div class="definition-list" aria-label="Definitions">
+        {% if result1 %}
+        <article class="definition-card">
+          <span>1</span>
+          <p>{{ result1 }}</p>
+        </article>
+        {% endif %}
+
+        {% if result2 %}
+        <article class="definition-card">
+          <span>2</span>
+          <p>{{ result2 }}</p>
+        </article>
+        {% endif %}
+
+        {% if result3 %}
+        <article class="definition-card">
+          <span>3</span>
+          <p>{{ result3 }}</p>
+        </article>
+        {% endif %}
+      </div>
+
+      <div class="btn-row definition-actions">
+        <a class="btn btn-primary" href="/chat"><i class="fa fa-search" aria-hidden="true"></i> Define another word</a>
+        <a class="btn btn-secondary" href="/fivehundredwords"><i class="fa fa-list-ol" aria-hidden="true"></i> Explore word lists</a>
+      </div>
+    </div>
+  </div>
+</section>
 {% endblock %}

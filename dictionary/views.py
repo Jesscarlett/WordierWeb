@@ -1069,6 +1069,9 @@ def firstwords(request):
     word = random.choice(words)
     return render(request, 'firstwords.html', {'word': word})
 
+def imposter(request):
+    return render(request, "imposter.html")
+
 word_list = [
     "abandon",
     "ability",

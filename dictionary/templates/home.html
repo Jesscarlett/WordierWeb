@@ -948,6 +948,62 @@
     .promo-banner a {
       border-radius: 22px;
     }
+    .quick-card-featured {
+      border-color: rgba(236, 72, 153, 0.28);
+      background:
+        radial-gradient(circle at 88% 16%, rgba(236, 72, 153, 0.16), transparent 9rem),
+        radial-gradient(circle at 12% 88%, rgba(6, 182, 212, 0.14), transparent 9rem),
+        rgba(255, 255, 255, 0.86);
+    }
+
+    .quick-badge {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      padding: 0.3rem 0.62rem;
+      border-radius: 999px;
+      color: #fff;
+      background: linear-gradient(135deg, var(--brand), var(--pink));
+      font-size: 0.72rem;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      box-shadow: 0 10px 24px rgba(124, 58, 237, 0.22);
+    }
+    .cta-panel .support-copy {
+      margin-top: 0.55rem;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.95rem;
+    }
+
+    .cta-panel .store-link i.fa-coffee {
+      color: #f59e0b;
+    }
+    .eyebrow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .eyebrow-row .eyebrow {
+      margin-bottom: 0;
+    }
+
+    .coffee-chip {
+      border-color: rgba(245, 158, 11, 0.28);
+      color: #92400e;
+      background: rgba(255, 251, 235, 0.88);
+    }
+
+    .coffee-chip:hover {
+      color: #78350f;
+      background: #fffbeb;
+    }
   }
 </style>
 {% endblock %}
@@ -987,13 +1043,13 @@
           </span>
         </a>
 
-        <a class="stat-card" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer">
+        <a class="stat-card" href="/imposter">
           <span class="stat-icon stat-icon-apps" aria-hidden="true">
-            <i class="fa fa-mobile"></i>
+            <i class="fa fa-user-secret"></i>
           </span>
           <span class="stat-copy">
-            <strong>Apps</strong>
-            <span class="stat-description">games, AI and vocabulary tools</span>
+            <strong>Imposter</strong>
+            <span class="stat-description">party word game for 3–10 players</span>
           </span>
         </a>
       </div>
@@ -1079,10 +1135,10 @@
       <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
     </a>
 
-    <a class="quick-card" href="/games">
-      <span class="feature-icon"><i class="fa fa-rocket" aria-hidden="true"></i></span>
-      <h2>Play Word Games</h2>
-      <p>Explore spelling, word matching, hangman and vocabulary games in one fun learning space.</p>
+    <a class="quick-card quick-card-featured" href="/imposter">
+      <span class="feature-icon"><i class="fa fa-user-secret" aria-hidden="true"></i></span>
+      <h2>Play Wordier Imposter</h2>
+      <p>Pass the phone, hide your word and find the imposter. A party word game for 3–10 players.</p>
       <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
     </a>
 
@@ -1121,7 +1177,12 @@
       <img src="{% static 'classic2.png' %}" alt="Book summary and reading preview">
     </div>
     <div class="content-card">
-      <span class="eyebrow"><i class="fa fa-book" aria-hidden="true"></i> Microlearning</span>
+      <div class="eyebrow-row">
+        <span class="eyebrow"><i class="fa fa-book" aria-hidden="true"></i> Microlearning</span>
+        <a class="eyebrow coffee-chip" href="https://buymeacoffee.com/wordier" target="_blank" rel="noopener noreferrer">
+          <i class="fa fa-coffee" aria-hidden="true"></i> Buy me a coffee
+        </a>
+      </div>
       <h2>350 non-fiction summaries for 350 days of growth.</h2>
       <p>Explore ideas from books like <strong>Atomic Habits</strong>, <strong>Deep Work</strong> and <strong>Thinking, Fast and Slow</strong>. Listen to audio and build a smarter daily routine.</p>
 
@@ -1174,6 +1235,7 @@
         <p>Turn vocabulary practice into quick, playful challenges where learners guess words, match meanings, improve spelling and build recall through repeated game-based practice.</p>
         <div class="path-links">
           <a class="chip" href="/hangman_junior">Hangman</a>
+          <a class="chip" href="/imposter">Imposter</a>
           <a class="chip" href="/match">2048 Word Quest</a>
           <a class="chip" href="/fivehundredgame">500 Scramble</a>
           <a class="chip" href="/sixhundredgame">600 Scramble</a>
@@ -1235,7 +1297,7 @@
 
 <section class="promo-banner" aria-label="Prime promotion">
   <div class="site-shell">
-    <a href="https://amzn.to/3O2fOks" target="_blank" rel="noopener noreferrer">
+    <a href="https://amzn.to/4wiwubk" target="_blank" rel="noopener noreferrer">
       <picture>
         <source media="(max-width: 700px)" srcset="{% static 'prime-s.png' %}">
         <img src="{% static 'prime.png' %}" alt="Amazon Prime promotion">
@@ -1266,7 +1328,7 @@
 
 <section class="promo-banner" aria-label="Children books promotion">
   <div class="site-shell">
-    <a href="https://amzn.to/48KnlO0" target="_blank" rel="noopener noreferrer">
+    <a href="https://link.amazon/B032tmQA4" target="_blank" rel="noopener noreferrer">
       <picture>
         <source media="(max-width: 700px)" srcset="{% static 'children-s.png' %}">
         <img src="{% static 'children.png' %}" alt="Children reading promotion">
@@ -1281,10 +1343,13 @@
       <span class="eyebrow"><i class="fa fa-mobile" aria-hidden="true"></i> Mobile friendly</span>
       <h2>Learn on desktop, tablet or phone.</h2>
       <p>The new layout stacks cleanly on small screens, turns navigation into a drawer, makes buttons thumb-friendly and keeps content cards easy to scan.</p>
+      <p class="support-copy">Wordier is free to use. If it helps your family or classroom, you can support the project with a coffee.</p>
     </div>
     <div class="store-row">
+      <a class="store-link" href="https://buymeacoffee.com/wordier" target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-coffee" aria-hidden="true"></i> Buy me a coffee
+      </a>
       <a class="store-link" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Wordier iOS</a>
-      <a class="store-link" href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Wordier Android</a>
       <a class="store-link" href="https://play.google.com/store/apps/details?id=com.wordier.wordierjr" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Wordier Jr Android</a>
     </div>
   </div>

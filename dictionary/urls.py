@@ -40,5 +40,6 @@ urlpatterns = [
     path('firstwords', views.firstwords, name='firstwords'),
     path('primary500', views.primary500, name='primary500'),
     path('high600', views.high600, name='high600'),
+    path("imposter", views.imposter, name="imposter"),
 ]
 

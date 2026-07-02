@@ -1,0 +1,1488 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Wordier Word Spy | Party Word Game{% endblock %}
+
+{% block extra_head %}
+<style>
+  .word-spy-page {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .word-spy-page::before,
+  .word-spy-page::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border-radius: 999px;
+    pointer-events: none;
+    filter: blur(3px);
+  }
+
+  .word-spy-page::before {
+    width: 360px;
+    height: 360px;
+    right: -130px;
+    top: 40px;
+    background: rgba(124, 58, 237, 0.14);
+  }
+
+  .word-spy-page::after {
+    width: 270px;
+    height: 270px;
+    left: -100px;
+    bottom: 70px;
+    background: rgba(6, 182, 212, 0.14);
+  }
+
+  .spy-shell {
+    max-width: 900px;
+  }
+
+  .spy-card {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(1.2rem, 4vw, 2.4rem);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-xl);
+    background: rgba(255, 255, 255, 0.84);
+    box-shadow: var(--shadow-soft);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+
+  .spy-card::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    right: -90px;
+    top: -100px;
+    border-radius: 999px;
+    background: rgba(236, 72, 153, 0.12);
+    pointer-events: none;
+  }
+
+  .setup-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin: 1.25rem 0 1.5rem;
+  }
+
+  .setup-field {
+    display: grid;
+    gap: 0.45rem;
+  }
+
+  .setup-field label {
+    color: var(--ink-soft);
+    font-size: 0.84rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .setup-field select {
+    width: 100%;
+    min-height: 54px;
+    padding: 0 1rem;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    color: var(--ink);
+    background: #fff;
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.05);
+    font-weight: 800;
+    outline: none;
+  }
+
+  .setup-field select:focus {
+    border-color: rgba(124, 58, 237, 0.45);
+    box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.12);
+  }
+
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.85rem;
+    margin: 1.3rem 0;
+  }
+
+  .rule-card {
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--paper-soft);
+  }
+
+  .rule-card strong {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.98rem;
+  }
+
+  .rule-card span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
+  .game-stage {
+    display: grid;
+    gap: 1rem;
+    min-height: 360px;
+    place-items: center;
+    text-align: center;
+  }
+
+  .player-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 38px;
+    padding: 0.45rem 0.8rem;
+    border: 1px solid rgba(124, 58, 237, 0.18);
+    border-radius: 999px;
+    color: var(--brand-dark);
+    background: rgba(237, 233, 254, 0.78);
+    font-size: 0.8rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .stage-title {
+    max-width: 700px;
+    margin: 0.2rem auto 0;
+    font-family: "Fraunces", "Inter", serif;
+    font-size: clamp(2rem, 7vw, 4.2rem);
+    line-height: 1;
+    letter-spacing: -0.055em;
+  }
+
+  .stage-copy {
+    max-width: 600px;
+    margin: 0.85rem auto 0;
+    color: var(--muted);
+    font-size: clamp(1rem, 2vw, 1.12rem);
+  }
+
+  .secret-card {
+    width: min(100%, 600px);
+    margin: 0 auto;
+    padding: clamp(1.4rem, 5vw, 2.4rem);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-radius: 28px;
+    color: #fff;
+    background:
+      radial-gradient(circle at 86% 12%, rgba(255,255,255,0.25), transparent 14rem),
+      linear-gradient(135deg, #6d28d9, #db2777 56%, #0891b2);
+    box-shadow: 0 24px 70px rgba(124, 58, 237, 0.28);
+  }
+
+  #roleScreen .secret-card {
+    margin-top: clamp(1.2rem, 3vw, 2rem);
+  }
+
+  .secret-label {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.8rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .secret-word {
+    margin: 0.6rem 0 0;
+    font-family: "Fraunces", "Inter", serif;
+    font-size: clamp(2.5rem, 11vw, 5.6rem);
+    line-height: 0.95;
+    letter-spacing: -0.055em;
+    word-break: break-word;
+  }
+
+  .secret-hint {
+    margin: 0.9rem auto 0;
+    max-width: 500px;
+    color: rgba(255, 255, 255, 0.82);
+  }
+
+  .safe-box {
+    padding: 0.95rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    color: var(--ink-soft);
+    background: rgba(248, 250, 252, 0.88);
+    font-size: 0.96rem;
+  }
+
+  .round-summary {
+    display: grid;
+    gap: 0.75rem;
+    width: min(100%, 640px);
+    margin: 1.2rem auto 0;
+  }
+
+  .summary-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--paper-soft);
+    color: var(--ink-soft);
+    font-weight: 800;
+  }
+
+  .summary-row strong {
+    color: var(--ink);
+  }
+
+  .status-pill {
+    display: inline-flex;
+    align-items: center;
+    min-height: 30px;
+    padding: 0.35rem 0.65rem;
+    border-radius: 999px;
+    color: var(--brand-dark);
+    background: var(--brand-soft);
+    font-size: 0.8rem;
+    font-weight: 900;
+  }
+
+  .status-pill.spy-word {
+    color: #9f1239;
+    background: #ffe4e6;
+  }
+
+  .spy-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+    margin-top: 1.3rem;
+  }
+
+  .ghost-button {
+    border: 1px solid var(--line);
+    color: var(--ink-soft);
+    background: #fff;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
+  }
+
+  .ghost-button:hover {
+    color: var(--brand-dark);
+  }
+
+  .is-hidden {
+    display: none !important;
+  }
+
+  @media (max-width: 720px) {
+    .rule-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .spy-card {
+      border-radius: 26px;
+    }
+
+    .game-stage {
+      min-height: 330px;
+    }
+
+    .spy-actions,
+    .spy-actions .btn {
+      width: 100%;
+    }
+
+    .summary-row {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+  }
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="section-tight word-spy-page">
+  <div class="site-shell spy-shell">
+    <div class="section-heading">
+      <span class="eyebrow"><i class="fa fa-user-secret" aria-hidden="true"></i> Party word game</span>
+      <h1 class="display-title">Wordier Word Spy</h1>
+      <p>Pass the phone. Most players get one secret word. One or two spies get a similar word and must blend in without knowing they are different.</p>
+    </div>
+
+    <article class="spy-card" id="setupScreen">
+      <div class="safe-box">
+        Best played with 3–10 players. For 3–6 players, there is 1 spy. For 7–10 players, there are 2 spies. The game randomly chooses from 150 word pairs each round.
+      </div>
+
+      <div class="setup-grid">
+        <div class="setup-field">
+          <label for="playerCount">Number of players</label>
+          <select id="playerCount" aria-label="Number of players">
+            <option value="3">3 players</option>
+            <option value="4" selected>4 players</option>
+            <option value="5">5 players</option>
+            <option value="6">6 players</option>
+            <option value="7">7 players</option>
+            <option value="8">8 players</option>
+            <option value="9">9 players</option>
+            <option value="10">10 players</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="rule-grid" aria-label="Game rules">
+        <div class="rule-card">
+          <strong>1. Similar words</strong>
+          <span>Most players get the same word. Spies get a related word.</span>
+        </div>
+        <div class="rule-card">
+          <strong>2. Nobody knows</strong>
+          <span>Spies only see their word. They do not see “spy”.</span>
+        </div>
+        <div class="rule-card">
+          <strong>3. Give clues</strong>
+          <span>Take turns giving clues. Do not say your exact word.</span>
+        </div>
+      </div>
+
+      <div class="spy-actions">
+        <button class="btn btn-primary" type="button" id="startGameBtn"><i class="fa fa-play" aria-hidden="true"></i> Start Game</button>
+      </div>
+    </article>
+
+    <article class="spy-card is-hidden" id="handoffScreen" aria-live="polite">
+      <div class="game-stage">
+        <div>
+          <span class="player-badge" id="handoffBadge"><i class="fa fa-mobile" aria-hidden="true"></i> Player 1</span>
+          <h2 class="stage-title">Take the phone.</h2>
+          <p class="stage-copy">Make sure nobody else can see the screen, then reveal your secret word.</p>
+          <div class="spy-actions">
+            <button class="btn btn-primary" type="button" id="revealRoleBtn"><i class="fa fa-eye" aria-hidden="true"></i> Reveal My Word</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="spy-card is-hidden" id="roleScreen" aria-live="polite">
+      <div class="game-stage">
+        <div>
+          <span class="player-badge" id="roleBadge"><i class="fa fa-lock" aria-hidden="true"></i> Player 1</span>
+          <div class="secret-card">
+            <p class="secret-label">Your word is</p>
+            <p class="secret-word" id="secretWordDisplay">WORD</p>
+            <p class="secret-hint">Remember it. Do not say the exact word and do not show anyone else.</p>
+          </div>
+          <div class="spy-actions">
+            <button class="btn btn-dark" type="button" id="hideAndPassBtn"><i class="fa fa-eye-slash" aria-hidden="true"></i> Hide & Pass</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="spy-card is-hidden" id="readyScreen" aria-live="polite">
+      <div class="game-stage">
+        <div>
+          <span class="player-badge"><i class="fa fa-comments" aria-hidden="true"></i> Ready</span>
+          <h2 class="stage-title">Everyone has their word.</h2>
+          <p class="stage-copy">Now play together. Take turns giving clues. Listen carefully and try to find who has the different word.</p>
+          <div class="safe-box" style="margin-top: 1rem;">
+            When your group finishes guessing, tap “Reveal Answer”.
+          </div>
+          <div class="spy-actions">
+            <button class="btn btn-primary" type="button" id="revealAnswerBtn"><i class="fa fa-search" aria-hidden="true"></i> Reveal Answer</button>
+            <button class="btn ghost-button" type="button" id="newRoundBtn"><i class="fa fa-refresh" aria-hidden="true"></i> New Round</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="spy-card is-hidden" id="answerScreen" aria-live="polite">
+      <div class="game-stage">
+        <div>
+          <span class="player-badge"><i class="fa fa-flag-checkered" aria-hidden="true"></i> Round result</span>
+          <h2 class="stage-title">The word pair was:</h2>
+          <div class="secret-card">
+            <p class="secret-label">Main word / Spy word</p>
+            <p class="secret-word" id="answerPairDisplay">WORD / WORD</p>
+            <p class="secret-hint" id="answerSpiesDisplay">The spy was Player 1.</p>
+          </div>
+          <div class="round-summary" id="roundSummary"></div>
+          <div class="spy-actions">
+            <button class="btn btn-primary" type="button" id="playAgainBtn"><i class="fa fa-refresh" aria-hidden="true"></i> Play Again</button>
+            <button class="btn ghost-button" type="button" id="backSetupBtn"><i class="fa fa-sliders" aria-hidden="true"></i> Change Setup</button>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<script>
+  const wordPairs = [
+      {
+            "words": [
+                  "beach",
+                  "desert"
+            ]
+      },
+      {
+            "words": [
+                  "doctor",
+                  "nurse"
+            ]
+      },
+      {
+            "words": [
+                  "cat",
+                  "tiger"
+            ]
+      },
+      {
+            "words": [
+                  "school",
+                  "library"
+            ]
+      },
+      {
+            "words": [
+                  "pizza",
+                  "burger"
+            ]
+      },
+      {
+            "words": [
+                  "moon",
+                  "planet"
+            ]
+      },
+      {
+            "words": [
+                  "castle",
+                  "palace"
+            ]
+      },
+      {
+            "words": [
+                  "pirate",
+                  "sailor"
+            ]
+      },
+      {
+            "words": [
+                  "dog",
+                  "wolf"
+            ]
+      },
+      {
+            "words": [
+                  "apple",
+                  "pear"
+            ]
+      },
+      {
+            "words": [
+                  "train",
+                  "bus"
+            ]
+      },
+      {
+            "words": [
+                  "plane",
+                  "rocket"
+            ]
+      },
+      {
+            "words": [
+                  "river",
+                  "lake"
+            ]
+      },
+      {
+            "words": [
+                  "mountain",
+                  "hill"
+            ]
+      },
+      {
+            "words": [
+                  "rain",
+                  "snow"
+            ]
+      },
+      {
+            "words": [
+                  "sun",
+                  "star"
+            ]
+      },
+      {
+            "words": [
+                  "teacher",
+                  "student"
+            ]
+      },
+      {
+            "words": [
+                  "pencil",
+                  "pen"
+            ]
+      },
+      {
+            "words": [
+                  "book",
+                  "notebook"
+            ]
+      },
+      {
+            "words": [
+                  "chair",
+                  "sofa"
+            ]
+      },
+      {
+            "words": [
+                  "cup",
+                  "bottle"
+            ]
+      },
+      {
+            "words": [
+                  "spoon",
+                  "fork"
+            ]
+      },
+      {
+            "words": [
+                  "soccer",
+                  "basketball"
+            ]
+      },
+      {
+            "words": [
+                  "tennis",
+                  "cricket"
+            ]
+      },
+      {
+            "words": [
+                  "shark",
+                  "whale"
+            ]
+      },
+      {
+            "words": [
+                  "butterfly",
+                  "bee"
+            ]
+      },
+      {
+            "words": [
+                  "elephant",
+                  "rhino"
+            ]
+      },
+      {
+            "words": [
+                  "lion",
+                  "leopard"
+            ]
+      },
+      {
+            "words": [
+                  "rabbit",
+                  "hamster"
+            ]
+      },
+      {
+            "words": [
+                  "horse",
+                  "zebra"
+            ]
+      },
+      {
+            "words": [
+                  "kitchen",
+                  "restaurant"
+            ]
+      },
+      {
+            "words": [
+                  "bedroom",
+                  "hotel"
+            ]
+      },
+      {
+            "words": [
+                  "car",
+                  "truck"
+            ]
+      },
+      {
+            "words": [
+                  "bike",
+                  "scooter"
+            ]
+      },
+      {
+            "words": [
+                  "jacket",
+                  "coat"
+            ]
+      },
+      {
+            "words": [
+                  "shoes",
+                  "boots"
+            ]
+      },
+      {
+            "words": [
+                  "hat",
+                  "cap"
+            ]
+      },
+      {
+            "words": [
+                  "gloves",
+                  "scarf"
+            ]
+      },
+      {
+            "words": [
+                  "phone",
+                  "tablet"
+            ]
+      },
+      {
+            "words": [
+                  "computer",
+                  "laptop"
+            ]
+      },
+      {
+            "words": [
+                  "camera",
+                  "photo"
+            ]
+      },
+      {
+            "words": [
+                  "television",
+                  "cinema"
+            ]
+      },
+      {
+            "words": [
+                  "robot",
+                  "alien"
+            ]
+      },
+      {
+            "words": [
+                  "dragon",
+                  "dinosaur"
+            ]
+      },
+      {
+            "words": [
+                  "wizard",
+                  "magician"
+            ]
+      },
+      {
+            "words": [
+                  "superhero",
+                  "knight"
+            ]
+      },
+      {
+            "words": [
+                  "treasure",
+                  "gold"
+            ]
+      },
+      {
+            "words": [
+                  "island",
+                  "jungle"
+            ]
+      },
+      {
+            "words": [
+                  "forest",
+                  "park"
+            ]
+      },
+      {
+            "words": [
+                  "farm",
+                  "zoo"
+            ]
+      },
+      {
+            "words": [
+                  "ocean",
+                  "pool"
+            ]
+      },
+      {
+            "words": [
+                  "ship",
+                  "boat"
+            ]
+      },
+      {
+            "words": [
+                  "airport",
+                  "train station"
+            ]
+      },
+      {
+            "words": [
+                  "map",
+                  "compass"
+            ]
+      },
+      {
+            "words": [
+                  "tent",
+                  "cabin"
+            ]
+      },
+      {
+            "words": [
+                  "flashlight",
+                  "lamp"
+            ]
+      },
+      {
+            "words": [
+                  "candle",
+                  "fireworks"
+            ]
+      },
+      {
+            "words": [
+                  "birthday",
+                  "holiday"
+            ]
+      },
+      {
+            "words": [
+                  "party",
+                  "festival"
+            ]
+      },
+      {
+            "words": [
+                  "balloon",
+                  "kite"
+            ]
+      },
+      {
+            "words": [
+                  "music",
+                  "song"
+            ]
+      },
+      {
+            "words": [
+                  "guitar",
+                  "piano"
+            ]
+      },
+      {
+            "words": [
+                  "drum",
+                  "microphone"
+            ]
+      },
+      {
+            "words": [
+                  "dancing",
+                  "singing"
+            ]
+      },
+      {
+            "words": [
+                  "painting",
+                  "drawing"
+            ]
+      },
+      {
+            "words": [
+                  "sculpture",
+                  "statue"
+            ]
+      },
+      {
+            "words": [
+                  "museum",
+                  "gallery"
+            ]
+      },
+      {
+            "words": [
+                  "library",
+                  "bookstore"
+            ]
+      },
+      {
+            "words": [
+                  "shop",
+                  "market"
+            ]
+      },
+      {
+            "words": [
+                  "chocolate",
+                  "candy"
+            ]
+      },
+      {
+            "words": [
+                  "ice cream",
+                  "cake"
+            ]
+      },
+      {
+            "words": [
+                  "popcorn",
+                  "chips"
+            ]
+      },
+      {
+            "words": [
+                  "rice",
+                  "noodles"
+            ]
+      },
+      {
+            "words": [
+                  "sushi",
+                  "dumpling"
+            ]
+      },
+      {
+            "words": [
+                  "pancake",
+                  "waffle"
+            ]
+      },
+      {
+            "words": [
+                  "milk",
+                  "juice"
+            ]
+      },
+      {
+            "words": [
+                  "lemonade",
+                  "smoothie"
+            ]
+      },
+      {
+            "words": [
+                  "morning",
+                  "night"
+            ]
+      },
+      {
+            "words": [
+                  "winter",
+                  "summer"
+            ]
+      },
+      {
+            "words": [
+                  "spring",
+                  "autumn"
+            ]
+      },
+      {
+            "words": [
+                  "storm",
+                  "thunder"
+            ]
+      },
+      {
+            "words": [
+                  "cloud",
+                  "fog"
+            ]
+      },
+      {
+            "words": [
+                  "rainbow",
+                  "sunset"
+            ]
+      },
+      {
+            "words": [
+                  "tree",
+                  "flower"
+            ]
+      },
+      {
+            "words": [
+                  "grass",
+                  "leaf"
+            ]
+      },
+      {
+            "words": [
+                  "garden",
+                  "backyard"
+            ]
+      },
+      {
+            "words": [
+                  "bridge",
+                  "tunnel"
+            ]
+      },
+      {
+            "words": [
+                  "road",
+                  "path"
+            ]
+      },
+      {
+            "words": [
+                  "city",
+                  "town"
+            ]
+      },
+      {
+            "words": [
+                  "house",
+                  "apartment"
+            ]
+      },
+      {
+            "words": [
+                  "door",
+                  "window"
+            ]
+      },
+      {
+            "words": [
+                  "bed",
+                  "pillow"
+            ]
+      },
+      {
+            "words": [
+                  "blanket",
+                  "towel"
+            ]
+      },
+      {
+            "words": [
+                  "soap",
+                  "shampoo"
+            ]
+      },
+      {
+            "words": [
+                  "toothbrush",
+                  "toothpaste"
+            ]
+      },
+      {
+            "words": [
+                  "hospital",
+                  "clinic"
+            ]
+      },
+      {
+            "words": [
+                  "police",
+                  "detective"
+            ]
+      },
+      {
+            "words": [
+                  "spy",
+                  "secret"
+            ]
+      },
+      {
+            "words": [
+                  "clue",
+                  "evidence"
+            ]
+      },
+      {
+            "words": [
+                  "password",
+                  "code"
+            ]
+      },
+      {
+            "words": [
+                  "mask",
+                  "disguise"
+            ]
+      },
+      {
+            "words": [
+                  "spaceship",
+                  "rocket"
+            ]
+      },
+      {
+            "words": [
+                  "astronaut",
+                  "pilot"
+            ]
+      },
+      {
+            "words": [
+                  "comet",
+                  "meteor"
+            ]
+      },
+      {
+            "words": [
+                  "volcano",
+                  "earthquake"
+            ]
+      },
+      {
+            "words": [
+                  "waterfall",
+                  "fountain"
+            ]
+      },
+      {
+            "words": [
+                  "cave",
+                  "mine"
+            ]
+      },
+      {
+            "words": [
+                  "cliff",
+                  "canyon"
+            ]
+      },
+      {
+            "words": [
+                  "rainforest",
+                  "savanna"
+            ]
+      },
+      {
+            "words": [
+                  "penguin",
+                  "polar bear"
+            ]
+      },
+      {
+            "words": [
+                  "kangaroo",
+                  "koala"
+            ]
+      },
+      {
+            "words": [
+                  "octopus",
+                  "squid"
+            ]
+      },
+      {
+            "words": [
+                  "turtle",
+                  "frog"
+            ]
+      },
+      {
+            "words": [
+                  "eagle",
+                  "owl"
+            ]
+      },
+      {
+            "words": [
+                  "snake",
+                  "lizard"
+            ]
+      },
+      {
+            "words": [
+                  "ant",
+                  "spider"
+            ]
+      },
+      {
+            "words": [
+                  "banana",
+                  "pineapple"
+            ]
+      },
+      {
+            "words": [
+                  "carrot",
+                  "pumpkin"
+            ]
+      },
+      {
+            "words": [
+                  "tomato",
+                  "cucumber"
+            ]
+      },
+      {
+            "words": [
+                  "bread",
+                  "toast"
+            ]
+      },
+      {
+            "words": [
+                  "egg",
+                  "cheese"
+            ]
+      },
+      {
+            "words": [
+                  "coffee",
+                  "tea"
+            ]
+      },
+      {
+            "words": [
+                  "breakfast",
+                  "dinner"
+            ]
+      },
+      {
+            "words": [
+                  "picnic",
+                  "barbecue"
+            ]
+      },
+      {
+            "words": [
+                  "restaurant",
+                  "cafe"
+            ]
+      },
+      {
+            "words": [
+                  "chopsticks",
+                  "fork"
+            ]
+      },
+      {
+            "words": [
+                  "plate",
+                  "bowl"
+            ]
+      },
+      {
+            "words": [
+                  "fridge",
+                  "oven"
+            ]
+      },
+      {
+            "words": [
+                  "clock",
+                  "watch"
+            ]
+      },
+      {
+            "words": [
+                  "calendar",
+                  "diary"
+            ]
+      },
+      {
+            "words": [
+                  "letter",
+                  "message"
+            ]
+      },
+      {
+            "words": [
+                  "newspaper",
+                  "magazine"
+            ]
+      },
+      {
+            "words": [
+                  "radio",
+                  "podcast"
+            ]
+      },
+      {
+            "words": [
+                  "movie",
+                  "cartoon"
+            ]
+      },
+      {
+            "words": [
+                  "theatre",
+                  "concert"
+            ]
+      },
+      {
+            "words": [
+                  "stage",
+                  "spotlight"
+            ]
+      },
+      {
+            "words": [
+                  "costume",
+                  "uniform"
+            ]
+      },
+      {
+            "words": [
+                  "crown",
+                  "helmet"
+            ]
+      },
+      {
+            "words": [
+                  "sword",
+                  "shield"
+            ]
+      },
+      {
+            "words": [
+                  "bow",
+                  "arrow"
+            ]
+      },
+      {
+            "words": [
+                  "race",
+                  "marathon"
+            ]
+      },
+      {
+            "words": [
+                  "trophy",
+                  "medal"
+            ]
+      },
+      {
+            "words": [
+                  "score",
+                  "goal"
+            ]
+      },
+      {
+            "words": [
+                  "team",
+                  "club"
+            ]
+      },
+      {
+            "words": [
+                  "captain",
+                  "coach"
+            ]
+      },
+      {
+            "words": [
+                  "playground",
+                  "classroom"
+            ]
+      },
+      {
+            "words": [
+                  "homework",
+                  "exam"
+            ]
+      },
+      {
+            "words": [
+                  "science",
+                  "maths"
+            ]
+      },
+      {
+            "words": [
+                  "history",
+                  "geography"
+            ]
+      },
+      {
+            "words": [
+                  "dictionary",
+                  "thesaurus"
+            ]
+      }
+];
+
+  const setupScreen = document.getElementById("setupScreen");
+  const handoffScreen = document.getElementById("handoffScreen");
+  const roleScreen = document.getElementById("roleScreen");
+  const readyScreen = document.getElementById("readyScreen");
+  const answerScreen = document.getElementById("answerScreen");
+
+  const playerCountInput = document.getElementById("playerCount");
+  const startGameBtn = document.getElementById("startGameBtn");
+  const revealRoleBtn = document.getElementById("revealRoleBtn");
+  const hideAndPassBtn = document.getElementById("hideAndPassBtn");
+  const revealAnswerBtn = document.getElementById("revealAnswerBtn");
+  const newRoundBtn = document.getElementById("newRoundBtn");
+  const playAgainBtn = document.getElementById("playAgainBtn");
+  const backSetupBtn = document.getElementById("backSetupBtn");
+
+  const handoffBadge = document.getElementById("handoffBadge");
+  const roleBadge = document.getElementById("roleBadge");
+  const secretWordDisplay = document.getElementById("secretWordDisplay");
+  const answerPairDisplay = document.getElementById("answerPairDisplay");
+  const answerSpiesDisplay = document.getElementById("answerSpiesDisplay");
+  const roundSummary = document.getElementById("roundSummary");
+
+  let gameState = {
+    playerCount: 4,
+    spyCount: 1,
+    mainWord: "",
+    spyWord: "",
+    spyIndexes: [],
+    currentPlayerIndex: 0,
+    roles: []
+  };
+
+  function showScreen(screen) {
+    [setupScreen, handoffScreen, roleScreen, readyScreen, answerScreen].forEach(function(item) {
+      item.classList.add("is-hidden");
+    });
+    screen.classList.remove("is-hidden");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function randomItem(items) {
+    return items[Math.floor(Math.random() * items.length)];
+  }
+
+  function pickUniqueIndexes(totalNeeded, maxExclusive) {
+    const indexes = [];
+    while (indexes.length < totalNeeded) {
+      const nextIndex = Math.floor(Math.random() * maxExclusive);
+      if (!indexes.includes(nextIndex)) {
+        indexes.push(nextIndex);
+      }
+    }
+    return indexes.sort(function(a, b) { return a - b; });
+  }
+
+  function getSpyCount(playerCount) {
+    return playerCount >= 7 ? 2 : 1;
+  }
+
+  function startGame() {
+    const playerCount = parseInt(playerCountInput.value, 10);
+    const pair = randomItem(wordPairs).words.slice();
+    const flipPair = Math.random() < 0.5;
+    const mainWord = flipPair ? pair[1] : pair[0];
+    const spyWord = flipPair ? pair[0] : pair[1];
+    const spyCount = getSpyCount(playerCount);
+    const spyIndexes = pickUniqueIndexes(spyCount, playerCount);
+
+    gameState = {
+      playerCount: playerCount,
+      spyCount: spyCount,
+      mainWord: mainWord,
+      spyWord: spyWord,
+      spyIndexes: spyIndexes,
+      currentPlayerIndex: 0,
+      roles: Array.from({ length: playerCount }, function(_, index) {
+        return spyIndexes.includes(index) ? spyWord : mainWord;
+      })
+    };
+
+    updateHandoffScreen();
+    showScreen(handoffScreen);
+  }
+
+  function updateHandoffScreen() {
+    const playerNumber = gameState.currentPlayerIndex + 1;
+    handoffBadge.innerHTML = '<i class="fa fa-mobile" aria-hidden="true"></i> Player ' + playerNumber;
+  }
+
+  function revealCurrentRole() {
+    const playerNumber = gameState.currentPlayerIndex + 1;
+    const role = gameState.roles[gameState.currentPlayerIndex];
+
+    roleBadge.innerHTML = '<i class="fa fa-lock" aria-hidden="true"></i> Player ' + playerNumber;
+    secretWordDisplay.textContent = role.toUpperCase();
+    showScreen(roleScreen);
+  }
+
+  function hideAndPass() {
+    gameState.currentPlayerIndex += 1;
+
+    if (gameState.currentPlayerIndex >= gameState.playerCount) {
+      showScreen(readyScreen);
+      return;
+    }
+
+    updateHandoffScreen();
+    showScreen(handoffScreen);
+  }
+
+  function revealAnswer() {
+    const spyPlayers = gameState.spyIndexes.map(function(index) {
+      return "Player " + (index + 1);
+    });
+
+    answerPairDisplay.textContent = gameState.mainWord.toUpperCase() + " / " + gameState.spyWord.toUpperCase();
+    answerSpiesDisplay.textContent = gameState.spyCount === 1
+      ? "The spy was " + spyPlayers[0] + "."
+      : "The spies were " + spyPlayers.join(" and ") + ".";
+
+    roundSummary.innerHTML = "";
+    gameState.roles.forEach(function(role, index) {
+      const row = document.createElement("div");
+      row.className = "summary-row";
+
+      const player = document.createElement("strong");
+      player.textContent = "Player " + (index + 1);
+
+      const status = document.createElement("span");
+      status.className = "status-pill" + (gameState.spyIndexes.includes(index) ? " spy-word" : "");
+      status.textContent = gameState.spyIndexes.includes(index)
+        ? "Spy word: " + gameState.spyWord
+        : "Main word: " + gameState.mainWord;
+
+      row.appendChild(player);
+      row.appendChild(status);
+      roundSummary.appendChild(row);
+    });
+
+    showScreen(answerScreen);
+  }
+
+  startGameBtn.addEventListener("click", startGame);
+  revealRoleBtn.addEventListener("click", revealCurrentRole);
+  hideAndPassBtn.addEventListener("click", hideAndPass);
+  revealAnswerBtn.addEventListener("click", revealAnswer);
+  newRoundBtn.addEventListener("click", startGame);
+  playAgainBtn.addEventListener("click", startGame);
+  backSetupBtn.addEventListener("click", function() { showScreen(setupScreen); });
+</script>
+{% endblock %}
+
+{% block feature_strip %}{% endblock %}

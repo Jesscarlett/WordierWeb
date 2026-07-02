@@ -1236,11 +1236,15 @@
         <div class="path-links">
           <a class="chip" href="/hangman_junior">Hangman</a>
           <a class="chip" href="/imposter">Imposter</a>
+          <a class="chip" href="/imposter">Imposter</a>
+          <a class="chip" href="/word_spy">Word Spy</a>
+          <a class="chip" href="/forbidden_word">Forbidden Word</a>
+          <a class="chip" href="/word_chain_battle">Word Chain Battle</a>
           <a class="chip" href="/match">2048 Word Quest</a>
           <a class="chip" href="/fivehundredgame">500 Scramble</a>
           <a class="chip" href="/sixhundredgame">600 Scramble</a>
           <a class="chip" href="/sevenhundredgame">700 Scramble</a>
-          <a class="chip" href="/sixhundredgame">600 Scramble</a>
+
         </div>
       </article>
 
@@ -1263,37 +1267,37 @@
   </div>
 </section>
 
-<section class="section split-section" id="words">
-  <div class="site-shell split-panel reverse">
-    <div class="content-card">
-      <span class="eyebrow"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Word of the day</span>
-      <h2>Fresh words, clear meanings and quick practice.</h2>
+<!--<section class="section split-section" id="words">-->
+<!--  <div class="site-shell split-panel reverse">-->
+<!--    <div class="content-card">-->
+<!--      <span class="eyebrow"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Word of the day</span>-->
+<!--      <h2>Fresh words, clear meanings and quick practice.</h2>-->
 
-      <div class="word-list">
-        {% if w1 %}
-        <div class="word-card">
-          <strong>{{ w1 }}</strong>
-          <p>{{ m1 }}</p>
-        </div>
-        {% endif %}
-        {% if w2 %}
-        <div class="word-card">
-          <strong>{{ w2 }}</strong>
-          <p>{{ m2 }}</p>
-        </div>
-        {% endif %}
-      </div>
+<!--      <div class="word-list">-->
+<!--        {% if w1 %}-->
+<!--        <div class="word-card">-->
+<!--          <strong>{{ w1 }}</strong>-->
+<!--          <p>{{ m1 }}</p>-->
+<!--        </div>-->
+<!--        {% endif %}-->
+<!--        {% if w2 %}-->
+<!--        <div class="word-card">-->
+<!--          <strong>{{ w2 }}</strong>-->
+<!--          <p>{{ m2 }}</p>-->
+<!--        </div>-->
+<!--        {% endif %}-->
+<!--      </div>-->
 
-      <div class="btn-row">
-        <a href="/pswords" class="btn btn-dark"><i class="fa fa-th" aria-hidden="true"></i> Learn More Words</a>
-        <a href="/seniorwords" class="btn btn-secondary"><i class="fa fa-line-chart" aria-hidden="true"></i> Difficult Words</a>
-      </div>
-    </div>
-    <div class="media-card">
-      <img src="{% static 'primary.png' %}" alt="Primary vocabulary learning preview">
-    </div>
-  </div>
-</section>
+<!--      <div class="btn-row">-->
+<!--        <a href="/pswords" class="btn btn-dark"><i class="fa fa-th" aria-hidden="true"></i> Learn More Words</a>-->
+<!--        <a href="/seniorwords" class="btn btn-secondary"><i class="fa fa-line-chart" aria-hidden="true"></i> Difficult Words</a>-->
+<!--      </div>-->
+<!--    </div>-->
+<!--    <div class="media-card">-->
+<!--      <img src="{% static 'primary.png' %}" alt="Primary vocabulary learning preview">-->
+<!--    </div>-->
+<!--  </div>-->
+<!--</section>-->
 
 <section class="promo-banner" aria-label="Prime promotion">
   <div class="site-shell">

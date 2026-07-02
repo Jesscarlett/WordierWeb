@@ -1,0 +1,919 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Wordier Forbidden Word | Party Word Game{% endblock %}
+
+{% block extra_head %}
+<style>
+  .forbidden-game {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .forbidden-game::before,
+  .forbidden-game::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    pointer-events: none;
+    filter: blur(4px);
+  }
+
+  .forbidden-game::before {
+    width: 360px;
+    height: 360px;
+    right: -160px;
+    top: 80px;
+    background: rgba(245, 158, 11, 0.16);
+  }
+
+  .forbidden-game::after {
+    width: 280px;
+    height: 280px;
+    left: -120px;
+    bottom: 100px;
+    background: rgba(16, 185, 129, 0.15);
+  }
+
+  .forbidden-shell {
+    position: relative;
+    z-index: 1;
+    max-width: 980px;
+    margin: 0 auto;
+  }
+
+  .forbidden-panel {
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-xl);
+    background: rgba(255, 255, 255, 0.84);
+    box-shadow: var(--shadow-soft);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+
+  .forbidden-setup,
+  .forbidden-play {
+    padding: clamp(1.15rem, 3vw, 2rem);
+  }
+
+  .forbidden-game [hidden] {
+    display: none !important;
+  }
+
+  .setup-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.78fr);
+    gap: clamp(1rem, 3vw, 1.5rem);
+    align-items: stretch;
+  }
+
+  .setup-card,
+  .rule-card,
+  .round-card,
+  .card-cover,
+  .reveal-card,
+  .summary-card {
+    border: 1px solid var(--line);
+    border-radius: 26px;
+    background: #fff;
+    box-shadow: var(--shadow-card);
+  }
+
+  .setup-card,
+  .rule-card {
+    padding: clamp(1rem, 2.6vw, 1.4rem);
+  }
+
+  .setup-card h2,
+  .rule-card h2,
+  .summary-card h2 {
+    margin: 0 0 0.7rem;
+    font-size: clamp(1.25rem, 3vw, 1.75rem);
+    letter-spacing: -0.04em;
+    line-height: 1.08;
+  }
+
+  .setup-copy,
+  .rule-card p {
+    margin: 0 0 1rem;
+    color: var(--muted);
+  }
+
+  .option-label {
+    display: block;
+    margin: 1rem 0 0.45rem;
+    color: var(--ink-soft);
+    font-size: 0.82rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .timer-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+  }
+
+  .timer-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--ink-soft);
+    background: var(--paper-soft);
+    font-weight: 850;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+  }
+
+  .timer-pill:hover,
+  .timer-pill.is-selected {
+    color: #064e3b;
+    border-color: rgba(16, 185, 129, 0.32);
+    background: rgba(209, 250, 229, 0.82);
+    transform: translateY(-1px);
+  }
+
+  .rule-list {
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  .rule-item {
+    display: grid;
+    grid-template-columns: 38px 1fr;
+    gap: 0.75rem;
+    align-items: start;
+  }
+
+  .rule-icon {
+    position: relative;
+    width: 38px;
+    height: 38px;
+    display: grid !important;
+    place-items: center !important;
+    flex: 0 0 38px;
+    padding: 0;
+    border-radius: 14px;
+    color: #064e3b;
+    background: rgba(209, 250, 229, 0.88);
+    line-height: 1;
+  }
+
+  .rule-icon i {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 1em;
+    height: 1em;
+    display: block !important;
+    margin: 0;
+    line-height: 1;
+    font-size: 1rem;
+    text-align: center;
+    transform: translate(-50%, -50%);
+  }
+
+  .rule-icon i::before {
+    display: block;
+    width: 1em;
+    height: 1em;
+    line-height: 1;
+    text-align: center;
+  }
+
+  .rule-item strong {
+    display: block;
+    line-height: 1.2;
+  }
+
+  .rule-item span {
+    display: block;
+    margin-top: 0.2rem;
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.35;
+  }
+
+  .game-topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+  }
+
+  .game-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+  }
+
+  .game-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
+    min-height: 36px;
+    padding: 0.45rem 0.75rem;
+    border: 1px solid rgba(16, 185, 129, 0.26);
+    border-radius: 999px;
+    color: #065f46;
+    background: rgba(209, 250, 229, 0.78);
+    font-size: 0.8rem;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .round-card {
+    padding: clamp(1rem, 3vw, 1.35rem);
+  }
+
+  .card-cover,
+  .reveal-card {
+    min-height: 420px;
+    display: grid;
+    place-items: center;
+    padding: clamp(1.2rem, 4vw, 2rem);
+    text-align: center;
+  }
+
+  .card-cover-inner {
+    max-width: 580px;
+  }
+
+  .cover-icon {
+    width: 82px;
+    height: 82px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 1.1rem;
+    border-radius: 28px;
+    color: #fff;
+    background: linear-gradient(135deg, #0f766e, #10b981 52%, #f59e0b);
+    box-shadow: 0 20px 44px rgba(15, 118, 110, 0.24);
+    font-size: 2rem;
+  }
+
+  .card-cover h2 {
+    margin: 0;
+    font-size: clamp(2rem, 7vw, 4.4rem);
+    font-family: "Fraunces", "Inter", serif;
+    letter-spacing: -0.055em;
+    line-height: 0.95;
+  }
+
+  .card-cover p {
+    max-width: 620px;
+    margin: 0.85rem auto 0;
+    color: var(--muted);
+    font-size: 1.02rem;
+  }
+
+  .reveal-card {
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    background:
+      radial-gradient(circle at 88% 14%, rgba(255, 255, 255, 0.26), transparent 14rem),
+      radial-gradient(circle at 10% 90%, rgba(255, 255, 255, 0.18), transparent 14rem),
+      linear-gradient(135deg, #115e59, #0f766e 42%, #16a34a 72%, #d97706);
+    box-shadow: 0 22px 62px rgba(15, 118, 110, 0.22);
+  }
+
+  .reveal-card::before {
+    content: "";
+    position: absolute;
+    width: 210px;
+    height: 210px;
+    right: -74px;
+    top: -74px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+  }
+
+  .reveal-inner {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 680px);
+  }
+
+  .secret-kicker {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.82rem;
+    font-weight: 950;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .secret-word {
+    margin: 0.35rem 0 1.25rem;
+    font-family: "Fraunces", "Inter", serif;
+    font-size: clamp(3.2rem, 12vw, 7.2rem);
+    font-weight: 800;
+    letter-spacing: -0.06em;
+    line-height: 0.95;
+  }
+
+  .forbidden-title {
+    margin: 0 0 0.75rem;
+    color: rgba(255, 255, 255, 0.82);
+    font-weight: 950;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .forbidden-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.55rem;
+    margin: 0 auto 1.2rem;
+  }
+
+  .forbidden-tag {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 0.55rem 0.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 999px;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.13);
+    font-weight: 900;
+    box-shadow: 0 10px 26px rgba(6, 78, 59, 0.18);
+  }
+
+  .timer-card {
+    display: grid;
+    gap: 0.45rem;
+    margin: 1rem auto 0;
+    padding: 0.8rem 0.9rem;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  .timer-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 900;
+  }
+
+  .timer-track {
+    height: 10px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.28);
+  }
+
+  .timer-fill {
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    background: rgba(255, 255, 255, 0.92);
+    transition: width 0.25s linear;
+  }
+
+  .game-message {
+    min-height: 32px;
+    margin: 1rem 0 0;
+    color: #065f46;
+    font-weight: 900;
+    text-align: center;
+  }
+
+  .action-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+  }
+
+  .action-row .btn,
+  .setup-card .btn {
+    cursor: pointer;
+  }
+
+  .btn-success {
+    color: #fff;
+    background: linear-gradient(135deg, #059669, #10b981);
+    box-shadow: 0 16px 34px rgba(16, 185, 129, 0.24);
+  }
+
+  .btn-success:hover {
+    color: #fff;
+  }
+
+  .summary-card {
+    margin-top: 1rem;
+    padding: clamp(1rem, 3vw, 1.4rem);
+    text-align: center;
+  }
+
+  .summary-word {
+    display: inline-flex;
+    align-items: center;
+    margin: 0.35rem auto;
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
+    color: #065f46;
+    background: rgba(209, 250, 229, 0.82);
+    font-weight: 950;
+  }
+
+  @media (max-width: 820px) {
+    .setup-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .card-cover,
+    .reveal-card {
+      min-height: 360px;
+    }
+  }
+
+  @media (max-width: 720px) {
+    .forbidden-game .display-title {
+      font-size: clamp(2.7rem, 14vw, 4.4rem);
+    }
+
+    .action-row,
+    .action-row .btn,
+    .setup-card .btn {
+      width: 100%;
+    }
+
+    .forbidden-tag {
+      min-height: 38px;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.92rem;
+    }
+  }
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="section-tight forbidden-game">
+  <div class="site-shell forbidden-shell">
+    <div class="section-heading">
+      <span class="eyebrow"><i class="fa fa-ban" aria-hidden="true"></i> Party word game</span>
+      <h1 class="display-title">Forbidden <span class="gradient-text">Word</span></h1>
+      <p>Describe the secret word without saying the forbidden words. The other players must guess before the timer runs out.</p>
+    </div>
+
+    <div class="forbidden-panel" id="setupPanel">
+      <div class="forbidden-setup">
+        <div class="setup-grid">
+          <div class="setup-card">
+            <h2>Start a round</h2>
+            <p class="setup-copy">One clue giver looks at the card. Everyone else guesses. If the clue giver says a forbidden word, the group should skip the card.</p>
+
+            <label class="option-label">Timer</label>
+            <div class="timer-options" aria-label="Choose timer length">
+              <button class="timer-pill" type="button" data-time="45">45 sec</button>
+              <button class="timer-pill is-selected" type="button" data-time="60">60 sec</button>
+              <button class="timer-pill" type="button" data-time="90">90 sec</button>
+              <button class="timer-pill" type="button" data-time="120">120 sec</button>
+            </div>
+
+            <div class="action-row" style="justify-content:flex-start;">
+              <button class="btn btn-success" type="button" id="startGameBtn"><i class="fa fa-play" aria-hidden="true"></i> Start Game</button>
+              <button class="btn btn-secondary" type="button" id="quickCardBtn"><i class="fa fa-random" aria-hidden="true"></i> Quick Card</button>
+            </div>
+          </div>
+
+          <div class="rule-card">
+            <h2>How to play</h2>
+            <div class="rule-list">
+              <div class="rule-item">
+                <span class="rule-icon"><i class="fa fa-eye" aria-hidden="true"></i></span>
+                <div><strong>Reveal the card</strong><span>The clue giver sees one secret word and five forbidden words.</span></div>
+              </div>
+              <div class="rule-item">
+                <span class="rule-icon"><i class="fa fa-comments" aria-hidden="true"></i></span>
+                <div><strong>Give clues</strong><span>Describe the secret word, but do not say any forbidden word.</span></div>
+              </div>
+              <div class="rule-item">
+                <span class="rule-icon"><i class="fa fa-check" aria-hidden="true"></i></span>
+                <div><strong>Guess together</strong><span>If players guess correctly, score a point and move to the next card.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="forbidden-panel" id="gamePanel" hidden>
+      <div class="forbidden-play">
+        <div class="game-topbar">
+          <div class="game-pills">
+            <span class="game-pill"><i class="fa fa-star" aria-hidden="true"></i> Score <span id="scoreText">0</span></span>
+            <span class="game-pill"><i class="fa fa-repeat" aria-hidden="true"></i> Round <span id="roundText">1</span></span>
+            <span class="game-pill"><i class="fa fa-clock-o" aria-hidden="true"></i> <span id="timerModeText">60</span>s</span>
+          </div>
+          <button class="btn btn-secondary btn-small" type="button" id="backToSetupBtn"><i class="fa fa-sliders" aria-hidden="true"></i> Settings</button>
+        </div>
+
+        <div class="round-card">
+          <div class="card-cover" id="coverCard">
+            <div class="card-cover-inner">
+              <span class="cover-icon"><i class="fa fa-ban" aria-hidden="true"></i></span>
+              <h2>Card hidden</h2>
+              <p>Hand the screen to the clue giver, then tap reveal. Other players should not look at the card.</p>
+              <div class="action-row">
+                <button class="btn btn-success" type="button" id="revealBtn"><i class="fa fa-eye" aria-hidden="true"></i> Reveal Card</button>
+                <button class="btn btn-secondary" type="button" id="newHiddenCardBtn"><i class="fa fa-refresh" aria-hidden="true"></i> New Card</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal-card" id="revealCard" hidden>
+            <div class="reveal-inner">
+              <p class="secret-kicker">Secret word</p>
+              <h2 class="secret-word" id="secretWord">Elephant</h2>
+
+              <p class="forbidden-title"><i class="fa fa-ban" aria-hidden="true"></i> Do not say</p>
+              <div class="forbidden-tags" id="forbiddenTags"></div>
+
+              <div class="timer-card">
+                <div class="timer-head">
+                  <span>Turn timer</span>
+                  <span id="timerText">60s</span>
+                </div>
+                <div class="timer-track" aria-hidden="true"><div class="timer-fill" id="timerFill"></div></div>
+              </div>
+
+              <div class="action-row">
+                <button class="btn btn-success" type="button" id="startTimerBtn"><i class="fa fa-play" aria-hidden="true"></i> Start Timer</button>
+                <button class="btn btn-secondary" type="button" id="hideCardBtn"><i class="fa fa-eye-slash" aria-hidden="true"></i> Hide Card</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="game-message" id="gameMessage"></p>
+
+          <div class="action-row" id="roundActions" hidden>
+            <button class="btn btn-success" type="button" id="correctBtn"><i class="fa fa-check" aria-hidden="true"></i> Correct</button>
+            <button class="btn btn-secondary" type="button" id="skipBtn"><i class="fa fa-step-forward" aria-hidden="true"></i> Skip</button>
+            <button class="btn btn-dark" type="button" id="newGameBtn"><i class="fa fa-refresh" aria-hidden="true"></i> New Game</button>
+          </div>
+        </div>
+
+        <div class="summary-card" id="lastCardSummary" hidden>
+          <h2>Last card</h2>
+          <p>The word was <span class="summary-word" id="summarySecret">—</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block feature_strip %}{% endblock %}
+
+{% block extra_scripts %}
+<script>
+  (function () {
+    const forbiddenCards = [
+      { word: "elephant", forbidden: ["animal", "trunk", "grey", "big", "zoo"] },
+      { word: "pizza", forbidden: ["cheese", "slice", "tomato", "oven", "crust"] },
+      { word: "beach", forbidden: ["sand", "ocean", "waves", "swim", "sun"] },
+      { word: "school", forbidden: ["teacher", "classroom", "students", "homework", "bell"] },
+      { word: "robot", forbidden: ["machine", "metal", "computer", "future", "human"] },
+      { word: "birthday", forbidden: ["cake", "candles", "party", "presents", "age"] },
+      { word: "soccer", forbidden: ["ball", "goal", "team", "kick", "field"] },
+      { word: "moon", forbidden: ["night", "sky", "space", "sun", "stars"] },
+      { word: "dragon", forbidden: ["fire", "wings", "monster", "scales", "castle"] },
+      { word: "library", forbidden: ["books", "read", "quiet", "shelves", "borrow"] },
+      { word: "volcano", forbidden: ["lava", "mountain", "eruption", "fire", "ash"] },
+      { word: "pirate", forbidden: ["ship", "treasure", "ocean", "sword", "captain"] },
+      { word: "airport", forbidden: ["plane", "flight", "luggage", "travel", "pilot"] },
+      { word: "zoo", forbidden: ["animals", "cage", "lion", "visitors", "keeper"] },
+      { word: "cinema", forbidden: ["movie", "screen", "popcorn", "seats", "ticket"] },
+      { word: "camera", forbidden: ["photo", "picture", "lens", "shoot", "smile"] },
+      { word: "computer", forbidden: ["keyboard", "screen", "mouse", "internet", "program"] },
+      { word: "garden", forbidden: ["plants", "flowers", "soil", "water", "grass"] },
+      { word: "hospital", forbidden: ["doctor", "nurse", "patient", "sick", "medicine"] },
+      { word: "chocolate", forbidden: ["sweet", "cocoa", "candy", "bar", "dessert"] },
+      { word: "dinosaur", forbidden: ["ancient", "fossil", "huge", "reptile", "extinct"] },
+      { word: "superhero", forbidden: ["cape", "power", "save", "villain", "hero"] },
+      { word: "river", forbidden: ["water", "flow", "bridge", "fish", "stream"] },
+      { word: "mountain", forbidden: ["climb", "snow", "peak", "high", "hill"] },
+      { word: "train", forbidden: ["tracks", "station", "driver", "carriage", "railway"] },
+      { word: "ocean", forbidden: ["water", "sea", "fish", "waves", "deep"] },
+      { word: "jungle", forbidden: ["trees", "animals", "vines", "rainforest", "wild"] },
+      { word: "castle", forbidden: ["king", "queen", "stone", "tower", "princess"] },
+      { word: "basketball", forbidden: ["ball", "hoop", "court", "bounce", "team"] },
+      { word: "sandwich", forbidden: ["bread", "filling", "lunch", "cheese", "meat"] },
+      { word: "rainbow", forbidden: ["colours", "rain", "sky", "arc", "sun"] },
+      { word: "snowman", forbidden: ["snow", "carrot", "winter", "cold", "build"] },
+      { word: "guitar", forbidden: ["music", "strings", "play", "instrument", "song"] },
+      { word: "supermarket", forbidden: ["food", "shopping", "trolley", "checkout", "shelves"] },
+      { word: "detective", forbidden: ["mystery", "clue", "police", "solve", "crime"] },
+      { word: "astronaut", forbidden: ["space", "rocket", "moon", "helmet", "planet"] },
+      { word: "farmer", forbidden: ["farm", "crops", "tractor", "animals", "field"] },
+      { word: "bakery", forbidden: ["bread", "cake", "oven", "pastry", "flour"] },
+      { word: "bicycle", forbidden: ["wheels", "ride", "pedals", "helmet", "bike"] },
+      { word: "clock", forbidden: ["time", "hands", "hour", "minute", "tick"] },
+      { word: "spider", forbidden: ["web", "insect", "eight", "legs", "crawl"] },
+      { word: "penguin", forbidden: ["bird", "ice", "black", "white", "Antarctica"] },
+      { word: "kangaroo", forbidden: ["Australia", "pouch", "jump", "animal", "joey"] },
+      { word: "dolphin", forbidden: ["ocean", "swim", "mammal", "smart", "fin"] },
+      { word: "tiger", forbidden: ["stripes", "cat", "jungle", "orange", "animal"] },
+      { word: "butterfly", forbidden: ["wings", "insect", "colourful", "flower", "caterpillar"] },
+      { word: "turtle", forbidden: ["shell", "slow", "animal", "reptile", "sea"] },
+      { word: "whale", forbidden: ["ocean", "huge", "mammal", "water", "blowhole"] },
+      { word: "airplane", forbidden: ["sky", "fly", "pilot", "wings", "airport"] },
+      { word: "helicopter", forbidden: ["fly", "blades", "sky", "rescue", "rotor"] },
+      { word: "firetruck", forbidden: ["fire", "emergency", "siren", "firefighters", "red"] },
+      { word: "ambulance", forbidden: ["hospital", "sick", "emergency", "siren", "patient"] },
+      { word: "submarine", forbidden: ["underwater", "ocean", "vessel", "deep", "navy"] },
+      { word: "rocket", forbidden: ["space", "launch", "astronaut", "moon", "engine"] },
+      { word: "scooter", forbidden: ["ride", "wheels", "handlebar", "kick", "helmet"] },
+      { word: "skateboard", forbidden: ["board", "wheels", "tricks", "ride", "ramp"] },
+      { word: "umbrella", forbidden: ["rain", "wet", "cover", "handle", "storm"] },
+      { word: "sunglasses", forbidden: ["eyes", "sun", "glasses", "shade", "bright"] },
+      { word: "backpack", forbidden: ["school", "bag", "books", "carry", "zipper"] },
+      { word: "pencil", forbidden: ["write", "draw", "wood", "eraser", "sharp"] },
+      { word: "microscope", forbidden: ["science", "tiny", "lens", "look", "lab"] },
+      { word: "telescope", forbidden: ["stars", "sky", "space", "lens", "moon"] },
+      { word: "piano", forbidden: ["music", "keys", "instrument", "play", "song"] },
+      { word: "violin", forbidden: ["strings", "bow", "music", "instrument", "orchestra"] },
+      { word: "drum", forbidden: ["beat", "music", "stick", "loud", "rhythm"] },
+      { word: "microphone", forbidden: ["sing", "voice", "sound", "speaker", "stage"] },
+      { word: "theatre", forbidden: ["stage", "actors", "play", "audience", "show"] },
+      { word: "museum", forbidden: ["art", "history", "exhibits", "old", "visitors"] },
+      { word: "planet", forbidden: ["space", "orbit", "Earth", "sun", "round"] },
+      { word: "galaxy", forbidden: ["stars", "space", "universe", "milky", "far"] },
+      { word: "cloud", forbidden: ["sky", "rain", "white", "weather", "fluffy"] },
+      { word: "storm", forbidden: ["rain", "thunder", "lightning", "wind", "dark"] },
+      { word: "desert", forbidden: ["sand", "dry", "hot", "cactus", "camel"] },
+      { word: "forest", forbidden: ["trees", "woods", "animals", "green", "leaves"] },
+      { word: "island", forbidden: ["ocean", "beach", "land", "water", "palm"] },
+      { word: "cave", forbidden: ["dark", "underground", "bats", "rock", "tunnel"] },
+      { word: "waterfall", forbidden: ["water", "fall", "river", "rocks", "splash"] },
+      { word: "treasure", forbidden: ["gold", "chest", "pirate", "jewels", "hidden"] },
+      { word: "crown", forbidden: ["king", "queen", "gold", "head", "royal"] },
+      { word: "magic", forbidden: ["wand", "spell", "wizard", "trick", "power"] },
+      { word: "wizard", forbidden: ["magic", "wand", "spell", "hat", "old"] },
+      { word: "monster", forbidden: ["scary", "creature", "big", "teeth", "beast"] },
+      { word: "ghost", forbidden: ["spooky", "white", "spirit", "haunted", "boo"] },
+      { word: "vampire", forbidden: ["blood", "teeth", "night", "bat", "castle"] },
+      { word: "zombie", forbidden: ["dead", "monster", "walk", "brain", "scary"] },
+      { word: "alien", forbidden: ["space", "planet", "UFO", "green", "creature"] },
+      { word: "spaceship", forbidden: ["space", "rocket", "alien", "fly", "stars"] },
+      { word: "treasure map", forbidden: ["pirate", "X", "island", "gold", "directions"] },
+      { word: "camping", forbidden: ["tent", "forest", "fire", "sleep", "outdoors"] },
+      { word: "picnic", forbidden: ["food", "blanket", "park", "basket", "outside"] },
+      { word: "aquarium", forbidden: ["fish", "water", "glass", "tank", "ocean"] },
+      { word: "playground", forbidden: ["slide", "swing", "children", "park", "play"] },
+      { word: "classroom", forbidden: ["teacher", "students", "desks", "school", "board"] },
+      { word: "homework", forbidden: ["school", "study", "assignment", "teacher", "books"] },
+      { word: "exam", forbidden: ["test", "questions", "school", "score", "study"] },
+      { word: "dictionary", forbidden: ["words", "meanings", "book", "spelling", "definitions"] },
+      { word: "story", forbidden: ["characters", "book", "read", "beginning", "ending"] },
+      { word: "poem", forbidden: ["rhyme", "words", "lines", "verse", "writing"] },
+      { word: "joke", forbidden: ["funny", "laugh", "punchline", "humour", "silly"] },
+      { word: "riddle", forbidden: ["question", "answer", "puzzle", "clue", "brain"] },
+      { word: "whisper", forbidden: ["quiet", "voice", "soft", "secret", "speak"] },
+      { word: "shout", forbidden: ["loud", "voice", "yell", "scream", "call"] },
+      { word: "secret", forbidden: ["hidden", "private", "tell", "mystery", "whisper"] },
+      { word: "dream", forbidden: ["sleep", "night", "imagine", "mind", "wish"] },
+      { word: "memory", forbidden: ["remember", "past", "brain", "forget", "thought"] },
+      { word: "courage", forbidden: ["brave", "fear", "hero", "strong", "scary"] },
+      { word: "friendship", forbidden: ["friend", "trust", "kind", "together", "care"] },
+      { word: "kindness", forbidden: ["nice", "help", "caring", "gentle", "friend"] },
+      { word: "mystery", forbidden: ["clue", "secret", "detective", "unknown", "solve"] },
+      { word: "adventure", forbidden: ["journey", "explore", "exciting", "travel", "quest"] },
+      { word: "challenge", forbidden: ["difficult", "hard", "test", "try", "problem"] },
+      { word: "teamwork", forbidden: ["team", "together", "cooperate", "group", "help"] },
+      { word: "invention", forbidden: ["create", "new", "idea", "machine", "maker"] },
+      { word: "experiment", forbidden: ["science", "test", "lab", "result", "try"] },
+      { word: "weather", forbidden: ["rain", "sun", "wind", "forecast", "clouds"] },
+      { word: "electricity", forbidden: ["power", "light", "plug", "wire", "energy"] },
+      { word: "internet", forbidden: ["online", "website", "computer", "wifi", "search"] },
+      { word: "password", forbidden: ["secret", "login", "code", "account", "type"] },
+      { word: "message", forbidden: ["text", "phone", "send", "words", "chat"] },
+      { word: "phone", forbidden: ["call", "screen", "mobile", "text", "ring"] },
+      { word: "map", forbidden: ["directions", "location", "road", "travel", "find"] },
+      { word: "compass", forbidden: ["north", "direction", "needle", "map", "travel"] },
+      { word: "bridge", forbidden: ["river", "cross", "road", "water", "build"] },
+      { word: "tunnel", forbidden: ["underground", "dark", "road", "train", "through"] },
+      { word: "traffic", forbidden: ["cars", "road", "jam", "lights", "busy"] },
+      { word: "restaurant", forbidden: ["food", "menu", "waiter", "table", "eat"] },
+      { word: "kitchen", forbidden: ["cook", "food", "oven", "fridge", "sink"] },
+      { word: "bedroom", forbidden: ["sleep", "bed", "pillow", "night", "room"] },
+      { word: "bathroom", forbidden: ["shower", "toilet", "sink", "toothbrush", "wash"] },
+      { word: "living room", forbidden: ["sofa", "TV", "family", "couch", "house"] },
+      { word: "swimming pool", forbidden: ["water", "swim", "chlorine", "deep", "splash"] },
+      { word: "ice cream", forbidden: ["cold", "sweet", "cone", "flavour", "dessert"] },
+      { word: "popcorn", forbidden: ["movie", "snack", "corn", "butter", "cinema"] },
+      { word: "pancake", forbidden: ["breakfast", "flat", "syrup", "flour", "pan"] },
+      { word: "noodles", forbidden: ["pasta", "soup", "long", "food", "chopsticks"] },
+      { word: "sushi", forbidden: ["rice", "fish", "seaweed", "Japanese", "roll"] },
+      { word: "hamburger", forbidden: ["bun", "meat", "cheese", "fast food", "sandwich"] },
+      { word: "salad", forbidden: ["lettuce", "vegetables", "healthy", "green", "bowl"] },
+      { word: "carrot", forbidden: ["orange", "vegetable", "rabbit", "crunchy", "garden"] },
+      { word: "strawberry", forbidden: ["red", "fruit", "sweet", "seeds", "berry"] },
+      { word: "watermelon", forbidden: ["fruit", "green", "red", "summer", "seeds"] },
+      { word: "pineapple", forbidden: ["fruit", "yellow", "spiky", "tropical", "sweet"] },
+      { word: "coconut", forbidden: ["hard", "white", "tropical", "milk", "palm"] },
+      { word: "honey", forbidden: ["sweet", "bee", "golden", "sticky", "jar"] },
+      { word: "candle", forbidden: ["wax", "flame", "light", "birthday", "burn"] },
+      { word: "balloon", forbidden: ["party", "air", "float", "pop", "rubber"] },
+      { word: "gift", forbidden: ["present", "birthday", "wrap", "box", "surprise"] },
+      { word: "ticket", forbidden: ["entry", "movie", "concert", "pass", "paper"] },
+      { word: "trophy", forbidden: ["winner", "prize", "gold", "cup", "competition"] },
+      { word: "medal", forbidden: ["award", "ribbon", "win", "gold", "neck"] }
+    ];
+
+    const setupPanel = document.getElementById('setupPanel');
+    const gamePanel = document.getElementById('gamePanel');
+    const timerButtons = Array.from(document.querySelectorAll('[data-time]'));
+    const startGameBtn = document.getElementById('startGameBtn');
+    const quickCardBtn = document.getElementById('quickCardBtn');
+    const backToSetupBtn = document.getElementById('backToSetupBtn');
+    const coverCard = document.getElementById('coverCard');
+    const revealCard = document.getElementById('revealCard');
+    const revealBtn = document.getElementById('revealBtn');
+    const newHiddenCardBtn = document.getElementById('newHiddenCardBtn');
+    const hideCardBtn = document.getElementById('hideCardBtn');
+    const startTimerBtn = document.getElementById('startTimerBtn');
+    const correctBtn = document.getElementById('correctBtn');
+    const skipBtn = document.getElementById('skipBtn');
+    const newGameBtn = document.getElementById('newGameBtn');
+    const secretWord = document.getElementById('secretWord');
+    const forbiddenTags = document.getElementById('forbiddenTags');
+    const timerText = document.getElementById('timerText');
+    const timerFill = document.getElementById('timerFill');
+    const timerModeText = document.getElementById('timerModeText');
+    const gameMessage = document.getElementById('gameMessage');
+    const roundActions = document.getElementById('roundActions');
+    const scoreText = document.getElementById('scoreText');
+    const roundText = document.getElementById('roundText');
+    const lastCardSummary = document.getElementById('lastCardSummary');
+    const summarySecret = document.getElementById('summarySecret');
+
+    let selectedTime = 60;
+    let remaining = selectedTime;
+    let timerId = null;
+    let deck = [];
+    let deckIndex = 0;
+    let currentCard = null;
+    let score = 0;
+    let round = 1;
+
+    function shuffle(items) {
+      const copy = items.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const temp = copy[i];
+        copy[i] = copy[j];
+        copy[j] = temp;
+      }
+      return copy;
+    }
+
+    function resetDeck() {
+      deck = shuffle(forbiddenCards);
+      deckIndex = 0;
+    }
+
+    function nextCard() {
+      if (!deck.length || deckIndex >= deck.length) resetDeck();
+      currentCard = deck[deckIndex];
+      deckIndex += 1;
+      renderCard();
+      showCover();
+      resetTimer();
+      gameMessage.textContent = '';
+      roundActions.hidden = true;
+    }
+
+    function renderCard() {
+      if (!currentCard) return;
+      secretWord.textContent = currentCard.word;
+      forbiddenTags.innerHTML = '';
+      currentCard.forbidden.forEach(function (word) {
+        const tag = document.createElement('span');
+        tag.className = 'forbidden-tag';
+        tag.textContent = word;
+        forbiddenTags.appendChild(tag);
+      });
+      summarySecret.textContent = currentCard.word;
+    }
+
+    function startGame(quickOnly) {
+      score = 0;
+      round = 1;
+      scoreText.textContent = score;
+      roundText.textContent = round;
+      timerModeText.textContent = selectedTime;
+      resetDeck();
+      setupPanel.hidden = true;
+      gamePanel.hidden = false;
+      nextCard();
+      if (quickOnly) revealCurrentCard();
+    }
+
+    function showCover() {
+      stopTimer();
+      coverCard.hidden = false;
+      revealCard.hidden = true;
+      startTimerBtn.hidden = false;
+      startTimerBtn.disabled = false;
+    }
+
+    function revealCurrentCard() {
+      coverCard.hidden = true;
+      revealCard.hidden = false;
+      gameMessage.textContent = 'Read the card, then start the timer when everyone is ready.';
+    }
+
+    function resetTimer() {
+      stopTimer();
+      remaining = selectedTime;
+      updateTimerDisplay();
+    }
+
+    function updateTimerDisplay() {
+      timerText.textContent = remaining + 's';
+      const percent = Math.max(0, Math.min(100, (remaining / selectedTime) * 100));
+      timerFill.style.width = percent + '%';
+    }
+
+    function startTimer() {
+      stopTimer();
+      remaining = selectedTime;
+      updateTimerDisplay();
+      gameMessage.textContent = 'Give clues now. Do not say the forbidden words.';
+      roundActions.hidden = false;
+      startTimerBtn.disabled = true;
+      timerId = window.setInterval(function () {
+        remaining -= 1;
+        updateTimerDisplay();
+        if (remaining <= 0) {
+          stopTimer();
+          gameMessage.textContent = "Time's up! Mark it correct if they guessed in time, or skip.";
+        }
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (timerId) window.clearInterval(timerId);
+      timerId = null;
+    }
+
+    function completeRound(wasCorrect) {
+      stopTimer();
+      if (wasCorrect) {
+        score += 1;
+        scoreText.textContent = score;
+        gameMessage.textContent = 'Point scored! Next card is ready.';
+      } else {
+        gameMessage.textContent = 'Skipped. Next card is ready.';
+      }
+      lastCardSummary.hidden = false;
+      round += 1;
+      roundText.textContent = round;
+      nextCard();
+    }
+
+    timerButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        selectedTime = Number(button.dataset.time || 60);
+        timerButtons.forEach(function (item) { item.classList.remove('is-selected'); });
+        button.classList.add('is-selected');
+        timerModeText.textContent = selectedTime;
+      });
+    });
+
+    startGameBtn.addEventListener('click', function () { startGame(false); });
+    quickCardBtn.addEventListener('click', function () { startGame(true); });
+    backToSetupBtn.addEventListener('click', function () {
+      stopTimer();
+      gamePanel.hidden = true;
+      setupPanel.hidden = false;
+    });
+    revealBtn.addEventListener('click', revealCurrentCard);
+    newHiddenCardBtn.addEventListener('click', nextCard);
+    hideCardBtn.addEventListener('click', showCover);
+    startTimerBtn.addEventListener('click', startTimer);
+    correctBtn.addEventListener('click', function () { completeRound(true); });
+    skipBtn.addEventListener('click', function () { completeRound(false); });
+    newGameBtn.addEventListener('click', function () { startGame(false); });
+  })();
+</script>
+{% endblock %}

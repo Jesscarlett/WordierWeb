@@ -1,0 +1,1533 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Wordier Word Chain Battle | Word Game{% endblock %}
+
+{% block extra_head %}
+<style>
+  .chain-page {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .chain-page::before,
+  .chain-page::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border-radius: 999px;
+    pointer-events: none;
+    filter: blur(3px);
+  }
+
+  .chain-page::before {
+    width: 360px;
+    height: 360px;
+    right: -130px;
+    top: 48px;
+    background: rgba(16, 185, 129, 0.14);
+  }
+
+  .chain-page::after {
+    width: 270px;
+    height: 270px;
+    left: -100px;
+    bottom: 70px;
+    background: rgba(245, 158, 11, 0.14);
+  }
+
+  .chain-shell { max-width: 980px; }
+
+  .chain-card {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(1.2rem, 4vw, 2.4rem);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-xl);
+    background: rgba(255, 255, 255, 0.86);
+    box-shadow: var(--shadow-soft);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+
+  .chain-card::before {
+    content: "";
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    right: -95px;
+    top: -110px;
+    border-radius: 999px;
+    background: rgba(245, 158, 11, 0.13);
+    pointer-events: none;
+  }
+
+  .setup-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.25rem 0 1.5rem;
+  }
+
+  .setup-field { display: grid; gap: 0.45rem; }
+
+  .setup-field label {
+    color: var(--ink-soft);
+    font-size: 0.84rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .setup-field select {
+    width: 100%;
+    min-height: 54px;
+    padding: 0 1rem;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    color: var(--ink);
+    background: #fff;
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.05);
+    font-weight: 800;
+    outline: none;
+  }
+
+  .setup-field select:focus,
+  .chain-input input:focus {
+    border-color: rgba(16, 185, 129, 0.48);
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.14);
+  }
+
+  .rule-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.85rem;
+    margin: 1.3rem 0;
+  }
+
+  .rule-card {
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--paper-soft);
+  }
+
+  .rule-card strong {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.98rem;
+  }
+
+  .rule-card span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
+  .screen { position: relative; z-index: 1; }
+  .is-hidden { display: none !important; }
+
+  .game-topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .turn-pill,
+  .mode-pill,
+  .category-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 36px;
+    padding: 0.42rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .turn-pill {
+    color: #fff;
+    background: linear-gradient(135deg, #0f766e, #16a34a 58%, #f59e0b);
+    box-shadow: 0 12px 26px rgba(15, 118, 110, 0.22);
+  }
+
+  .mode-pill,
+  .category-pill {
+    color: #065f46;
+    border: 1px solid rgba(16, 185, 129, 0.24);
+    background: rgba(236, 253, 245, 0.84);
+  }
+
+  .battle-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(280px, 0.92fr);
+    gap: 1rem;
+    align-items: start;
+  }
+
+  .word-panel {
+    padding: clamp(1rem, 4vw, 1.6rem);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    border-radius: 28px;
+    color: #fff;
+    background:
+      radial-gradient(circle at 86% 12%, rgba(255,255,255,0.24), transparent 14rem),
+      radial-gradient(circle at 10% 88%, rgba(245, 158, 11, 0.28), transparent 12rem),
+      linear-gradient(135deg, #0f766e, #16a34a 54%, #ca8a04);
+    box-shadow: 0 24px 70px rgba(15, 118, 110, 0.26);
+    text-align: center;
+  }
+
+  .word-label {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.8rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .last-word {
+    margin: 0.6rem 0 0;
+    font-family: "Fraunces", "Inter", serif;
+    font-size: clamp(2.6rem, 10vw, 5.4rem);
+    line-height: 0.96;
+    letter-spacing: -0.055em;
+    word-break: break-word;
+  }
+
+  .required-wrap {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    place-items: center;
+  }
+
+  .required-letter {
+    width: 84px;
+    height: 84px;
+    display: grid;
+    place-items: center;
+    border-radius: 28px;
+    color: #0f766e;
+    background: rgba(255, 255, 255, 0.90);
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  .required-note {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.84);
+    font-weight: 750;
+  }
+
+  .timer-box {
+    margin-top: 1.1rem;
+    padding: 0.85rem;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.12);
+  }
+
+  .timer-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.55rem;
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 0.85rem;
+    font-weight: 900;
+  }
+
+  .timer-track {
+    height: 8px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+  }
+
+  .timer-fill {
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    background: rgba(255, 255, 255, 0.88);
+    transition: width 0.25s linear;
+  }
+
+  .side-card {
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    background: rgba(248, 250, 252, 0.88);
+  }
+
+  .side-card h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1rem;
+    letter-spacing: -0.02em;
+  }
+
+  .lives-list {
+    display: grid;
+    gap: 0.55rem;
+  }
+
+  .life-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem;
+    padding: 0.72rem 0.78rem;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: #fff;
+  }
+
+  .life-row.is-current {
+    border-color: rgba(16, 185, 129, 0.36);
+    background: rgba(236, 253, 245, 0.74);
+  }
+
+  .life-row.is-out { opacity: 0.48; }
+  .life-row strong { font-size: 0.92rem; }
+  .hearts { color: #f97316; letter-spacing: 0.08em; }
+
+  .chain-input {
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  .chain-input label {
+    color: var(--ink-soft);
+    font-weight: 900;
+  }
+
+  .chain-input input {
+    width: 100%;
+    min-height: 58px;
+    padding: 0 1rem;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    color: var(--ink);
+    background: #fff;
+    font-size: 1.2rem;
+    font-weight: 850;
+    outline: none;
+  }
+
+  .battle-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  .battle-actions .btn { min-height: 44px; }
+
+  .battle-actions .btn-primary {
+    background: linear-gradient(135deg, #0f766e, #16a34a 58%, #f59e0b);
+    box-shadow: 0 16px 32px rgba(15, 118, 110, 0.22);
+  }
+
+  .message {
+    min-height: 44px;
+    margin-top: 1rem;
+    padding: 0.78rem 0.9rem;
+    border-radius: 16px;
+    color: var(--ink-soft);
+    background: var(--paper-soft);
+    font-weight: 800;
+  }
+
+  .message.success {
+    color: #065f46;
+    background: rgba(16, 185, 129, 0.12);
+  }
+
+  .message.warning {
+    color: #92400e;
+    background: rgba(245, 158, 11, 0.14);
+  }
+
+  .message.error {
+    color: #9f1239;
+    background: rgba(244, 63, 94, 0.13);
+  }
+
+  .chain-history {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 1rem;
+  }
+
+  .chain-word {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    padding: 0.35rem 0.62rem;
+    border-radius: 999px;
+    color: var(--ink-soft);
+    background: #fff;
+    border: 1px solid var(--line);
+    font-size: 0.82rem;
+    font-weight: 850;
+  }
+
+  .end-panel {
+    display: grid;
+    gap: 1rem;
+    place-items: center;
+    text-align: center;
+    min-height: 430px;
+  }
+
+  .winner-title {
+    margin: 0;
+    font-family: "Fraunces", "Inter", serif;
+    font-size: clamp(2.4rem, 8vw, 5.2rem);
+    line-height: 0.96;
+    letter-spacing: -0.055em;
+  }
+
+  .winner-card {
+    width: min(100%, 560px);
+    padding: clamp(1.2rem, 5vw, 2rem);
+    border-radius: 28px;
+    color: #fff;
+    background:
+      radial-gradient(circle at 86% 12%, rgba(255,255,255,0.24), transparent 14rem),
+      radial-gradient(circle at 10% 88%, rgba(245, 158, 11, 0.28), transparent 12rem),
+      linear-gradient(135deg, #0f766e, #16a34a 54%, #ca8a04);
+    box-shadow: 0 24px 70px rgba(15, 118, 110, 0.26);
+  }
+
+  .winner-card strong {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: clamp(2rem, 7vw, 4rem);
+  }
+
+  .stage-copy {
+    max-width: 680px;
+    margin: 0;
+    color: var(--muted);
+    font-size: 1.02rem;
+  }
+
+  @media (max-width: 880px) {
+    .setup-grid,
+    .battle-grid,
+    .rule-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 720px) {
+    .chain-card { border-radius: 26px; }
+    .battle-actions,
+    .battle-actions .btn { width: 100%; }
+    .required-letter { width: 72px; height: 72px; border-radius: 24px; font-size: 2.55rem; }
+  }
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="section-tight chain-page">
+  <div class="site-shell chain-shell">
+    <div class="section-heading">
+      <span class="eyebrow"><i class="fa fa-link" aria-hidden="true"></i> Word game</span>
+      <h1 class="display-title">Word Chain Battle</h1>
+      <p>Take turns making a word chain. Your word must start with the last letter of the previous word. Lose lives when you get stuck.</p>
+    </div>
+
+    <div class="chain-card">
+      <section id="setupScreen" class="screen" aria-label="Game setup">
+        <div class="setup-grid">
+          <div class="setup-field">
+            <label for="modeSelect">Version</label>
+            <select id="modeSelect">
+              <option value="easy">Easy Battle</option>
+              <option value="hard">Hard Category Battle</option>
+            </select>
+          </div>
+
+          <div class="setup-field">
+            <label for="playerSelect">Players</label>
+            <select id="playerSelect">
+              <option value="2">2 players</option>
+              <option value="3">3 players</option>
+              <option value="4" selected>4 players</option>
+              <option value="5">5 players</option>
+              <option value="6">6 players</option>
+              <option value="7">7 players</option>
+              <option value="8">8 players</option>
+              <option value="9">9 players</option>
+              <option value="10">10 players</option>
+            </select>
+          </div>
+
+          <div class="setup-field">
+            <label for="lifeSelect">Lives</label>
+            <select id="lifeSelect">
+              <option value="2">2 lives</option>
+              <option value="3" selected>3 lives</option>
+              <option value="4">4 lives</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="rule-grid">
+          <div class="rule-card">
+            <strong>Easy Battle</strong>
+            <span>Any real word is allowed. Start with the required letter and do not repeat a word.</span>
+          </div>
+          <div class="rule-card">
+            <strong>Hard Battle</strong>
+            <span>Keep the chain inside the category. Words must be at least 5 letters.</span>
+          </div>
+          <div class="rule-card">
+            <strong>Battle rule</strong>
+            <span>When a player gets stuck or time runs out, they lose a life. Last player standing wins.</span>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-primary" type="button" id="startBtn"><i class="fa fa-play" aria-hidden="true"></i> Start Battle</button>
+        </div>
+      </section>
+
+      <section id="gameScreen" class="screen is-hidden" aria-label="Word chain game">
+        <div class="game-topbar">
+          <span class="turn-pill" id="currentPlayerPill"><i class="fa fa-user" aria-hidden="true"></i> Player 1</span>
+          <span class="mode-pill" id="modePill">Easy Battle</span>
+          <span class="category-pill" id="categoryPill">Free chain</span>
+        </div>
+
+        <div class="battle-grid">
+          <div>
+            <div class="word-panel">
+              <p class="word-label">Previous word</p>
+              <h2 class="last-word" id="lastWord">apple</h2>
+              <div class="required-wrap">
+                <span class="required-letter" id="requiredLetter">e</span>
+                <p class="required-note" id="requiredNote">Your word must start with this letter.</p>
+              </div>
+              <div class="timer-box" aria-label="Turn timer">
+                <div class="timer-line"><span>Turn timer</span><span id="timerText">30s</span></div>
+                <div class="timer-track"><div class="timer-fill" id="timerFill"></div></div>
+              </div>
+            </div>
+
+            <form class="chain-input" id="wordForm">
+              <label for="wordInput">Enter next word</label>
+              <input id="wordInput" type="text" autocomplete="off" autocapitalize="none" placeholder="Type a word...">
+              <div class="battle-actions">
+                <button class="btn btn-primary" type="submit"><i class="fa fa-check" aria-hidden="true"></i> Accept Word</button>
+                <button class="btn btn-secondary" type="button" id="loseLifeBtn"><i class="fa fa-heart-o" aria-hidden="true"></i> Lose Life</button>
+                <button class="btn btn-dark" type="button" id="newGameBtn"><i class="fa fa-refresh" aria-hidden="true"></i> New Game</button>
+              </div>
+            </form>
+
+            <div class="message" id="messageBox">Start with the required letter. Players should self-check that the word is real.</div>
+          </div>
+
+          <aside class="side-card" aria-label="Player lives and chain history">
+            <h3>Players</h3>
+            <div class="lives-list" id="livesList"></div>
+
+            <h3 style="margin-top: 1.1rem;">Word chain</h3>
+            <div class="chain-history" id="chainHistory"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="endScreen" class="screen is-hidden" aria-label="Game result">
+        <div class="end-panel">
+          <span class="eyebrow"><i class="fa fa-trophy" aria-hidden="true"></i> Winner</span>
+          <h2 class="winner-title">Battle complete</h2>
+          <div class="winner-card">
+            <span>Winner</span>
+            <strong id="winnerText">Player 1</strong>
+          </div>
+          <p class="stage-copy" id="finalSummary">Great word chain battle.</p>
+          <div class="chain-history" id="finalChainHistory"></div>
+          <div class="btn-row" style="justify-content:center;">
+            <button class="btn btn-primary" type="button" id="playAgainBtn"><i class="fa fa-refresh" aria-hidden="true"></i> Play Again</button>
+            <button class="btn btn-secondary" type="button" id="backSetupBtn"><i class="fa fa-sliders" aria-hidden="true"></i> Change Setup</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block feature_strip %}{% endblock %}
+
+{% block extra_scripts %}
+<script>
+  (function () {
+    const EASY_STARTERS = [
+      "apple",
+      "banana",
+      "carrot",
+      "orange",
+      "grape",
+      "melon",
+      "lemon",
+      "peach",
+      "pear",
+      "berry",
+      "mango",
+      "bread",
+      "cookie",
+      "cake",
+      "pizza",
+      "pasta",
+      "rice",
+      "soup",
+      "milk",
+      "water",
+      "juice",
+      "candy",
+      "cheese",
+      "egg",
+      "chicken",
+      "burger",
+      "sandwich",
+      "school",
+      "teacher",
+      "student",
+      "pencil",
+      "paper",
+      "book",
+      "story",
+      "letter",
+      "number",
+      "lesson",
+      "desk",
+      "chair",
+      "bag",
+      "table",
+      "window",
+      "door",
+      "room",
+      "house",
+      "garden",
+      "park",
+      "beach",
+      "river",
+      "mountain",
+      "forest",
+      "island",
+      "city",
+      "road",
+      "bridge",
+      "train",
+      "bus",
+      "car",
+      "bike",
+      "plane",
+      "boat",
+      "shop",
+      "market",
+      "library",
+      "museum",
+      "zoo",
+      "farm",
+      "dog",
+      "cat",
+      "horse",
+      "rabbit",
+      "mouse",
+      "bird",
+      "duck",
+      "frog",
+      "sheep",
+      "cow",
+      "goat",
+      "tiger",
+      "lion",
+      "bear",
+      "monkey",
+      "elephant",
+      "zebra",
+      "whale",
+      "shark",
+      "turtle",
+      "snake",
+      "sun",
+      "moon",
+      "star",
+      "sky",
+      "cloud",
+      "rain",
+      "snow",
+      "wind",
+      "storm",
+      "fire",
+      "earth",
+      "grass",
+      "tree",
+      "flower",
+      "leaf",
+      "rock",
+      "sand",
+      "sea",
+      "lake",
+      "rainbow",
+      "red",
+      "blue",
+      "green",
+      "yellow",
+      "purple",
+      "black",
+      "white",
+      "brown",
+      "pink",
+      "gold",
+      "happy",
+      "sad",
+      "angry",
+      "brave",
+      "funny",
+      "kind",
+      "small",
+      "big",
+      "fast",
+      "slow",
+      "hot",
+      "cold",
+      "soft",
+      "hard",
+      "sweet",
+      "sour",
+      "quiet",
+      "loud",
+      "jump",
+      "run",
+      "walk",
+      "swim",
+      "read",
+      "write",
+      "sing",
+      "dance",
+      "play",
+      "draw",
+      "build",
+      "climb",
+      "laugh",
+      "smile"
+];
+    const HARD_STARTERS = [
+      {
+            "word": "tiger",
+            "category": "Animals"
+      },
+      {
+            "word": "rabbit",
+            "category": "Animals"
+      },
+      {
+            "word": "turtle",
+            "category": "Animals"
+      },
+      {
+            "word": "eagle",
+            "category": "Animals"
+      },
+      {
+            "word": "elephant",
+            "category": "Animals"
+      },
+      {
+            "word": "dolphin",
+            "category": "Animals"
+      },
+      {
+            "word": "penguin",
+            "category": "Animals"
+      },
+      {
+            "word": "leopard",
+            "category": "Animals"
+      },
+      {
+            "word": "gorilla",
+            "category": "Animals"
+      },
+      {
+            "word": "giraffe",
+            "category": "Animals"
+      },
+      {
+            "word": "flamingo",
+            "category": "Animals"
+      },
+      {
+            "word": "octopus",
+            "category": "Animals"
+      },
+      {
+            "word": "squirrel",
+            "category": "Animals"
+      },
+      {
+            "word": "koala",
+            "category": "Animals"
+      },
+      {
+            "word": "kangaroo",
+            "category": "Animals"
+      },
+      {
+            "word": "crocodile",
+            "category": "Animals"
+      },
+      {
+            "word": "cheetah",
+            "category": "Animals"
+      },
+      {
+            "word": "buffalo",
+            "category": "Animals"
+      },
+      {
+            "word": "raccoon",
+            "category": "Animals"
+      },
+      {
+            "word": "lobster",
+            "category": "Animals"
+      },
+      {
+            "word": "pelican",
+            "category": "Animals"
+      },
+      {
+            "word": "hamster",
+            "category": "Animals"
+      },
+      {
+            "word": "antelope",
+            "category": "Animals"
+      },
+      {
+            "word": "peacock",
+            "category": "Animals"
+      },
+      {
+            "word": "panther",
+            "category": "Animals"
+      },
+      {
+            "word": "seahorse",
+            "category": "Animals"
+      },
+      {
+            "word": "meerkat",
+            "category": "Animals"
+      },
+      {
+            "word": "walrus",
+            "category": "Animals"
+      },
+      {
+            "word": "orangutan",
+            "category": "Animals"
+      },
+      {
+            "word": "hedgehog",
+            "category": "Animals"
+      },
+      {
+            "word": "avocado",
+            "category": "Food"
+      },
+      {
+            "word": "almond",
+            "category": "Food"
+      },
+      {
+            "word": "brownie",
+            "category": "Food"
+      },
+      {
+            "word": "burrito",
+            "category": "Food"
+      },
+      {
+            "word": "coconut",
+            "category": "Food"
+      },
+      {
+            "word": "cupcake",
+            "category": "Food"
+      },
+      {
+            "word": "dumpling",
+            "category": "Food"
+      },
+      {
+            "word": "eggplant",
+            "category": "Food"
+      },
+      {
+            "word": "falafel",
+            "category": "Food"
+      },
+      {
+            "word": "granola",
+            "category": "Food"
+      },
+      {
+            "word": "hamburger",
+            "category": "Food"
+      },
+      {
+            "word": "lasagna",
+            "category": "Food"
+      },
+      {
+            "word": "macaroni",
+            "category": "Food"
+      },
+      {
+            "word": "mushroom",
+            "category": "Food"
+      },
+      {
+            "word": "noodle",
+            "category": "Food"
+      },
+      {
+            "word": "pancake",
+            "category": "Food"
+      },
+      {
+            "word": "pineapple",
+            "category": "Food"
+      },
+      {
+            "word": "popcorn",
+            "category": "Food"
+      },
+      {
+            "word": "pretzel",
+            "category": "Food"
+      },
+      {
+            "word": "pumpkin",
+            "category": "Food"
+      },
+      {
+            "word": "ravioli",
+            "category": "Food"
+      },
+      {
+            "word": "sandwich",
+            "category": "Food"
+      },
+      {
+            "word": "smoothie",
+            "category": "Food"
+      },
+      {
+            "word": "spaghetti",
+            "category": "Food"
+      },
+      {
+            "word": "strawberry",
+            "category": "Food"
+      },
+      {
+            "word": "tortilla",
+            "category": "Food"
+      },
+      {
+            "word": "waffle",
+            "category": "Food"
+      },
+      {
+            "word": "watermelon",
+            "category": "Food"
+      },
+      {
+            "word": "yogurt",
+            "category": "Food"
+      },
+      {
+            "word": "zucchini",
+            "category": "Food"
+      },
+      {
+            "word": "airport",
+            "category": "Places"
+      },
+      {
+            "word": "aquarium",
+            "category": "Places"
+      },
+      {
+            "word": "bakery",
+            "category": "Places"
+      },
+      {
+            "word": "bookstore",
+            "category": "Places"
+      },
+      {
+            "word": "bridge",
+            "category": "Places"
+      },
+      {
+            "word": "castle",
+            "category": "Places"
+      },
+      {
+            "word": "cinema",
+            "category": "Places"
+      },
+      {
+            "word": "classroom",
+            "category": "Places"
+      },
+      {
+            "word": "harbour",
+            "category": "Places"
+      },
+      {
+            "word": "factory",
+            "category": "Places"
+      },
+      {
+            "word": "gallery",
+            "category": "Places"
+      },
+      {
+            "word": "hospital",
+            "category": "Places"
+      },
+      {
+            "word": "island",
+            "category": "Places"
+      },
+      {
+            "word": "jungle",
+            "category": "Places"
+      },
+      {
+            "word": "kitchen",
+            "category": "Places"
+      },
+      {
+            "word": "library",
+            "category": "Places"
+      },
+      {
+            "word": "market",
+            "category": "Places"
+      },
+      {
+            "word": "mountain",
+            "category": "Places"
+      },
+      {
+            "word": "museum",
+            "category": "Places"
+      },
+      {
+            "word": "office",
+            "category": "Places"
+      },
+      {
+            "word": "palace",
+            "category": "Places"
+      },
+      {
+            "word": "playground",
+            "category": "Places"
+      },
+      {
+            "word": "restaurant",
+            "category": "Places"
+      },
+      {
+            "word": "stadium",
+            "category": "Places"
+      },
+      {
+            "word": "station",
+            "category": "Places"
+      },
+      {
+            "word": "theatre",
+            "category": "Places"
+      },
+      {
+            "word": "village",
+            "category": "Places"
+      },
+      {
+            "word": "warehouse",
+            "category": "Places"
+      },
+      {
+            "word": "schoolyard",
+            "category": "Places"
+      },
+      {
+            "word": "courtyard",
+            "category": "Places"
+      },
+      {
+            "word": "avalanche",
+            "category": "Nature"
+      },
+      {
+            "word": "canyon",
+            "category": "Nature"
+      },
+      {
+            "word": "cyclone",
+            "category": "Nature"
+      },
+      {
+            "word": "dune",
+            "category": "Nature"
+      },
+      {
+            "word": "eclipse",
+            "category": "Nature"
+      },
+      {
+            "word": "forest",
+            "category": "Nature"
+      },
+      {
+            "word": "glacier",
+            "category": "Nature"
+      },
+      {
+            "word": "horizon",
+            "category": "Nature"
+      },
+      {
+            "word": "iceberg",
+            "category": "Nature"
+      },
+      {
+            "word": "lightning",
+            "category": "Nature"
+      },
+      {
+            "word": "meadow",
+            "category": "Nature"
+      },
+      {
+            "word": "meteor",
+            "category": "Nature"
+      },
+      {
+            "word": "monsoon",
+            "category": "Nature"
+      },
+      {
+            "word": "ocean",
+            "category": "Nature"
+      },
+      {
+            "word": "planet",
+            "category": "Nature"
+      },
+      {
+            "word": "rainbow",
+            "category": "Nature"
+      },
+      {
+            "word": "rainforest",
+            "category": "Nature"
+      },
+      {
+            "word": "river",
+            "category": "Nature"
+      },
+      {
+            "word": "savanna",
+            "category": "Nature"
+      },
+      {
+            "word": "shadow",
+            "category": "Nature"
+      },
+      {
+            "word": "sunrise",
+            "category": "Nature"
+      },
+      {
+            "word": "thunder",
+            "category": "Nature"
+      },
+      {
+            "word": "tornado",
+            "category": "Nature"
+      },
+      {
+            "word": "valley",
+            "category": "Nature"
+      },
+      {
+            "word": "volcano",
+            "category": "Nature"
+      },
+      {
+            "word": "stream",
+            "category": "Nature"
+      },
+      {
+            "word": "weather",
+            "category": "Nature"
+      },
+      {
+            "word": "wildfire",
+            "category": "Nature"
+      },
+      {
+            "word": "woodland",
+            "category": "Nature"
+      },
+      {
+            "word": "universe",
+            "category": "Nature"
+      },
+      {
+            "word": "adventure",
+            "category": "Ideas"
+      },
+      {
+            "word": "ambition",
+            "category": "Ideas"
+      },
+      {
+            "word": "balance",
+            "category": "Ideas"
+      },
+      {
+            "word": "challenge",
+            "category": "Ideas"
+      },
+      {
+            "word": "courage",
+            "category": "Ideas"
+      },
+      {
+            "word": "discovery",
+            "category": "Ideas"
+      },
+      {
+            "word": "energy",
+            "category": "Ideas"
+      },
+      {
+            "word": "freedom",
+            "category": "Ideas"
+      },
+      {
+            "word": "friendship",
+            "category": "Ideas"
+      },
+      {
+            "word": "harmony",
+            "category": "Ideas"
+      },
+      {
+            "word": "honesty",
+            "category": "Ideas"
+      },
+      {
+            "word": "imagination",
+            "category": "Ideas"
+      },
+      {
+            "word": "journey",
+            "category": "Ideas"
+      },
+      {
+            "word": "justice",
+            "category": "Ideas"
+      },
+      {
+            "word": "knowledge",
+            "category": "Ideas"
+      },
+      {
+            "word": "leadership",
+            "category": "Ideas"
+      },
+      {
+            "word": "memory",
+            "category": "Ideas"
+      },
+      {
+            "word": "mystery",
+            "category": "Ideas"
+      },
+      {
+            "word": "opportunity",
+            "category": "Ideas"
+      },
+      {
+            "word": "patience",
+            "category": "Ideas"
+      },
+      {
+            "word": "practice",
+            "category": "Ideas"
+      },
+      {
+            "word": "respect",
+            "category": "Ideas"
+      },
+      {
+            "word": "responsibility",
+            "category": "Ideas"
+      },
+      {
+            "word": "strategy",
+            "category": "Ideas"
+      },
+      {
+            "word": "teamwork",
+            "category": "Ideas"
+      },
+      {
+            "word": "tradition",
+            "category": "Ideas"
+      },
+      {
+            "word": "victory",
+            "category": "Ideas"
+      },
+      {
+            "word": "wisdom",
+            "category": "Ideas"
+      },
+      {
+            "word": "wonder",
+            "category": "Ideas"
+      },
+      {
+            "word": "creativity",
+            "category": "Ideas"
+      }
+];
+
+    const state = {
+      mode: 'easy',
+      playerCount: 4,
+      startingLives: 3,
+      players: [],
+      currentPlayerIndex: 0,
+      currentWord: '',
+      requiredLetter: '',
+      category: 'Free chain',
+      chain: [],
+      turnTime: 30,
+      minLength: 2,
+      timerRemaining: 30,
+      timerId: null
+    };
+
+    function el(id) { return document.getElementById(id); }
+    function randomItem(items) { return items[Math.floor(Math.random() * items.length)]; }
+    function normalizeWord(value) { return (value || '').toLowerCase().trim().replace(/[^a-z]/g, ''); }
+    function lastLetter(word) { const clean = normalizeWord(word); return clean.charAt(clean.length - 1); }
+    function activePlayers() { return state.players.filter(function (player) { return player.lives > 0; }); }
+    function currentPlayer() { return state.players[state.currentPlayerIndex]; }
+
+    function showScreen(id) {
+      ['setupScreen', 'gameScreen', 'endScreen'].forEach(function (screenId) {
+        el(screenId).classList.toggle('is-hidden', screenId !== id);
+      });
+    }
+
+    function stopTimer() {
+      if (state.timerId) {
+        window.clearInterval(state.timerId);
+        state.timerId = null;
+      }
+    }
+
+    function startTimer() {
+      stopTimer();
+      state.timerRemaining = state.turnTime;
+      renderTimer();
+      state.timerId = window.setInterval(function () {
+        state.timerRemaining -= 1;
+        renderTimer();
+        if (state.timerRemaining <= 0) {
+          loseLife('Time is up. ' + playerName(currentPlayer()) + ' loses a life.', 'warning');
+        }
+      }, 1000);
+    }
+
+    function renderTimer() {
+      el('timerText').textContent = state.timerRemaining + 's';
+      const percent = Math.max(0, Math.min(100, (state.timerRemaining / state.turnTime) * 100));
+      el('timerFill').style.width = percent + '%';
+    }
+
+    function playerName(player) { return 'Player ' + player.id; }
+    function heartText(count) { return count <= 0 ? 'Out' : '♥ '.repeat(count).trim(); }
+
+    function setMessage(text, type) {
+      const box = el('messageBox');
+      box.textContent = text;
+      box.className = 'message' + (type ? ' ' + type : '');
+    }
+
+    function moveToNextActivePlayer() {
+      let guard = 0;
+      do {
+        state.currentPlayerIndex = (state.currentPlayerIndex + 1) % state.players.length;
+        guard += 1;
+      } while (state.players[state.currentPlayerIndex].lives <= 0 && guard < state.players.length + 2);
+    }
+
+    function renderLives() {
+      el('livesList').innerHTML = state.players.map(function (player, index) {
+        const classes = ['life-row'];
+        if (index === state.currentPlayerIndex && player.lives > 0) classes.push('is-current');
+        if (player.lives <= 0) classes.push('is-out');
+        return '<div class="' + classes.join(' ') + '"><strong>Player ' + player.id + '</strong><span class="hearts">' + heartText(player.lives) + '</span></div>';
+      }).join('');
+    }
+
+    function renderChain(targetId, limit) {
+      const words = limit ? state.chain.slice(-limit) : state.chain;
+      el(targetId).innerHTML = words.map(function (item) {
+        const label = item.player ? 'P' + item.player + ': ' : '';
+        return '<span class="chain-word">' + label + item.word + '</span>';
+      }).join('');
+    }
+
+    function renderGame() {
+      const player = currentPlayer();
+      el('currentPlayerPill').innerHTML = '<i class="fa fa-user" aria-hidden="true"></i> ' + playerName(player);
+      el('modePill').textContent = state.mode === 'hard' ? 'Hard Category Battle' : 'Easy Battle';
+      el('categoryPill').textContent = state.category;
+      el('lastWord').textContent = state.currentWord;
+      el('requiredLetter').textContent = state.requiredLetter;
+      el('requiredNote').textContent = state.mode === 'hard' ? 'Start with this letter. Keep it in the category.' : 'Your word must start with this letter.';
+      el('wordInput').placeholder = 'A word starting with ' + state.requiredLetter.toUpperCase() + '...';
+      renderLives();
+      renderChain('chainHistory', 14);
+    }
+
+    function startGame() {
+      stopTimer();
+      state.mode = el('modeSelect').value;
+      state.playerCount = Number(el('playerSelect').value);
+      state.startingLives = Number(el('lifeSelect').value);
+      state.turnTime = state.mode === 'hard' ? 20 : 30;
+      state.minLength = state.mode === 'hard' ? 5 : 2;
+
+      const starter = state.mode === 'hard' ? randomItem(HARD_STARTERS) : { word: randomItem(EASY_STARTERS), category: 'Free chain' };
+      state.currentWord = starter.word;
+      state.requiredLetter = lastLetter(starter.word);
+      state.category = state.mode === 'hard' ? 'Category: ' + starter.category : 'Free chain';
+      state.players = Array.from({ length: state.playerCount }, function (_, index) { return { id: index + 1, lives: state.startingLives }; });
+      state.currentPlayerIndex = Math.floor(Math.random() * state.players.length);
+      state.chain = [{ player: null, word: state.currentWord }];
+
+      showScreen('gameScreen');
+      renderGame();
+      setMessage(state.mode === 'hard'
+        ? 'Hard mode: words must start with the required letter, be at least 5 letters, and fit the category. Players should self-check the category.'
+        : 'Easy mode: any real word is allowed. Start with the required letter and do not repeat a word.', '');
+      startTimer();
+      window.setTimeout(function () { el('wordInput').focus(); }, 80);
+    }
+
+    function submitWord(event) {
+      event.preventDefault();
+      const input = el('wordInput');
+      const word = normalizeWord(input.value);
+
+      if (!word) { setMessage('Type a word first.', 'error'); return; }
+      if (word.length < state.minLength) {
+        setMessage('This word is too short. ' + (state.mode === 'hard' ? 'Hard mode needs at least 5 letters.' : 'Use at least 2 letters.'), 'error');
+        return;
+      }
+      if (word.charAt(0) !== state.requiredLetter) {
+        setMessage('Wrong starting letter. Your word must start with ' + state.requiredLetter.toUpperCase() + '.', 'error');
+        return;
+      }
+      const alreadyUsed = state.chain.some(function (item) { return item.word === word; });
+      if (alreadyUsed) { setMessage('That word has already been used. Try a new word.', 'error'); return; }
+
+      const player = currentPlayer();
+      state.chain.push({ player: player.id, word: word });
+      state.currentWord = word;
+      state.requiredLetter = lastLetter(word);
+      input.value = '';
+      moveToNextActivePlayer();
+      renderGame();
+      setMessage('Accepted. Next player must start with ' + state.requiredLetter.toUpperCase() + '.', 'success');
+      startTimer();
+      input.focus();
+    }
+
+    function loseLife(reason, type) {
+      stopTimer();
+      const player = currentPlayer();
+      player.lives = Math.max(0, player.lives - 1);
+
+      if (activePlayers().length <= 1) {
+        renderGame();
+        finishGame();
+        return;
+      }
+
+      moveToNextActivePlayer();
+      renderGame();
+      setMessage(reason || (playerName(player) + ' loses a life.'), type || 'warning');
+      startTimer();
+      window.setTimeout(function () { el('wordInput').focus(); }, 80);
+    }
+
+    function finishGame() {
+      stopTimer();
+      const winner = activePlayers()[0];
+      el('winnerText').textContent = winner ? playerName(winner) : 'No winner';
+      el('finalSummary').textContent = 'Starter word: ' + state.chain[0].word + '. Total chain length: ' + state.chain.length + ' words.';
+      renderChain('finalChainHistory', 40);
+      showScreen('endScreen');
+    }
+
+    function backToSetup() {
+      stopTimer();
+      showScreen('setupScreen');
+    }
+
+    el('startBtn').addEventListener('click', startGame);
+    el('wordForm').addEventListener('submit', submitWord);
+    el('loseLifeBtn').addEventListener('click', function () {
+      loseLife(playerName(currentPlayer()) + ' loses a life. Next player continues from ' + state.currentWord + '.', 'warning');
+    });
+    el('newGameBtn').addEventListener('click', backToSetup);
+    el('playAgainBtn').addEventListener('click', startGame);
+    el('backSetupBtn').addEventListener('click', backToSetup);
+  })();
+</script>
+{% endblock %}

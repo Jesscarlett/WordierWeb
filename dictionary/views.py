@@ -1072,6 +1072,15 @@ def firstwords(request):
 def imposter(request):
     return render(request, "imposter.html")
 
+def word_spy(request):
+    return render(request, "word_spy.html")
+
+def word_chain_battle(request):
+    return render(request, "word_chain_battle.html")
+
+def forbidden_word(request):
+    return render(request, "forbidden_word.html")
+
 word_list = [
     "abandon",
     "ability",

@@ -1004,6 +1004,45 @@
       color: #78350f;
       background: #fffbeb;
     }
+    .hero-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero-grid > *,
+    .hero-stats,
+    .hero-showcase,
+    .store-row,
+    .product-carousel,
+    .product-carousel-viewport,
+    .product-carousel-track,
+    .quick-grid,
+    .stat-card,
+    .quick-card {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .store-link,
+    .product-carousel {
+      width: 100%;
+    }
+
+    .stat-copy,
+    .slide-content {
+      min-width: 0;
+    }
+
+    .product-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .display-title,
+    .hero-copy {
+      max-width: 100%;
+      overflow-wrap: break-word;
+    }
   }
 </style>
 {% endblock %}

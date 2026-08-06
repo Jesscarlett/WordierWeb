@@ -1,0 +1,1154 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Boothkin — Your People. Your Little Booth.{% endblock %}
+
+{% block extra_head %}
+<meta name="description" content="Boothkin turns your iPhone into a private little photo booth for friends, couples and celebrations. Pose, create, save, share and print—all privately on device.">
+<meta name="theme-color" content="#fff5df">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Boothkin">
+<meta property="og:title" content="Boothkin — Your people. Your little booth.">
+<meta property="og:description" content="Turn your iPhone into a private little photo booth. Pose, create, save, share and print—all privately on device.">
+<meta property="og:url" content="https://www.wordier.com.au/boothkin/">
+<meta property="og:image" content="https://www.wordier.com.au/static/boothkin/boothkin-screen-home.jpg">
+<link rel="canonical" href="https://www.wordier.com.au/boothkin/">
+
+<style>
+  .boothkin-page {
+    --bk-cream: #fff8e8;
+    --bk-paper: #fffdf8;
+    --bk-ink: #302733;
+    --bk-muted: #706570;
+    --bk-plum: #684b67;
+    --bk-pink: #f2bed9;
+    --bk-pink-soft: #fce6f1;
+    --bk-blue: #c9e3f3;
+    --bk-mint: #cbe8df;
+    --bk-lavender: #dcd1ef;
+    --bk-yellow: #ffe9aa;
+    --bk-line: rgba(48, 39, 51, 0.13);
+    --bk-shadow: 0 28px 70px rgba(62, 43, 62, 0.15);
+    --bk-radius: 30px;
+    overflow: hidden;
+    color: var(--bk-ink);
+    background: var(--bk-cream);
+    font-family: ui-rounded, "SF Pro Rounded", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .boothkin-page *,
+  .boothkin-page *::before,
+  .boothkin-page *::after {
+    box-sizing: border-box;
+  }
+
+  .boothkin-page img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .bk-shell {
+    width: min(1160px, calc(100% - 40px));
+    margin-inline: auto;
+  }
+
+  .bk-subnav-wrap {
+    position: relative;
+    z-index: 12;
+  }
+
+  .bk-subnav {
+    position: absolute;
+    top: 24px;
+    left: 50%;
+    display: flex;
+    width: min(1160px, calc(100% - 40px));
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    transform: translateX(-50%);
+  }
+
+  .bk-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--bk-ink);
+    font-size: 1.25rem;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    text-decoration: none;
+  }
+
+  .bk-brand:hover {
+    color: var(--bk-ink);
+  }
+
+  .bk-brand-mark {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    border: 1px solid rgba(48, 39, 51, 0.1);
+    border-radius: 12px;
+    background: linear-gradient(145deg, var(--bk-pink), var(--bk-lavender));
+    box-shadow: 0 8px 18px rgba(93, 67, 91, 0.13);
+    font-size: 1.05rem;
+  }
+
+  .bk-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    font-size: 0.9rem;
+    font-weight: 800;
+  }
+
+  .bk-nav-links a {
+    color: var(--bk-ink);
+    text-decoration: none;
+  }
+
+  .bk-nav-links a:hover {
+    color: var(--bk-ink);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+  }
+
+  .bk-nav-pill {
+    padding: 10px 16px;
+    border: 1px solid rgba(48, 39, 51, 0.1);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.62);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .bk-hero {
+    position: relative;
+    min-height: 820px;
+    padding: 150px 0 92px;
+    background:
+      radial-gradient(circle at 9% 14%, rgba(255, 233, 170, 0.9) 0 11%, transparent 30%),
+      radial-gradient(circle at 88% 16%, rgba(242, 190, 217, 0.9) 0 13%, transparent 34%),
+      linear-gradient(145deg, #fff9e9 0%, #fae8e1 52%, #e8def3 100%);
+    isolation: isolate;
+  }
+
+  .bk-hero::before,
+  .bk-hero::after {
+    position: absolute;
+    z-index: -1;
+    content: "";
+    pointer-events: none;
+  }
+
+  .bk-hero::before {
+    top: 115px;
+    right: -80px;
+    width: 250px;
+    height: 250px;
+    border: 44px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+  }
+
+  .bk-hero::after {
+    bottom: 80px;
+    left: -40px;
+    width: 180px;
+    height: 180px;
+    transform: rotate(18deg);
+    border-radius: 36px;
+    background: rgba(201, 227, 243, 0.45);
+  }
+
+  .bk-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(420px, 1.08fr);
+    align-items: center;
+    gap: clamp(40px, 7vw, 92px);
+  }
+
+  .bk-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 20px;
+    color: var(--bk-ink);
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+  }
+
+  .bk-eyebrow::before {
+    width: 28px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    content: "";
+  }
+
+  .boothkin-page h1,
+  .boothkin-page h2,
+  .boothkin-page h3 {
+    margin-top: 0;
+    color: inherit;
+    font-family: ui-rounded, "SF Pro Rounded", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.03;
+    letter-spacing: -0.055em;
+  }
+
+  .boothkin-page h1 {
+    max-width: 720px;
+    margin-bottom: 24px;
+    font-size: clamp(3.5rem, 7.5vw, 6.85rem);
+    font-weight: 950;
+  }
+
+  .boothkin-page h2 {
+    margin-bottom: 18px;
+    font-size: clamp(2.4rem, 5vw, 4.8rem);
+    font-weight: 950;
+  }
+
+  .boothkin-page h3 {
+    margin-bottom: 10px;
+    font-size: 1.45rem;
+    font-weight: 900;
+  }
+
+  .bk-hero-copy > p:not(.bk-eyebrow) {
+    max-width: 600px;
+    margin: 0 0 30px;
+    color: #514752;
+    font-size: clamp(1.08rem, 1.8vw, 1.32rem);
+  }
+
+  .bk-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-bottom: 27px;
+  }
+
+  .bk-button {
+    display: inline-flex;
+    min-height: 52px;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 13px 21px;
+    border: 1px solid var(--bk-ink);
+    border-radius: 999px;
+    background: var(--bk-ink);
+    color: #fff;
+    font-weight: 900;
+    text-decoration: none;
+    transition: transform 160ms ease, box-shadow 160ms ease;
+  }
+
+  .bk-button:hover {
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(48, 39, 51, 0.18);
+  }
+
+  .bk-button.bk-secondary {
+    background: rgba(255, 255, 255, 0.55);
+    color: var(--bk-ink);
+  }
+
+  .bk-button.bk-secondary:hover {
+    color: var(--bk-ink);
+  }
+
+  .bk-trust-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    color: #615662;
+    font-size: 0.86rem;
+    font-weight: 800;
+  }
+
+  .bk-trust-row span::before {
+    margin-right: 7px;
+    color: var(--bk-plum);
+    content: "✦";
+  }
+
+  .bk-hero-art {
+    position: relative;
+    min-height: 600px;
+  }
+
+  .bk-hero-screen {
+    position: absolute;
+    top: 0;
+    right: 4%;
+    width: min(66%, 420px);
+    overflow: hidden;
+    transform: rotate(3deg);
+    border: 10px solid rgba(255, 253, 248, 0.92);
+    border-radius: 42px;
+    background: var(--bk-paper);
+    box-shadow: var(--bk-shadow);
+  }
+
+  .bk-photo-strip {
+    position: absolute;
+    z-index: 2;
+    bottom: -25px;
+    left: 1%;
+    width: min(38%, 225px);
+    overflow: hidden;
+    transform: rotate(-8deg);
+    border: 9px solid rgba(255, 253, 248, 0.97);
+    border-radius: 7px;
+    background: var(--bk-pink);
+    box-shadow: 0 24px 55px rgba(48, 39, 51, 0.24);
+  }
+
+  .bk-star-badge {
+    position: absolute;
+    z-index: 3;
+    right: 1%;
+    bottom: 42px;
+    display: grid;
+    width: 96px;
+    height: 96px;
+    place-items: center;
+    transform: rotate(9deg);
+    border: 2px solid rgba(48, 39, 51, 0.13);
+    border-radius: 27px;
+    background: var(--bk-yellow);
+    box-shadow: 0 16px 36px rgba(48, 39, 51, 0.13);
+    font-size: 2.7rem;
+  }
+
+  .bk-section {
+    padding: clamp(80px, 11vw, 140px) 0;
+  }
+
+  .bk-section-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.65fr);
+    align-items: end;
+    gap: 40px;
+    margin-bottom: 52px;
+  }
+
+  .bk-section-intro > p,
+  .bk-private-copy > p:not(.bk-eyebrow),
+  .bk-output-copy > p:not(.bk-eyebrow),
+  .bk-availability-copy > p:not(.bk-eyebrow) {
+    max-width: 660px;
+    margin: 0;
+    color: var(--bk-muted);
+    font-size: 1.08rem;
+  }
+
+  .bk-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .bk-step {
+    position: relative;
+    min-height: 310px;
+    overflow: hidden;
+    padding: 28px;
+    border: 1px solid var(--bk-line);
+    border-radius: var(--bk-radius);
+  }
+
+  .bk-step:nth-child(1) { background: var(--bk-blue); }
+  .bk-step:nth-child(2) { background: var(--bk-pink-soft); }
+  .bk-step:nth-child(3) { background: var(--bk-lavender); }
+
+  .bk-step-number {
+    display: grid;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 58px;
+    place-items: center;
+    border: 1px solid var(--bk-line);
+    border-radius: 17px;
+    background: rgba(255, 255, 255, 0.55);
+    font-size: 0.88rem;
+    font-weight: 950;
+  }
+
+  .bk-step p {
+    margin: 0;
+    color: #514752;
+  }
+
+  .bk-step::after {
+    position: absolute;
+    right: 22px;
+    bottom: 11px;
+    color: rgba(48, 39, 51, 0.12);
+    content: "✦";
+    font-size: 5rem;
+    line-height: 1;
+  }
+
+  .bk-showcase {
+    overflow: hidden;
+    background: var(--bk-ink);
+    color: var(--bk-paper);
+  }
+
+  .bk-showcase .bk-section-intro > p {
+    color: rgba(255, 255, 255, 0.66);
+  }
+
+  .bk-showcase .bk-eyebrow {
+    color: #fff;
+  }
+
+  .bk-screens {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
+    gap: clamp(14px, 3vw, 34px);
+    padding: 0 clamp(10px, 4vw, 44px);
+  }
+
+  .bk-screen-card {
+    overflow: hidden;
+    border: 8px solid rgba(255, 255, 255, 0.92);
+    border-radius: 34px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.26);
+  }
+
+  .bk-screen-card:nth-child(1) { transform: rotate(-3deg) translateY(34px); }
+  .bk-screen-card:nth-child(2) { transform: translateY(0); }
+  .bk-screen-card:nth-child(3) { transform: rotate(3deg) translateY(34px); }
+
+  .bk-private {
+    background: var(--bk-mint);
+  }
+
+  .bk-private-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: clamp(50px, 8vw, 110px);
+  }
+
+  .bk-privacy-card {
+    position: relative;
+    min-height: 470px;
+    overflow: hidden;
+    padding: 42px;
+    border: 1px solid var(--bk-line);
+    border-radius: 45px;
+    background: rgba(255, 253, 248, 0.62);
+    box-shadow: 0 22px 55px rgba(48, 39, 51, 0.12);
+  }
+
+  .bk-privacy-lock {
+    position: relative;
+    display: grid;
+    width: 104px;
+    height: 104px;
+    margin-bottom: 70px;
+    place-items: center;
+    border-radius: 31px;
+    background: var(--bk-paper);
+    box-shadow: 0 12px 30px rgba(48, 39, 51, 0.1);
+  }
+
+  .bk-privacy-lock::before {
+    position: absolute;
+    bottom: 25px;
+    width: 44px;
+    height: 36px;
+    border-radius: 10px;
+    background: var(--bk-plum);
+    content: "";
+  }
+
+  .bk-privacy-lock::after {
+    position: absolute;
+    top: 24px;
+    width: 28px;
+    height: 29px;
+    border: 7px solid var(--bk-plum);
+    border-bottom: 0;
+    border-radius: 17px 17px 0 0;
+    content: "";
+  }
+
+  .bk-privacy-card p {
+    max-width: 420px;
+    margin: 0;
+    color: var(--bk-muted);
+    font-size: 1.05rem;
+  }
+
+  .bk-privacy-card::after {
+    position: absolute;
+    right: -45px;
+    bottom: -45px;
+    width: 185px;
+    height: 185px;
+    border: 35px solid var(--bk-pink);
+    border-radius: 50%;
+    content: "";
+    opacity: 0.7;
+  }
+
+  .bk-ticks {
+    display: grid;
+    gap: 13px;
+    margin: 30px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .bk-ticks li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-weight: 800;
+  }
+
+  .bk-ticks li::before {
+    display: grid;
+    flex: 0 0 26px;
+    width: 26px;
+    height: 26px;
+    margin-top: 1px;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--bk-paper);
+    content: "✓";
+    font-size: 0.78rem;
+  }
+
+  .bk-output {
+    background: var(--bk-paper);
+  }
+
+  .bk-output-grid {
+    display: grid;
+    grid-template-columns: minmax(300px, 0.8fr) minmax(0, 1.2fr);
+    align-items: center;
+    gap: clamp(55px, 9vw, 125px);
+  }
+
+  .bk-strip-stage {
+    position: relative;
+    display: grid;
+    min-height: 650px;
+    place-items: center;
+    border-radius: 48px;
+    background:
+      radial-gradient(circle at 76% 16%, rgba(255, 255, 255, 0.75) 0 8%, transparent 28%),
+      linear-gradient(145deg, var(--bk-pink-soft), var(--bk-lavender));
+  }
+
+  .bk-strip-stage img {
+    width: min(58%, 310px);
+    transform: rotate(4deg);
+    border: 10px solid white;
+    border-radius: 5px;
+    box-shadow: var(--bk-shadow);
+  }
+
+  .bk-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 38px;
+  }
+
+  .bk-feature {
+    min-height: 170px;
+    padding: 22px;
+    border: 1px solid var(--bk-line);
+    border-radius: 23px;
+    background: var(--bk-cream);
+  }
+
+  .bk-feature strong {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 1.04rem;
+  }
+
+  .bk-feature span {
+    color: var(--bk-muted);
+    font-size: 0.93rem;
+  }
+
+  .bk-availability {
+    background: linear-gradient(135deg, var(--bk-yellow), #ffd9cb 52%, var(--bk-pink));
+  }
+
+  .bk-availability-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
+    align-items: center;
+    gap: 52px;
+    padding: clamp(34px, 7vw, 76px);
+    border: 1px solid rgba(48, 39, 51, 0.11);
+    border-radius: 45px;
+    background: rgba(255, 253, 248, 0.66);
+    box-shadow: 0 28px 70px rgba(80, 51, 72, 0.12);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .bk-coming-soon {
+    padding: 28px;
+    border: 1px solid var(--bk-line);
+    border-radius: 28px;
+    background: var(--bk-ink);
+    color: #fff;
+    text-align: center;
+  }
+
+  .bk-coming-soon span {
+    display: block;
+    color: rgba(255, 255, 255, 0.66);
+    font-size: 0.78rem;
+    font-weight: 850;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+  }
+
+  .bk-coming-soon strong {
+    display: block;
+    margin: 8px 0 13px;
+    font-size: 1.55rem;
+  }
+
+  .bk-coming-soon small {
+    color: rgba(255, 255, 255, 0.68);
+  }
+
+  .bk-faq-grid {
+    display: grid;
+    grid-template-columns: minmax(250px, 0.72fr) minmax(0, 1.28fr);
+    gap: clamp(45px, 8vw, 110px);
+  }
+
+  .bk-faq-list {
+    border-top: 1px solid var(--bk-line);
+  }
+
+  .bk-faq-list details {
+    border-bottom: 1px solid var(--bk-line);
+  }
+
+  .bk-faq-list summary {
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 0;
+    color: var(--bk-ink);
+    font-size: 1.08rem;
+    font-weight: 900;
+    list-style: none;
+  }
+
+  .bk-faq-list summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .bk-faq-list summary::after {
+    content: "+";
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+
+  .bk-faq-list details[open] summary::after {
+    content: "−";
+  }
+
+  .bk-faq-list details p {
+    max-width: 680px;
+    margin: -3px 0 22px;
+    color: var(--bk-muted);
+  }
+
+  .bk-signoff {
+    padding: 45px 0;
+    border-top: 1px solid var(--bk-line);
+    background: var(--bk-paper);
+  }
+
+  .bk-signoff-grid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+  }
+
+  .bk-signoff p {
+    margin: 8px 0 0;
+    color: var(--bk-muted);
+    font-size: 0.9rem;
+  }
+
+  .bk-signoff-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 16px 24px;
+    font-size: 0.9rem;
+    font-weight: 800;
+  }
+
+  .bk-signoff-links a {
+    color: var(--bk-ink);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .boothkin-page :focus-visible {
+    outline: 3px solid #9a6293;
+    outline-offset: 4px;
+  }
+
+  @media (max-width: 900px) {
+    .bk-nav-links a:not(.bk-nav-pill) {
+      display: none;
+    }
+
+    .bk-hero {
+      min-height: auto;
+    }
+
+    .bk-hero-grid,
+    .bk-private-grid,
+    .bk-output-grid,
+    .bk-availability-card,
+    .bk-faq-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .bk-hero-copy {
+      max-width: 720px;
+    }
+
+    .bk-hero-art {
+      min-height: 680px;
+    }
+
+    .bk-hero-screen {
+      right: 8%;
+      width: min(70%, 440px);
+    }
+
+    .bk-photo-strip {
+      left: 7%;
+      width: min(35%, 220px);
+    }
+
+    .bk-section-intro {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .bk-steps {
+      grid-template-columns: 1fr;
+    }
+
+    .bk-step {
+      min-height: 240px;
+    }
+
+    .bk-step-number {
+      margin-bottom: 35px;
+    }
+
+    .bk-output-grid {
+      gap: 60px;
+    }
+
+    .bk-strip-stage {
+      min-height: 590px;
+    }
+
+    .bk-availability-card {
+      gap: 30px;
+    }
+  }
+
+  @media (max-width: 620px) {
+    .boothkin-page {
+      --bk-radius: 24px;
+      font-size: 16px;
+    }
+
+    .bk-shell,
+    .bk-subnav {
+      width: min(100% - 28px, 1160px);
+    }
+
+    .bk-subnav {
+      top: 16px;
+    }
+
+    .bk-brand {
+      font-size: 1.12rem;
+    }
+
+    .bk-brand-mark {
+      width: 34px;
+      height: 34px;
+    }
+
+    .bk-nav-pill {
+      padding: 8px 12px;
+      font-size: 0.76rem;
+    }
+
+    .bk-hero {
+      padding-top: 126px;
+    }
+
+    .boothkin-page h1 {
+      font-size: clamp(3.2rem, 17vw, 4.75rem);
+    }
+
+    .bk-actions,
+    .bk-button {
+      width: 100%;
+    }
+
+    .bk-hero-art {
+      min-height: 520px;
+      margin-top: 15px;
+    }
+
+    .bk-hero-screen {
+      right: 1%;
+      width: 72%;
+      border-width: 7px;
+      border-radius: 30px;
+    }
+
+    .bk-photo-strip {
+      bottom: 0;
+      left: 0;
+      width: 39%;
+      border-width: 6px;
+    }
+
+    .bk-star-badge {
+      right: 1%;
+      bottom: 2px;
+      width: 66px;
+      height: 66px;
+      border-radius: 20px;
+      font-size: 1.9rem;
+    }
+
+    .bk-section {
+      padding: 76px 0;
+    }
+
+    .bk-screens {
+      width: 215%;
+      margin-left: -58%;
+      gap: 14px;
+      padding: 0;
+    }
+
+    .bk-screen-card {
+      border-width: 5px;
+      border-radius: 24px;
+    }
+
+    .bk-privacy-card {
+      min-height: 410px;
+      padding: 28px;
+      border-radius: 32px;
+    }
+
+    .bk-privacy-lock {
+      margin-bottom: 52px;
+    }
+
+    .bk-strip-stage {
+      min-height: 520px;
+      border-radius: 32px;
+    }
+
+    .bk-strip-stage img {
+      width: 64%;
+      border-width: 7px;
+    }
+
+    .bk-feature-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .bk-feature {
+      min-height: 140px;
+    }
+
+    .bk-availability-card {
+      padding: 28px;
+      border-radius: 32px;
+    }
+
+    .bk-signoff-grid {
+      display: grid;
+    }
+
+    .bk-signoff-links {
+      justify-content: flex-start;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .boothkin-page *,
+    .boothkin-page *::before,
+    .boothkin-page *::after {
+      transition-duration: 0.001ms !important;
+    }
+  }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="boothkin-page" id="boothkin-top">
+  <div class="bk-subnav-wrap">
+    <nav class="bk-subnav" aria-label="Boothkin page navigation">
+      <a class="bk-brand" href="#boothkin-top" aria-label="Boothkin page top">
+        <span class="bk-brand-mark" aria-hidden="true">✦</span>
+        <span>boothkin</span>
+      </a>
+      <div class="bk-nav-links">
+        <a href="#boothkin-how">How it works</a>
+        <a href="#boothkin-features">Features</a>
+        <a href="#boothkin-privacy">Privacy</a>
+        <a class="bk-nav-pill" href="#boothkin-coming-soon">Coming soon for iPhone</a>
+      </div>
+    </nav>
+  </div>
+
+  <section class="bk-hero">
+    <div class="bk-hero-grid bk-shell">
+      <div class="bk-hero-copy">
+        <p class="bk-eyebrow">A private little photo booth for iPhone</p>
+        <h1>Your people.<br>Your little booth.</h1>
+        <p>
+          Prop up your iPhone, press Start and let Boothkin take over. Follow playful pose prompts, make a strip worth keeping, then save, share or print it.
+        </p>
+        <div class="bk-actions">
+          <a class="bk-button" href="#boothkin-how">See how it works <span aria-hidden="true">↓</span></a>
+          <a class="bk-button bk-secondary" href="#boothkin-coming-soon">Coming to the App Store</a>
+        </div>
+        <div class="bk-trust-row" aria-label="Privacy highlights">
+          <span>No account</span>
+          <span>No advertising</span>
+          <span>Private on device</span>
+        </div>
+      </div>
+
+      <div class="bk-hero-art" aria-label="Boothkin app and finished photo strip">
+        <div class="bk-hero-screen">
+          <img src="{% static 'boothkin/boothkin-screen-home.jpg' %}" alt="Boothkin home screen showing a private little booth for your people" width="900" height="1947">
+        </div>
+        <div class="bk-photo-strip">
+          <img src="{% static 'boothkin/boothkin-sample-strip.jpg' %}" alt="Four friends posing together in a pink Boothkin photo strip" width="460" height="1380">
+        </div>
+        <div class="bk-star-badge" aria-hidden="true">✦</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bk-section" id="boothkin-how">
+    <div class="bk-shell">
+      <div class="bk-section-intro">
+        <div>
+          <p class="bk-eyebrow">How it works</p>
+          <h2>Set it once.<br>Stay in the moment.</h2>
+        </div>
+        <p>
+          Boothkin keeps the session moving so nobody has to stand behind the camera—or turn every photo into a production.
+        </p>
+      </div>
+
+      <div class="bk-steps">
+        <article class="bk-step">
+          <div class="bk-step-number">01</div>
+          <h3>Set your booth</h3>
+          <p>Choose Solo, Couple or Friends, pick your session length, then prop up your iPhone.</p>
+        </article>
+        <article class="bk-step">
+          <div class="bk-step-number">02</div>
+          <h3>Follow the fun</h3>
+          <p>Pose prompts and a hands-free countdown guide everyone through three, four or six photos.</p>
+        </article>
+        <article class="bk-step">
+          <div class="bk-step-number">03</div>
+          <h3>Make it a keeper</h3>
+          <p>Choose your favourites, add a look and frame, then save, share or print the finished strip.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bk-section bk-showcase" id="boothkin-features">
+    <div class="bk-shell">
+      <div class="bk-section-intro">
+        <div>
+          <p class="bk-eyebrow">The booth in your pocket</p>
+          <h2>Beautiful chaos,<br>beautifully kept.</h2>
+        </div>
+        <p>
+          From the first pose to the final print, Boothkin feels like a real booth—playful, automatic and a little bit magical.
+        </p>
+      </div>
+
+      <div class="bk-screens">
+        <div class="bk-screen-card">
+          <img src="{% static 'boothkin/boothkin-screen-pose.jpg' %}" alt="Boothkin guiding friends through a playful pose countdown" width="760" height="1644" loading="lazy">
+        </div>
+        <div class="bk-screen-card">
+          <img src="{% static 'boothkin/boothkin-screen-review.jpg' %}" alt="Boothkin photo review screen with four captured moments" width="760" height="1644" loading="lazy">
+        </div>
+        <div class="bk-screen-card">
+          <img src="{% static 'boothkin/boothkin-screen-finish.jpg' %}" alt="Boothkin frame studio with options to save, share and print" width="760" height="1644" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bk-section bk-private" id="boothkin-privacy">
+    <div class="bk-private-grid bk-shell">
+      <div class="bk-privacy-card">
+        <div class="bk-privacy-lock" aria-hidden="true"></div>
+        <h3>Your photos stay yours.</h3>
+        <p>Boothkin processes photos and creative effects on your iPhone. Nothing is uploaded to a Boothkin server.</p>
+      </div>
+      <div class="bk-private-copy">
+        <p class="bk-eyebrow">Private by default</p>
+        <h2>Good memories.<br>No funny business.</h2>
+        <p>Boothkin is made to capture moments—not data. You decide what to save, share or print.</p>
+        <ul class="bk-ticks">
+          <li>No account or sign-in</li>
+          <li>No advertising, analytics or tracking</li>
+          <li>No photo uploads to Boothkin</li>
+          <li>Camera and Photos access only for features you choose</li>
+        </ul>
+        <div class="bk-actions" style="margin-top: 30px; margin-bottom: 0;">
+          <a class="bk-button bk-secondary" href="{% url 'boothkin_privacy' %}">Read the privacy policy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bk-section bk-output">
+    <div class="bk-output-grid bk-shell">
+      <div class="bk-strip-stage">
+        <img src="{% static 'boothkin/boothkin-sample-strip.jpg' %}" alt="A finished pink Boothkin strip with four joyful group photos" width="460" height="1380" loading="lazy">
+      </div>
+      <div class="bk-output-copy">
+        <p class="bk-eyebrow">Made to keep</p>
+        <h2>On screen now.<br>On the fridge later.</h2>
+        <p>
+          Keep it classic or give it your own flavour. Boothkin makes polished files for the places your memories actually go.
+        </p>
+        <div class="bk-feature-grid">
+          <div class="bk-feature">
+            <strong>Photo strips</strong>
+            <span>A familiar vertical keepsake, ready for your camera roll.</span>
+          </div>
+          <div class="bk-feature">
+            <strong>4 × 6 print sheets</strong>
+            <span>Two-up layouts for easy home, shop or AirPrint printing.</span>
+          </div>
+          <div class="bk-feature">
+            <strong>Story images</strong>
+            <span>9:16 exports designed for sharing without awkward crops.</span>
+          </div>
+          <div class="bk-feature">
+            <strong>Looks and frames</strong>
+            <span>Analog-inspired finishes, seasonal designs and original captures kept intact.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bk-section bk-availability" id="boothkin-coming-soon">
+    <div class="bk-availability-card bk-shell">
+      <div class="bk-availability-copy">
+        <p class="bk-eyebrow">Coming soon</p>
+        <h2>Your next little booth is almost here.</h2>
+        <p>
+          A complete four-photo Classic booth and strip export will be free. Boothkin Lifetime Unlock adds longer sessions, Perfect mode, premium finishes, print sheets and Story exports—with one purchase and no subscription.
+        </p>
+      </div>
+      <div class="bk-coming-soon" aria-label="Boothkin is coming soon to the App Store">
+        <span>Made for iPhone</span>
+        <strong>Coming to the App Store</strong>
+        <small>One little app. A lot of good photos.</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="bk-section">
+    <div class="bk-faq-grid bk-shell">
+      <div>
+        <p class="bk-eyebrow">Good to know</p>
+        <h2>Little questions, answered.</h2>
+      </div>
+      <div class="bk-faq-list">
+        <details>
+          <summary>Does Boothkin upload my photos?</summary>
+          <p>No. Photos and creative effects are processed on your iPhone. Boothkin does not upload them to us or to a Boothkin server.</p>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>No. There is no account, sign-in, advertising, analytics or tracking.</p>
+        </details>
+        <details>
+          <summary>Can I use Boothkin for free?</summary>
+          <p>Yes. A complete four-photo Classic booth and strip export are free. Extra features are available through a one-time Lifetime Unlock.</p>
+        </details>
+        <details>
+          <summary>Can I print my photo strip?</summary>
+          <p>Yes. Boothkin can create a print-ready strip or two-up 4 × 6 sheet and supports printing through AirPrint.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="bk-signoff">
+    <div class="bk-signoff-grid bk-shell">
+      <div>
+        <a class="bk-brand" href="#boothkin-top">
+          <span class="bk-brand-mark" aria-hidden="true">✦</span>
+          <span>boothkin</span>
+        </a>
+        <p>Made with care by Wordier in Australia.</p>
+      </div>
+      <div class="bk-signoff-links">
+        <a href="{% url 'home' %}">Wordier</a>
+        <a href="{% url 'boothkin_privacy' %}">Privacy</a>
+        <a href="mailto:privacy@wordier.com.au">Contact</a>
+      </div>
+    </div>
+  </section>
+</div>
+{% endblock %}
+
+{% block feature_strip %}{% endblock %}

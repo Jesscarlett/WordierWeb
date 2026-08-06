@@ -1081,6 +1081,12 @@ def word_chain_battle(request):
 def forbidden_word(request):
     return render(request, "forbidden_word.html")
 
+def boothkin_privacy(request):
+    return render(request, "boothkin_privacy.html")
+
+def boothkin(request):
+    return render(request, "boothkin.html")
+
 word_list = [
     "abandon",
     "ability",

@@ -44,5 +44,8 @@ urlpatterns = [
     path("word_spy", views.word_spy, name="word_spy"),
     path("word_chain_battle", views.word_chain_battle, name="word_chain_battle"),
     path("forbidden_word", views.forbidden_word, name="forbidden_word"),
+    path("boothkin_privacy", views.boothkin_privacy, name="boothkin_privacy"),
+    path("boothkin/", views.boothkin, name="boothkin"),
+
 ]
 

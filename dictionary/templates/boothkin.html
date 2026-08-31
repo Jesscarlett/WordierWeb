@@ -119,6 +119,9 @@
   }
 
   .bk-nav-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     padding: 10px 16px;
     border: 1px solid rgba(48, 39, 51, 0.1);
     border-radius: 999px;
@@ -937,7 +940,7 @@
         <a href="#boothkin-how">How it works</a>
         <a href="#boothkin-features">Features</a>
         <a href="#boothkin-privacy">Privacy</a>
-        <a class="bk-nav-pill" href="#boothkin-coming-soon">Coming soon for iPhone</a>
+        <a class="bk-nav-pill" href="https://apps.apple.com/au/app/boothkin-photo-strips/id6797499694" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Download on App Store</a>
       </div>
     </nav>
   </div>
@@ -951,8 +954,10 @@
           Prop up your iPhone, press Start and let Boothkin take over. Follow playful pose prompts, make a strip worth keeping, then save, share or print it.
         </p>
         <div class="bk-actions">
-          <a class="bk-button" href="#boothkin-how">See how it works <span aria-hidden="true">↓</span></a>
-          <a class="bk-button bk-secondary" href="#boothkin-coming-soon">Coming to the App Store</a>
+          <a class="bk-button" href="https://apps.apple.com/au/app/boothkin-photo-strips/id6797499694" target="_blank" rel="noopener noreferrer">
+            <i class="fa fa-apple" aria-hidden="true"></i> Download Boothkin
+          </a>
+          <a class="bk-button bk-secondary" href="#boothkin-how">See how it works <span aria-hidden="true">↓</span></a>
         </div>
         <div class="bk-trust-row" aria-label="Privacy highlights">
           <span>No account</span>
@@ -1088,19 +1093,22 @@
     </div>
   </section>
 
-  <section class="bk-section bk-availability" id="boothkin-coming-soon">
+  <section class="bk-section bk-availability" id="boothkin-download">
     <div class="bk-availability-card bk-shell">
       <div class="bk-availability-copy">
-        <p class="bk-eyebrow">Coming soon</p>
-        <h2>Your next little booth is almost here.</h2>
+        <p class="bk-eyebrow">Available now</p>
+        <h2>Your little booth is here.</h2>
         <p>
           A complete four-photo Classic booth and strip export will be free. Boothkin Lifetime Unlock adds longer sessions, Perfect mode, premium finishes, print sheets and Story exports—with one purchase and no subscription.
         </p>
       </div>
-      <div class="bk-coming-soon" aria-label="Boothkin is coming soon to the App Store">
-        <span>Made for iPhone</span>
-        <strong>Coming to the App Store</strong>
-        <small>One little app. A lot of good photos.</small>
+      <div class="bk-coming-soon" aria-label="Download Boothkin from the App Store">
+        <span>Available for iPhone</span>
+        <strong>Boothkin is on the App Store</strong>
+        <a class="bk-button" href="https://apps.apple.com/au/app/boothkin-photo-strips/id6797499694" target="_blank" rel="noopener noreferrer" style="margin-top: 8px;">
+          <i class="fa fa-apple" aria-hidden="true"></i> Download Boothkin
+        </a>
+        <small style="display:block; margin-top:12px;">One little app. A lot of good photos.</small>
       </div>
     </div>
   </section>
@@ -1143,6 +1151,7 @@
       </div>
       <div class="bk-signoff-links">
         <a href="{% url 'home' %}">Wordier</a>
+        <a href="https://apps.apple.com/au/app/boothkin-photo-strips/id6797499694" target="_blank" rel="noopener noreferrer">App Store</a>
         <a href="{% url 'boothkin_privacy' %}">Privacy</a>
         <a href="mailto:privacy@wordier.com.au">Contact</a>
       </div>

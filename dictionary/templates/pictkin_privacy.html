@@ -1,0 +1,125 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Pictkin Privacy Policy | Wordier{% endblock %}
+
+{% block content %}
+<section class="inner-hero">
+  <div class="site-shell inner-hero-grid">
+    <div>
+      <span class="eyebrow"><i class="fa fa-shield" aria-hidden="true"></i> Pictkin Privacy</span>
+      <h1 class="inner-title">Privacy Policy for Pictkin</h1>
+      <p class="inner-copy">How Pictkin handles your camera, photos, preferences and purchases while keeping your content on your device.</p>
+
+      <div class="btn-row inner-actions">
+        <a class="btn btn-primary" href="#pictkin-privacy-policy">
+          <i class="fa fa-file-text-o" aria-hidden="true"></i> Read policy
+        </a>
+        <a class="btn btn-secondary" href="{% url 'home' %}">
+          <i class="fa fa-home" aria-hidden="true"></i> Back home
+        </a>
+      </div>
+    </div>
+
+    <aside class="inner-highlight">
+      <span class="feature-icon"><i class="fa fa-lock" aria-hidden="true"></i></span>
+      <h2>Effective date: 5 August 2026</h2>
+      <p>Pictkin processes captured photos and creative effects on your iPhone and does not upload them to a Pictkin server.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section-tight" id="pictkin-privacy-policy">
+  <div class="site-shell">
+    <div class="inner-long-copy">
+      <p><strong>Privacy Policy</strong></p>
+      <p><strong>Effective date:</strong> 5 August 2026</p>
+
+      <p>
+        Pictkin is a private, on-device photo booth app provided by the developer
+        operating under the Wordier name ("we", "us", or "our"). This Privacy
+        Policy explains how Pictkin handles information when you use the app.
+      </p>
+
+      <h2>Our privacy approach</h2>
+      <p>
+        Pictkin does not require an account and does not contain advertising,
+        analytics, tracking technology, or third-party software development kits.
+        We do not operate a server that receives or stores your photos or personal
+        information from the app, and we do not sell personal information.
+      </p>
+
+      <h2>Camera and photos</h2>
+      <p>
+        Pictkin requests access to your iPhone camera so you can take photo booth
+        pictures. Captured photos and creative effects are processed on your device.
+        Pictkin does not upload your captured photos to us or to a Pictkin server.
+      </p>
+      <p>
+        Pictkin requests add-only access to your Photo Library when you choose to
+        save a finished image. The app does not use that permission to browse or read
+        your existing Photo Library. Photos are saved, shared, or printed only when
+        you choose the corresponding action.
+      </p>
+
+      <h2>Sharing and printing</h2>
+      <p>
+        If you choose to share or print an image, Pictkin uses Apple-provided share
+        and printing interfaces. You decide which app, service, or printer receives
+        the image. Information sent to a service you select is handled according to
+        that service's privacy policy.
+      </p>
+
+      <h2>Preferences stored on your device</h2>
+      <p>
+        Pictkin stores a small number of preferences locally on your iPhone, such as
+        sound effects, haptics, and reduced-motion choices. These preferences are not
+        sent to us.
+      </p>
+
+      <h2>In-App Purchases</h2>
+      <p>
+        Pictkin's Lifetime Unlock is processed by Apple through StoreKit. Apple
+        handles payment and transaction information under
+        <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a>.
+        Pictkin receives entitlement status from Apple so the app can provide or
+        restore purchased features. We do not receive your payment-card details and
+        do not operate a server that stores your purchase records.
+      </p>
+
+      <h2>Data retention and deletion</h2>
+      <p>
+        Because Pictkin does not transmit your photos or personal information to us,
+        we do not retain that information on our servers. You control images saved to
+        your Photo Library and can delete them at any time using the Photos app. You
+        can change Pictkin's Camera and Photos permissions in iOS Settings.
+      </p>
+
+      <h2>Children's privacy</h2>
+      <p>
+        Pictkin does not knowingly collect personal information from children. The
+        app's on-device handling of photos is the same for every user.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        We may update this Privacy Policy if Pictkin's features or privacy practices
+        change. We will publish the revised policy on this page and update the
+        effective date above. The policy should be reviewed whenever a new version of
+        Pictkin introduces a service that collects or transmits information.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        If you have a question about Pictkin or this Privacy Policy, contact us at
+        <a href="mailto:support@wordier.com.au">support@wordier.com.au</a>.
+      </p>
+
+      <p>
+        This policy applies to the Pictkin iPhone app. Visit
+        <a href="{% url 'home' %}">Wordier</a>.
+      </p>
+    </div>
+  </div>
+</section>
+{% endblock %}

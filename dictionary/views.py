@@ -1087,6 +1087,12 @@ def boothkin_privacy(request):
 def boothkin(request):
     return render(request, "boothkin.html")
 
+def pictkin_privacy(request):
+    return render(request, "pictkin_privacy.html")
+
+def pictkin(request):
+    return render(request, "pictkin.html")
+
 word_list = [
     "abandon",
     "ability",

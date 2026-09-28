@@ -1,0 +1,636 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Children’s Digital Storybook Shop | Wordier{% endblock %}
+{% block meta_description %}Discover 25 illustrated digital PDF storybooks for ages 3–6. Individual eBooks are $3.99, or choose a five-book collection for $15 and save 25%. Digital downloads only — no physical books.{% endblock %}
+{% block og_title %}Little eBooks. Big discoveries. | Wordier Bookshop{% endblock %}
+{% block og_description %}Illustrated PDF eBooks for little readers and the grown-ups who read with them. Digital downloads only — individual stories $3.99 or five-book collections for $15.{% endblock %}
+{% block og_image %}https://www.wordier.com.au/static/bookshop/bedtime-sleep-stories.png{% endblock %}
+
+{% block extra_head %}
+<link rel="canonical" href="https://www.wordier.com.au{% url 'bookshop' %}">
+<meta name="theme-color" content="#fbf7ef">
+<link rel="stylesheet" href="{% static 'bookshop/bookshop.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="ws ws-page">
+
+  <div class="site-shell ws-subnav">
+    <a class="ws-shop-brand" href="{% url 'bookshop' %}">
+      <i class="fa fa-book" aria-hidden="true"></i>
+      The Wordier eBook bookshelf
+    </a>
+
+    <nav aria-label="Bookshop navigation">
+      <a href="#stories">All eBooks</a>
+      <a href="#collections">Collections</a>
+      <a href="#how-it-works">How it works</a>
+    </nav>
+  </div>
+
+
+  <section class="ws-hero site-shell" aria-labelledby="bookshop-title">
+
+    <div class="ws-hero-copy">
+
+      <p class="ws-eyebrow">
+        <span class="ws-tiny-star" aria-hidden="true">✦</span>
+        Digital storybooks for little readers
+      </p>
+
+      <h1 id="bookshop-title">
+        A little eBook.<br>
+        A world to<br>
+        <em>discover.</em>
+      </h1>
+
+      <p>
+        Cosy nights. Brave hellos. Wonder-filled days.<br>
+        Discover beautifully illustrated digital PDF storybooks for the little moments that matter,
+        and the grown-ups who share them. Download instantly and enjoy them on your favourite device.
+      </p>
+
+      <div class="ws-actions">
+
+        <a class="ws-button" href="#stories">
+          Find your next eBook
+          <span aria-hidden="true">↓</span>
+        </a>
+
+        <a class="ws-text-link" href="#collections">
+          Explore collections
+          <span aria-hidden="true">→</span>
+        </a>
+
+      </div>
+
+      <p class="ws-note">
+        Ages 3–6 · Digital PDF eBooks only · No physical books · Individual $3.99 · 5-book collection $15
+      </p>
+
+    </div>
+
+
+    <div class="ws-hero-art">
+
+      <span class="ws-art-star ws-art-star-one" aria-hidden="true">✧</span>
+      <span class="ws-art-star ws-art-star-two" aria-hidden="true">✦</span>
+
+      <div class="ws-book-fan">
+
+        <img
+          class="ws-fan-left"
+          src="{% static 'bookshop/bramble-builds-a-bridge.png' %}"
+          alt="Bramble Builds a Bridge eBook cover"
+          width="720"
+          height="720">
+
+        <img
+          class="ws-fan-right"
+          src="{% static 'bookshop/cleo-and-the-calm-down-garden.png' %}"
+          alt="Cleo and the Calm-Down Garden eBook cover"
+          width="720"
+          height="720">
+
+        <img
+          class="ws-fan-front"
+          src="{% static 'bookshop/milo-and-the-moon.png' %}"
+          alt="Milo and the Moon That Wouldn't Sleep eBook cover"
+          width="720"
+          height="720"
+          fetchpriority="high">
+
+      </div>
+
+      <div class="ws-hero-caption">
+        <span aria-hidden="true">♡</span>
+        A little digital wonder on every page.
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <div class="ws-benefits">
+
+    <ul class="site-shell">
+
+      <li>
+        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+        Digital PDF eBooks only
+      </li>
+
+      <li>
+        <i class="fa fa-tag" aria-hidden="true"></i>
+        Individual eBooks $3.99
+      </li>
+
+      <li>
+        <i class="fa fa-files-o" aria-hidden="true"></i>
+        5 eBooks for $15 · Save 25%
+      </li>
+
+      <li>
+        <i class="fa fa-download" aria-hidden="true"></i>
+        Download via Payhip
+      </li>
+
+    </ul>
+
+  </div>
+
+
+  <section
+    class="ws-section site-shell"
+    id="collections"
+    aria-labelledby="collections-title">
+
+    <div class="ws-section-heading">
+
+      <div>
+        <p class="ws-eyebrow">Five eBooks. One lovely theme.</p>
+        <h2 id="collections-title">A collection for every chapter.</h2>
+      </div>
+
+      <p>
+        Get five digital stories for $15.<br>
+        Save 25% with the collection bundle.
+      </p>
+
+    </div>
+
+
+    <div class="ws-collections">
+
+      {% for collection in collections %}
+
+      <article class="ws-collection">
+
+        <a
+          class="ws-collection-art"
+          href="{{ collection.url }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View {{ collection.title }} digital collection on Payhip (opens in a new tab)">
+
+          <img
+            src="{% static collection.cover %}"
+            alt="{{ collection.title }} collection of five illustrated digital storybooks"
+            width="720"
+            height="720"
+            loading="lazy">
+
+          <span>5 PDF eBooks · $15</span>
+
+        </a>
+
+
+        <h3>{{ collection.title }}</h3>
+
+        <p>{{ collection.description }}</p>
+
+        <details class="ws-included">
+
+          <summary>See the five eBooks</summary>
+
+          <ul>
+            {% for book in collection.books %}
+            <li>{{ book.title }}</li>
+            {% endfor %}
+          </ul>
+
+        </details>
+
+
+        <a
+          class="ws-collection-link"
+          href="{{ collection.url }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Shop {{ collection.title }} digital collection on Payhip (opens in a new tab)">
+
+          Get 5 eBooks for $15
+          <span aria-hidden="true">↗</span>
+
+        </a>
+
+      </article>
+
+      {% endfor %}
+
+    </div>
+
+
+    <p class="ws-shop-note">
+      Digital PDF eBooks only — no physical books will be shipped.
+      Each collection includes five eBooks for $15, approximately 25% less than purchasing the five $3.99 eBooks individually.
+    </p>
+
+  </section>
+
+
+  <section
+    class="ws-library"
+    id="stories"
+    aria-labelledby="stories-title">
+
+    <div class="site-shell ws-section">
+
+
+      <div class="ws-section-heading">
+
+        <div>
+          <p class="ws-eyebrow">Pick an eBook. Make a memory.</p>
+          <h2 id="stories-title">Meet the whole bookshelf.</h2>
+        </div>
+
+        <p>
+          25 little digital adventures.<br>
+          Every individual eBook is $3.99.
+        </p>
+
+      </div>
+
+
+      <div class="ws-tools" data-bookshop-tools hidden>
+
+
+        <div
+          class="ws-filter-list"
+          role="group"
+          aria-label="Filter stories by theme">
+
+          <button
+            type="button"
+            class="ws-filter"
+            data-category="all"
+            aria-pressed="true"
+            aria-controls="bookshop-grid">
+
+            All stories <span>25</span>
+
+          </button>
+
+
+          {% for collection in collections %}
+
+          <button
+            type="button"
+            class="ws-filter"
+            data-category="{{ collection.slug }}"
+            aria-pressed="false"
+            aria-controls="bookshop-grid">
+
+            {{ collection.short_title }}
+
+          </button>
+
+          {% endfor %}
+
+        </div>
+
+
+        <div class="ws-search-row">
+
+          <label class="ws-search">
+
+            <i class="fa fa-search" aria-hidden="true"></i>
+
+            <span class="ws-sr-only">
+              Search stories by title or theme
+            </span>
+
+            <input
+              type="search"
+              id="bookshop-search"
+              placeholder="Find a title, a feeling, a little adventure…"
+              autocomplete="off"
+              aria-controls="bookshop-grid">
+
+          </label>
+
+
+          <p
+            class="ws-result-count"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            data-result-count>
+
+            Showing all 25 stories
+
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="ws-book-grid" id="bookshop-grid">
+
+        {% for book in books %}
+
+        <article
+          class="ws-book"
+          data-book-card
+          data-collection="{{ book.collection }}"
+          data-search="{{ book.title }} {{ book.category }} {{ book.description }}">
+
+          <a
+            class="ws-book-cover"
+            href="{{ book.url }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View {{ book.title }} digital eBook on Payhip (opens in a new tab)">
+
+            <img
+              src="{% static book.cover %}"
+              alt="{{ book.title }} eBook cover"
+              width="720"
+              height="720"
+              loading="lazy">
+
+          </a>
+
+
+          <div class="ws-book-content">
+
+            <p class="ws-book-category">
+              {{ book.category }}
+            </p>
+
+            <h3>{{ book.title }}</h3>
+
+            <p class="ws-book-description">
+              {{ book.description }}
+            </p>
+
+
+            <div class="ws-book-bottom">
+
+              <span>
+                Digital PDF · Ages 3–6 · $3.99
+              </span>
+
+              <a
+                href="{{ book.url }}"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Buy {{ book.title }} digital eBook on Payhip for $3.99 (opens in a new tab)">
+
+                Buy eBook · $3.99
+                <span aria-hidden="true">↗</span>
+
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+        {% endfor %}
+
+      </div>
+
+
+      <div class="ws-empty" data-empty-state hidden>
+
+        <h3>No stories found just yet.</h3>
+
+        <p>
+          Try another title or choose a different theme.
+        </p>
+
+        <button
+          class="ws-button"
+          type="button"
+          data-reset-filters>
+
+          Show all stories
+
+        </button>
+
+      </div>
+
+
+      <p class="ws-shop-note">
+        Individual digital PDF eBooks are $3.99 each.
+        Purchase links open Payhip in a new tab, where you can complete your order and download your eBook.
+        No physical book will be shipped.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <section
+    class="ws-section site-shell"
+    id="how-it-works"
+    aria-labelledby="how-title">
+
+    <div class="ws-section-heading">
+
+      <div>
+
+        <p class="ws-eyebrow">
+          From our digital bookshelf to your storytime
+        </p>
+
+        <h2 id="how-title">
+          A few clicks. A little magic.
+        </h2>
+
+      </div>
+
+    </div>
+
+
+    <ol class="ws-steps">
+
+
+      <li>
+
+        <span>01</span>
+
+        <h3>Choose a little adventure</h3>
+
+        <p>
+          Pick an individual digital eBook for $3.99, or choose a five-eBook collection for $15 and save approximately 25%.
+        </p>
+
+      </li>
+
+
+      <li>
+
+        <span>02</span>
+
+        <h3>Make it yours on Payhip</h3>
+
+        <p>
+          Follow the eBook’s link to Payhip, review the details, and complete your digital purchase securely.
+        </p>
+
+      </li>
+
+
+      <li>
+
+        <span>03</span>
+
+        <h3>Download. Snuggle. Read.</h3>
+
+        <p>
+          Download your PDF eBooks from Payhip after purchase and enjoy them on a phone, tablet, computer, or other PDF-capable device.
+          Nothing will be posted or physically shipped.
+        </p>
+
+      </li>
+
+
+    </ol>
+
+
+    <div class="ws-faq">
+
+
+      <div>
+
+        <p class="ws-eyebrow">
+          A little more to know
+        </p>
+
+        <h2>Before storytime.</h2>
+
+        <p>
+          Something else on your mind?<br>
+
+          <a
+            class="ws-text-link"
+            href="https://payhip.com/Wordier/contact"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            Get in touch on Payhip
+            <span aria-hidden="true">↗</span>
+
+          </a>
+
+        </p>
+
+      </div>
+
+
+      <div class="ws-faq-list">
+
+
+        <details>
+
+          <summary>Will I receive a physical book?</summary>
+
+          <p>
+            No. Wordier storybooks are digital PDF eBooks only.
+            No physical book will be printed, posted, or shipped to you.
+            After purchasing, download your PDF files directly from Payhip.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>How much is an individual eBook?</summary>
+
+          <p>
+            Each individual digital PDF eBook is $3.99.
+            Choose the story you like and follow its Payhip link to purchase and download it.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>How much is a five-eBook collection?</summary>
+
+          <p>
+            Each themed collection includes five digital PDF eBooks for $15.
+            Buying five books individually would cost $19.95, so the $15 collection price saves approximately 25%.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>What age are these stories for?</summary>
+
+          <p>
+            The stories are designed for children aged 3–6, especially for reading aloud
+            with a parent, carer, or other grown-up.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>What is included in a collection?</summary>
+
+          <p>
+            Each themed collection brings together five digital PDF storybooks.
+            Open “See the five eBooks” on a collection above to check the titles,
+            or visit its Payhip listing for the full details.
+          </p>
+
+        </details>
+
+
+        <details>
+
+          <summary>Where do I pay and download my eBooks?</summary>
+
+          <p>
+            Purchases are completed on Payhip.
+            After completing your purchase, Payhip provides access to your digital PDF files for download.
+          </p>
+
+        </details>
+
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <div class="ws-signoff">
+
+    <p>
+      Small eBooks. Big hearts.
+      <span aria-hidden="true">♡</span>
+    </p>
+
+    <a href="#stories">
+      Find your next favourite
+      <span aria-hidden="true">↑</span>
+    </a>
+
+  </div>
+
+
+</div>
+{% endblock %}
+
+
+{% block feature_strip %}{% endblock %}
+
+
+{% block extra_scripts %}
+<script src="{% static 'bookshop/bookshop.js' %}" defer></script>
+{% endblock %}

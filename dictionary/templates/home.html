@@ -4,6 +4,7 @@
 {% block title %}Wordier | AI Vocabulary, Reading, Writing & Word Games{% endblock %}
 
 {% block extra_head %}
+<link rel="stylesheet" href="{% static 'bookshop/bookshop.css' %}">
 <style>
   .home-hero {
     position: relative;
@@ -1164,6 +1165,8 @@
     </div>
   </div>
 </section>
+
+{% include 'includes/bookshop_promo.html' %}
 
 <section class="quick-launch" aria-label="Quick launch">
   <div class="site-shell quick-grid">

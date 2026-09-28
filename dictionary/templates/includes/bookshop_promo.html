@@ -1,0 +1,76 @@
+{% load static %}
+
+<section class="ws ws-promo" aria-labelledby="bookshop-promo-title" id="storybook-shop">
+  <div class="site-shell ws-promo-panel">
+
+    <div class="ws-promo-copy">
+      <p class="ws-eyebrow">
+        <i class="fa fa-book" aria-hidden="true"></i>
+        The Wordier eBook bookshelf
+      </p>
+
+      <h2 id="bookshop-promo-title">
+        Little eBooks.<br>
+        <em>Big discoveries.</em>
+      </h2>
+
+      <p>
+        Meet a moonlit dreamer, a brave little beaver, and a world of new friends.
+        Discover beautifully illustrated digital storybooks for bedtime, big feelings, and growing up.
+        Download as PDF eBooks and enjoy them on your favourite device.
+      </p>
+
+      <div class="ws-actions">
+        <a class="ws-button" href="{% url 'bookshop' %}">
+          Explore the eBook shop
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <a class="ws-text-link" href="{% url 'bookshop' %}#collections">
+          Meet the collections
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <p class="ws-note">
+        25 illustrated eBooks · Ages 3–6 · Instant PDF download · No physical books
+      </p>
+    </div>
+
+    <a
+      class="ws-book-fan ws-promo-art"
+      href="{% url 'bookshop' %}"
+      aria-label="Browse Wordier illustrated eBooks">
+
+      <img
+        class="ws-fan-left"
+        src="{% static 'bookshop/bramble-builds-a-bridge.png' %}"
+        alt=""
+        width="720"
+        height="720"
+        loading="lazy">
+
+      <img
+        class="ws-fan-right"
+        src="{% static 'bookshop/cleo-and-the-calm-down-garden.png' %}"
+        alt=""
+        width="720"
+        height="720"
+        loading="lazy">
+
+      <img
+        class="ws-fan-front"
+        src="{% static 'bookshop/milo-and-the-moon.png' %}"
+        alt=""
+        width="720"
+        height="720"
+        loading="lazy">
+
+      <span class="ws-art-caption">
+        A little digital wonder on every page.
+      </span>
+
+    </a>
+
+  </div>
+</section>

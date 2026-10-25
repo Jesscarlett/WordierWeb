@@ -1,14 +1,14 @@
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}Children’s Digital Storybook Shop | Wordier{% endblock %}
-{% block meta_description %}Discover 25 illustrated digital PDF storybooks for ages 3–6. Individual eBooks are $3.99, or choose a five-book collection for $15 and save 25%. Digital downloads only — no physical books.{% endblock %}
-{% block og_title %}Little eBooks. Big discoveries. | Wordier Bookshop{% endblock %}
-{% block og_description %}Illustrated PDF eBooks for little readers and the grown-ups who read with them. Digital downloads only — individual stories $3.99 or five-book collections for $15.{% endblock %}
-{% block og_image %}https://www.wordier.com.au/static/bookshop/bedtime-sleep-stories.png{% endblock %}
+{% block title %}{{ page_title }}{% endblock %}
+{% block meta_description %}{{ meta_description }}{% endblock %}
+{% block og_title %}{{ og_title }}{% endblock %}
+{% block og_description %}{{ og_description }}{% endblock %}
+{% block og_image %}https://www.wordier.com.au/static/{{ og_image }}{% endblock %}
 
 {% block extra_head %}
-<link rel="canonical" href="https://www.wordier.com.au{% url 'bookshop' %}">
+<link rel="canonical" href="https://www.wordier.com.au{{ canonical_path }}">
 <meta name="theme-color" content="#fbf7ef">
 <link rel="stylesheet" href="{% static 'bookshop/bookshop.css' %}">
 {% endblock %}
@@ -23,9 +23,9 @@
     </a>
 
     <nav aria-label="Bookshop navigation">
-      <a href="#stories">All eBooks</a>
-      <a href="#collections">Collections</a>
-      <a href="#how-it-works">How it works</a>
+      <a href="{% url 'bookshop' %}#collections">Collections</a>
+      <a href="{% url 'bookshop_leo_ivy' %}#stories">Leo &amp; Ivy</a>
+      <a href="{% url 'bookshop_originals' %}#stories">Original books</a>
     </nav>
   </div>
 
@@ -36,37 +36,35 @@
 
       <p class="ws-eyebrow">
         <span class="ws-tiny-star" aria-hidden="true">✦</span>
-        Digital storybooks for little readers
+        {{ hero_eyebrow }}
       </p>
 
       <h1 id="bookshop-title">
-        A little eBook.<br>
-        A world to<br>
-        <em>discover.</em>
+        {{ hero_line_one }}<br>
+        {{ hero_line_two }}<br>
+        <em>{{ hero_emphasis }}</em>
       </h1>
 
       <p>
-        Cosy nights. Brave hellos. Wonder-filled days.<br>
-        Discover beautifully illustrated digital PDF storybooks for the little moments that matter,
-        and the grown-ups who share them. Download instantly and enjoy them on your favourite device.
+        {{ hero_copy }}
       </p>
 
       <div class="ws-actions">
 
-        <a class="ws-button" href="#stories">
-          Find your next eBook
+        <a class="ws-button" href="{{ primary_href }}">
+          {{ primary_text }}
           <span aria-hidden="true">↓</span>
         </a>
 
-        <a class="ws-text-link" href="#collections">
-          Explore collections
+        <a class="ws-text-link" href="{{ secondary_href }}">
+          {{ secondary_text }}
           <span aria-hidden="true">→</span>
         </a>
 
       </div>
 
       <p class="ws-note">
-        Ages 3–6 · Digital PDF eBooks only · No physical books · Individual $3.99 · 5-book collection $15
+        {{ hero_note }}
       </p>
 
     </div>
@@ -81,22 +79,22 @@
 
         <img
           class="ws-fan-left"
-          src="{% static 'bookshop/bramble-builds-a-bridge.png' %}"
-          alt="Bramble Builds a Bridge eBook cover"
+          src="{% static hero_left_cover %}"
+          alt="{{ hero_left_alt }}"
           width="720"
           height="720">
 
         <img
           class="ws-fan-right"
-          src="{% static 'bookshop/cleo-and-the-calm-down-garden.png' %}"
-          alt="Cleo and the Calm-Down Garden eBook cover"
+          src="{% static hero_right_cover %}"
+          alt="{{ hero_right_alt }}"
           width="720"
           height="720">
 
         <img
           class="ws-fan-front"
-          src="{% static 'bookshop/milo-and-the-moon.png' %}"
-          alt="Milo and the Moon That Wouldn't Sleep eBook cover"
+          src="{% static hero_front_cover %}"
+          alt="{{ hero_front_alt }}"
           width="720"
           height="720"
           fetchpriority="high">
@@ -105,7 +103,7 @@
 
       <div class="ws-hero-caption">
         <span aria-hidden="true">♡</span>
-        A little digital wonder on every page.
+        {{ hero_caption }}
       </div>
 
     </div>
@@ -119,7 +117,7 @@
 
       <li>
         <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-        Digital PDF eBooks only
+        {{ pdf_benefit }}
       </li>
 
       <li>
@@ -129,12 +127,12 @@
 
       <li>
         <i class="fa fa-files-o" aria-hidden="true"></i>
-        5 eBooks for $15 · Save 25%
+        5 eBooks for $15 · Save about 25%
       </li>
 
       <li>
         <i class="fa fa-download" aria-hidden="true"></i>
-        Download via Payhip
+        Instant download via Payhip
       </li>
 
     </ul>
@@ -142,93 +140,93 @@
   </div>
 
 
+  {% if page_kind == 'main' %}
   <section
     class="ws-section site-shell"
     id="collections"
     aria-labelledby="collections-title">
 
     <div class="ws-section-heading">
-
       <div>
-        <p class="ws-eyebrow">Five eBooks. One lovely theme.</p>
-        <h2 id="collections-title">A collection for every chapter.</h2>
+        <p class="ws-eyebrow">Nine collections. Two bookshelves.</p>
+        <h2 id="collections-title">Choose five adventures at a time.</h2>
       </div>
 
       <p>
         Get five digital stories for $15.<br>
-        Save 25% with the collection bundle.
+        Save about 25% with each collection.
       </p>
-
     </div>
 
+    {% for group in library_groups %}
+    <div class="ws-collection-group">
+      <div class="ws-collection-group-heading">
+        <div>
+          <p class="ws-eyebrow">{{ group.book_count }} individual stories</p>
+          <h3>{{ group.title }}</h3>
+          <p>{{ group.description }}</p>
+        </div>
 
-    <div class="ws-collections">
-
-      {% for collection in collections %}
-
-      <article class="ws-collection">
-
-        <a
-          class="ws-collection-art"
-          href="{{ collection.url }}"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="View {{ collection.title }} digital collection on Payhip (opens in a new tab)">
-
-          <img
-            src="{% static collection.cover %}"
-            alt="{{ collection.title }} collection of five illustrated digital storybooks"
-            width="720"
-            height="720"
-            loading="lazy">
-
-          <span>5 PDF eBooks · $15</span>
-
+        <a class="ws-text-link" href="{{ group.url }}#stories">
+          Browse individual books
+          <span aria-hidden="true">→</span>
         </a>
+      </div>
 
+      <div class="ws-collections ws-collections--{{ group.collections|length }}">
+        {% for collection in group.collections %}
+        <article class="ws-collection">
+          <a
+            class="ws-collection-art"
+            href="{{ collection.url }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View {{ collection.title }} digital collection on Payhip (opens in a new tab)">
 
-        <h3>{{ collection.title }}</h3>
+            <img
+              src="{% static collection.cover %}"
+              alt="{{ collection.title }} collection of five illustrated digital storybooks"
+              width="720"
+              height="720"
+              loading="lazy">
 
-        <p>{{ collection.description }}</p>
+            <span>5 PDF eBooks · $15</span>
+          </a>
 
-        <details class="ws-included">
+          <h3>{{ collection.title }}</h3>
+          <p>{{ collection.description }}</p>
 
-          <summary>See the five eBooks</summary>
+          <details class="ws-included">
+            <summary>See the five eBooks</summary>
+            <ul>
+              {% for book in collection.books %}
+              <li>{{ book.title }}</li>
+              {% endfor %}
+            </ul>
+          </details>
 
-          <ul>
-            {% for book in collection.books %}
-            <li>{{ book.title }}</li>
-            {% endfor %}
-          </ul>
+          <a
+            class="ws-collection-link"
+            href="{{ collection.url }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Shop {{ collection.title }} digital collection on Payhip (opens in a new tab)">
 
-        </details>
-
-
-        <a
-          class="ws-collection-link"
-          href="{{ collection.url }}"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Shop {{ collection.title }} digital collection on Payhip (opens in a new tab)">
-
-          Get 5 eBooks for $15
-          <span aria-hidden="true">↗</span>
-
-        </a>
-
-      </article>
-
-      {% endfor %}
-
+            Get 5 eBooks for $15
+            <span aria-hidden="true">↗</span>
+          </a>
+        </article>
+        {% endfor %}
+      </div>
     </div>
-
+    {% endfor %}
 
     <p class="ws-shop-note">
       Digital PDF eBooks only — no physical books will be shipped.
       Each collection includes five eBooks for $15, approximately 25% less than purchasing the five $3.99 eBooks individually.
     </p>
-
   </section>
+  {% endif %}
 
 
   <section
@@ -242,18 +240,55 @@
       <div class="ws-section-heading">
 
         <div>
-          <p class="ws-eyebrow">Pick an eBook. Make a memory.</p>
-          <h2 id="stories-title">Meet the whole bookshelf.</h2>
+          {% if page_kind == 'main' %}
+          <p class="ws-eyebrow">Two shelves. Forty-five individual stories.</p>
+          <h2 id="stories-title">Choose the bookshelf you want to explore.</h2>
+          {% else %}
+          <p class="ws-eyebrow">{{ library_eyebrow }}</p>
+          <h2 id="stories-title">{{ library_heading }}</h2>
+          {% endif %}
         </div>
 
         <p>
-          25 little digital adventures.<br>
+          {% if page_kind == 'main' %}
+          Leo &amp; Ivy or the original favourites.<br>
+          {% else %}
+          {{ library_intro }}<br>
+          {% endif %}
           Every individual eBook is $3.99.
         </p>
 
       </div>
 
+      {% if page_kind == 'main' %}
+      <div class="ws-library-paths">
+        <a class="ws-library-path ws-library-path--new" href="{% url 'bookshop_leo_ivy' %}#stories">
+          <div class="ws-library-path-art" aria-hidden="true">
+            <img src="{% static 'bookshop/ivy-wonder-club-books-01-05.jpg' %}" alt="" width="720" height="720" loading="lazy">
+            <img src="{% static 'bookshop/leo-discovery-crew-books-01-05.jpg' %}" alt="" width="720" height="720" loading="lazy">
+          </div>
+          <div class="ws-library-path-copy">
+            <p class="ws-eyebrow">20 books · Ages 5–6</p>
+            <h3>Leo &amp; Ivy</h3>
+            <p>Follow two connected series filled with friendship, observation, nature, testing and teamwork.</p>
+            <strong>Browse Leo &amp; Ivy books <span aria-hidden="true">→</span></strong>
+          </div>
+        </a>
 
+        <a class="ws-library-path ws-library-path--original" href="{% url 'bookshop_originals' %}#stories">
+          <div class="ws-library-path-art" aria-hidden="true">
+            <img src="{% static 'bookshop/bedtime-sleep-stories.png' %}" alt="" width="720" height="720" loading="lazy">
+            <img src="{% static 'bookshop/friendship-social-skills.png' %}" alt="" width="720" height="720" loading="lazy">
+          </div>
+          <div class="ws-library-path-copy">
+            <p class="ws-eyebrow">25 books · Ages 3–6</p>
+            <h3>Original Wordier Books</h3>
+            <p>Find gentle standalone stories about bedtime, feelings, friendship, nature, confidence and growing brave.</p>
+            <strong>Browse original books <span aria-hidden="true">→</span></strong>
+          </div>
+        </a>
+      </div>
+      {% else %}
       <div class="ws-tools" data-bookshop-tools hidden>
 
 
@@ -269,7 +304,7 @@
             aria-pressed="true"
             aria-controls="bookshop-grid">
 
-            All stories <span>25</span>
+            All stories <span>{{ book_count }}</span>
 
           </button>
 
@@ -305,7 +340,7 @@
             <input
               type="search"
               id="bookshop-search"
-              placeholder="Find a title, a feeling, a little adventure…"
+              placeholder="{{ search_placeholder }}"
               autocomplete="off"
               aria-controls="bookshop-grid">
 
@@ -319,7 +354,7 @@
             aria-atomic="true"
             data-result-count>
 
-            Showing all 25 stories
+            Showing all {{ book_count }} stories
 
           </p>
 
@@ -336,7 +371,7 @@
           class="ws-book"
           data-book-card
           data-collection="{{ book.collection }}"
-          data-search="{{ book.title }} {{ book.category }} {{ book.description }}">
+          data-search="{{ book.title }} {{ book.series }} {{ book.category }} {{ book.description }} {{ book.themes }}">
 
           <a
             class="ws-book-cover"
@@ -358,7 +393,7 @@
           <div class="ws-book-content">
 
             <p class="ws-book-category">
-              {{ book.category }}
+              {{ book.series }}{% if book.book_number %} · Book {{ book.book_number }}{% endif %}
             </p>
 
             <h3>{{ book.title }}</h3>
@@ -371,7 +406,7 @@
             <div class="ws-book-bottom">
 
               <span>
-                Digital PDF · Ages 3–6 · $3.99
+                {{ book_meta }}
               </span>
 
               <a
@@ -421,6 +456,7 @@
         Purchase links open Payhip in a new tab, where you can complete your order and download your eBook.
         No physical book will be shipped.
       </p>
+      {% endif %}
 
     </div>
 
@@ -570,11 +606,23 @@
           <summary>What age are these stories for?</summary>
 
           <p>
-            The stories are designed for children aged 3–6, especially for reading aloud
-            with a parent, carer, or other grown-up.
+            {{ audience_answer }}
           </p>
 
         </details>
+
+        {% if library_key == 'leo-ivy' %}
+        <details>
+
+          <summary>What is included in each eBook?</summary>
+
+          <p>
+            Each illustrated eBook has 20 square pages, including the complete story,
+            five child-friendly vocabulary words, three reading questions, and a final learning or safety recap.
+          </p>
+
+        </details>
+        {% endif %}
 
 
         <details>
@@ -583,8 +631,8 @@
 
           <p>
             Each themed collection brings together five digital PDF storybooks.
-            Open “See the five eBooks” on a collection above to check the titles,
-            or visit its Payhip listing for the full details.
+            Visit the main bookshop collections section to check the five included titles,
+            or open the collection’s Payhip listing for the full details.
           </p>
 
         </details>
@@ -612,11 +660,11 @@
   <div class="ws-signoff">
 
     <p>
-      Small eBooks. Big hearts.
+      {{ signoff }}
       <span aria-hidden="true">♡</span>
     </p>
 
-    <a href="#stories">
+    <a href="{% if page_kind == 'main' %}#collections{% else %}#stories{% endif %}">
       Find your next favourite
       <span aria-hidden="true">↑</span>
     </a>

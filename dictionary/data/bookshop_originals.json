@@ -1,0 +1,286 @@
+{
+  "collections": [
+    {
+      "slug": "bedtime-sleep-stories",
+      "title": "Bedtime & Sleep Stories",
+      "short_title": "Bedtime",
+      "url": "https://payhip.com/b/nI1rN",
+      "description": "Slow down, snuggle up, and end the day with a little wonder.",
+      "icon": "moon-o",
+      "cover": "bookshop/bedtime-sleep-stories.png",
+      "book_slugs": [
+        "koa-and-the-nighttime-sounds",
+        "milo-and-the-moon",
+        "mimi-and-the-one-more-story-moon",
+        "nell-and-the-nighttime-nest",
+        "the-little-lantern-learns-to-sleep"
+      ]
+    },
+    {
+      "slug": "big-feelings-calm",
+      "title": "Big Feelings & Calm",
+      "short_title": "Big feelings",
+      "url": "https://payhip.com/b/CgHnT",
+      "description": "Gentle stories for naming feelings and finding a little calm.",
+      "icon": "heart-o",
+      "cover": "bookshop/big-feelings-calm.png",
+      "book_slugs": [
+        "cleo-and-the-calm-down-garden",
+        "poppy-and-the-do-over-day",
+        "rumi-and-the-rippling-feelings",
+        "toby-and-the-too-many-to-dos",
+        "willa-and-the-worry-wobble"
+      ]
+    },
+    {
+      "slug": "friendship-social-skills",
+      "title": "Friendship & Social Skills",
+      "short_title": "Friendship",
+      "url": "https://payhip.com/b/AGCJX",
+      "description": "Small acts of kindness. The lovely feeling of belonging.",
+      "icon": "users",
+      "cover": "bookshop/friendship-social-skills.png",
+      "book_slugs": [
+        "bramble-builds-a-bridge",
+        "mara-and-the-missing-mitten",
+        "nora-finds-her-brave-hello",
+        "pips-pocket-sized-parade",
+        "rory-learns-to-take-turns"
+      ]
+    },
+    {
+      "slug": "early-learning-nature",
+      "title": "Early Learning & Nature",
+      "short_title": "Nature & learning",
+      "url": "https://payhip.com/b/VTYcL",
+      "description": "Count, notice, and explore the wonders just outside the door.",
+      "icon": "leaf",
+      "cover": "bookshop/early-learning-nature.png",
+      "book_slugs": [
+        "luca-and-the-leafy-little-collection",
+        "marnie-and-the-butterfly-garden",
+        "mina-and-the-long-shadow",
+        "tavi-and-the-tiny-tidepool",
+        "tilly-bilby-counts-to-ten"
+      ]
+    },
+    {
+      "slug": "confidence-growth-resilience",
+      "title": "Confidence, Growth & Resilience",
+      "short_title": "Growing brave",
+      "url": "https://payhip.com/b/k14z0",
+      "description": "Make room for brave tries, new ideas, and unexpected adventures.",
+      "icon": "sun-o",
+      "cover": "bookshop/confidence-growth-resilience.png",
+      "book_slugs": [
+        "ollie-and-the-quiet-song",
+        "penny-and-the-perfect-puddle",
+        "saffy-and-the-sky-high-kite",
+        "the-seed-that-wanted-to-see-the-world",
+        "wally-and-the-rainy-day-plan"
+      ]
+    }
+  ],
+  "books": [
+    {
+      "slug": "bramble-builds-a-bridge",
+      "title": "Bramble Builds a Bridge",
+      "url": "https://payhip.com/b/UT0FS",
+      "description": "A little beaver discovers how asking for help can bring a whole community together.",
+      "collection": "friendship-social-skills",
+      "cover": "bookshop/bramble-builds-a-bridge.png"
+    },
+    {
+      "slug": "mara-and-the-missing-mitten",
+      "title": "Mara and the Missing Mitten",
+      "url": "https://payhip.com/b/4kS5m",
+      "description": "A snowy woodland search full of careful noticing, helpful friends, and cosy surprises.",
+      "collection": "friendship-social-skills",
+      "cover": "bookshop/mara-and-the-missing-mitten.png"
+    },
+    {
+      "slug": "milo-and-the-moon",
+      "title": "Milo and the Moon",
+      "url": "https://payhip.com/b/CzXQv",
+      "description": "Join Milo and a wide-awake moon on a gentle journey towards a sleepy goodnight.",
+      "collection": "bedtime-sleep-stories",
+      "cover": "bookshop/milo-and-the-moon.png"
+    },
+    {
+      "slug": "mina-and-the-long-shadow",
+      "title": "Mina and the Long Shadow",
+      "url": "https://payhip.com/b/D0Xk8",
+      "description": "A gentle adventure about curiosity, courage, and seeing something familiar in a new way.",
+      "collection": "early-learning-nature",
+      "cover": "bookshop/mina-and-the-long-shadow.png"
+    },
+    {
+      "slug": "ollie-and-the-quiet-song",
+      "title": "Ollie and the Quiet Song",
+      "url": "https://payhip.com/b/9jkX7",
+      "description": "An underwater story about listening, belonging, and making room for every voice.",
+      "collection": "confidence-growth-resilience",
+      "cover": "bookshop/ollie-and-the-quiet-song.png"
+    },
+    {
+      "slug": "penny-and-the-perfect-puddle",
+      "title": "Penny and the Perfect Puddle",
+      "url": "https://payhip.com/b/uKIWV",
+      "description": "Find a little rainy-day joy with Penny when things do not go quite to plan.",
+      "collection": "confidence-growth-resilience",
+      "cover": "bookshop/penny-and-the-perfect-puddle.png"
+    },
+    {
+      "slug": "pips-pocket-sized-parade",
+      "title": "Pip's Pocket-Sized Parade",
+      "url": "https://payhip.com/b/iRmSb",
+      "description": "A cheerful celebration of belonging and the special things each friend can share.",
+      "collection": "friendship-social-skills",
+      "cover": "bookshop/pips-pocket-sized-parade.png"
+    },
+    {
+      "slug": "saffy-and-the-sky-high-kite",
+      "title": "Saffy and the Sky-High Kite",
+      "url": "https://payhip.com/b/hwPSK",
+      "description": "A gentle story about patience, listening, and finding your own way.",
+      "collection": "confidence-growth-resilience",
+      "cover": "bookshop/saffy-and-the-sky-high-kite.png"
+    },
+    {
+      "slug": "the-seed-that-wanted-to-see-the-world",
+      "title": "The Seed That Wanted to See the World",
+      "url": "https://payhip.com/b/tqJum",
+      "description": "A hopeful little adventure about patience, change, and finding where you belong.",
+      "collection": "confidence-growth-resilience",
+      "cover": "bookshop/the-seed-that-wanted-to-see-the-world.png"
+    },
+    {
+      "slug": "tilly-bilby-counts-to-ten",
+      "title": "Tilly Bilby Counts to Ten",
+      "url": "https://payhip.com/b/b642y",
+      "description": "Count from one to ten with Tilly and discover the little wonders of the Australian bush.",
+      "collection": "early-learning-nature",
+      "cover": "bookshop/tilly-bilby-counts-to-ten.png"
+    },
+    {
+      "slug": "cleo-and-the-calm-down-garden",
+      "title": "Cleo and the Calm-Down Garden",
+      "url": "https://payhip.com/b/P1YC3",
+      "description": "A warm, reassuring story that makes space for big feelings and moments of calm.",
+      "collection": "big-feelings-calm",
+      "cover": "bookshop/cleo-and-the-calm-down-garden.png"
+    },
+    {
+      "slug": "marnie-and-the-butterfly-garden",
+      "title": "Marnie and the Butterfly Garden",
+      "url": "https://payhip.com/b/f1qyA",
+      "description": "A gentle garden adventure filled with curiosity, patience, and butterfly wonder.",
+      "collection": "early-learning-nature",
+      "cover": "bookshop/marnie-and-the-butterfly-garden.png"
+    },
+    {
+      "slug": "nell-and-the-nighttime-nest",
+      "title": "Nell and the Nighttime Nest",
+      "url": "https://payhip.com/b/lKXLe",
+      "description": "Settle into a cosy nest with a comforting story for the end of the day.",
+      "collection": "bedtime-sleep-stories",
+      "cover": "bookshop/nell-and-the-nighttime-nest.png"
+    },
+    {
+      "slug": "nora-finds-her-brave-hello",
+      "title": "Nora Finds Her Brave Hello",
+      "url": "https://payhip.com/b/OUYof",
+      "description": "A warm little story about finding the courage to say hello and make a new friend.",
+      "collection": "friendship-social-skills",
+      "cover": "bookshop/nora-finds-her-brave-hello.png"
+    },
+    {
+      "slug": "rory-learns-to-take-turns",
+      "title": "Rory Learns to Take Turns",
+      "url": "https://payhip.com/b/ojPFQ",
+      "description": "A playful story about sharing, waiting, and making playtime fun for everyone.",
+      "collection": "friendship-social-skills",
+      "cover": "bookshop/rory-learns-to-take-turns.png"
+    },
+    {
+      "slug": "rumi-and-the-rippling-feelings",
+      "title": "Rumi and the Rippling Feelings",
+      "url": "https://payhip.com/b/nArtZ",
+      "description": "A gentle story for exploring feelings together, one little ripple at a time.",
+      "collection": "big-feelings-calm",
+      "cover": "bookshop/rumi-and-the-rippling-feelings.png"
+    },
+    {
+      "slug": "the-little-lantern-learns-to-sleep",
+      "title": "The Little Lantern Learns to Sleep",
+      "url": "https://payhip.com/b/cXYE5",
+      "description": "A reassuring bedtime adventure with a little lantern learning to rest.",
+      "collection": "bedtime-sleep-stories",
+      "cover": "bookshop/the-little-lantern-learns-to-sleep.png"
+    },
+    {
+      "slug": "toby-and-the-too-many-to-dos",
+      "title": "Toby and the Too-Many-To-Dos",
+      "url": "https://payhip.com/b/Akx8d",
+      "description": "An encouraging story for little readers when the day feels a bit too full.",
+      "collection": "big-feelings-calm",
+      "cover": "bookshop/toby-and-the-too-many-to-dos.png"
+    },
+    {
+      "slug": "wally-and-the-rainy-day-plan",
+      "title": "Wally and the Rainy-Day Plan",
+      "url": "https://payhip.com/b/vtfId",
+      "description": "A cosy, cheerful reminder that a change of plans can bring a new kind of fun.",
+      "collection": "confidence-growth-resilience",
+      "cover": "bookshop/wally-and-the-rainy-day-plan.png"
+    },
+    {
+      "slug": "willa-and-the-worry-wobble",
+      "title": "Willa and the Worry-Wobble",
+      "url": "https://payhip.com/b/ikh9f",
+      "description": "Name a worry, take a breath, and find courage in small steps with Willa.",
+      "collection": "big-feelings-calm",
+      "cover": "bookshop/willa-and-the-worry-wobble.png"
+    },
+    {
+      "slug": "koa-and-the-nighttime-sounds",
+      "title": "Koa and the Nighttime Sounds",
+      "url": "https://payhip.com/b/MrW1e",
+      "description": "Listen to the night with Koa in a gentle story for winding down together.",
+      "collection": "bedtime-sleep-stories",
+      "cover": "bookshop/koa-and-the-nighttime-sounds.png"
+    },
+    {
+      "slug": "poppy-and-the-do-over-day",
+      "title": "Poppy and the Do-Over Day",
+      "url": "https://payhip.com/b/iAvgq",
+      "description": "A reassuring little story about big feelings and the chance to try again.",
+      "collection": "big-feelings-calm",
+      "cover": "bookshop/poppy-and-the-do-over-day.png"
+    },
+    {
+      "slug": "luca-and-the-leafy-little-collection",
+      "title": "Luca and the Leafy Little Collection",
+      "url": "https://payhip.com/b/Az42O",
+      "description": "A curious little nature adventure celebrating the treasures all around us.",
+      "collection": "early-learning-nature",
+      "cover": "bookshop/luca-and-the-leafy-little-collection.png"
+    },
+    {
+      "slug": "tavi-and-the-tiny-tidepool",
+      "title": "Tavi and the Tiny Tidepool",
+      "url": "https://payhip.com/b/NmpCr",
+      "description": "Explore a tiny tidepool and discover a world of little coastal wonders.",
+      "collection": "early-learning-nature",
+      "cover": "bookshop/tavi-and-the-tiny-tidepool.png"
+    },
+    {
+      "slug": "mimi-and-the-one-more-story-moon",
+      "title": "Mimi and the One-More-Story Moon",
+      "url": "https://payhip.com/b/3l6oV",
+      "description": "A cosy bedtime tale for little readers who always ask for one more story.",
+      "collection": "bedtime-sleep-stories",
+      "cover": "bookshop/mimi-and-the-one-more-story-moon.png"
+    }
+  ]
+}

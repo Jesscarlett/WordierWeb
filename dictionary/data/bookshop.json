@@ -1,286 +1,290 @@
 {
   "collections": [
     {
-      "slug": "bedtime-sleep-stories",
-      "title": "Bedtime & Sleep Stories",
-      "short_title": "Bedtime",
-      "url": "https://payhip.com/b/nI1rN",
-      "description": "Slow down, snuggle up, and end the day with a little wonder.",
-      "icon": "moon-o",
-      "cover": "bookshop/bedtime-sleep-stories.png",
-      "book_slugs": [
-        "koa-and-the-nighttime-sounds",
-        "milo-and-the-moon",
-        "mimi-and-the-one-more-story-moon",
-        "nell-and-the-nighttime-nest",
-        "the-little-lantern-learns-to-sleep"
-      ]
-    },
-    {
-      "slug": "big-feelings-calm",
-      "title": "Big Feelings & Calm",
-      "short_title": "Big feelings",
-      "url": "https://payhip.com/b/CgHnT",
-      "description": "Gentle stories for naming feelings and finding a little calm.",
+      "slug": "ivy-wonder-club-01-05",
+      "title": "Ivy and the Wonder Club: Books 1-5",
+      "short_title": "Ivy 1-5",
+      "url": "https://payhip.com/b/GRSYa",
+      "description": "Five warm adventures where Ivy, Zara and Mae follow clues, help kindly, create together and turn everyday surprises into wonder.",
       "icon": "heart-o",
-      "cover": "bookshop/big-feelings-calm.png",
+      "cover": "bookshop/ivy-wonder-club-books-01-05.jpg",
       "book_slugs": [
-        "cleo-and-the-calm-down-garden",
-        "poppy-and-the-do-over-day",
-        "rumi-and-the-rippling-feelings",
-        "toby-and-the-too-many-to-dos",
-        "willa-and-the-worry-wobble"
+        "ivy-and-the-tiny-garden-door",
+        "ivy-and-the-lost-birthday-ribbon",
+        "ivy-and-the-kitten-in-the-shed",
+        "ivy-and-the-rainy-day-show",
+        "ivy-and-the-moonflower-mystery"
       ]
     },
     {
-      "slug": "friendship-social-skills",
-      "title": "Friendship & Social Skills",
-      "short_title": "Friendship",
-      "url": "https://payhip.com/b/AGCJX",
-      "description": "Small acts of kindness. The lovely feeling of belonging.",
-      "icon": "users",
-      "cover": "bookshop/friendship-social-skills.png",
+      "slug": "ivy-wonder-club-06-10",
+      "title": "Ivy and the Wonder Club: Books 6-10",
+      "short_title": "Ivy 6-10",
+      "url": "https://payhip.com/b/6XA1t",
+      "description": "Five thoughtful adventures about patient kindness, repairing problems, strengthening ideas and making room for everyone.",
+      "icon": "star-o",
+      "cover": "bookshop/ivy-wonder-club-books-06-10.jpg",
       "book_slugs": [
-        "bramble-builds-a-bridge",
-        "mara-and-the-missing-mitten",
-        "nora-finds-her-brave-hello",
-        "pips-pocket-sized-parade",
-        "rory-learns-to-take-turns"
+        "ivy-and-the-very-shy-pony",
+        "ivy-and-the-seaside-treasure-trail",
+        "ivy-and-the-friendship-fix",
+        "ivy-and-the-star-lanterns",
+        "ivy-and-the-wonder-club-fair"
       ]
     },
     {
-      "slug": "early-learning-nature",
-      "title": "Early Learning & Nature",
-      "short_title": "Nature & learning",
-      "url": "https://payhip.com/b/VTYcL",
-      "description": "Count, notice, and explore the wonders just outside the door.",
+      "slug": "leo-discovery-crew-01-05",
+      "title": "Leo and the Discovery Crew: Books 1-5",
+      "short_title": "Leo 1-5",
+      "url": "https://payhip.com/b/AuFbo",
+      "description": "Five lively adventures where Leo and the crew build, investigate, test ideas, adapt their plans and keep trying together.",
+      "icon": "compass",
+      "cover": "bookshop/leo-discovery-crew-books-01-05.jpg",
+      "book_slugs": [
+        "leo-and-the-wobbly-treehouse",
+        "leo-and-the-lost-little-robot",
+        "leo-and-the-dinosaur-footprints",
+        "leo-and-the-great-mud-run",
+        "leo-and-the-kite-that-wouldnt-fly"
+      ]
+    },
+    {
+      "slug": "leo-discovery-crew-06-10",
+      "title": "Leo and the Discovery Crew: Books 6-10",
+      "short_title": "Leo 6-10",
+      "url": "https://payhip.com/b/TDEy7",
+      "description": "Five nature-rich investigations where the crew listens, measures, compares, observes and gives each clue time to appear.",
       "icon": "leaf",
-      "cover": "bookshop/early-learning-nature.png",
+      "cover": "bookshop/leo-discovery-crew-books-06-10.jpg",
       "book_slugs": [
-        "luca-and-the-leafy-little-collection",
-        "marnie-and-the-butterfly-garden",
-        "mina-and-the-long-shadow",
-        "tavi-and-the-tiny-tidepool",
-        "tilly-bilby-counts-to-ten"
-      ]
-    },
-    {
-      "slug": "confidence-growth-resilience",
-      "title": "Confidence, Growth & Resilience",
-      "short_title": "Growing brave",
-      "url": "https://payhip.com/b/k14z0",
-      "description": "Make room for brave tries, new ideas, and unexpected adventures.",
-      "icon": "sun-o",
-      "cover": "bookshop/confidence-growth-resilience.png",
-      "book_slugs": [
-        "ollie-and-the-quiet-song",
-        "penny-and-the-perfect-puddle",
-        "saffy-and-the-sky-high-kite",
-        "the-seed-that-wanted-to-see-the-world",
-        "wally-and-the-rainy-day-plan"
+        "leo-and-the-secret-of-the-singing-pond",
+        "leo-and-the-compass-that-spun-around",
+        "leo-and-the-rain-gauge-mystery",
+        "leo-and-the-shadow-that-moved",
+        "leo-and-the-seeds-that-wouldnt-sprout"
       ]
     }
   ],
   "books": [
     {
-      "slug": "bramble-builds-a-bridge",
-      "title": "Bramble Builds a Bridge",
-      "url": "https://payhip.com/b/UT0FS",
-      "description": "A little beaver discovers how asking for help can bring a whole community together.",
-      "collection": "friendship-social-skills",
-      "cover": "bookshop/bramble-builds-a-bridge.png"
+      "slug": "ivy-and-the-tiny-garden-door",
+      "title": "Ivy and the Tiny Garden Door",
+      "series": "Ivy and the Wonder Club",
+      "book_number": 1,
+      "url": "https://payhip.com/b/BRYgG",
+      "description": "A tiny violet door invites Ivy, Zara and Mae to look closely, follow handmade clues and create something wonderful together.",
+      "themes": "friendship observation respectful investigation imaginative design",
+      "collection": "ivy-wonder-club-01-05",
+      "cover": "bookshop/ivy-and-the-tiny-garden-door.jpg"
     },
     {
-      "slug": "mara-and-the-missing-mitten",
-      "title": "Mara and the Missing Mitten",
-      "url": "https://payhip.com/b/4kS5m",
-      "description": "A snowy woodland search full of careful noticing, helpful friends, and cosy surprises.",
-      "collection": "friendship-social-skills",
-      "cover": "bookshop/mara-and-the-missing-mitten.png"
+      "slug": "ivy-and-the-lost-birthday-ribbon",
+      "title": "Ivy and the Lost Birthday Ribbon",
+      "series": "Ivy and the Wonder Club",
+      "book_number": 2,
+      "url": "https://payhip.com/b/cUIFC",
+      "description": "A gust carries Mae's birthday ribbon away, so the Wonder Club follows fibres, loops and wind clues without blaming Button.",
+      "themes": "following evidence avoiding blame wind teamwork reuse",
+      "collection": "ivy-wonder-club-01-05",
+      "cover": "bookshop/ivy-and-the-lost-birthday-ribbon.jpg"
     },
     {
-      "slug": "milo-and-the-moon",
-      "title": "Milo and the Moon",
-      "url": "https://payhip.com/b/CzXQv",
-      "description": "Join Milo and a wide-awake moon on a gentle journey towards a sleepy goodnight.",
-      "collection": "bedtime-sleep-stories",
-      "cover": "bookshop/milo-and-the-moon.png"
+      "slug": "ivy-and-the-kitten-in-the-shed",
+      "title": "Ivy and the Kitten in the Shed",
+      "series": "Ivy and the Wonder Club",
+      "book_number": 3,
+      "url": "https://payhip.com/b/QBZqU",
+      "description": "With Gran's help, the Wonder Club uses soft voices, slow steps and patient kindness to help a frightened kitten feel safe.",
+      "themes": "animal care trust observation patience asking an adult for help",
+      "collection": "ivy-wonder-club-01-05",
+      "cover": "bookshop/ivy-and-the-kitten-in-the-shed.jpg"
     },
     {
-      "slug": "mina-and-the-long-shadow",
-      "title": "Mina and the Long Shadow",
-      "url": "https://payhip.com/b/D0Xk8",
-      "description": "A gentle adventure about curiosity, courage, and seeing something familiar in a new way.",
-      "collection": "early-learning-nature",
-      "cover": "bookshop/mina-and-the-long-shadow.png"
+      "slug": "ivy-and-the-rainy-day-show",
+      "title": "Ivy and the Rainy-Day Show",
+      "series": "Ivy and the Wonder Club",
+      "book_number": 4,
+      "url": "https://payhip.com/b/gFySr",
+      "description": "Rain cancels the picnic, so Ivy, Zara and Mae turn Gran's sitting room into a theatre and make a new kind of fun.",
+      "themes": "adapting to change creativity performance teamwork confidence",
+      "collection": "ivy-wonder-club-01-05",
+      "cover": "bookshop/ivy-and-the-rainy-day-show.jpg"
     },
     {
-      "slug": "ollie-and-the-quiet-song",
-      "title": "Ollie and the Quiet Song",
-      "url": "https://payhip.com/b/9jkX7",
-      "description": "An underwater story about listening, belonging, and making room for every voice.",
-      "collection": "confidence-growth-resilience",
-      "cover": "bookshop/ollie-and-the-quiet-song.png"
+      "slug": "ivy-and-the-moonflower-mystery",
+      "title": "Ivy and the Moonflower Mystery",
+      "series": "Ivy and the Wonder Club",
+      "book_number": 5,
+      "url": "https://payhip.com/b/p5B0g",
+      "description": "The Wonder Club waits, watches and records each clue until a closed moonflower welcomes a surprising nighttime visitor.",
+      "themes": "patient observation night-blooming plants nocturnal animals recording evidence",
+      "collection": "ivy-wonder-club-01-05",
+      "cover": "bookshop/ivy-and-the-moonflower-mystery.jpg"
     },
     {
-      "slug": "penny-and-the-perfect-puddle",
-      "title": "Penny and the Perfect Puddle",
-      "url": "https://payhip.com/b/uKIWV",
-      "description": "Find a little rainy-day joy with Penny when things do not go quite to plan.",
-      "collection": "confidence-growth-resilience",
-      "cover": "bookshop/penny-and-the-perfect-puddle.png"
+      "slug": "ivy-and-the-very-shy-pony",
+      "title": "Ivy and the Very Shy Pony",
+      "series": "Ivy and the Wonder Club",
+      "book_number": 6,
+      "url": "https://payhip.com/b/h6LR7",
+      "description": "The Wonder Club learns to read Willow's body language, create a quiet space and let trust grow at the shy pony's pace.",
+      "themes": "animal body language safe interaction patience reassurance quiet courage",
+      "collection": "ivy-wonder-club-06-10",
+      "cover": "bookshop/ivy-and-the-very-shy-pony.jpg"
     },
     {
-      "slug": "pips-pocket-sized-parade",
-      "title": "Pip's Pocket-Sized Parade",
-      "url": "https://payhip.com/b/iRmSb",
-      "description": "A cheerful celebration of belonging and the special things each friend can share.",
-      "collection": "friendship-social-skills",
-      "cover": "bookshop/pips-pocket-sized-parade.png"
+      "slug": "ivy-and-the-seaside-treasure-trail",
+      "title": "Ivy and the Seaside Treasure Trail",
+      "series": "Ivy and the Wonder Club",
+      "book_number": 7,
+      "url": "https://payhip.com/b/Q8ZUC",
+      "description": "At Seaglass Bay, the Wonder Club compares tracks and follows a repeating pattern along a safe seaside trail.",
+      "themes": "comparing tracks patterns shoreline safety caring for natural treasures",
+      "collection": "ivy-wonder-club-06-10",
+      "cover": "bookshop/ivy-and-the-seaside-treasure-trail.jpg"
     },
     {
-      "slug": "saffy-and-the-sky-high-kite",
-      "title": "Saffy and the Sky-High Kite",
-      "url": "https://payhip.com/b/hwPSK",
-      "description": "A gentle story about patience, listening, and finding your own way.",
-      "collection": "confidence-growth-resilience",
-      "cover": "bookshop/saffy-and-the-sky-high-kite.png"
+      "slug": "ivy-and-the-friendship-fix",
+      "title": "Ivy and the Friendship Fix",
+      "series": "Ivy and the Wonder Club",
+      "book_number": 8,
+      "url": "https://payhip.com/b/2I7Yr",
+      "description": "A paint spill becomes a misunderstanding until the Wonder Club pauses, asks, listens and repairs the artwork and hurt feelings.",
+      "themes": "misunderstandings listening apologies shared repair friendship",
+      "collection": "ivy-wonder-club-06-10",
+      "cover": "bookshop/ivy-and-the-friendship-fix.jpg"
     },
     {
-      "slug": "the-seed-that-wanted-to-see-the-world",
-      "title": "The Seed That Wanted to See the World",
-      "url": "https://payhip.com/b/tqJum",
-      "description": "A hopeful little adventure about patience, change, and finding where you belong.",
-      "collection": "confidence-growth-resilience",
-      "cover": "bookshop/the-seed-that-wanted-to-see-the-world.png"
+      "slug": "ivy-and-the-star-lanterns",
+      "title": "Ivy and the Star Lanterns",
+      "series": "Ivy and the Wonder Club",
+      "book_number": 9,
+      "url": "https://payhip.com/b/BqY2y",
+      "description": "After a gust damages the festival display, the Wonder Club transforms torn materials into stronger patchwork stars.",
+      "themes": "resilience safe making inspection creative reuse stronger design",
+      "collection": "ivy-wonder-club-06-10",
+      "cover": "bookshop/ivy-and-the-star-lanterns.jpg"
     },
     {
-      "slug": "tilly-bilby-counts-to-ten",
-      "title": "Tilly Bilby Counts to Ten",
-      "url": "https://payhip.com/b/b642y",
-      "description": "Count from one to ten with Tilly and discover the little wonders of the Australian bush.",
-      "collection": "early-learning-nature",
-      "cover": "bookshop/tilly-bilby-counts-to-ten.png"
+      "slug": "ivy-and-the-wonder-club-fair",
+      "title": "Ivy and the Wonder Club Fair",
+      "series": "Ivy and the Wonder Club",
+      "book_number": 10,
+      "url": "https://payhip.com/b/n2bQS",
+      "description": "The Wonder Club shares the work, opens the pathways and makes room for every contribution at its biggest event yet.",
+      "themes": "inclusive planning responsibility cooperation community contribution",
+      "collection": "ivy-wonder-club-06-10",
+      "cover": "bookshop/ivy-and-the-wonder-club-fair.jpg"
     },
     {
-      "slug": "cleo-and-the-calm-down-garden",
-      "title": "Cleo and the Calm-Down Garden",
-      "url": "https://payhip.com/b/P1YC3",
-      "description": "A warm, reassuring story that makes space for big feelings and moments of calm.",
-      "collection": "big-feelings-calm",
-      "cover": "bookshop/cleo-and-the-calm-down-garden.png"
+      "slug": "leo-and-the-wobbly-treehouse",
+      "title": "Leo and the Wobbly Treehouse",
+      "series": "Leo and the Discovery Crew",
+      "book_number": 1,
+      "url": "https://payhip.com/b/adgpQ",
+      "description": "One wobbly corner puts a big treehouse plan to the test. Can the Discovery Crew measure, think and try together?",
+      "themes": "teamwork measuring patient problem-solving building safely",
+      "collection": "leo-discovery-crew-01-05",
+      "cover": "bookshop/leo-and-the-wobbly-treehouse.jpg"
     },
     {
-      "slug": "marnie-and-the-butterfly-garden",
-      "title": "Marnie and the Butterfly Garden",
-      "url": "https://payhip.com/b/f1qyA",
-      "description": "A gentle garden adventure filled with curiosity, patience, and butterfly wonder.",
-      "collection": "early-learning-nature",
-      "cover": "bookshop/marnie-and-the-butterfly-garden.png"
+      "slug": "leo-and-the-lost-little-robot",
+      "title": "Leo and the Lost Little Robot",
+      "series": "Leo and the Discovery Crew",
+      "book_number": 2,
+      "url": "https://payhip.com/b/AJ246",
+      "description": "When the crew's homemade robot rolls away, Leo and his friends follow tracks, sounds and careful clues to bring Bip home.",
+      "themes": "logical thinking observation listening testing learning from mistakes",
+      "collection": "leo-discovery-crew-01-05",
+      "cover": "bookshop/leo-and-the-lost-little-robot.jpg"
     },
     {
-      "slug": "nell-and-the-nighttime-nest",
-      "title": "Nell and the Nighttime Nest",
-      "url": "https://payhip.com/b/lKXLe",
-      "description": "Settle into a cosy nest with a comforting story for the end of the day.",
-      "collection": "bedtime-sleep-stories",
-      "cover": "bookshop/nell-and-the-nighttime-nest.png"
+      "slug": "leo-and-the-dinosaur-footprints",
+      "title": "Leo and the Dinosaur Footprints",
+      "series": "Leo and the Discovery Crew",
+      "book_number": 3,
+      "url": "https://payhip.com/b/wEIgJ",
+      "description": "A giant three-toed track appears beside Willow Creek, and the crew measures, compares and revises its first big idea.",
+      "themes": "observation evidence revising an idea respecting wildlife",
+      "collection": "leo-discovery-crew-01-05",
+      "cover": "bookshop/leo-and-the-dinosaur-footprints.jpg"
     },
     {
-      "slug": "nora-finds-her-brave-hello",
-      "title": "Nora Finds Her Brave Hello",
-      "url": "https://payhip.com/b/OUYof",
-      "description": "A warm little story about finding the courage to say hello and make a new friend.",
-      "collection": "friendship-social-skills",
-      "cover": "bookshop/nora-finds-her-brave-hello.png"
+      "slug": "leo-and-the-great-mud-run",
+      "title": "Leo and the Great Mud Run",
+      "series": "Leo and the Discovery Crew",
+      "book_number": 4,
+      "url": "https://payhip.com/b/WMB9X",
+      "description": "Rain turns the obstacle course into a muddy challenge, so Leo and his friends adapt their plan and finish together.",
+      "themes": "persistence balance adapting a plan finishing together",
+      "collection": "leo-discovery-crew-01-05",
+      "cover": "bookshop/leo-and-the-great-mud-run.jpg"
     },
     {
-      "slug": "rory-learns-to-take-turns",
-      "title": "Rory Learns to Take Turns",
-      "url": "https://payhip.com/b/ojPFQ",
-      "description": "A playful story about sharing, waiting, and making playtime fun for everyone.",
-      "collection": "friendship-social-skills",
-      "cover": "bookshop/rory-learns-to-take-turns.png"
+      "slug": "leo-and-the-kite-that-wouldnt-fly",
+      "title": "Leo and the Kite That Wouldn't Fly",
+      "series": "Leo and the Discovery Crew",
+      "book_number": 5,
+      "url": "https://payhip.com/b/yrbDq",
+      "description": "The crew changes one thing at a time as they test the wind, adjust their colourful kite and try again.",
+      "themes": "testing ideas kite science patience shared problem-solving",
+      "collection": "leo-discovery-crew-01-05",
+      "cover": "bookshop/leo-and-the-kite-that-wouldnt-fly.jpg"
     },
     {
-      "slug": "rumi-and-the-rippling-feelings",
-      "title": "Rumi and the Rippling Feelings",
-      "url": "https://payhip.com/b/nArtZ",
-      "description": "A gentle story for exploring feelings together, one little ripple at a time.",
-      "collection": "big-feelings-calm",
-      "cover": "bookshop/rumi-and-the-rippling-feelings.png"
+      "slug": "leo-and-the-secret-of-the-singing-pond",
+      "title": "Leo and the Secret of the Singing Pond",
+      "series": "Leo and the Discovery Crew",
+      "book_number": 6,
+      "url": "https://payhip.com/b/s1Voz",
+      "description": "A mysterious note rises from the pond at dusk, so the crew listens closely for a camouflaged nighttime singer.",
+      "themes": "listening frog calls camouflage habitats respecting wildlife",
+      "collection": "leo-discovery-crew-06-10",
+      "cover": "bookshop/leo-and-the-secret-of-the-singing-pond.jpg"
     },
     {
-      "slug": "the-little-lantern-learns-to-sleep",
-      "title": "The Little Lantern Learns to Sleep",
-      "url": "https://payhip.com/b/cXYE5",
-      "description": "A reassuring bedtime adventure with a little lantern learning to rest.",
-      "collection": "bedtime-sleep-stories",
-      "cover": "bookshop/the-little-lantern-learns-to-sleep.png"
+      "slug": "leo-and-the-compass-that-spun-around",
+      "title": "Leo and the Compass That Spun Around",
+      "series": "Leo and the Discovery Crew",
+      "book_number": 7,
+      "url": "https://payhip.com/b/wXe6y",
+      "description": "A spinning compass interrupts a treasure trail, and the crew tests what might be changing the needle.",
+      "themes": "compasses magnets fair testing direction",
+      "collection": "leo-discovery-crew-06-10",
+      "cover": "bookshop/leo-and-the-compass-that-spun-around.jpg"
     },
     {
-      "slug": "toby-and-the-too-many-to-dos",
-      "title": "Toby and the Too-Many-To-Dos",
-      "url": "https://payhip.com/b/Akx8d",
-      "description": "An encouraging story for little readers when the day feels a bit too full.",
-      "collection": "big-feelings-calm",
-      "cover": "bookshop/toby-and-the-too-many-to-dos.png"
+      "slug": "leo-and-the-rain-gauge-mystery",
+      "title": "Leo and the Rain Gauge Mystery",
+      "series": "Leo and the Discovery Crew",
+      "book_number": 8,
+      "url": "https://payhip.com/b/YqF8N",
+      "description": "Two matching rain gauges disagree, so the crew checks their placement, the wind and the rules of fair measurement.",
+      "themes": "rain gauges wind fair comparisons careful measurement",
+      "collection": "leo-discovery-crew-06-10",
+      "cover": "bookshop/leo-and-the-rain-gauge-mystery.jpg"
     },
     {
-      "slug": "wally-and-the-rainy-day-plan",
-      "title": "Wally and the Rainy-Day Plan",
-      "url": "https://payhip.com/b/vtfId",
-      "description": "A cosy, cheerful reminder that a change of plans can bring a new kind of fun.",
-      "collection": "confidence-growth-resilience",
-      "cover": "bookshop/wally-and-the-rainy-day-plan.png"
+      "slug": "leo-and-the-shadow-that-moved",
+      "title": "Leo and the Shadow That Moved",
+      "series": "Leo and the Discovery Crew",
+      "book_number": 9,
+      "url": "https://payhip.com/b/lgBXe",
+      "description": "The crew marks Leo's morning shadow with chalk, waits and looks again to see how sunlight changes across the day.",
+      "themes": "shadows sunlight Earth rotation repeated observation",
+      "collection": "leo-discovery-crew-06-10",
+      "cover": "bookshop/leo-and-the-shadow-that-moved.jpg"
     },
     {
-      "slug": "willa-and-the-worry-wobble",
-      "title": "Willa and the Worry-Wobble",
-      "url": "https://payhip.com/b/ikh9f",
-      "description": "Name a worry, take a breath, and find courage in small steps with Willa.",
-      "collection": "big-feelings-calm",
-      "cover": "bookshop/willa-and-the-worry-wobble.png"
-    },
-    {
-      "slug": "koa-and-the-nighttime-sounds",
-      "title": "Koa and the Nighttime Sounds",
-      "url": "https://payhip.com/b/MrW1e",
-      "description": "Listen to the night with Koa in a gentle story for winding down together.",
-      "collection": "bedtime-sleep-stories",
-      "cover": "bookshop/koa-and-the-nighttime-sounds.png"
-    },
-    {
-      "slug": "poppy-and-the-do-over-day",
-      "title": "Poppy and the Do-Over Day",
-      "url": "https://payhip.com/b/iAvgq",
-      "description": "A reassuring little story about big feelings and the chance to try again.",
-      "collection": "big-feelings-calm",
-      "cover": "bookshop/poppy-and-the-do-over-day.png"
-    },
-    {
-      "slug": "luca-and-the-leafy-little-collection",
-      "title": "Luca and the Leafy Little Collection",
-      "url": "https://payhip.com/b/Az42O",
-      "description": "A curious little nature adventure celebrating the treasures all around us.",
-      "collection": "early-learning-nature",
-      "cover": "bookshop/luca-and-the-leafy-little-collection.png"
-    },
-    {
-      "slug": "tavi-and-the-tiny-tidepool",
-      "title": "Tavi and the Tiny Tidepool",
-      "url": "https://payhip.com/b/NmpCr",
-      "description": "Explore a tiny tidepool and discover a world of little coastal wonders.",
-      "collection": "early-learning-nature",
-      "cover": "bookshop/tavi-and-the-tiny-tidepool.png"
-    },
-    {
-      "slug": "mimi-and-the-one-more-story-moon",
-      "title": "Mimi and the One-More-Story Moon",
-      "url": "https://payhip.com/b/3l6oV",
-      "description": "A cosy bedtime tale for little readers who always ask for one more story.",
-      "collection": "bedtime-sleep-stories",
-      "cover": "bookshop/mimi-and-the-one-more-story-moon.png"
+      "slug": "leo-and-the-seeds-that-wouldnt-sprout",
+      "title": "Leo and the Seeds That Wouldn't Sprout",
+      "series": "Leo and the Discovery Crew",
+      "book_number": 10,
+      "url": "https://payhip.com/b/WHpdR",
+      "description": "Three bean seeds seem to be doing nothing until the crew learns that important growth can begin where nobody can see it.",
+      "themes": "germination plant needs observation patience unseen change",
+      "collection": "leo-discovery-crew-06-10",
+      "cover": "bookshop/leo-and-the-seeds-that-wouldnt-sprout.jpg"
     }
   ]
 }

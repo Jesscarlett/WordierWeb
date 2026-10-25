@@ -267,8 +267,45 @@
 
 .ws-collections {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 21px;
+}
+
+.ws-collections--5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.ws-collection-group + .ws-collection-group {
+  margin-top: 70px;
+  padding-top: 62px;
+  border-top: 1px solid var(--ws-line);
+}
+
+.ws-collection-group-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 28px;
+  margin-bottom: 25px;
+}
+
+.ws-collection-group-heading h3 {
+  margin: 0 0 8px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 29px;
+  line-height: 1.2;
+}
+
+.ws-collection-group-heading p:not(.ws-eyebrow) {
+  max-width: 620px;
+  margin: 0;
+  color: var(--ws-muted);
+  font-size: 13px;
+}
+
+.ws-collection-group-heading .ws-text-link {
+  flex-shrink: 0;
+  margin-bottom: 4px;
 }
 
 .ws-collection {
@@ -360,6 +397,99 @@
 .ws-library {
   background: #fffdf8;
   border-block: 1px solid var(--ws-line);
+}
+
+.ws-library-paths {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.ws-library-path {
+  display: grid;
+  grid-template-columns: .95fr 1.05fr;
+  min-width: 0;
+  min-height: 330px;
+  overflow: hidden;
+  border: 1px solid var(--ws-line);
+  border-radius: 18px;
+  background: var(--ws-cream);
+  transition: transform .2s, box-shadow .2s;
+}
+
+.ws-library-path:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 45px #233b3120;
+}
+
+.ws-library-path-art {
+  position: relative;
+  min-height: 330px;
+  overflow: hidden;
+  background: #e7efe8;
+}
+
+.ws-library-path--original .ws-library-path-art {
+  background: #eee7dd;
+}
+
+.ws-library-path-art::before {
+  content: "";
+  position: absolute;
+  inset: 12% 8%;
+  border-radius: 50%;
+  background: #fffdf870;
+}
+
+.ws-library-path-art img {
+  position: absolute;
+  width: 66%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 5px;
+  box-shadow: 3px 8px 22px #1f342b35;
+}
+
+.ws-library-path-art img:first-child {
+  left: 4%;
+  top: 11%;
+  transform: rotate(-8deg);
+}
+
+.ws-library-path-art img:last-child {
+  right: 2%;
+  bottom: 8%;
+  transform: rotate(7deg);
+}
+
+.ws-library-path-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 34px 30px;
+}
+
+.ws-library-path-copy h3 {
+  margin: 0 0 14px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(27px, 2.6vw, 38px);
+  line-height: 1.08;
+}
+
+.ws-library-path-copy > p:not(.ws-eyebrow) {
+  margin: 0 0 25px;
+  color: var(--ws-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.ws-library-path-copy strong {
+  margin-top: auto;
+  font-size: 12px;
+}
+
+.ws-library-path-copy strong span {
+  margin-left: 8px;
 }
 
 .ws-page :is(section, .ws-library)[id] {
@@ -722,8 +852,11 @@
   .ws-book-fan { height: 340px; }
   .ws-fan-front { top: 94px; }
   .ws-collections { gap: 16px; }
+  .ws-collections--5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .ws-collection h3 { font-size: 18px; }
   .ws-book-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ws-library-path { grid-template-columns: 1fr; }
+  .ws-library-path-art { min-height: 270px; }
   .ws-promo-panel { padding: 38px 28px; gap: 30px; }
   .ws-promo-art { height: 315px; }
 }
@@ -744,9 +877,11 @@
   .ws-section-heading > p br { display: none; }
   .ws-collections { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 20px; }
   .ws-collection h3 { font-size: 23px; }
-  .ws-collection:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 22px; align-items: start; }
-  .ws-collection:last-child .ws-collection-art { grid-row: 1 / 5; }
-  .ws-collection:last-child h3 { margin-top: 0; }
+  .ws-collections--5 .ws-collection:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 22px; align-items: start; }
+  .ws-collections--5 .ws-collection:last-child .ws-collection-art { grid-row: 1 / 5; }
+  .ws-collections--5 .ws-collection:last-child h3 { margin-top: 0; }
+  .ws-collection-group-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .ws-library-paths { grid-template-columns: 1fr 1fr; }
   .ws-steps { gap: 24px; }
   .ws-faq { gap: 30px; }
   .ws-promo-panel { grid-template-columns: 1fr; padding: 32px 25px 44px; gap: 30px; }
@@ -768,8 +903,13 @@
   .ws-collections { gap: 24px 14px; }
   .ws-collection h3 { font-size: 19px; }
   .ws-collection > p { font-size: 11px; }
-  .ws-collection:last-child { display: flex; grid-column: auto; }
-  .ws-collection:last-child h3 { margin-top: 18px; }
+  .ws-collections--5 .ws-collection:last-child { display: flex; grid-column: auto; }
+  .ws-collections--5 .ws-collection:last-child h3 { margin-top: 18px; }
+  .ws-collection-group + .ws-collection-group { margin-top: 50px; padding-top: 44px; }
+  .ws-library-paths { grid-template-columns: 1fr; }
+  .ws-library-path { grid-template-columns: 1fr; min-height: 0; }
+  .ws-library-path-art { min-height: 260px; }
+  .ws-library-path-copy { padding: 27px 23px; }
   .ws-book-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 14px; }
   .ws-book-cover { padding: 7px; }
   .ws-book h3 { font-size: 19px; }
@@ -800,6 +940,8 @@
 @media (max-width: 359px) {
   .ws-hero h1 { font-size: 45px; }
   .ws-book-grid, .ws-collections { grid-template-columns: 1fr; }
+  .ws-library-path { grid-template-columns: 1fr; }
+  .ws-library-path-art { min-height: 245px; }
   .ws-book-fan { height: 260px; }
   .ws-promo-art { height: 245px; }
 }

@@ -11,6 +11,21 @@
 <link rel="canonical" href="https://www.wordier.com.au{{ canonical_path }}">
 <meta name="theme-color" content="#fbf7ef">
 <link rel="stylesheet" href="{% static 'bookshop/bookshop.css' %}">
+{% if page_kind == 'main' %}
+<style>
+  .ws-free-samples { background: #fffdf8; border-block: 1px solid var(--ws-line); }
+  .ws-free-samples .ws-library-path:first-child .ws-library-path-art { background: #eee7dd; }
+  .ws-free-samples .ws-library-path:last-child .ws-library-path-art { background: #e7efe8; }
+  .ws-free-samples .ws-library-path-art img:only-child { left: 50%; top: 50%; width: 78%; transform: translate(-50%, -50%) rotate(-5deg); }
+  .ws-free-samples .ws-library-path:last-child .ws-library-path-art img:only-child { transform: translate(-50%, -50%) rotate(5deg); }
+  .ws-free-badge { position: absolute; top: 14px; left: 14px; z-index: 2; padding: 6px 9px; border-radius: 5px; background: #fffdf5; color: var(--ws-ink); font-size: 9px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+  .ws-free-features { display: flex; flex-wrap: wrap; gap: 7px; margin: -8px 0 18px; padding: 0; list-style: none; }
+  .ws-free-features li { padding: 5px 8px; border-radius: 12px; background: #edf0e7; color: #506054; font-size: 9px; font-weight: 700; }
+  .ws-free-download { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: auto; padding-top: 13px; border-top: 1px solid var(--ws-line); font-size: 12px; font-weight: 800; }
+  .ws-free-download i { color: var(--ws-rust); }
+  .ws-free-note { margin: 22px 0 0; color: var(--ws-muted); font-size: 10px; text-align: center; }
+</style>
+{% endif %}
 {% endblock %}
 
 {% block content %}
@@ -23,6 +38,7 @@
     </a>
 
     <nav aria-label="Bookshop navigation">
+      {% if page_kind == 'main' %}<a href="#free-books">Free books</a>{% endif %}
       <a href="{% url 'bookshop' %}#collections">Collections</a>
       <a href="{% url 'bookshop_leo_ivy' %}#stories">Leo &amp; Ivy</a>
       <a href="{% url 'bookshop_originals' %}#stories">Original books</a>
@@ -138,6 +154,71 @@
     </ul>
 
   </div>
+
+
+  {% if page_kind == 'main' %}
+  <section class="ws-free-samples" id="free-books" aria-labelledby="free-books-title">
+    <div class="site-shell ws-section">
+      <div class="ws-section-heading">
+        <div>
+          <p class="ws-eyebrow">Two bookshelves. Two complete samples.</p>
+          <h2 id="free-books-title">Try a free story from each shelf.</h2>
+        </div>
+        <p>
+          No checkout. No sign-up.<br>
+          Download a PDF and start reading.
+        </p>
+      </div>
+
+      <div class="ws-library-paths">
+        <article class="ws-library-path">
+          <a class="ws-library-path-art" href="{% static 'bookshop/free/nori-and-the-sleepy-breeze.pdf' %}" download aria-label="Download Nori and the Sleepy Breeze free PDF">
+            <img src="{% static 'bookshop/free/nori-and-the-sleepy-breeze.png' %}" alt="Nori and the Sleepy Breeze eBook cover" width="850" height="850" loading="lazy">
+            <span class="ws-free-badge">Free complete eBook</span>
+          </a>
+          <div class="ws-library-path-copy">
+            <p class="ws-eyebrow">Original books · Ages 3–6</p>
+            <h3>Nori and the Sleepy Breeze</h3>
+            <p>A soft, rhythmic goodnight story with a tiny quokka, a patchwork blanket and one slow, sleepy breath.</p>
+            <ul class="ws-free-features" aria-label="Nori book features">
+              <li>Gentle read-aloud</li>
+              <li>24 illustrated pages</li>
+            </ul>
+            <a class="ws-free-download" href="{% static 'bookshop/free/nori-and-the-sleepy-breeze.pdf' %}" download>
+              Download free PDF
+              <i class="fa fa-download" aria-hidden="true"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="ws-library-path">
+          <a class="ws-library-path-art" href="{% static 'bookshop/free/leo-and-the-puddle-that-disappeared.pdf' %}" download aria-label="Download Leo and the Puddle That Disappeared free PDF">
+            <img src="{% static 'bookshop/free/leo-and-the-puddle-that-disappeared.png' %}" alt="Leo and the Puddle That Disappeared eBook cover" width="850" height="850" loading="lazy">
+            <span class="ws-free-badge">Free complete eBook</span>
+          </a>
+          <div class="ws-library-path-copy">
+            <p class="ws-eyebrow">Leo &amp; Ivy · Ages 5–6</p>
+            <h3>Leo and the Puddle That Disappeared</h3>
+            <p>A sunny Discovery Crew mystery about evaporation, fair tests and the clues left by a shrinking puddle.</p>
+            <ul class="ws-free-features" aria-label="Leo book features">
+              <li>20 illustrated pages</li>
+              <li>Words, questions + activity</li>
+            </ul>
+            <a class="ws-free-download" href="{% static 'bookshop/free/leo-and-the-puddle-that-disappeared.pdf' %}" download>
+              Download free PDF
+              <i class="fa fa-download" aria-hidden="true"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <p class="ws-free-note">
+        <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+        Both downloads are complete digital PDF eBooks for personal reading.
+      </p>
+    </div>
+  </section>
+  {% endif %}
 
 
   {% if page_kind == 'main' %}

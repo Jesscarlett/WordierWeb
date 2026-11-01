@@ -827,6 +827,39 @@
   left: 23%;
 }
 
+.ws-promo .ws-promo-art--all-books img {
+  width: 47%;
+  max-width: 245px;
+}
+
+.ws-fan-original-one {
+  left: 0;
+  top: 24px;
+  z-index: 1;
+  transform: rotate(-10deg);
+}
+
+.ws-fan-original-two {
+  left: 9%;
+  top: 104px;
+  z-index: 3;
+  transform: rotate(-4deg);
+}
+
+.ws-fan-series-one {
+  right: 0;
+  top: 20px;
+  z-index: 1;
+  transform: rotate(10deg);
+}
+
+.ws-fan-series-two {
+  right: 9%;
+  top: 100px;
+  z-index: 4;
+  transform: rotate(4deg);
+}
+
 .ws-art-caption {
   position: absolute;
   left: 50%;
@@ -927,6 +960,15 @@
   .ws-promo-art { height: 280px; }
   .ws-promo .ws-fan-front { top: 70px; }
   .ws-promo h2 { font-size: 36px; }
+
+  .ws-promo .ws-promo-art--all-books img {
+    width: 48%;
+  }
+
+  .ws-promo-art--all-books .ws-fan-original-one { top: 18px; }
+  .ws-promo-art--all-books .ws-fan-original-two { top: 82px; }
+  .ws-promo-art--all-books .ws-fan-series-one { top: 15px; }
+  .ws-promo-art--all-books .ws-fan-series-two { top: 78px; }
 
   .ws-promo .ws-art-caption {
     bottom: 0;

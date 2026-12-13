@@ -1,4 +1,5 @@
 from django.urls import path
+from django.views.generic import TemplateView
 from . import views
 from .views import get_next_word
 from dictionary.sitemaps import StaticViewSitemap
@@ -10,6 +11,7 @@ sitemaps = {
 
 urlpatterns = [
     path('', views.home, name='home'),
+    path('vocabulary', TemplateView.as_view(template_name='vocabulary.html'), name='vocabulary'),
     path('dictionary', views.dict_view, name='dict_view'),
     path('pswords', views.junior_senior_words, name='pswords'),
     path('seniorwords', views.senior_words, name='seniorwords'),

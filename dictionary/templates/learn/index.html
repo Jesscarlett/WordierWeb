@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Learn Vocabulary | Wordier{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'learn/learn.css' %}?v=11">
+<link rel="stylesheet" href="{% static 'css/vocabulary-directory.css' %}?v=1">
+{% endblock %}
+{% block content %}
+<div class="learn-page vocabulary-directory">
+  <section class="inner-hero learn-hero">
+    <div class="site-shell learn-hero-content">
+      <span class="eyebrow"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Learn vocabulary</span>
+      <h1 class="inner-title">Choose your next words.</h1>
+      <p class="inner-copy">Choose a course. Learn in short lessons and pick up where you left off.</p>
+    </div>
+  </section>
+  <section class="learn-content" aria-label="Vocabulary courses">
+    <div class="site-shell">
+      <div class="learn-course-choices">
+        {% for course in courses %}
+        <article class="feature-card">
+          <span class="feature-icon"><i class="fa {% if course.ready %}fa-leaf{% else %}fa-book{% endif %}" aria-hidden="true"></i></span>
+          <span class="learn-tag">{% if course.planned_lesson_count > course.lesson_count and course.ready %}{{ course.sets|length }} set{{ course.sets|length|pluralize }} available{% elif course.ready %}Ready to learn{% elif course.status == 'preparing' %}In preparation{% else %}Planned{% endif %}</span>
+          <h2>{{ course.label }}</h2>
+          <p>{{ course.description }}</p>
+          {% if course.ready %}
+          <p>{{ course.word_count }} words &middot; {{ course.lesson_count }} short lessons &middot; {{ course.sets|length }} set{{ course.sets|length|pluralize }}</p>
+          {% if course.planned_lesson_count > course.lesson_count %}<p>{{ course.lesson_count }} of {{ course.planned_lesson_count }} planned lessons available.</p>{% endif %}
+          <div class="learn-actions"><a class="btn btn-primary" href="{{ course.url }}">Open {{ course.label }} lessons</a></div>
+          {% else %}
+          <p>{{ course.source_word_count }} words in the existing collection. Guided lessons are not available yet.</p>
+          <div class="learn-actions"><a class="btn btn-secondary" href="{{ course.url }}">About {{ course.label }}</a></div>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </div>
+      <aside class="inner-highlight learn-course-library">
+        <h2>Prefer to explore?</h2>
+        <p>The Word library has reference collections for everyday words, reading and writing.</p>
+        <a class="btn btn-secondary" href="{% url 'vocabulary' %}">Browse word library</a>
+      </aside>
+      <p>Each course keeps its own progress in this browser. No sign-in needed.</p>
+    </div>
+  </section>
+</div>
+{% endblock %}
+{% block feature_strip %}{% endblock %}

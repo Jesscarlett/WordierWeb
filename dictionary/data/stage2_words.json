@@ -1,0 +1,4212 @@
+{
+  "schema_version": 1,
+  "id": "stage-2",
+  "status": "source_audit_only",
+  "source": {
+    "file": "static/700words.json",
+    "sha256": "a8110e60256d1b0e50e5810ff6e0d0d3fded032af07edb594f7455225ebb60d1",
+    "semantic_sha256": "c54d3f7980bfae00783360a2976d6bc41797eecf368df33ed1b03a32649d9ec0"
+  },
+  "words": [
+    {
+      "id": 1,
+      "word": "justice",
+      "meaning": "The quality of being fair and impartial.",
+      "sentence": "The legal system strives to provide justice for all."
+    },
+    {
+      "id": 2,
+      "word": "native",
+      "meaning": "A person born in a particular place or country.",
+      "sentence": "She is a native of the city and knows it well."
+    },
+    {
+      "id": 3,
+      "word": "angle",
+      "meaning": "The space between two lines or surfaces that meet.",
+      "sentence": "An angle is formed by two rays coming together at a point."
+    },
+    {
+      "id": 4,
+      "word": "lawless",
+      "meaning": "Not governed by laws or rules.",
+      "sentence": "The remote area was known for its lawless nature."
+    },
+    {
+      "id": 5,
+      "word": "geologist",
+      "meaning": "A scientist who studies the earth's rocks, minerals, and processes.",
+      "sentence": "Geologists analyze rocks and minerals to understand Earth's history."
+    },
+    {
+      "id": 6,
+      "word": "persuade",
+      "meaning": "To influence or convince someone to believe or do something.",
+      "sentence": "He used logical arguments to persuade his audience to support his cause."
+    },
+    {
+      "id": 7,
+      "word": "generation",
+      "meaning": "A group of individuals born and living at the same time, often sharing similar experiences.",
+      "sentence": "Each generation experiences unique societal shifts and technological advancements."
+    },
+    {
+      "id": 8,
+      "word": "artifact",
+      "meaning": "An object made or used by humans, often of historical or cultural significance.",
+      "sentence": "The museum displayed a collection of ancient artifacts."
+    },
+    {
+      "id": 9,
+      "word": "analyse",
+      "meaning": "To examine something in detail to understand its components and relationships.",
+      "sentence": "Scientists analyse data to uncover patterns and trends."
+    },
+    {
+      "id": 10,
+      "word": "boil",
+      "meaning": "To cook food in boiling water or other liquids.",
+      "sentence": "Boiling water is the first step in many cooking processes."
+    },
+    {
+      "id": 11,
+      "word": "surprised",
+      "meaning": "Taken aback or amazed by something unexpected.",
+      "sentence": "She was pleasantly surprised by the unexpected gift."
+    },
+    {
+      "id": 12,
+      "word": "curious",
+      "meaning": "Eager to learn and know more about the world.",
+      "sentence": "The curious child asked endless questions to satisfy their curiosity."
+    },
+    {
+      "id": 13,
+      "word": "rocket",
+      "meaning": "A vehicle or device used to propel itself by expelling exhaust gases.",
+      "sentence": "Rockets are used to launch satellites and explore space."
+    },
+    {
+      "id": 14,
+      "word": "negative",
+      "meaning": "Not positive; expressing or implying the absence of something.",
+      "sentence": "Her negative attitude affected the overall atmosphere."
+    },
+    {
+      "id": 15,
+      "word": "resolution",
+      "meaning": "A solution or decision to a problem or dispute.",
+      "sentence": "Diplomatic efforts seek peaceful resolutions to international conflicts."
+    },
+    {
+      "id": 16,
+      "word": "brief",
+      "meaning": "Short and to the point.",
+      "sentence": "The meeting was kept brief to cover the main points."
+    },
+    {
+      "id": 17,
+      "word": "context",
+      "meaning": "The circumstances or surroundings that help clarify the meaning of something.",
+      "sentence": "Understanding the context helps interpret the meaning of a word or phrase."
+    },
+    {
+      "id": 18,
+      "word": "decorate",
+      "meaning": "To make something look more attractive by adding things to it.",
+      "sentence": "She loved to decorate her home with colorful artwork."
+    },
+    {
+      "id": 19,
+      "word": "unite",
+      "meaning": "To come together and join as one.",
+      "sentence": "The community came together to unite for a common cause."
+    },
+    {
+      "id": 20,
+      "word": "radiant",
+      "meaning": "Shining brightly and giving off light, often used to describe something that is beautiful or striking.",
+      "sentence": "Her radiant smile lit up the room."
+    },
+    {
+      "id": 21,
+      "word": "profit",
+      "meaning": "The amount earned from a business or investment after expenses have been deducted.",
+      "sentence": "A successful business generates profit by selling goods or services."
+    },
+    {
+      "id": 22,
+      "word": "famous",
+      "meaning": "Well-known or talked about by many people.",
+      "sentence": "The actor became famous after starring in a blockbuster film."
+    },
+    {
+      "id": 23,
+      "word": "multiculturalism",
+      "meaning": "The coexistence and celebration of different cultural groups within a society.",
+      "sentence": "Multiculturalism encourages the coexistence of diverse cultures within a society."
+    },
+    {
+      "id": 24,
+      "word": "molecule",
+      "meaning": "The smallest unit of a substance made up of atoms.",
+      "sentence": "A molecule is made up of atoms bound together."
+    },
+    {
+      "id": 25,
+      "word": "stem",
+      "meaning": "The main structural support of a plant, responsible for transporting water and nutrients.",
+      "sentence": "The stem supports the plant and transports nutrients."
+    },
+    {
+      "id": 26,
+      "word": "canyon",
+      "meaning": "A deep, narrow valley with steep sides, often carved by a river.",
+      "sentence": "The Grand Canyon is a stunning example of erosion creating a deep gorge."
+    },
+    {
+      "id": 27,
+      "word": "texture",
+      "meaning": "The tactile quality or feel of a surface.",
+      "sentence": "The sculpture's smooth texture invited tactile exploration."
+    },
+    {
+      "id": 28,
+      "word": "trial",
+      "meaning": "A formal examination of evidence and arguments in a court of law.",
+      "sentence": "The trial presented evidence and arguments to determine culpability."
+    },
+    {
+      "id": 29,
+      "word": "medication",
+      "meaning": "A substance used to treat or prevent illness.",
+      "sentence": "Taking medication as prescribed by the doctor is important for recovery."
+    },
+    {
+      "id": 30,
+      "word": "pharmacy",
+      "meaning": "A place where prescription medications and over-the-counter drugs are dispensed.",
+      "sentence": "The pharmacy provides prescription medications and over-the-counter drugs."
+    },
+    {
+      "id": 31,
+      "word": "adventure",
+      "meaning": "An exciting and daring experience or journey.",
+      "sentence": "The daring adventurer set out on a journey to discover new lands."
+    },
+    {
+      "id": 32,
+      "word": "mathematics",
+      "meaning": "The study of numbers, shapes, and patterns.",
+      "sentence": "Mathematics plays a fundamental role in various fields."
+    },
+    {
+      "id": 33,
+      "word": "traffic",
+      "meaning": "The movement of vehicles and pedestrians on roads or in public areas.",
+      "sentence": "Heavy traffic during rush hour can lead to long commutes."
+    },
+    {
+      "id": 34,
+      "word": "humanitarian",
+      "meaning": "Concerned with the welfare of others, especially those in need.",
+      "sentence": "The organization's humanitarian efforts provided aid to those in need."
+    },
+    {
+      "id": 35,
+      "word": "overcome",
+      "meaning": "To successfully deal with and conquer challenges.",
+      "sentence": "Despite the challenges, she was determined to overcome any obstacles."
+    },
+    {
+      "id": 36,
+      "word": "kilometer",
+      "meaning": "A unit of length equal to 1,000 meters.",
+      "sentence": "The distance from the city to the beach was several kilometers."
+    },
+    {
+      "id": 37,
+      "word": "culture",
+      "meaning": "The customs, arts, and social institutions of a particular nation or people.",
+      "sentence": "Learning about different cultures helps foster understanding and tolerance."
+    },
+    {
+      "id": 38,
+      "word": "nestle",
+      "meaning": "To settle comfortably and snugly.",
+      "sentence": "The kitten nestled in the cozy blanket for a nap."
+    },
+    {
+      "id": 39,
+      "word": "document",
+      "meaning": "A piece of paper or other material that contains information.",
+      "sentence": "The historian examined an ancient document to learn about the past."
+    },
+    {
+      "id": 40,
+      "word": "community",
+      "meaning": "A group of people who live in the same area and share common interests.",
+      "sentence": "The local community came together for a neighborhood cleanup."
+    },
+    {
+      "id": 41,
+      "word": "constitution",
+      "meaning": "The fundamental laws and principles that govern a country or organization.",
+      "sentence": "The constitution outlines the fundamental principles of a nation's governance."
+    },
+    {
+      "id": 42,
+      "word": "software",
+      "meaning": "Programs and instructions that tell a computer what to do.",
+      "sentence": "Software programs enable computers to perform specific functions."
+    },
+    {
+      "id": 43,
+      "word": "gallery",
+      "meaning": "A space where art or other objects are displayed for public viewing.",
+      "sentence": "The gallery displayed an impressive collection of contemporary artworks."
+    },
+    {
+      "id": 44,
+      "word": "beach",
+      "meaning": "The shore of a body of water, often sandy or rocky.",
+      "sentence": "The sandy beach is the perfect spot to relax and enjoy the ocean."
+    },
+    {
+      "id": 45,
+      "word": "percentage",
+      "meaning": "A portion of a whole expressed as a fraction of 100.",
+      "sentence": "The percentage of students who passed the exam was impressive."
+    },
+    {
+      "id": 46,
+      "word": "unforgettable",
+      "meaning": "Extremely memorable and impossible to forget.",
+      "sentence": "The vacation was an unforgettable experience they cherished."
+    },
+    {
+      "id": 47,
+      "word": "uplifting",
+      "meaning": "Inspiring and encouraging, often used to describe something that gives hope or raises spirits.",
+      "sentence": "Her words of encouragement were always uplifting."
+    },
+    {
+      "id": 48,
+      "word": "measurement",
+      "meaning": "The act of finding the size, length, or amount of something.",
+      "sentence": "Measurement allows us to quantify the world around us."
+    },
+    {
+      "id": 49,
+      "word": "society",
+      "meaning": "A group of people who share a common culture and way of life.",
+      "sentence": "Society's values and norms shape how we interact and live."
+    },
+    {
+      "id": 50,
+      "word": "chronological",
+      "meaning": "Arranged in the order of occurrence in time.",
+      "sentence": "The historical events were presented in chronological order."
+    },
+    {
+      "id": 51,
+      "word": "exercise",
+      "meaning": "Physical activity that helps keep the body strong and healthy.",
+      "sentence": "Regular exercise improves cardiovascular health and boosts mood."
+    },
+    {
+      "id": 52,
+      "word": "political",
+      "meaning": "Relating to the government, laws, and policies of a country or region.",
+      "sentence": "Political decisions and policies shape the direction of a country."
+    },
+    {
+      "id": 53,
+      "word": "steam",
+      "meaning": "To cook food by exposing it to steam from boiling water.",
+      "sentence": "Steaming preserves the nutrients and colors of vegetables."
+    },
+    {
+      "id": 54,
+      "word": "pedestrian",
+      "meaning": "A person traveling on foot, often in a designated walking area.",
+      "sentence": "Pedestrian safety is important, especially in urban areas."
+    },
+    {
+      "id": 55,
+      "word": "abundant",
+      "meaning": "Present in large quantities; plentiful.",
+      "sentence": "The garden was filled with an abundant variety of flowers."
+    },
+    {
+      "id": 56,
+      "word": "fitness",
+      "meaning": "The condition of being physically fit and healthy.",
+      "sentence": "Regular exercise is key to improving physical fitness."
+    },
+    {
+      "id": 57,
+      "word": "unique",
+      "meaning": "One of a kind; distinct from anything else.",
+      "sentence": "Each individual has a unique set of talents and qualities."
+    },
+    {
+      "id": 58,
+      "word": "serene",
+      "meaning": "Peaceful and untroubled, often used to describe a person or place that is calm and tranquil.",
+      "sentence": "The serene lake offered a peaceful escape from the city."
+    },
+    {
+      "id": 59,
+      "word": "blossom",
+      "meaning": "The flower of a plant, especially one that blooms in spring.",
+      "sentence": "In spring, the cherry blossoms created a stunning display of pink."
+    },
+    {
+      "id": 60,
+      "word": "rainforest",
+      "meaning": "A dense, tropical forest with high levels of rainfall and biodiversity.",
+      "sentence": "The Amazon rainforest is known for its rich biodiversity and lush vegetation."
+    },
+    {
+      "id": 61,
+      "word": "frustrated",
+      "meaning": "Feeling annoyed or discouraged due to obstacles or challenges.",
+      "sentence": "He felt frustrated when his efforts didn't yield the expected results."
+    },
+    {
+      "id": 62,
+      "word": "bake",
+      "meaning": "To cook food by surrounding it with dry heat in an oven.",
+      "sentence": "Baking bread requires precision and patience."
+    },
+    {
+      "id": 63,
+      "word": "unselfish",
+      "meaning": "Thinking of others before oneself; selfless.",
+      "sentence": "Her unselfish actions always put the needs of others first."
+    },
+    {
+      "id": 64,
+      "word": "discrimination",
+      "meaning": "Unfair treatment or prejudice against a person or group based on certain characteristics.",
+      "sentence": "Discrimination based on race, gender, or other factors is unjust and harmful."
+    },
+    {
+      "id": 65,
+      "word": "eager",
+      "meaning": "Enthusiastic and excited about something.",
+      "sentence": "The students were eager to start their summer vacation."
+    },
+    {
+      "id": 66,
+      "word": "wonder",
+      "meaning": "A feeling of awe and amazement.",
+      "sentence": "The beauty of the starry sky filled them with a sense of wonder."
+    },
+    {
+      "id": 67,
+      "word": "era",
+      "meaning": "A distinct period of time marked by specific characteristics or events.",
+      "sentence": "The Renaissance era was characterized by a resurgence of art and culture."
+    },
+    {
+      "id": 68,
+      "word": "educate",
+      "meaning": "To teach someone something.",
+      "sentence": "Education plays a vital role in personal growth and development."
+    },
+    {
+      "id": 69,
+      "word": "confuse",
+      "meaning": "To make someone feel uncertain or bewildered.",
+      "sentence": "The complicated instructions can confuse anyone."
+    },
+    {
+      "id": 70,
+      "word": "annoy",
+      "meaning": "To make someone feel upset or irritated.",
+      "sentence": "The constant noise from the construction site began to annoy the neighbors."
+    },
+    {
+      "id": 71,
+      "word": "yearn",
+      "meaning": "To have a strong and intense desire for something.",
+      "sentence": "He yearned for the distant lands he had read about in books."
+    },
+    {
+      "id": 72,
+      "word": "oasis",
+      "meaning": "A place or situation that provides a feeling of relief or refreshment, often used to describe a peaceful and tranquil environment.",
+      "sentence": "The desert oasis provided a welcome respite from the heat."
+    },
+    {
+      "id": 73,
+      "word": "hydration",
+      "meaning": "The process of providing the body with adequate water to maintain health.",
+      "sentence": "Staying hydrated is vital for maintaining bodily functions."
+    },
+    {
+      "id": 74,
+      "word": "vivid",
+      "meaning": "Bright and intense in color or detail.",
+      "sentence": "The sunset painted the sky in vivid shades of orange and pink."
+    },
+    {
+      "id": 75,
+      "word": "zeal",
+      "meaning": "Passionate enthusiasm and eagerness.",
+      "sentence": "With boundless zeal, she pursued her passion for art."
+    },
+    {
+      "id": 76,
+      "word": "nutrition",
+      "meaning": "The process of providing the body with the right foods for growth and health.",
+      "sentence": "A balanced diet is essential for good health and proper nutrition."
+    },
+    {
+      "id": 77,
+      "word": "thunderstorm",
+      "meaning": "A storm with lightning, thunder, rain, and sometimes hail.",
+      "sentence": "The loud thunder during the thunderstorm can be quite frightening."
+    },
+    {
+      "id": 78,
+      "word": "suburb",
+      "meaning": "A residential area on the outskirts of a city.",
+      "sentence": "Many families choose to live in the suburbs for a quieter lifestyle."
+    },
+    {
+      "id": 79,
+      "word": "advancement",
+      "meaning": "A step forward in knowledge, technology, or understanding.",
+      "sentence": "Technological advancements have transformed our way of life."
+    },
+    {
+      "id": 80,
+      "word": "comfortable",
+      "meaning": "Feeling relaxed and at ease.",
+      "sentence": "The couch was so comfortable that he fell asleep on it."
+    },
+    {
+      "id": 81,
+      "word": "imagination",
+      "meaning": "The ability to create and envision new ideas and images.",
+      "sentence": "Children's imagination knows no bounds and creates endless possibilities."
+    },
+    {
+      "id": 82,
+      "word": "nurture",
+      "meaning": "To care for and encourage the growth of something.",
+      "sentence": "Parents nurture their children's growth and development."
+    },
+    {
+      "id": 83,
+      "word": "punctuation",
+      "meaning": "Marks used in writing to aid in clarity and meaning, such as periods, commas, and question marks.",
+      "sentence": "Punctuation marks help structure and clarify written language."
+    },
+    {
+      "id": 84,
+      "word": "dialect",
+      "meaning": "A regional or social variety of a language with distinct pronunciation and vocabulary.",
+      "sentence": "Different regions may have distinct dialects of the same language."
+    },
+    {
+      "id": 85,
+      "word": "republic",
+      "meaning": "A government where the head of state is elected, often with a president as the leader.",
+      "sentence": "A republic is a form of government where citizens elect representatives."
+    },
+    {
+      "id": 86,
+      "word": "consistent",
+      "meaning": "Always doing or behaving in the same way.",
+      "sentence": "Her consistent efforts led to steady progress."
+    },
+    {
+      "id": 87,
+      "word": "legend",
+      "meaning": "A traditional story or narrative handed down through generations, often involving heroic figures or events.",
+      "sentence": "The legend of King Arthur has captured the imagination for centuries."
+    },
+    {
+      "id": 88,
+      "word": "content",
+      "meaning": "A state of satisfaction or happiness with one's current situation.",
+      "sentence": "She felt content and at peace with her current circumstances."
+    },
+    {
+      "id": 89,
+      "word": "necessary",
+      "meaning": "Required or essential.",
+      "sentence": "It is necessary to follow safety guidelines to prevent accidents."
+    },
+    {
+      "id": 90,
+      "word": "enthusiastic",
+      "meaning": "Very excited and eager about something.",
+      "sentence": "Her enthusiastic approach to life was contagious."
+    },
+    {
+      "id": 91,
+      "word": "quirky",
+      "meaning": "Unusual or quirky, often used to describe something that is unexpected or out of the ordinary.",
+      "sentence": "Her quirky fashion sense always stood out in a crowd."
+    },
+    {
+      "id": 92,
+      "word": "foreign",
+      "meaning": "From another country.",
+      "sentence": "Learning a foreign language opens up new opportunities for communication."
+    },
+    {
+      "id": 93,
+      "word": "photosynthesis",
+      "meaning": "The process by which plants use sunlight to make food.",
+      "sentence": "Photosynthesis is the process by which plants convert sunlight into energy."
+    },
+    {
+      "id": 94,
+      "word": "halloween",
+      "meaning": "A holiday celebrated on october 31st, often associated with costumes, candy, and spooky themes.",
+      "sentence": "On Halloween, people dress up in costumes and go trick-or-treating."
+    },
+    {
+      "id": 95,
+      "word": "atmosphere",
+      "meaning": "The layer of gases surrounding a planet.",
+      "sentence": "The atmosphere protects life on Earth by absorbing harmful radiation."
+    },
+    {
+      "id": 96,
+      "word": "hibernation",
+      "meaning": "A state of inactivity and reduced metabolic activity in some animals during the winter.",
+      "sentence": "Bears enter hibernation during the winter to conserve energy."
+    },
+    {
+      "id": 97,
+      "word": "antonym",
+      "meaning": "A word that has the opposite meaning of another word.",
+      "sentence": "An antonym is a word with an opposite meaning to another word."
+    },
+    {
+      "id": 98,
+      "word": "tradition",
+      "meaning": "A custom or belief that has been passed down through generations.",
+      "sentence": "Passing down traditions helps preserve our cultural heritage."
+    },
+    {
+      "id": 99,
+      "word": "smile",
+      "meaning": "A cheerful expression formed by turning up the corners of the mouth.",
+      "sentence": "Her warm smile brightened up the room."
+    },
+    {
+      "id": 100,
+      "word": "microscope",
+      "meaning": "An instrument used to view small objects or organisms that are not visible to the naked eye.",
+      "sentence": "Microscopes enable scientists to observe tiny details at a microscopic level."
+    },
+    {
+      "id": 101,
+      "word": "balance",
+      "meaning": "An even distribution of weight or control.",
+      "sentence": "Maintaining a healthy work-life balance is important for well-being."
+    },
+    {
+      "id": 102,
+      "word": "juvenile",
+      "meaning": "Young or immature.",
+      "sentence": "The juvenile book captured the imaginations of young readers."
+    },
+    {
+      "id": 103,
+      "word": "spice",
+      "meaning": "A dried seed, fruit, root, bark, or vegetable substance used to enhance the taste of food.",
+      "sentence": "A pinch of spice can transform a bland dish into something flavorful."
+    },
+    {
+      "id": 104,
+      "word": "ratio",
+      "meaning": "A comparison between two quantities, often expressed as a fraction.",
+      "sentence": "The ratio of boys to girls in the class was 2"
+    },
+    {
+      "id": 105,
+      "word": "harmony",
+      "meaning": "A pleasing arrangement of elements that work well together.",
+      "sentence": "The music created a sense of harmony and unity among the audience."
+    },
+    {
+      "id": 106,
+      "word": "mankind",
+      "meaning": "All human beings.",
+      "sentence": "Scientific advancements have benefited all of mankind."
+    },
+    {
+      "id": 107,
+      "word": "habitat",
+      "meaning": "The natural home or environment of an animal, plant, or organism.",
+      "sentence": "Many species rely on a healthy habitat to survive."
+    },
+    {
+      "id": 108,
+      "word": "author",
+      "meaning": "The person who writes a book or other written work.",
+      "sentence": "The author's unique voice is evident in every word they write."
+    },
+    {
+      "id": 109,
+      "word": "proportion",
+      "meaning": "A relationship between two or more quantities that have a consistent ratio.",
+      "sentence": "Maintaining a healthy proportion of nutrients in your diet is essential."
+    },
+    {
+      "id": 110,
+      "word": "frequent",
+      "meaning": "Happening often or regularly.",
+      "sentence": "He made frequent visits to the local coffee shop."
+    },
+    {
+      "id": 111,
+      "word": "understanding",
+      "meaning": "Sympathetic awareness and comprehension of others.",
+      "sentence": "Through open communication, they developed a deeper understanding."
+    },
+    {
+      "id": 112,
+      "word": "motorcycle",
+      "meaning": "A two-wheeled vehicle powered by an engine used for transportation on roads.",
+      "sentence": "Riding a motorcycle provides a sense of freedom on the open road."
+    },
+    {
+      "id": 113,
+      "word": "mountain",
+      "meaning": "A tall landform that rises high above the surrounding land.",
+      "sentence": "Climbing a mountain requires determination and physical strength."
+    },
+    {
+      "id": 114,
+      "word": "accent",
+      "meaning": "A distinctive way of pronouncing words that reflects a person's regional or linguistic background.",
+      "sentence": "An accent reflects the way someone pronounces words based on their origin."
+    },
+    {
+      "id": 115,
+      "word": "landscape",
+      "meaning": "A painting, photograph, or artistic depiction of natural scenery.",
+      "sentence": "The vast, serene landscape stretched as far as the eye could see."
+    },
+    {
+      "id": 116,
+      "word": "zest",
+      "meaning": "Enthusiastic energy and excitement.",
+      "sentence": "She approached every task with enthusiasm and zest."
+    },
+    {
+      "id": 117,
+      "word": "volcano",
+      "meaning": "A mountain that can erupt with hot lava, ash, and gases.",
+      "sentence": "The eruption of the volcano was a spectacular but dangerous event."
+    },
+    {
+      "id": 118,
+      "word": "refugee",
+      "meaning": "A person who flees their home country due to fear of persecution, conflict, or violence.",
+      "sentence": "Refugees flee their home countries due to persecution or conflict."
+    },
+    {
+      "id": 119,
+      "word": "evidence",
+      "meaning": "Information that shows that something is true or exists.",
+      "sentence": "The fingerprints provided strong evidence in the investigation."
+    },
+    {
+      "id": 120,
+      "word": "tumble",
+      "meaning": "To fall or roll suddenly and uncontrollably.",
+      "sentence": "The child's toy accidentally tumbled off the table."
+    },
+    {
+      "id": 121,
+      "word": "conservation",
+      "meaning": "The protection and preservation of natural resources and wildlife.",
+      "sentence": "Conservation efforts aim to protect and preserve natural habitats."
+    },
+    {
+      "id": 122,
+      "word": "prototype",
+      "meaning": "A preliminary version of a product used to test and develop its design.",
+      "sentence": "Engineers create prototypes to test and refine new ideas."
+    },
+    {
+      "id": 123,
+      "word": "sailboat",
+      "meaning": "A boat propelled by sails, primarily used for recreation or transportation on water.",
+      "sentence": "A sailboat uses wind power to navigate the open waters."
+    },
+    {
+      "id": 124,
+      "word": "savanna",
+      "meaning": "A grassy plain with scattered trees, typically found in tropical or subtropical regions.",
+      "sentence": "The African savanna is known for its grasslands and diverse wildlife."
+    },
+    {
+      "id": 125,
+      "word": "biologist",
+      "meaning": "A scientist who studies living organisms and their interactions.",
+      "sentence": "The biologist studies living organisms and their interactions."
+    },
+    {
+      "id": 126,
+      "word": "journalist",
+      "meaning": "A person who writes for newspapers, magazines, or websites.",
+      "sentence": "The journalist reported on the breaking news story."
+    },
+    {
+      "id": 127,
+      "word": "x-ray",
+      "meaning": "A type of high-energy radiation used to see inside objects.",
+      "sentence": "The doctor ordered an X-ray to examine the patient's bones."
+    },
+    {
+      "id": 128,
+      "word": "authentic",
+      "meaning": "Real or genuine.",
+      "sentence": "The antique store sold authentic vintage items."
+    },
+    {
+      "id": 129,
+      "word": "humorous",
+      "meaning": "Amusing or funny.",
+      "sentence": "His humorous anecdotes had everyone laughing."
+    },
+    {
+      "id": 130,
+      "word": "anxious",
+      "meaning": "Feeling worried or nervous.",
+      "sentence": "He felt anxious before the big presentation."
+    },
+    {
+      "id": 131,
+      "word": "therapy",
+      "meaning": "Treatment to improve physical or mental health and well-being.",
+      "sentence": "Therapy provides support for individuals struggling with mental health challenges."
+    },
+    {
+      "id": 132,
+      "word": "challenge",
+      "meaning": "A difficult task or problem that requires effort to overcome.",
+      "sentence": "Embracing challenges helps us grow and develop resilience."
+    },
+    {
+      "id": 133,
+      "word": "voter",
+      "meaning": "An eligible individual who participates in the election process by casting a vote.",
+      "sentence": "Every eligible voter has the right to participate in the democratic process."
+    },
+    {
+      "id": 134,
+      "word": "celebration",
+      "meaning": "An act of recognizing and commemorating a special event or occasion.",
+      "sentence": "A celebration marks a special event or achievement."
+    },
+    {
+      "id": 135,
+      "word": "lively",
+      "meaning": "Full of energy, excitement, and animation.",
+      "sentence": "The lively discussion covered a range of interesting topics."
+    },
+    {
+      "id": 136,
+      "word": "affect",
+      "meaning": "To have an effect on something.",
+      "sentence": "The tragic news deeply affected everyone in the community."
+    },
+    {
+      "id": 137,
+      "word": "nourish",
+      "meaning": "To provide the necessary substances for growth and health.",
+      "sentence": "Nutrient-rich foods help nourish our bodies and promote health."
+    },
+    {
+      "id": 138,
+      "word": "endangered",
+      "meaning": "A species that is at risk of becoming extinct.",
+      "sentence": "Many species are endangered due to habitat loss and human activities."
+    },
+    {
+      "id": 139,
+      "word": "mountainrange",
+      "meaning": "A series of connected mountains.",
+      "sentence": "The towering mountain range offered stunning vistas."
+    },
+    {
+      "id": 140,
+      "word": "anticipate",
+      "meaning": "To expect something to happen.",
+      "sentence": "She eagerly anticipated the arrival of her family for the holidays."
+    },
+    {
+      "id": 141,
+      "word": "maincourse",
+      "meaning": "The primary dish in a meal, usually including meat, fish, or a substantial vegetable offering.",
+      "sentence": "The main course is the centerpiece of a meal."
+    },
+    {
+      "id": 142,
+      "word": "progress",
+      "meaning": "Advancement or improvement toward a better state or condition.",
+      "sentence": "Continuous progress is essential for advancing society."
+    },
+    {
+      "id": 143,
+      "word": "economics",
+      "meaning": "The study of how resources are allocated to meet human needs and wants.",
+      "sentence": "Economics studies the production, distribution, and consumption of goods and services."
+    },
+    {
+      "id": 144,
+      "word": "citizen",
+      "meaning": "A member of a particular country.",
+      "sentence": "She was a proud citizen of her country."
+    },
+    {
+      "id": 145,
+      "word": "migrate",
+      "meaning": "To move from one region to another.",
+      "sentence": "Birds migrate to warmer climates during the winter months."
+    },
+    {
+      "id": 146,
+      "word": "optimistic",
+      "meaning": "Having a hopeful and positive attitude.",
+      "sentence": "She faced challenges with an optimistic outlook on the future."
+    },
+    {
+      "id": 147,
+      "word": "yearning",
+      "meaning": "A strong desire or longing for something.",
+      "sentence": "She felt a deep yearning to explore new horizons."
+    },
+    {
+      "id": 148,
+      "word": "conversation",
+      "meaning": "A talk between two or more people.",
+      "sentence": "Their lively conversation lasted for hours."
+    },
+    {
+      "id": 149,
+      "word": "beautiful",
+      "meaning": "Very attractive or pleasing to the eye.",
+      "sentence": "The sunrise over the ocean was a truly beautiful sight."
+    },
+    {
+      "id": 150,
+      "word": "kindness",
+      "meaning": "Being friendly, generous, and considerate towards others.",
+      "sentence": "Acts of kindness can have a profound impact on others."
+    },
+    {
+      "id": 151,
+      "word": "newyear",
+      "meaning": "The first day of the year, often celebrated with parties and resolutions.",
+      "sentence": "The New Year is celebrated with parties and resolutions for a fresh start."
+    },
+    {
+      "id": 152,
+      "word": "perimeter",
+      "meaning": "The distance around the boundary of a two-dimensional shape.",
+      "sentence": "The perimeter of a rectangle is the sum of all its sides."
+    },
+    {
+      "id": 153,
+      "word": "endurance",
+      "meaning": "The ability to withstand hardship or difficulty.",
+      "sentence": "Long-distance runners need strong endurance to complete races."
+    },
+    {
+      "id": 154,
+      "word": "finance",
+      "meaning": "The management of money, including saving, borrowing, and investing.",
+      "sentence": "Finance deals with managing money, investments, and financial activities."
+    },
+    {
+      "id": 155,
+      "word": "calculate",
+      "meaning": "To find the answer to a problem by using numbers.",
+      "sentence": "He used a calculator to accurately calculate the math problem."
+    },
+    {
+      "id": 156,
+      "word": "convenient",
+      "meaning": "Easy to use or do.",
+      "sentence": "The convenient location of the store made shopping easy."
+    },
+    {
+      "id": 157,
+      "word": "wildlife",
+      "meaning": "Animals that live in their natural habitats.",
+      "sentence": "National parks protect diverse wildlife and ecosystems."
+    },
+    {
+      "id": 158,
+      "word": "customs",
+      "meaning": "Established practices and traditions of a particular culture or society.",
+      "sentence": "Different cultures have unique customs and traditions that reflect their values."
+    },
+    {
+      "id": 159,
+      "word": "orchestra",
+      "meaning": "A large group of musicians playing various instruments together.",
+      "sentence": "The orchestra filled the concert hall with a harmonious blend of sounds."
+    },
+    {
+      "id": 160,
+      "word": "inscrutable",
+      "meaning": "Difficult to understand or interpret, often used to describe something mysterious or enigmatic.",
+      "sentence": "His inscrutable expression left everyone guessing his thoughts."
+    },
+    {
+      "id": 161,
+      "word": "energetic",
+      "meaning": "Full of vitality and lively activity.",
+      "sentence": "The energetic performance energized the crowd."
+    },
+    {
+      "id": 162,
+      "word": "hazardous",
+      "meaning": "Dangerous or risky.",
+      "sentence": "The hazardous chemicals required careful handling."
+    },
+    {
+      "id": 163,
+      "word": "adventurous",
+      "meaning": "Willing to try new things and take risks.",
+      "sentence": "They embarked on an adventurous journey to explore uncharted territory."
+    },
+    {
+      "id": 164,
+      "word": "careful",
+      "meaning": "Taking great care not to make mistakes.",
+      "sentence": "She handled the fragile vase with careful precision."
+    },
+    {
+      "id": 165,
+      "word": "compost",
+      "meaning": "Decayed organic matter that is used as a fertilizer to enrich soil.",
+      "sentence": "Composting turns organic waste into nutrient-rich soil for gardening."
+    },
+    {
+      "id": 166,
+      "word": "flower",
+      "meaning": "The part of a plant that produces seeds and often has colorful petals.",
+      "sentence": "Flowers attract pollinators and play a crucial role in reproduction."
+    },
+    {
+      "id": 167,
+      "word": "exponent",
+      "meaning": "A number indicating how many times a base number is multiplied by itself.",
+      "sentence": "An exponent indicates how many times a number is multiplied by itself."
+    },
+    {
+      "id": 168,
+      "word": "entrepreneur",
+      "meaning": "An individual who starts and operates a business, often assuming financial risks.",
+      "sentence": "An entrepreneur takes risks to start and manage a business venture."
+    },
+    {
+      "id": 169,
+      "word": "vitamin",
+      "meaning": "A nutrient essential for the body's growth and function, found in various foods.",
+      "sentence": "Vitamins are essential nutrients that support various bodily functions."
+    },
+    {
+      "id": 170,
+      "word": "cooking",
+      "meaning": "The process of preparing food by applying heat.",
+      "sentence": "Cooking allows us to create nourishing and flavorful dishes."
+    },
+    {
+      "id": 171,
+      "word": "allergic",
+      "meaning": "Having a reaction to something that is harmful to your body.",
+      "sentence": "She was allergic to pollen and often had hay fever."
+    },
+    {
+      "id": 172,
+      "word": "nimble",
+      "meaning": "Quick and light in movement or action, often used to describe someone who is agile or graceful.",
+      "sentence": "The nimble gymnast executed her routine with grace."
+    },
+    {
+      "id": 173,
+      "word": "dramatic",
+      "meaning": "Exciting or full of suspense.",
+      "sentence": "The sunset's dramatic colors painted the sky."
+    },
+    {
+      "id": 174,
+      "word": "drama",
+      "meaning": "A genre of literature or performance that presents characters and their conflicts in a narrative form.",
+      "sentence": "The intense drama on stage kept the audience on the edge of their seats."
+    },
+    {
+      "id": 175,
+      "word": "statement",
+      "meaning": "A clear and definite expression of an idea or fact.",
+      "sentence": "His statement clarified the situation and put all doubts to rest."
+    },
+    {
+      "id": 176,
+      "word": "equation",
+      "meaning": "A mathematical statement that shows the equality between two expressions.",
+      "sentence": "Solving the equation required careful mathematical manipulation."
+    },
+    {
+      "id": 177,
+      "word": "disease",
+      "meaning": "An illness that affects the body's normal functions.",
+      "sentence": "Modern medicine has made great strides in understanding and treating diseases."
+    },
+    {
+      "id": 178,
+      "word": "majestic",
+      "meaning": "Grand and impressive in a dignified way.",
+      "sentence": "The sunrise over the mountains was a truly majestic sight."
+    },
+    {
+      "id": 179,
+      "word": "amendment",
+      "meaning": "A change or addition to a legal document, such as a constitution.",
+      "sentence": "Constitutional amendments reflect changes to laws and rights."
+    },
+    {
+      "id": 180,
+      "word": "prey",
+      "meaning": "An animal that is hunted and eaten by other animals.",
+      "sentence": "Prey are animals that are hunted and eaten by predators"
+    },
+    {
+      "id": 181,
+      "word": "ancestor",
+      "meaning": "A person from whom one is descended, especially one in the past.",
+      "sentence": "Genealogy research can reveal information about one's distant ancestors."
+    },
+    {
+      "id": 182,
+      "word": "divide",
+      "meaning": "To separate something into two or more parts.",
+      "sentence": "The river seemed to divide the landscape in two."
+    },
+    {
+      "id": 183,
+      "word": "diverse",
+      "meaning": "Showing a wide variety of differences.",
+      "sentence": "The city's population was diverse, representing cultures from around the world."
+    },
+    {
+      "id": 184,
+      "word": "character",
+      "meaning": "The qualities that make someone who they are.",
+      "sentence": "His strong moral character made him a role model for others."
+    },
+    {
+      "id": 185,
+      "word": "meaning",
+      "meaning": "The significance or interpretation of a word, phrase, or concept.",
+      "sentence": "The meaning of a word can vary based on its context."
+    },
+    {
+      "id": 186,
+      "word": "exhibit",
+      "meaning": "A public display of art, objects, or artifacts.",
+      "sentence": "The museum hosted an exhibit showcasing historical artifacts."
+    },
+    {
+      "id": 187,
+      "word": "seed",
+      "meaning": "The small, hard part of a plant that can grow into a new plant.",
+      "sentence": "A seed holds the potential for a new plant to grow."
+    },
+    {
+      "id": 188,
+      "word": "parole",
+      "meaning": "The conditional release of a prisoner before completing their full sentence.",
+      "sentence": "After serving part of their sentence, some inmates are granted parole."
+    },
+    {
+      "id": 189,
+      "word": "astonish",
+      "meaning": "To surprise or amaze greatly.",
+      "sentence": "The magician's tricks never failed to astonish the audience."
+    },
+    {
+      "id": 190,
+      "word": "dentist",
+      "meaning": "A healthcare professional specializing in oral health and dental care.",
+      "sentence": "Regular visits to the dentist ensure good oral health."
+    },
+    {
+      "id": 191,
+      "word": "recipe",
+      "meaning": "A set of instructions for preparing a specific dish or food item.",
+      "sentence": "Follow the recipe carefully to create a delicious meal."
+    },
+    {
+      "id": 192,
+      "word": "germination",
+      "meaning": "The process by which a seed begins to grow and develop into a new plant.",
+      "sentence": "Germination is the process by which a seed sprouts and grows into a new plant."
+    },
+    {
+      "id": 193,
+      "word": "tranquil",
+      "meaning": "Peaceful and calm, often used to describe a person or place that is free from disturbance or turmoil.",
+      "sentence": "The tranquil garden was a perfect place for meditation."
+    },
+    {
+      "id": 194,
+      "word": "fascinate",
+      "meaning": "To attract and hold someone's interest.",
+      "sentence": "The intricate details of the painting fascinated art enthusiasts."
+    },
+    {
+      "id": 195,
+      "word": "friendly",
+      "meaning": "Kind and pleasant to other people.",
+      "sentence": "The friendly neighbor always greeted everyone with a smile."
+    },
+    {
+      "id": 196,
+      "word": "primeminister",
+      "meaning": "The head of government in parliamentary systems, often the leader of the majority party.",
+      "sentence": "The prime minister addressed the nation in a televised speech."
+    },
+    {
+      "id": 197,
+      "word": "alternative",
+      "meaning": "A different option or choice.",
+      "sentence": "She considered an alternative route to avoid traffic."
+    },
+    {
+      "id": 198,
+      "word": "drawing",
+      "meaning": "A representation or depiction made with lines and marks on a surface.",
+      "sentence": "A simple pencil drawing can convey intricate details and emotions."
+    },
+    {
+      "id": 199,
+      "word": "verdict",
+      "meaning": "The decision or finding of a judge or jury in a legal case.",
+      "sentence": "The jury's verdict determined the defendant's innocence or guilt."
+    },
+    {
+      "id": 200,
+      "word": "knowledgeable",
+      "meaning": "Having a lot of knowledge about a particular subject or area.",
+      "sentence": "The professor was highly knowledgeable in his field."
+    },
+    {
+      "id": 201,
+      "word": "festival",
+      "meaning": "A public celebration or event, often associated with cultural or religious significance.",
+      "sentence": "The music festival attracts people from all over the world."
+    },
+    {
+      "id": 202,
+      "word": "investment",
+      "meaning": "The act of putting money into a venture with the expectation of achieving a profit.",
+      "sentence": "Smart investments can lead to financial growth over time."
+    },
+    {
+      "id": 203,
+      "word": "alphabet",
+      "meaning": "The set of letters used to write a language in a specific order.",
+      "sentence": "The alphabet is the foundation of written language."
+    },
+    {
+      "id": 204,
+      "word": "senator",
+      "meaning": "A member of a legislative body, often representing a specific geographical area.",
+      "sentence": "The senator advocated for policies that would benefit the working class."
+    },
+    {
+      "id": 205,
+      "word": "proud",
+      "meaning": "Feeling a sense of accomplishment or satisfaction in one's achievements.",
+      "sentence": "He was proud of his daughter's achievements in school."
+    },
+    {
+      "id": 206,
+      "word": "automobile",
+      "meaning": "A four-wheeled vehicle powered by an engine used for transportation on roads.",
+      "sentence": "The automobile revolutionized personal transportation."
+    },
+    {
+      "id": 207,
+      "word": "birthday",
+      "meaning": "The day on which you were born.",
+      "sentence": "We celebrated her birthday with a surprise party."
+    },
+    {
+      "id": 208,
+      "word": "quest",
+      "meaning": "A journey or pursuit in search of something.",
+      "sentence": "The hero embarked on a quest to rescue the captured princess."
+    },
+    {
+      "id": 209,
+      "word": "appetizer",
+      "meaning": "A small dish served before a meal to stimulate the appetite.",
+      "sentence": "An appetizer is a small dish served before the main course."
+    },
+    {
+      "id": 210,
+      "word": "coordinate",
+      "meaning": "A set of values that defines the position of a point in space.",
+      "sentence": "Each point on the map has a specific coordinate."
+    },
+    {
+      "id": 211,
+      "word": "submarine",
+      "meaning": "A watercraft capable of underwater travel and operation.",
+      "sentence": "A submarine is a vessel designed to operate underwater."
+    },
+    {
+      "id": 212,
+      "word": "control",
+      "meaning": "To have power over something or someone.",
+      "sentence": "Learning to control one's emotions is a valuable skill."
+    },
+    {
+      "id": 213,
+      "word": "reading",
+      "meaning": "The act of understanding and interpreting written words.",
+      "sentence": "Reading opens doors to new worlds and perspectives."
+    },
+    {
+      "id": 214,
+      "word": "health",
+      "meaning": "The overall well-being of an individual, encompassing physical, mental, and social aspects.",
+      "sentence": "Maintaining good health is essential for a fulfilling life."
+    },
+    {
+      "id": 215,
+      "word": "artificial",
+      "meaning": "Made by people, not natural.",
+      "sentence": "The flowers looked so real that many thought they were natural, not artificial."
+    },
+    {
+      "id": 216,
+      "word": "sturdy",
+      "meaning": "Strong and able to withstand pressure.",
+      "sentence": "The sturdy bridge could withstand heavy traffic and harsh weather."
+    },
+    {
+      "id": 217,
+      "word": "privacy",
+      "meaning": "The right to keep one's personal information and activities confidential.",
+      "sentence": "Privacy rights protect individuals' personal information and autonomy."
+    },
+    {
+      "id": 218,
+      "word": "theater",
+      "meaning": "A place where live performances, such as plays and musicals, are presented to an audience.",
+      "sentence": "The theater is a venue for live performances, including plays and musicals."
+    },
+    {
+      "id": 219,
+      "word": "camouflage",
+      "meaning": "The ability of an animal to blend in with its surroundings.",
+      "sentence": "Some animals use camouflage to blend into their surroundings and avoid predators."
+    },
+    {
+      "id": 220,
+      "word": "hypothesis",
+      "meaning": "A proposed explanation for a phenomenon, used as a basis for further investigation.",
+      "sentence": "A hypothesis is an educated guess that serves as the basis for experimentation."
+    },
+    {
+      "id": 221,
+      "word": "conflict",
+      "meaning": "A disagreement or struggle between individuals, groups, or nations.",
+      "sentence": "Political conflicts can arise from differing ideologies and interests."
+    },
+    {
+      "id": 222,
+      "word": "earthquake",
+      "meaning": "A sudden shaking of the ground caused by the movement of tectonic plates.",
+      "sentence": "Earthquakes result from tectonic plate movements and can cause widespread damage."
+    },
+    {
+      "id": 223,
+      "word": "caring",
+      "meaning": "Showing concern and consideration for others.",
+      "sentence": "His caring nature made him a trusted friend to many."
+    },
+    {
+      "id": 224,
+      "word": "market",
+      "meaning": "The interaction between buyers and sellers where goods and services are exchanged.",
+      "sentence": "The stock market reflects the performance of various companies."
+    },
+    {
+      "id": 225,
+      "word": "dangerous",
+      "meaning": "Likely to cause harm or injury.",
+      "sentence": "Crossing the busy street without looking can be dangerous."
+    },
+    {
+      "id": 226,
+      "word": "extinct",
+      "meaning": "No longer existing or living on earth.",
+      "sentence": "The dodo bird is an example of a species that is now extinct."
+    },
+    {
+      "id": 227,
+      "word": "forest",
+      "meaning": "A large area with many trees and plants.",
+      "sentence": "The dense forest is home to various wildlife and plant species."
+    },
+    {
+      "id": 228,
+      "word": "development",
+      "meaning": "The process of improving or advancing a product, idea, or system.",
+      "sentence": "Urban development can change the landscape of a city."
+    },
+    {
+      "id": 229,
+      "word": "setting",
+      "meaning": "The time and place in which a story or narrative occurs.",
+      "sentence": "The setting of a story can greatly influence its mood and tone."
+    },
+    {
+      "id": 230,
+      "word": "myth",
+      "meaning": "A traditional story explaining natural phenomena, often involving gods and supernatural beings.",
+      "sentence": "Myths are ancient stories that often explain natural phenomena or origins."
+    },
+    {
+      "id": 231,
+      "word": "laborious",
+      "meaning": "Requiring a lot of hard work.",
+      "sentence": "The construction project was a laborious task."
+    },
+    {
+      "id": 232,
+      "word": "observe",
+      "meaning": "To watch and pay attention to something carefully.",
+      "sentence": "Careful observation is key to making accurate scientific conclusions."
+    },
+    {
+      "id": 233,
+      "word": "xylophone",
+      "meaning": "A musical instrument with wooden bars played by striking.",
+      "sentence": "The children played a melody on the xylophone."
+    },
+    {
+      "id": 234,
+      "word": "attorney",
+      "meaning": "A legal professional who represents clients in court and provides legal advice.",
+      "sentence": "The defense attorney presented the case on behalf of the accused."
+    },
+    {
+      "id": 235,
+      "word": "celebrate",
+      "meaning": "To honor and mark a special occasion with festivities.",
+      "sentence": "We will celebrate our achievements with a grand feast."
+    },
+    {
+      "id": 236,
+      "word": "fiction",
+      "meaning": "Stories that are not true but are made up.",
+      "sentence": "She enjoyed reading both fiction and nonfiction books."
+    },
+    {
+      "id": 237,
+      "word": "negotiation",
+      "meaning": "The process of discussing and reaching an agreement between parties.",
+      "sentence": "Diplomatic negotiation aims to find common ground between parties."
+    },
+    {
+      "id": 238,
+      "word": "alliance",
+      "meaning": "A formal partnership or union between countries or groups.",
+      "sentence": "The military alliance strengthens the bond between the two nations."
+    },
+    {
+      "id": 239,
+      "word": "circuit",
+      "meaning": "A path along which electric current flows, typically including various components.",
+      "sentence": "The electric circuit powered the device."
+    },
+    {
+      "id": 240,
+      "word": "bountiful",
+      "meaning": "Abundant and plentiful.",
+      "sentence": "The bountiful harvest was celebrated with a feast."
+    },
+    {
+      "id": 241,
+      "word": "costume",
+      "meaning": "Clothing worn to represent or imitate a specific character or cultural theme.",
+      "sentence": "Wearing a costume is a fun way to celebrate Halloween."
+    },
+    {
+      "id": 242,
+      "word": "continent",
+      "meaning": "One of the seven main landmasses on earth.",
+      "sentence": "Asia is the largest continent in terms of both land area and population."
+    },
+    {
+      "id": 243,
+      "word": "fascination",
+      "meaning": "A strong interest or attraction towards something.",
+      "sentence": "Her fascination with space exploration led her to study astronomy."
+    },
+    {
+      "id": 244,
+      "word": "describe",
+      "meaning": "To give details or characteristics about something.",
+      "sentence": "Please describe the scene you witnessed in detail."
+    },
+    {
+      "id": 245,
+      "word": "social",
+      "meaning": "Relating to interactions and relationships between individuals and groups within a society.",
+      "sentence": "Social interactions and connections are important for human well-being."
+    },
+    {
+      "id": 246,
+      "word": "neighborhood",
+      "meaning": "A specific area within a community, often defined by geographical boundaries.",
+      "sentence": "The tight-knit neighborhood came together to organize a community event."
+    },
+    {
+      "id": 247,
+      "word": "decade",
+      "meaning": "A period of 10 years.",
+      "sentence": "The 1980s was a decade known for its vibrant pop culture."
+    },
+    {
+      "id": 248,
+      "word": "luminous",
+      "meaning": "Emitting or reflecting light; shining.",
+      "sentence": "The moon cast a luminous glow over the water."
+    },
+    {
+      "id": 249,
+      "word": "bizarre",
+      "meaning": "Strange or unusual.",
+      "sentence": "The strange occurrences in the old mansion were truly bizarre."
+    },
+    {
+      "id": 250,
+      "word": "ceremony",
+      "meaning": "A formal event or ritual with specific customs and observances.",
+      "sentence": "The graduation ceremony was a memorable event for all students."
+    },
+    {
+      "id": 251,
+      "word": "weather",
+      "meaning": "The conditions of the atmosphere, such as temperature, wind, and precipitation.",
+      "sentence": "The weather can be unpredictable, so always check the forecast."
+    },
+    {
+      "id": 252,
+      "word": "zealous",
+      "meaning": "Filled with passion and enthusiasm.",
+      "sentence": "His zealous dedication to his work made him stand out."
+    },
+    {
+      "id": 253,
+      "word": "grateful",
+      "meaning": "Feeling thankful and appreciative for something received or experienced.",
+      "sentence": "She was deeply grateful for the support of her friends and family."
+    },
+    {
+      "id": 254,
+      "word": "genuine",
+      "meaning": "Real and authentic; not fake.",
+      "sentence": "Her genuine smile reflected her true happiness."
+    },
+    {
+      "id": 255,
+      "word": "natural",
+      "meaning": "Existing in nature or not made by people.",
+      "sentence": "The serene lake provided a natural habitat for wildlife."
+    },
+    {
+      "id": 256,
+      "word": "vast",
+      "meaning": "Extremely large or wide in scope.",
+      "sentence": "The vast desert stretched out before them, seemingly endless."
+    },
+    {
+      "id": 257,
+      "word": "revenue",
+      "meaning": "The income generated by a company from its business activities.",
+      "sentence": "Revenue is the total income generated by a company."
+    },
+    {
+      "id": 258,
+      "word": "chemistry",
+      "meaning": "The study of the substances that make up matter and how they interact with each other.",
+      "sentence": "The chemistry between the two actors on stage was palpable."
+    },
+    {
+      "id": 259,
+      "word": "synonym",
+      "meaning": "A word that has a similar meaning to another word.",
+      "sentence": "A synonym is a word with a similar meaning to another word."
+    },
+    {
+      "id": 260,
+      "word": "millennium",
+      "meaning": "A period of 1,000 years.",
+      "sentence": "The year 2000 marked the beginning of a new millennium."
+    },
+    {
+      "id": 261,
+      "word": "delight",
+      "meaning": "A feeling of great pleasure and happiness.",
+      "sentence": "The delicious dessert was a delightful treat after dinner."
+    },
+    {
+      "id": 262,
+      "word": "algorithm",
+      "meaning": "A step-by-step procedure or formula for solving a problem or completing a task.",
+      "sentence": "An algorithm is a step-by-step procedure for solving a problem."
+    },
+    {
+      "id": 263,
+      "word": "fact",
+      "meaning": "Something that is true and can be proved.",
+      "sentence": "The statement was supported by verifiable facts."
+    },
+    {
+      "id": 264,
+      "word": "creativity",
+      "meaning": "The ability to generate original and imaginative ideas.",
+      "sentence": "Cultivating creativity leads to innovative ideas and solutions."
+    },
+    {
+      "id": 265,
+      "word": "primenumber",
+      "meaning": "A positive integer greater than 1 that has no divisors other than 1 and itself.",
+      "sentence": "A prime number has no divisors other than 1 and itself."
+    },
+    {
+      "id": 266,
+      "word": "doubt",
+      "meaning": "To not be sure about something.",
+      "sentence": "He had a lingering doubt about the accuracy of the information."
+    },
+    {
+      "id": 267,
+      "word": "future",
+      "meaning": "The time that will come after the present.",
+      "sentence": "Planning for the future is essential for achieving long-term goals."
+    },
+    {
+      "id": 268,
+      "word": "chlorophyll",
+      "meaning": "The green pigment in plants that plays a key role in photosynthesis.",
+      "sentence": "Chlorophyll is the pigment that gives plants their green color and aids in photosynthesis."
+    },
+    {
+      "id": 269,
+      "word": "suspect",
+      "meaning": "A person believed to be involved in a crime, often under investigation.",
+      "sentence": "The police identified a suspect in the ongoing investigation."
+    },
+    {
+      "id": 270,
+      "word": "mineral",
+      "meaning": "A naturally occurring substance that is important for the body's health.",
+      "sentence": "Minerals like calcium and iron are important for bone health and oxygen transport."
+    },
+    {
+      "id": 271,
+      "word": "illustrator",
+      "meaning": "An artist who creates visual representations to accompany written text.",
+      "sentence": "The illustrator's drawings enhanced the visual appeal of the book."
+    },
+    {
+      "id": 272,
+      "word": "resilient",
+      "meaning": "Able to recover and bounce back from difficulties.",
+      "sentence": "The community showed their resilient spirit in the face of adversity."
+    },
+    {
+      "id": 273,
+      "word": "citizenship",
+      "meaning": "The status of being a member of a particular country or nation.",
+      "sentence": "Gaining citizenship grants individuals legal rights in a country."
+    },
+    {
+      "id": 274,
+      "word": "explore",
+      "meaning": "To travel, investigate, or examine a place or subject.",
+      "sentence": "Let's explore the uncharted territories to find hidden treasures."
+    },
+    {
+      "id": 275,
+      "word": "create",
+      "meaning": "To make something new or bring into existence.",
+      "sentence": "With our imagination, we can create remarkable works of art."
+    },
+    {
+      "id": 276,
+      "word": "chemist",
+      "meaning": "A scientist who studies the properties, composition, and reactions of matter.",
+      "sentence": "The chemist conducts experiments to understand chemical reactions."
+    },
+    {
+      "id": 277,
+      "word": "meditation",
+      "meaning": "A technique used to focus the mind and achieve a calm and peaceful state.",
+      "sentence": "Meditation helps cultivate mindfulness and a sense of calm."
+    },
+    {
+      "id": 278,
+      "word": "incredible",
+      "meaning": "So extraordinary that it's hard to believe.",
+      "sentence": "The view from the mountaintop was absolutely incredible."
+    },
+    {
+      "id": 279,
+      "word": "considerate",
+      "meaning": "Thoughtful and caring about other people's feelings.",
+      "sentence": "Her considerate actions showed empathy for others."
+    },
+    {
+      "id": 280,
+      "word": "harvest",
+      "meaning": "The gathering of crops when they are ready to be picked.",
+      "sentence": "The farmers worked hard during the harvest season to gather their crops."
+    },
+    {
+      "id": 281,
+      "word": "rural",
+      "meaning": "Relating to the countryside and areas outside of cities.",
+      "sentence": "Life in rural areas often includes farming and a close connection to nature."
+    },
+    {
+      "id": 282,
+      "word": "jealous",
+      "meaning": "Feeling envious or resentful of someone else's advantages.",
+      "sentence": "Her jealousy over her friend's success strained their relationship."
+    },
+    {
+      "id": 283,
+      "word": "diet",
+      "meaning": "The types of food consumed by an individual or group.",
+      "sentence": "A balanced diet includes a variety of nutrients for good health."
+    },
+    {
+      "id": 284,
+      "word": "energy",
+      "meaning": "The ability to do work or create change.",
+      "sentence": "Renewable energy sources are essential for a sustainable future."
+    },
+    {
+      "id": 285,
+      "word": "exclaim",
+      "meaning": "To speak or shout suddenly and loudly, often expressing strong emotion.",
+      "sentence": "She couldn't contain her excitement and exclaimed with joy."
+    },
+    {
+      "id": 286,
+      "word": "technology",
+      "meaning": "Tools and machines that are used to solve problems.",
+      "sentence": "Technology continues to shape the way we live and work."
+    },
+    {
+      "id": 287,
+      "word": "wellness",
+      "meaning": "The state of being in good health and overall well-being.",
+      "sentence": "Wellness encompasses physical, mental, and emotional well-being."
+    },
+    {
+      "id": 288,
+      "word": "rights",
+      "meaning": "Legal and moral entitlements and freedoms that individuals possess.",
+      "sentence": "Human rights encompass basic freedoms and protections."
+    },
+    {
+      "id": 289,
+      "word": "carnivore",
+      "meaning": "An animal that primarily eats other animals.",
+      "sentence": "Lions and tigers are examples of carnivorous animals."
+    },
+    {
+      "id": 290,
+      "word": "president",
+      "meaning": "The head of state or leader of a country's executive branch.",
+      "sentence": "The president is the head of state in many countries."
+    },
+    {
+      "id": 291,
+      "word": "ingredient",
+      "meaning": "A component used in the preparation of food or other products.",
+      "sentence": "Each ingredient contributes to the flavor of a dish."
+    },
+    {
+      "id": 292,
+      "word": "artist",
+      "meaning": "A person who creates art through various mediums, such as painting, sculpture, or music.",
+      "sentence": "The artist's painting captured the essence of a serene landscape."
+    },
+    {
+      "id": 293,
+      "word": "compare",
+      "meaning": "To find the similarities and differences between two or more things.",
+      "sentence": "She liked to compare different products before making a decision."
+    },
+    {
+      "id": 294,
+      "word": "prosecution",
+      "meaning": "The legal process of bringing charges against a person accused of a crime.",
+      "sentence": "The prosecution argued the case against the defendant."
+    },
+    {
+      "id": 295,
+      "word": "scientific",
+      "meaning": "Relating to the study and practice of science.",
+      "sentence": "The scientific method involves observation, hypothesis, experimentation, and conclusion."
+    },
+    {
+      "id": 296,
+      "word": "modern",
+      "meaning": "Pertaining to the present time or recent history.",
+      "sentence": "The modern era brought rapid technological innovation."
+    },
+    {
+      "id": 297,
+      "word": "precious",
+      "meaning": "Extremely valuable and cherished.",
+      "sentence": "The old family heirloom was a precious keepsake."
+    },
+    {
+      "id": 298,
+      "word": "exchange",
+      "meaning": "The act of giving one thing in return for another, often involving goods or money.",
+      "sentence": "The cultural exchange program allowed students to experience new perspectives."
+    },
+    {
+      "id": 299,
+      "word": "benefit",
+      "meaning": "Something that is good or helpful.",
+      "sentence": "Regular exercise provides numerous health benefits."
+    },
+    {
+      "id": 300,
+      "word": "clear",
+      "meaning": "Easy to understand or see.",
+      "sentence": "His explanation was clear and easy to understand."
+    },
+    {
+      "id": 301,
+      "word": "coefficient",
+      "meaning": "A number multiplied by a variable in an algebraic expression.",
+      "sentence": "In mathematics, a coefficient represents a constant factor."
+    },
+    {
+      "id": 302,
+      "word": "equality",
+      "meaning": "The state of being equal in status, rights, and opportunities.",
+      "sentence": "Promoting equality ensures that all individuals have the same rights and opportunities."
+    },
+    {
+      "id": 303,
+      "word": "ponder",
+      "meaning": "To think deeply and carefully about something.",
+      "sentence": "She liked to sit by the lake and ponder life's mysteries."
+    },
+    {
+      "id": 304,
+      "word": "humanrights",
+      "meaning": "Fundamental rights and freedoms that every person is entitled to, regardless of nationality, race, or gender.",
+      "sentence": "Human rights ensure the dignity and well-being of all individuals."
+    },
+    {
+      "id": 305,
+      "word": "garrulous",
+      "meaning": "Talkative and outgoing, often in a friendly and sociable way.",
+      "sentence": "The garrulous parrot entertained everyone with its constant chatter."
+    },
+    {
+      "id": 306,
+      "word": "whimsical",
+      "meaning": "Playful and imaginative, often used to describe something that is lighthearted and fanciful.",
+      "sentence": "The artist's whimsical paintings were full of imagination."
+    },
+    {
+      "id": 307,
+      "word": "nurturing",
+      "meaning": "Providing care and support for growth and development.",
+      "sentence": "A nurturing environment fosters growth and well-being."
+    },
+    {
+      "id": 308,
+      "word": "friendship",
+      "meaning": "A close and caring relationship between friends.",
+      "sentence": "True friendship is built on trust, loyalty, and mutual understanding."
+    },
+    {
+      "id": 309,
+      "word": "sentence",
+      "meaning": "The punishment or penalty imposed on a person convicted of a crime.",
+      "sentence": "The judge handed down a sentence based on the severity of the crime."
+    },
+    {
+      "id": 310,
+      "word": "vibrant",
+      "meaning": "Full of life, energy, and color.",
+      "sentence": "The city's vibrant culture was evident in its lively streets."
+    },
+    {
+      "id": 311,
+      "word": "witness",
+      "meaning": "A person who provides testimony or evidence in a court case.",
+      "sentence": "The eyewitness provided critical information during the trial."
+    },
+    {
+      "id": 312,
+      "word": "witty",
+      "meaning": "Clever and humorous in a smart way.",
+      "sentence": "His witty remarks kept everyone entertained during the conversation."
+    },
+    {
+      "id": 313,
+      "word": "tsunami",
+      "meaning": "A large ocean wave caused by an underwater earthquake or volcano.",
+      "sentence": "A tsunami is a powerful ocean wave triggered by underwater seismic activity."
+    },
+    {
+      "id": 314,
+      "word": "courage",
+      "meaning": "The ability to do something that is difficult or dangerous, even when you are afraid.",
+      "sentence": "His courage enabled him to face his fears."
+    },
+    {
+      "id": 315,
+      "word": "bilingual",
+      "meaning": "Able to speak and understand two languages fluently.",
+      "sentence": "Being bilingual allows individuals to communicate in two languages."
+    },
+    {
+      "id": 316,
+      "word": "playful",
+      "meaning": "Full of fun, lightheartedness, and joy.",
+      "sentence": "The puppy's playful antics brought smiles to everyone's faces."
+    },
+    {
+      "id": 317,
+      "word": "seasoning",
+      "meaning": "A blend of herbs, spices, or salt used to add flavor to food.",
+      "sentence": "Proper seasoning is crucial for a well-balanced dish."
+    },
+    {
+      "id": 318,
+      "word": "immune",
+      "meaning": "The body's defense system against infections and diseases.",
+      "sentence": "The immune system defends the body against infections and illnesses."
+    },
+    {
+      "id": 319,
+      "word": "available",
+      "meaning": "Able to be used or obtained.",
+      "sentence": "The product was available in various colors and sizes."
+    },
+    {
+      "id": 320,
+      "word": "hesitate",
+      "meaning": "To pause before doing something.",
+      "sentence": "She hesitated before making a decision, weighing the pros and cons."
+    },
+    {
+      "id": 321,
+      "word": "palette",
+      "meaning": "A flat surface used by artists to hold and mix paints.",
+      "sentence": "The artist mixed different colors on the palette to achieve the desired hue."
+    },
+    {
+      "id": 322,
+      "word": "assemble",
+      "meaning": "To put together the parts of something.",
+      "sentence": "They worked together to assemble the furniture."
+    },
+    {
+      "id": 323,
+      "word": "ancient",
+      "meaning": "Very old.",
+      "sentence": "The ancient ruins held clues to the past civilization."
+    },
+    {
+      "id": 324,
+      "word": "diversity",
+      "meaning": "The presence of different cultures, backgrounds, and perspectives within a group or community.",
+      "sentence": "Embracing diversity enriches communities with different perspectives."
+    },
+    {
+      "id": 325,
+      "word": "flavor",
+      "meaning": "The distinctive taste and quality of a food or drink.",
+      "sentence": "The spices and herbs added to dishes enhance their flavor."
+    },
+    {
+      "id": 326,
+      "word": "imaginary",
+      "meaning": "Existing only in the imagination.",
+      "sentence": "She had an imaginary friend when she was younger."
+    },
+    {
+      "id": 327,
+      "word": "engineer",
+      "meaning": "A person who designs and builds machines, structures, or systems.",
+      "sentence": "An engineer designs and builds innovative solutions to complex problems."
+    },
+    {
+      "id": 328,
+      "word": "bubbly",
+      "meaning": "Very happy and full of energy.",
+      "sentence": "Her bubbly personality was contagious and made people smile."
+    },
+    {
+      "id": 329,
+      "word": "fit",
+      "meaning": "To be the right size or shape for something.",
+      "sentence": "Regular exercise helps you stay fit and healthy."
+    },
+    {
+      "id": 330,
+      "word": "patent",
+      "meaning": "A legal document that gives inventors exclusive rights to their inventions for a certain period.",
+      "sentence": "Obtaining a patent protects an inventor's rights to their creation."
+    },
+    {
+      "id": 331,
+      "word": "vegetable",
+      "meaning": "An edible part of a plant, such as a root, stem, leaf, or flower bud.",
+      "sentence": "A wide variety of vegetables provide essential nutrients in our diet."
+    },
+    {
+      "id": 332,
+      "word": "rhyme",
+      "meaning": "The correspondence of sounds in the final syllables of two or more words.",
+      "sentence": "Rhyme adds a musical quality to poetry and song lyrics."
+    },
+    {
+      "id": 333,
+      "word": "judge",
+      "meaning": "A legal professional who presides over court proceedings and makes decisions.",
+      "sentence": "The judge presided over the trial and delivered the verdict."
+    },
+    {
+      "id": 334,
+      "word": "gentle",
+      "meaning": "Soft and kind in nature or manner.",
+      "sentence": "The gentle breeze rustled the leaves on the trees."
+    },
+    {
+      "id": 335,
+      "word": "cloudy",
+      "meaning": "Covered in clouds.",
+      "sentence": "The sky was cloudy, hinting at a possible rain shower."
+    },
+    {
+      "id": 336,
+      "word": "admire",
+      "meaning": "To look at with respect and approval.",
+      "sentence": "She admired the artist's skill and dedication to their craft."
+    },
+    {
+      "id": 337,
+      "word": "decision",
+      "meaning": "A choice that you make after considering all the facts.",
+      "sentence": "Making a wise decision requires careful consideration."
+    },
+    {
+      "id": 338,
+      "word": "finally",
+      "meaning": "After everything else has happened.",
+      "sentence": "Finally, after hours of waiting, the train arrived."
+    },
+    {
+      "id": 339,
+      "word": "empathy",
+      "meaning": "The ability to understand and share the feelings and perspectives of others.",
+      "sentence": "Empathy is the ability to understand and share the feelings of others."
+    },
+    {
+      "id": 340,
+      "word": "geometry",
+      "meaning": "The branch of math that deals with shapes, sizes, and angles.",
+      "sentence": "Geometry explores the properties and relationships of shapes and space."
+    },
+    {
+      "id": 341,
+      "word": "formal",
+      "meaning": "Serious and proper in manner or style.",
+      "sentence": "The business meeting required a formal dress code."
+    },
+    {
+      "id": 342,
+      "word": "inventor",
+      "meaning": "A person who creates new ideas, products, or devices through ingenuity and creativity.",
+      "sentence": "An inventor creates new solutions and technologies."
+    },
+    {
+      "id": 343,
+      "word": "journey",
+      "meaning": "A long trip from one place to another.",
+      "sentence": "The journey through the mountains was both challenging and rewarding."
+    },
+    {
+      "id": 344,
+      "word": "hopeful",
+      "meaning": "Filled with optimism and positive expectations.",
+      "sentence": "Despite challenges, she remained hopeful for a better future."
+    },
+    {
+      "id": 345,
+      "word": "language",
+      "meaning": "A system of communication that uses words, signs, or symbols.",
+      "sentence": "Learning a new language opens doors to new cultures."
+    },
+    {
+      "id": 346,
+      "word": "nectar",
+      "meaning": "A sugary liquid produced by flowers to attract pollinators.",
+      "sentence": "Bees collect nectar from flowers to make honey."
+    },
+    {
+      "id": 347,
+      "word": "adaptation",
+      "meaning": "A change in behavior or structure that helps an organism survive in its environment.",
+      "sentence": "Adaptation is crucial for survival in changing environments."
+    },
+    {
+      "id": 348,
+      "word": "joyful",
+      "meaning": "Feeling great happiness or delight.",
+      "sentence": "The laughter of children brings a joyful atmosphere to the room."
+    },
+    {
+      "id": 349,
+      "word": "planet",
+      "meaning": "A large object that orbits a star, such as earth or mars.",
+      "sentence": "Earth is just one of many planets in our solar system."
+    },
+    {
+      "id": 350,
+      "word": "policy",
+      "meaning": "A set of guidelines or rules established by a government or organization.",
+      "sentence": "Government policies impact various aspects of society and the economy."
+    },
+    {
+      "id": 351,
+      "word": "emotion",
+      "meaning": "A strong feeling, such as happiness, sadness, or anger.",
+      "sentence": "The song's lyrics were filled with raw emotion."
+    },
+    {
+      "id": 352,
+      "word": "immigrant",
+      "meaning": "A person who moves to a new country with the intention of living there permanently.",
+      "sentence": "The country welcomed immigrants seeking better opportunities."
+    },
+    {
+      "id": 353,
+      "word": "thanksgiving",
+      "meaning": "A holiday celebrated in some countries as a day of giving thanks for the harvest and blessings received.",
+      "sentence": "Thanksgiving is a time for expressing gratitude and sharing a feast with loved ones."
+    },
+    {
+      "id": 354,
+      "word": "fragile",
+      "meaning": "Easily broken or damaged.",
+      "sentence": "The delicate vase was fragile and required careful handling."
+    },
+    {
+      "id": 355,
+      "word": "canvas",
+      "meaning": "A surface on which paintings are created, often made of cloth.",
+      "sentence": "The artist's brush glided across the canvas, creating vibrant strokes."
+    },
+    {
+      "id": 356,
+      "word": "independenceday",
+      "meaning": "A holiday commemorating the declaration of independence of a nation.",
+      "sentence": "Independence Day commemorates a country's freedom and sovereignty."
+    },
+    {
+      "id": 357,
+      "word": "family",
+      "meaning": "A group of individuals related by blood, marriage, or adoption.",
+      "sentence": "Family bonds play a significant role in shaping an individual's identity."
+    },
+    {
+      "id": 358,
+      "word": "supportive",
+      "meaning": "Providing help, encouragement, and assistance.",
+      "sentence": "Her friends were always supportive of her endeavors."
+    },
+    {
+      "id": 359,
+      "word": "emerge",
+      "meaning": "To come out or appear from a hidden or dark place.",
+      "sentence": "The sun began to emerge from behind the clouds."
+    },
+    {
+      "id": 360,
+      "word": "relaxation",
+      "meaning": "The act of resting and reducing stress or tension.",
+      "sentence": "Engaging in relaxation techniques can reduce stress and anxiety."
+    },
+    {
+      "id": 361,
+      "word": "past",
+      "meaning": "The time that has already occurred.",
+      "sentence": "Learning from the mistakes of the past can shape a better future."
+    },
+    {
+      "id": 362,
+      "word": "benevolent",
+      "meaning": "Kind and generous in nature.",
+      "sentence": "The organization's benevolent efforts improved the lives of many."
+    },
+    {
+      "id": 363,
+      "word": "balanced",
+      "meaning": "Having a harmonious distribution or proportion of elements.",
+      "sentence": "A balanced diet includes a variety of nutrients for overall health."
+    },
+    {
+      "id": 364,
+      "word": "hospital",
+      "meaning": "A place where sick or injured people receive medical treatment.",
+      "sentence": "The hospital provides medical care to those in need."
+    },
+    {
+      "id": 365,
+      "word": "omnivore",
+      "meaning": "An animal that eats both plants and animals.",
+      "sentence": "Humans are omnivores because they consume both plants and animals."
+    },
+    {
+      "id": 366,
+      "word": "christmas",
+      "meaning": "A christian holiday celebrating the birth of jesus christ, often observed with gift-giving and decorations.",
+      "sentence": "Christmas is a holiday filled with joy, gift-giving, and spending time with family."
+    },
+    {
+      "id": 367,
+      "word": "classroom",
+      "meaning": "A room where people go to learn.",
+      "sentence": "The teacher created an engaging atmosphere in the classroom."
+    },
+    {
+      "id": 368,
+      "word": "conserve",
+      "meaning": "To protect and preserve resources, often by using them wisely.",
+      "sentence": "We must conserve our natural resources to ensure a sustainable future."
+    },
+    {
+      "id": 369,
+      "word": "graceful",
+      "meaning": "Elegant and smooth in movement or appearance.",
+      "sentence": "The ballet dancer moved with graceful elegance on stage."
+    },
+    {
+      "id": 370,
+      "word": "encourage",
+      "meaning": "To give someone support and confidence to do something.",
+      "sentence": "She always tried to encourage her friends to pursue their dreams."
+    },
+    {
+      "id": 371,
+      "word": "empathetic",
+      "meaning": "Able to understand and share the feelings of others.",
+      "sentence": "Her empathetic nature made her a great listener."
+    },
+    {
+      "id": 372,
+      "word": "compromise",
+      "meaning": "An agreement reached by making concessions on both sides.",
+      "sentence": "Successful negotiations often require both parties to make compromises."
+    },
+    {
+      "id": 373,
+      "word": "fossil",
+      "meaning": "The remains or traces of ancient plants and animals preserved in rock.",
+      "sentence": "Fossils provide clues about life forms that existed in the distant past."
+    },
+    {
+      "id": 374,
+      "word": "anthropologist",
+      "meaning": "A scientist who studies human cultures, societies, and behaviors.",
+      "sentence": "Anthropologists study human societies and cultures across time."
+    },
+    {
+      "id": 375,
+      "word": "curiosity",
+      "meaning": "A strong desire to learn, know, or understand something.",
+      "sentence": "His curiosity led him to explore new territories and ideas."
+    },
+    {
+      "id": 376,
+      "word": "ballot",
+      "meaning": "A method of voting in which citizens make selections by marking choices on a paper or electronic form.",
+      "sentence": "Casting a vote on the ballot is a fundamental aspect of democracy."
+    },
+    {
+      "id": 377,
+      "word": "expect",
+      "meaning": "To think that something will happen.",
+      "sentence": "She didn't expect to see her old friend at the event."
+    },
+    {
+      "id": 378,
+      "word": "pattern",
+      "meaning": "A repeated sequence of elements or shapes.",
+      "sentence": "The intricate pattern on the fabric was visually striking."
+    },
+    {
+      "id": 379,
+      "word": "different",
+      "meaning": "Not the same as something else.",
+      "sentence": "Each person has a different perspective on the situation."
+    },
+    {
+      "id": 380,
+      "word": "ambassador",
+      "meaning": "A diplomatic representative of a country stationed in another nation.",
+      "sentence": "The ambassador worked to foster diplomatic relations between nations."
+    },
+    {
+      "id": 381,
+      "word": "thriving",
+      "meaning": "Growing and prospering; doing well.",
+      "sentence": "The small business was thriving, attracting many customers."
+    },
+    {
+      "id": 382,
+      "word": "computer",
+      "meaning": "A machine that can be programmed to do many different tasks, such as calculating numbers, storing information, and playing games.",
+      "sentence": "The computer's powerful processor allowed for fast data processing."
+    },
+    {
+      "id": 383,
+      "word": "ethnicity",
+      "meaning": "A shared cultural identity based on factors such as nationality, language, and ancestry.",
+      "sentence": "Ethnicity refers to shared cultural characteristics and backgrounds."
+    },
+    {
+      "id": 384,
+      "word": "result",
+      "meaning": "The outcome or consequence of an action or process.",
+      "sentence": "The experiment's results confirmed the hypothesis."
+    },
+    {
+      "id": 385,
+      "word": "data",
+      "meaning": "Information or facts collected for analysis.",
+      "sentence": "Collecting and analyzing data helps draw meaningful conclusions."
+    },
+    {
+      "id": 386,
+      "word": "portrait",
+      "meaning": "A detailed artistic representation of a person's face and expression.",
+      "sentence": "The artist painted a detailed portrait capturing the subject's essence."
+    },
+    {
+      "id": 387,
+      "word": "migration",
+      "meaning": "The seasonal movement of animals from one place to another.",
+      "sentence": "Birds often migrate thousands of miles to find suitable habitats and food."
+    },
+    {
+      "id": 388,
+      "word": "solarsystem",
+      "meaning": "The group of planets and other objects that orbit a star.",
+      "sentence": "Our solar system consists of the sun, planets, and other celestial bodies."
+    },
+    {
+      "id": 389,
+      "word": "monarchy",
+      "meaning": "A form of government led by a king or queen.",
+      "sentence": "A monarchy is a form of government with a ruling monarch."
+    },
+    {
+      "id": 390,
+      "word": "abstract",
+      "meaning": "Not concrete or specific; theoretical.",
+      "sentence": "The artist's painting was a beautiful abstract representation."
+    },
+    {
+      "id": 391,
+      "word": "chronology",
+      "meaning": "The arrangement of events in the order of their occurrence over time.",
+      "sentence": "The chronology of events helped historians understand the sequence of occurrences."
+    },
+    {
+      "id": 392,
+      "word": "wisdom",
+      "meaning": "The ability to make sound judgments based on knowledge and experience.",
+      "sentence": "The old sage's wisdom was sought after by many seeking guidance."
+    },
+    {
+      "id": 393,
+      "word": "economical",
+      "meaning": "Using resources carefully and not wasting them.",
+      "sentence": "The energy-efficient appliances led to economical savings."
+    },
+    {
+      "id": 394,
+      "word": "fry",
+      "meaning": "To cook food in hot oil or fat.",
+      "sentence": "Frying food creates a crispy texture and rich flavor."
+    },
+    {
+      "id": 395,
+      "word": "change",
+      "meaning": "To become different.",
+      "sentence": "Embracing change is essential for adapting to new situations."
+    },
+    {
+      "id": 396,
+      "word": "symmetry",
+      "meaning": "A balanced arrangement of parts or sides that are mirror images of each other.",
+      "sentence": "The butterfly's wings displayed perfect symmetry."
+    },
+    {
+      "id": 397,
+      "word": "flexible",
+      "meaning": "Able to change or be changed easily.",
+      "sentence": "Yoga practice helps improve flexibility and balance."
+    },
+    {
+      "id": 398,
+      "word": "clothe",
+      "meaning": "To put clothes on someone.",
+      "sentence": "Parents provide clothes to clothe their children."
+    },
+    {
+      "id": 399,
+      "word": "environment",
+      "meaning": "The surroundings in which we live, including nature and surroundings.",
+      "sentence": "It's important to protect and preserve our natural environment."
+    },
+    {
+      "id": 400,
+      "word": "telescope",
+      "meaning": "An optical instrument used to view distant objects in space.",
+      "sentence": "The powerful telescope allowed astronomers to observe distant stars."
+    },
+    {
+      "id": 401,
+      "word": "artwork",
+      "meaning": "A creation of visual or tactile beauty, often produced through artistic expression.",
+      "sentence": "The gallery displayed a stunning collection of diverse artworks."
+    },
+    {
+      "id": 402,
+      "word": "confident",
+      "meaning": "Having self-assurance and belief in one's abilities.",
+      "sentence": "His confident demeanor helped him succeed in his endeavors."
+    },
+    {
+      "id": 403,
+      "word": "pollution",
+      "meaning": "The presence of harmful substances in the environment.",
+      "sentence": "Industrial pollution poses a serious threat to our environment and health."
+    },
+    {
+      "id": 404,
+      "word": "insouciant",
+      "meaning": "Carefree and unconcerned, often used to describe someone who is nonchalant or untroubled by troubles or difficulties.",
+      "sentence": "His insouciant attitude sometimes rubbed people the wrong way."
+    },
+    {
+      "id": 405,
+      "word": "responsibility",
+      "meaning": "The obligation to fulfill duties or tasks, often linked to one's role in society.",
+      "sentence": "With great power comes great responsibility, as the saying goes."
+    },
+    {
+      "id": 406,
+      "word": "transportation",
+      "meaning": "The movement of people, goods, or animals from one place to another.",
+      "sentence": "Efficient transportation systems are crucial for economic growth."
+    },
+    {
+      "id": 407,
+      "word": "vigilant",
+      "meaning": "Watchful and attentive, often used to describe someone who is alert and aware of their surroundings.",
+      "sentence": "The security team remained vigilant to ensure safety."
+    },
+    {
+      "id": 408,
+      "word": "humble",
+      "meaning": "Not thinking of oneself as better than others; modest.",
+      "sentence": "Despite his success, he remained a humble and down-to-earth person."
+    },
+    {
+      "id": 409,
+      "word": "choreography",
+      "meaning": "The art of designing dance movements and sequences.",
+      "sentence": "The intricate choreography of the dance performance wowed the audience."
+    },
+    {
+      "id": 410,
+      "word": "belief",
+      "meaning": "Something that you think is true, even though you cannot prove it.",
+      "sentence": "His strong belief in equality drove his advocacy work."
+    },
+    {
+      "id": 411,
+      "word": "melody",
+      "meaning": "A sequence of musical notes that form a recognizable tune.",
+      "sentence": "The catchy melody of the song lingered in everyone's minds."
+    },
+    {
+      "id": 412,
+      "word": "perspective",
+      "meaning": "A point of view or way of thinking about a particular issue or situation.",
+      "sentence": "Different perspectives contribute to a well-rounded understanding of issues."
+    },
+    {
+      "id": 413,
+      "word": "optimism",
+      "meaning": "A positive outlook on life and the belief that good things will happen.",
+      "sentence": "Her unwavering optimism inspired those around her."
+    },
+    {
+      "id": 414,
+      "word": "capture",
+      "meaning": "To catch and hold something.",
+      "sentence": "The photograph captured a fleeting moment of beauty."
+    },
+    {
+      "id": 415,
+      "word": "conclude",
+      "meaning": "To come to a decision or opinion after considering all the facts.",
+      "sentence": "The speaker concluded the presentation with a strong message."
+    },
+    {
+      "id": 416,
+      "word": "helpful",
+      "meaning": "Providing assistance or practical help.",
+      "sentence": "Her helpful advice guided him through the difficult situation."
+    },
+    {
+      "id": 417,
+      "word": "dictatorship",
+      "meaning": "A government in which a single person holds complete control and power.",
+      "sentence": "In a dictatorship, power is concentrated in the hands of a single ruler."
+    },
+    {
+      "id": 418,
+      "word": "carbohydrate",
+      "meaning": "A macronutrient that provides energy to the body.",
+      "sentence": "Carbohydrates provide energy for daily activities and exercise."
+    },
+    {
+      "id": 419,
+      "word": "legislation",
+      "meaning": "Laws and regulations enacted by a governing body.",
+      "sentence": "Legislation creates laws that regulate various aspects of society."
+    },
+    {
+      "id": 420,
+      "word": "maximum",
+      "meaning": "The greatest possible amount or degree.",
+      "sentence": "The room's capacity was at its maximum during the event."
+    },
+    {
+      "id": 421,
+      "word": "peculiar",
+      "meaning": "Unusual or strange in a noticeable way.",
+      "sentence": "The peculiar sound caught their attention and piqued their curiosity."
+    },
+    {
+      "id": 422,
+      "word": "hygiene",
+      "meaning": "Practices that help keep the body clean and healthy.",
+      "sentence": "Practicing good hygiene helps prevent the spread of diseases."
+    },
+    {
+      "id": 423,
+      "word": "laughter",
+      "meaning": "The sound of joy and amusement.",
+      "sentence": "The sound of children's laughter filled the playground."
+    },
+    {
+      "id": 424,
+      "word": "conscious",
+      "meaning": "Aware of oneself and one's surroundings.",
+      "sentence": "He made a conscious effort to reduce his carbon footprint."
+    },
+    {
+      "id": 425,
+      "word": "illuminate",
+      "meaning": "To light up or make something brighter.",
+      "sentence": "The lanterns illuminated the path through the dark forest."
+    },
+    {
+      "id": 426,
+      "word": "wander",
+      "meaning": "To roam or move around without a specific destination.",
+      "sentence": "They decided to wander through the old town and explore."
+    },
+    {
+      "id": 427,
+      "word": "ritual",
+      "meaning": "A set of actions performed in a specific order, often with symbolic meaning.",
+      "sentence": "Cultural rituals mark important events and transitions in life."
+    },
+    {
+      "id": 428,
+      "word": "coast",
+      "meaning": "The land along the edge of a sea, ocean, or lake.",
+      "sentence": "The picturesque coast attracted tourists with its sandy beaches."
+    },
+    {
+      "id": 429,
+      "word": "overflow",
+      "meaning": "The flowing over of a liquid.",
+      "sentence": "chemicals overflowed from a storage tank."
+    },
+    {
+      "id": 430,
+      "word": "evaluate",
+      "meaning": "To judge the quality or importance of something.",
+      "sentence": "He took time to evaluate the pros and cons of each option."
+    },
+    {
+      "id": 431,
+      "word": "conclusion",
+      "meaning": "A decision reached after considering evidence or facts.",
+      "sentence": "The experiment's results led to a clear and concise conclusion."
+    },
+    {
+      "id": 432,
+      "word": "population",
+      "meaning": "The total number of people living in a specific area or region.",
+      "sentence": "The world's population continues to grow at a rapid rate."
+    },
+    {
+      "id": 433,
+      "word": "vaccine",
+      "meaning": "A substance that stimulates the immune system to produce antibodies and provides immunity to a specific disease.",
+      "sentence": "Vaccines protect against harmful diseases by stimulating the immune system."
+    },
+    {
+      "id": 434,
+      "word": "glacier",
+      "meaning": "A large mass of ice that moves slowly over land.",
+      "sentence": "Glaciers shape landscapes and are indicators of climate change."
+    },
+    {
+      "id": 435,
+      "word": "currency",
+      "meaning": "The money used in a specific country.",
+      "sentence": "Different countries have their own currencies used for trade and commerce."
+    },
+    {
+      "id": 436,
+      "word": "volume",
+      "meaning": "The amount of space occupied by a three-dimensional object.",
+      "sentence": "The volume of the container is measured in cubic units."
+    },
+    {
+      "id": 437,
+      "word": "civil",
+      "meaning": "Relating to the rights and responsibilities of citizens within a society.",
+      "sentence": "Civil rights advocate for equality and fairness in society."
+    },
+    {
+      "id": 438,
+      "word": "boundary",
+      "meaning": "A line that marks the limits or edges of something.",
+      "sentence": "Clear boundaries are important for maintaining healthy relationships."
+    },
+    {
+      "id": 439,
+      "word": "communicate",
+      "meaning": "To convey information, thoughts, or ideas between individuals.",
+      "sentence": "Effective communication is key to resolving conflicts."
+    },
+    {
+      "id": 440,
+      "word": "dazzling",
+      "meaning": "Extremely bright and impressive.",
+      "sentence": "The fireworks display was truly dazzling and mesmerizing."
+    },
+    {
+      "id": 441,
+      "word": "metaphor",
+      "meaning": "A figure of speech that describes one thing in terms of another, often to create a vivid comparison.",
+      "sentence": "A metaphor uses symbolic language to create vivid imagery."
+    },
+    {
+      "id": 442,
+      "word": "species",
+      "meaning": "A distinct type of living thing, such as an animal or plant.",
+      "sentence": "The Amazon rainforest is home to countless plant and animal species."
+    },
+    {
+      "id": 443,
+      "word": "variable",
+      "meaning": "A factor that can change in an experiment and may affect the results.",
+      "sentence": "Scientists analyze the relationship between different variables in their experiments."
+    },
+    {
+      "id": 444,
+      "word": "predator",
+      "meaning": "An animal that hunts and eats other animals for food.",
+      "sentence": "A predator hunts and feeds on other animals."
+    },
+    {
+      "id": 445,
+      "word": "government",
+      "meaning": "The system or organization that exercises authority and control over a country or region.",
+      "sentence": "The government is responsible for making and enforcing laws."
+    },
+    {
+      "id": 446,
+      "word": "kingdom",
+      "meaning": "A country ruled by a king or queen.",
+      "sentence": "The king ruled over his vast kingdom with authority."
+    },
+    {
+      "id": 447,
+      "word": "descendant",
+      "meaning": "A person who is a descendant of a particular ancestor.",
+      "sentence": "The family's oldest descendant shared stories of their heritage."
+    },
+    {
+      "id": 448,
+      "word": "attitude",
+      "meaning": "A person's outlook or perspective, often influencing their behavior.",
+      "sentence": "A positive attitude can greatly impact how you approach challenges."
+    },
+    {
+      "id": 449,
+      "word": "parade",
+      "meaning": "A public procession or display, often featuring bands, floats, and performers.",
+      "sentence": "The colorful parade marched through the streets, entertaining the crowd."
+    },
+    {
+      "id": 450,
+      "word": "maintain",
+      "meaning": "To keep something in good condition or working order.",
+      "sentence": "Regular maintenance is crucial to keep machinery in good condition."
+    },
+    {
+      "id": 451,
+      "word": "audience",
+      "meaning": "A group of people who are watching or listening to something.",
+      "sentence": "The play received a standing ovation from the audience."
+    },
+    {
+      "id": 452,
+      "word": "fraction",
+      "meaning": "A part of a whole, often represented as a/b.",
+      "sentence": "A fraction represents a part of a whole."
+    },
+    {
+      "id": 453,
+      "word": "stunning",
+      "meaning": "Extremely impressive or beautiful.",
+      "sentence": "The breathtaking view from the mountaintop was stunning."
+    },
+    {
+      "id": 454,
+      "word": "whisper",
+      "meaning": "To speak very softly or quietly.",
+      "sentence": "She leaned in to whisper a secret to her friend."
+    },
+    {
+      "id": 455,
+      "word": "sketch",
+      "meaning": "A rough or preliminary drawing often used as a plan for a more detailed artwork.",
+      "sentence": "The artist made a quick sketch to capture the scene's essence."
+    },
+    {
+      "id": 456,
+      "word": "budget",
+      "meaning": "A plan that outlines expected income and expenses over a specific period.",
+      "sentence": "Creating a budget helps manage finances and prioritize spending."
+    },
+    {
+      "id": 457,
+      "word": "division",
+      "meaning": "The act of splitting a number into equal parts.",
+      "sentence": "Division is the process of sharing or separating into equal parts."
+    },
+    {
+      "id": 458,
+      "word": "gigantic",
+      "meaning": "Extremely large in size or scale.",
+      "sentence": "The architecture of the ancient palace was nothing short of gigantic."
+    },
+    {
+      "id": 459,
+      "word": "story",
+      "meaning": "A narrative account of events, often with characters and a plot.",
+      "sentence": "A well-crafted story engages readers through its characters and plot."
+    },
+    {
+      "id": 460,
+      "word": "herbivore",
+      "meaning": "An animal that primarily eats plants.",
+      "sentence": "Herbivores primarily eat plants for sustenance."
+    },
+    {
+      "id": 461,
+      "word": "discover",
+      "meaning": "To find or learn about something for the first time.",
+      "sentence": "Through exploration, we can discover new lands and cultures."
+    },
+    {
+      "id": 462,
+      "word": "dialogue",
+      "meaning": "A discussion or conversation between two or more individuals.",
+      "sentence": "Constructive dialogue can bridge gaps between differing viewpoints."
+    },
+    {
+      "id": 463,
+      "word": "destination",
+      "meaning": "The place to which a person or thing is going or being sent.",
+      "sentence": "The tropical island is a popular tourist destination."
+    },
+    {
+      "id": 464,
+      "word": "route",
+      "meaning": "A predetermined path or course, often used for travel.",
+      "sentence": "The scenic route took us through charming villages and countryside."
+    },
+    {
+      "id": 465,
+      "word": "expensive",
+      "meaning": "Costing a lot of money.",
+      "sentence": "The luxurious car came with an expensive price tag."
+    },
+    {
+      "id": 466,
+      "word": "relationship",
+      "meaning": "The connection or bond between individuals, often involving emotional or social ties.",
+      "sentence": "Building strong relationships requires trust, communication, and respect."
+    },
+    {
+      "id": 467,
+      "word": "passport",
+      "meaning": "A government-issued document used for international travel, identifying the holder as a citizen of a specific country.",
+      "sentence": "A passport is an essential document for international travel."
+    },
+    {
+      "id": 468,
+      "word": "arithmetic",
+      "meaning": "The branch of math that deals with basic operations like addition and subtraction.",
+      "sentence": "Basic arithmetic lays the groundwork for more complex math concepts."
+    },
+    {
+      "id": 469,
+      "word": "question",
+      "meaning": "A sentence that asks for information or seeks an answer.",
+      "sentence": "Don't hesitate to ask if you have a question about the topic."
+    },
+    {
+      "id": 470,
+      "word": "teamwork",
+      "meaning": "Working together with others to achieve a common goal.",
+      "sentence": "Success often comes from effective teamwork and collaboration."
+    },
+    {
+      "id": 471,
+      "word": "physicist",
+      "meaning": "A scientist who studies the fundamental principles of matter, energy, and the universe.",
+      "sentence": "The physicist explores the fundamental laws of the universe."
+    },
+    {
+      "id": 472,
+      "word": "individual",
+      "meaning": "A single person.",
+      "sentence": "Each individual has their own unique strengths."
+    },
+    {
+      "id": 473,
+      "word": "valley",
+      "meaning": "A low area of land between hills or mountains, often with a river.",
+      "sentence": "The picturesque valley was surrounded by towering mountains."
+    },
+    {
+      "id": 474,
+      "word": "inspiration",
+      "meaning": "A creative stimulus or motivation that sparks ideas or actions.",
+      "sentence": "Nature often serves as a source of inspiration for artists and writers."
+    },
+    {
+      "id": 475,
+      "word": "design",
+      "meaning": "The process of planning and creating objects, systems, or environments with aesthetic and functional considerations.",
+      "sentence": "The architect's innovative design transformed the city skyline."
+    },
+    {
+      "id": 476,
+      "word": "disagree",
+      "meaning": "To have different opinions about something.",
+      "sentence": "It's okay to disagree as long as we respect each other's opinions."
+    },
+    {
+      "id": 477,
+      "word": "stanza",
+      "meaning": "A group of lines in a poem, often sharing a common rhyme scheme or pattern.",
+      "sentence": "Each stanza in the poem contributed to the overall narrative."
+    },
+    {
+      "id": 478,
+      "word": "addition",
+      "meaning": "The act of putting two or more numbers together to find the total.",
+      "sentence": "Addition is the foundation of combining numbers."
+    },
+    {
+      "id": 479,
+      "word": "history",
+      "meaning": "The study of past events and human activities.",
+      "sentence": "Studying history provides insights into the past events that shaped the world."
+    },
+    {
+      "id": 480,
+      "word": "develop",
+      "meaning": "To grow or change over time.",
+      "sentence": "The company worked hard to develop new products."
+    },
+    {
+      "id": 481,
+      "word": "historical",
+      "meaning": "Relating to or concerning events in the past.",
+      "sentence": "Historical documents offer valuable information about past civilizations."
+    },
+    {
+      "id": 482,
+      "word": "recycle",
+      "meaning": "To process and reuse materials to help protect the environment.",
+      "sentence": "Let's make an effort to recycle to reduce waste."
+    },
+    {
+      "id": 483,
+      "word": "dazzle",
+      "meaning": "To amaze or impress with brightness or beauty.",
+      "sentence": "The sparkling fireworks dazzled the crowd on New Year's Eve."
+    },
+    {
+      "id": 484,
+      "word": "mindfulness",
+      "meaning": "The practice of being fully present and aware of the current moment.",
+      "sentence": "Mindfulness involves being present and fully aware of the moment."
+    },
+    {
+      "id": 485,
+      "word": "paleontologist",
+      "meaning": "A scientist who studies the history of life on earth through fossils.",
+      "sentence": "The paleontologist discovered a new species of dinosaur."
+    },
+    {
+      "id": 486,
+      "word": "decoration",
+      "meaning": "Items used to adorn and enhance the appearance of a space or object.",
+      "sentence": "The decoration of lights and ornaments adds a festive touch to Christmas trees."
+    },
+    {
+      "id": 487,
+      "word": "skateboard",
+      "meaning": "A wheeled board used for transportation and performing tricks.",
+      "sentence": "Many teenagers enjoy riding a skateboard as a form of recreation."
+    },
+    {
+      "id": 488,
+      "word": "border",
+      "meaning": "The dividing line or barrier between two countries or regions.",
+      "sentence": "The border between the two countries was marked by a river."
+    },
+    {
+      "id": 489,
+      "word": "century",
+      "meaning": "A period of 100 years.",
+      "sentence": "The 20th century saw significant technological advancements."
+    },
+    {
+      "id": 490,
+      "word": "inauguration",
+      "meaning": "A formal ceremony marking the beginning of a leader's term in office.",
+      "sentence": "The inauguration ceremony marked the beginning of the president's term."
+    },
+    {
+      "id": 491,
+      "word": "experiment",
+      "meaning": "A test or investigation to learn more about something.",
+      "sentence": "The scientist conducted an experiment to test her hypothesis."
+    },
+    {
+      "id": 492,
+      "word": "holiday",
+      "meaning": "A day of celebration or remembrance, often observed with festivities or leisure.",
+      "sentence": "The holiday season is a time for celebration and relaxation."
+    },
+    {
+      "id": 493,
+      "word": "kaleidoscope",
+      "meaning": "A tube with mirrors and colored pieces of glass that can be turned to create different patterns.",
+      "sentence": "The vibrant colors in the kaleidoscope created mesmerizing patterns."
+    },
+    {
+      "id": 494,
+      "word": "heritage",
+      "meaning": "The traditions, achievements, and beliefs that are passed down from one generation to the next.",
+      "sentence": "Preserving cultural heritage helps us connect to our roots."
+    },
+    {
+      "id": 495,
+      "word": "archaeologist",
+      "meaning": "A scientist who studies human history and prehistory through artifacts and remains.",
+      "sentence": "The archaeologist uncovered artifacts from a forgotten civilization."
+    },
+    {
+      "id": 496,
+      "word": "journeyman",
+      "meaning": "A skilled worker who has learned their trade but is not yet considered to be a master.",
+      "sentence": "He became a skilled carpenter after years of being a journeyman."
+    },
+    {
+      "id": 497,
+      "word": "stereotype",
+      "meaning": "A simplified and often biased belief or image about a particular group of people.",
+      "sentence": "Stereotypes are harmful assumptions based on group characteristics."
+    },
+    {
+      "id": 498,
+      "word": "inquisitive",
+      "meaning": "Curious and eager to learn and explore.",
+      "sentence": "The inquisitive child asked questions about everything they saw."
+    },
+    {
+      "id": 499,
+      "word": "message",
+      "meaning": "Information or ideas conveyed through words, actions, or symbols.",
+      "sentence": "She left a heartfelt message to show her appreciation."
+    },
+    {
+      "id": 500,
+      "word": "sprout",
+      "meaning": "The early growth stage of a plant, characterized by the emergence of leaves and stems.",
+      "sentence": "The tiny green sprout emerged from the soil."
+    },
+    {
+      "id": 501,
+      "word": "paragraph",
+      "meaning": "A distinct section of writing containing one or more sentences.",
+      "sentence": "Each paragraph in an essay introduces a new idea or argument."
+    },
+    {
+      "id": 502,
+      "word": "competition",
+      "meaning": "A contest between two or more people or teams to see who can do something better.",
+      "sentence": "The fierce competition pushed athletes to excel."
+    },
+    {
+      "id": 503,
+      "word": "observation",
+      "meaning": "The act of watching or noting something carefully.",
+      "sentence": "Careful observation is the foundation of the scientific method."
+    },
+    {
+      "id": 504,
+      "word": "bicycle",
+      "meaning": "A human-powered vehicle with two wheels used for transportation and exercise.",
+      "sentence": "Riding a bicycle is an eco-friendly and healthy mode of transport."
+    },
+    {
+      "id": 505,
+      "word": "grammar",
+      "meaning": "The rules and structure governing the formation of sentences in a language.",
+      "sentence": "Proper grammar ensures clear and effective communication."
+    },
+    {
+      "id": 506,
+      "word": "breakthrough",
+      "meaning": "A significant and revolutionary development or achievement.",
+      "sentence": "The breakthrough in cancer research offered hope for new treatments."
+    },
+    {
+      "id": 507,
+      "word": "science",
+      "meaning": "The study of the natural world and how it works.",
+      "sentence": "Science uncovers the mysteries of the natural world through observation and experimentation."
+    },
+    {
+      "id": 508,
+      "word": "force",
+      "meaning": "A powerful influence or power.",
+      "sentence": "The strong wind force made it difficult to walk."
+    },
+    {
+      "id": 509,
+      "word": "ecosystem",
+      "meaning": "A community of living organisms and their interactions with each other and their environment.",
+      "sentence": "An ecosystem is a complex web of interactions between living organisms and their environment."
+    },
+    {
+      "id": 510,
+      "word": "background",
+      "meaning": "The things that happen before a particular event or situation.",
+      "sentence": "Her diverse background shaped her perspective on life."
+    },
+    {
+      "id": 511,
+      "word": "wholesome",
+      "meaning": "Healthy and beneficial for mind and body.",
+      "sentence": "The wholesome meal consisted of fresh vegetables and lean proteins."
+    },
+    {
+      "id": 512,
+      "word": "luggage",
+      "meaning": "Suitcases, bags, and containers used to carry personal belongings while traveling.",
+      "sentence": "Pack your luggage carefully for a smooth journey."
+    },
+    {
+      "id": 513,
+      "word": "explain",
+      "meaning": "To make something clear or understandable.",
+      "sentence": "He used simple language to explain complex concepts."
+    },
+    {
+      "id": 514,
+      "word": "instrument",
+      "meaning": "A device used to create musical sounds, such as a guitar, piano, or trumpet.",
+      "sentence": "She played the violin, a delicate and elegant instrument."
+    },
+    {
+      "id": 515,
+      "word": "desert",
+      "meaning": "A dry, sandy area with little rainfall and sparse vegetation.",
+      "sentence": "Despite the harsh conditions, the desert is teeming with life."
+    },
+    {
+      "id": 516,
+      "word": "bravery",
+      "meaning": "The quality of being brave and courageous.",
+      "sentence": "The firefighter's bravery saved lives during the dangerous rescue."
+    },
+    {
+      "id": 517,
+      "word": "folklore",
+      "meaning": "The traditional beliefs, customs, and stories of a community or culture.",
+      "sentence": "Folklore tales are passed down through generations to convey cultural values."
+    },
+    {
+      "id": 518,
+      "word": "pensive",
+      "meaning": "Thoughtful and reflective, often used to describe someone who is lost in thought or contemplation.",
+      "sentence": "She often had a pensive expression when lost in thought."
+    },
+    {
+      "id": 519,
+      "word": "roast",
+      "meaning": "To cook food, especially meat, by exposing it to dry heat in an oven or over an open flame.",
+      "sentence": "Roasting vegetables brings out their natural flavors and textures."
+    },
+    {
+      "id": 520,
+      "word": "delighted",
+      "meaning": "Extremely pleased or joyful about something.",
+      "sentence": "She was delighted with the surprise party her friends threw for her."
+    },
+    {
+      "id": 521,
+      "word": "efficient",
+      "meaning": "Able to do something quickly and effectively.",
+      "sentence": "The new system made the process more efficient."
+    },
+    {
+      "id": 522,
+      "word": "melodious",
+      "meaning": "Having a sweet and pleasant sound, often used to describe music or a person's voice.",
+      "sentence": "The melodious song of the birds filled the air."
+    },
+    {
+      "id": 523,
+      "word": "career",
+      "meaning": "The work that you do for a long period of time to earn money.",
+      "sentence": "He pursued a successful career in medicine."
+    },
+    {
+      "id": 524,
+      "word": "cautious",
+      "meaning": "Careful and aware of potential dangers.",
+      "sentence": "He was cautious when crossing the busy street."
+    },
+    {
+      "id": 525,
+      "word": "leaf",
+      "meaning": "The flat and green part of a plant that makes food through photosynthesis.",
+      "sentence": "Leaves are the primary site of photosynthesis in plants."
+    },
+    {
+      "id": 526,
+      "word": "moment",
+      "meaning": "A brief and specific point in time.",
+      "sentence": "The moment she saw the sunset, she felt a sense of peace."
+    },
+    {
+      "id": 527,
+      "word": "argument",
+      "meaning": "A disagreement between two or more people.",
+      "sentence": "The heated argument resulted in hurt feelings."
+    },
+    {
+      "id": 528,
+      "word": "defendant",
+      "meaning": "The person or party accused of committing a crime in a legal case.",
+      "sentence": "The defendant is the individual accused of committing a crime."
+    },
+    {
+      "id": 529,
+      "word": "forecast",
+      "meaning": "A prediction or estimate of future weather conditions.",
+      "sentence": "The weather forecast predicts sunny skies for the weekend."
+    },
+    {
+      "id": 530,
+      "word": "mathematician",
+      "meaning": "A person who studies and works with mathematical concepts and theories.",
+      "sentence": "The mathematician solves complex equations and explores mathematical concepts."
+    },
+    {
+      "id": 531,
+      "word": "adjacent",
+      "meaning": "Next to or near something else.",
+      "sentence": "The two houses were located adjacent to each other."
+    },
+    {
+      "id": 532,
+      "word": "grill",
+      "meaning": "To cook food over an open flame or on a grill.",
+      "sentence": "Grilling meat and vegetables imparts a smoky flavor."
+    },
+    {
+      "id": 533,
+      "word": "casual",
+      "meaning": "Relaxed and informal.",
+      "sentence": "The casual dress code allowed for comfortable attire."
+    },
+    {
+      "id": 534,
+      "word": "continue",
+      "meaning": "To go on doing something.",
+      "sentence": "Despite setbacks, she was determined to continue her journey."
+    },
+    {
+      "id": 535,
+      "word": "innovation",
+      "meaning": "The introduction of new ideas, methods, or products that lead to positive change.",
+      "sentence": "Innovation drives progress and leads to the development of new technologies."
+    },
+    {
+      "id": 536,
+      "word": "athletic",
+      "meaning": "Good at sports and physical activities.",
+      "sentence": "Her athletic abilities allowed her to excel in various sports."
+    },
+    {
+      "id": 537,
+      "word": "dessert",
+      "meaning": "A sweet dish served at the end of a meal.",
+      "sentence": "Desserts are sweet treats enjoyed after a meal."
+    },
+    {
+      "id": 538,
+      "word": "geography",
+      "meaning": "The study of the earth's physical features, climate, and populations.",
+      "sentence": "Studying geography helps us understand the Earth's diverse landscapes."
+    },
+    {
+      "id": 539,
+      "word": "vaccination",
+      "meaning": "A shot that helps protect the body from certain diseases.",
+      "sentence": "Vaccination programs have eradicated many deadly diseases."
+    },
+    {
+      "id": 540,
+      "word": "algebra",
+      "meaning": "A branch of mathematics that uses symbols and letters to represent quantities and relationships.",
+      "sentence": "Algebra involves solving equations using variables and constants."
+    },
+    {
+      "id": 541,
+      "word": "independent",
+      "meaning": "Not controlled by others; self-governing.",
+      "sentence": "Moving away for college allowed her to become more independent."
+    },
+    {
+      "id": 542,
+      "word": "delta",
+      "meaning": "A triangular area of land formed by sediment deposited at the mouth of a river.",
+      "sentence": "The delta at the mouth of the river was rich in biodiversity."
+    },
+    {
+      "id": 543,
+      "word": "rehabilitation",
+      "meaning": "The process of helping an offender reform and reintegrate into society.",
+      "sentence": "Rehabilitation programs aim to reintegrate offenders into society."
+    },
+    {
+      "id": 544,
+      "word": "adapt",
+      "meaning": "To change and adjust to new conditions or situations.",
+      "sentence": "Animals adapt to their environment to survive."
+    },
+    {
+      "id": 545,
+      "word": "sincere",
+      "meaning": "Genuine and honest in thoughts, feelings, and actions.",
+      "sentence": "Her sincere apology was heartfelt and genuine."
+    },
+    {
+      "id": 546,
+      "word": "physical",
+      "meaning": "Relating to the body and its movements.",
+      "sentence": "Physical activity has numerous benefits for overall health."
+    },
+    {
+      "id": 547,
+      "word": "magazine",
+      "meaning": "A periodical that contains articles, stories, and photographs.",
+      "sentence": "She enjoyed reading fashion magazines to stay updated on trends."
+    },
+    {
+      "id": 548,
+      "word": "pollination",
+      "meaning": "The transfer of pollen from one flower to another, leading to fertilization and seed production.",
+      "sentence": "Pollination is the transfer of pollen between flowers for fertilization."
+    },
+    {
+      "id": 549,
+      "word": "writing",
+      "meaning": "The process of using letters and words to create text.",
+      "sentence": "Through writing, we can express our thoughts and share our stories."
+    },
+    {
+      "id": 550,
+      "word": "childhood",
+      "meaning": "The time of your life when you are a child.",
+      "sentence": "Fond memories of his childhood often made him smile."
+    },
+    {
+      "id": 551,
+      "word": "inquire",
+      "meaning": "To ask questions in order to gain information.",
+      "sentence": "She decided to inquire about the availability of the book at the bookstore."
+    },
+    {
+      "id": 552,
+      "word": "urban",
+      "meaning": "Relating to cities and the characteristics of city life.",
+      "sentence": "The bustling urban environment is filled with skyscrapers and activity."
+    },
+    {
+      "id": 553,
+      "word": "express",
+      "meaning": "To convey thoughts, feelings, or ideas through words, actions, or art.",
+      "sentence": "Art allows us to express emotions that words cannot convey."
+    },
+    {
+      "id": 554,
+      "word": "treaty",
+      "meaning": "A formal agreement between countries, often involving peace or trade terms.",
+      "sentence": "Countries enter into treaties to establish agreements and terms."
+    },
+    {
+      "id": 555,
+      "word": "nervous",
+      "meaning": "Feeling anxious or afraid.",
+      "sentence": "He felt nervous before his big presentation."
+    },
+    {
+      "id": 556,
+      "word": "climate",
+      "meaning": "The average weather conditions in a place over a long period of time.",
+      "sentence": "The tropical climate was warm and humid throughout the year."
+    },
+    {
+      "id": 557,
+      "word": "bail",
+      "meaning": "Money paid to the court to secure the release of an accused person before trial.",
+      "sentence": "The judge set bail for the accused pending trial."
+    },
+    {
+      "id": 558,
+      "word": "library",
+      "meaning": "A collection of books, magazines, and other materials that people can borrow and read.",
+      "sentence": "The library was a treasure trove of books and knowledge."
+    },
+    {
+      "id": 559,
+      "word": "code",
+      "meaning": "A system of rules for sending and receiving messages.",
+      "sentence": "The programmer wrote a complex code to run the software."
+    },
+    {
+      "id": 560,
+      "word": "keenness",
+      "meaning": "Eagerness and enthusiasm.",
+      "sentence": "His keenness for learning led him to explore new subjects."
+    },
+    {
+      "id": 561,
+      "word": "visa",
+      "meaning": "An official endorsement on a passport granting permission to enter, leave, or stay in a foreign country.",
+      "sentence": "A visa allows entry into a foreign country for a specific purpose."
+    },
+    {
+      "id": 562,
+      "word": "itinerary",
+      "meaning": "A planned route or schedule of travel.",
+      "sentence": "The travel itinerary outlines the planned activities and locations."
+    },
+    {
+      "id": 563,
+      "word": "compose",
+      "meaning": "To create something, such as a piece of music or a poem.",
+      "sentence": "The composer spent hours composing a beautiful symphony."
+    },
+    {
+      "id": 564,
+      "word": "island",
+      "meaning": "A piece of land surrounded by water.",
+      "sentence": "The island was a secluded paradise with white sandy beaches."
+    },
+    {
+      "id": 565,
+      "word": "upset",
+      "meaning": "Disturbed or agitated emotionally, often due to an undesirable event.",
+      "sentence": "He was upset about the outcome of the game."
+    },
+    {
+      "id": 566,
+      "word": "doctor",
+      "meaning": "A trained medical professional who treats illnesses and injuries.",
+      "sentence": "The doctor diagnosed the illness and prescribed medication."
+    },
+    {
+      "id": 567,
+      "word": "genre",
+      "meaning": "A category or type of literature, such as fiction, poetry, drama, or nonfiction.",
+      "sentence": "Science fiction is a popular genre that blends science and imagination."
+    },
+    {
+      "id": 568,
+      "word": "procedure",
+      "meaning": "A series of steps followed in a specific order to accomplish a task.",
+      "sentence": "Following a standardized procedure ensures consistent results in research."
+    },
+    {
+      "id": 569,
+      "word": "sculpture",
+      "meaning": "A three-dimensional artwork created by shaping or carving materials.",
+      "sentence": "The sculpture in the park captured the essence of human emotion."
+    },
+    {
+      "id": 570,
+      "word": "symbol",
+      "meaning": "An object, word, or image that represents a deeper meaning or concept.",
+      "sentence": "The dove is often used as a symbol of peace."
+    },
+    {
+      "id": 571,
+      "word": "invention",
+      "meaning": "A new product, idea, or way of doing something.",
+      "sentence": "The invention of the telephone revolutionized communication."
+    },
+    {
+      "id": 572,
+      "word": "nonfiction",
+      "meaning": "Written works based on facts, real events, or information.",
+      "sentence": "Nonfiction books provide factual information about real events."
+    },
+    {
+      "id": 573,
+      "word": "jovial",
+      "meaning": "Cheerful and full of high spirits.",
+      "sentence": "His jovial personality brought smiles to everyone around him."
+    },
+    {
+      "id": 574,
+      "word": "scientist",
+      "meaning": "A person who studies and explores the natural world through observation and experimentation.",
+      "sentence": "Scientists conduct research to expand our understanding of the world."
+    },
+    {
+      "id": 575,
+      "word": "peninsula",
+      "meaning": "A piece of land surrounded by water on three sides.",
+      "sentence": "The peninsula juts out into the ocean, surrounded by water on three sides."
+    },
+    {
+      "id": 576,
+      "word": "jubilant",
+      "meaning": "Extremely joyful and celebratory.",
+      "sentence": "The team's victory made the fans jubilant and celebratory."
+    },
+    {
+      "id": 577,
+      "word": "condition",
+      "meaning": "The state of something, especially its physical or mental state.",
+      "sentence": "The car's excellent condition made it a good deal."
+    },
+    {
+      "id": 578,
+      "word": "creative",
+      "meaning": "Able to think of new and original ideas.",
+      "sentence": "The artist's creative approach brought the painting to life."
+    },
+    {
+      "id": 579,
+      "word": "plateau",
+      "meaning": "A flat, elevated area of land.",
+      "sentence": "The plateau offers breathtaking panoramic views of the surrounding area."
+    },
+    {
+      "id": 580,
+      "word": "metabolism",
+      "meaning": "The chemical processes that occur within a living organism to maintain life.",
+      "sentence": "Metabolism refers to the chemical processes that occur within the body."
+    },
+    {
+      "id": 581,
+      "word": "representative",
+      "meaning": "An individual elected or chosen to speak on behalf of a group or community.",
+      "sentence": "A representative serves as the voice of their constituents in government."
+    },
+    {
+      "id": 582,
+      "word": "ebullient",
+      "meaning": "Extremely enthusiastic and full of energy.",
+      "sentence": "Her ebullient personality brought energy to the room."
+    },
+    {
+      "id": 583,
+      "word": "calm",
+      "meaning": "Not excited or upset.",
+      "sentence": "Taking deep breaths helped him stay calm during the stressful situation."
+    },
+    {
+      "id": 584,
+      "word": "composer",
+      "meaning": "A person who creates music by arranging sounds and notes.",
+      "sentence": "The composer's symphony evoked a range of emotions in the audience."
+    },
+    {
+      "id": 585,
+      "word": "circle",
+      "meaning": "A closed shape with one curved side.",
+      "sentence": "The children sat in a circle during storytime."
+    },
+    {
+      "id": 586,
+      "word": "sensible",
+      "meaning": "Showing good judgment and practical thinking.",
+      "sentence": "Making sensible decisions helps in achieving long-term goals."
+    },
+    {
+      "id": 587,
+      "word": "helicopter",
+      "meaning": "A type of aircraft with rotating blades that allow it to hover and fly vertically.",
+      "sentence": "A helicopter can take off and land vertically, providing unique mobility."
+    },
+    {
+      "id": 588,
+      "word": "brave",
+      "meaning": "Not afraid to do something dangerous or difficult.",
+      "sentence": "She displayed bravery when facing her fear of heights."
+    },
+    {
+      "id": 589,
+      "word": "advice",
+      "meaning": "Suggestions or guidance about what to do.",
+      "sentence": "Her advice was valuable and helped him make informed decisions."
+    },
+    {
+      "id": 590,
+      "word": "consumer",
+      "meaning": "A person who purchases and uses goods and services.",
+      "sentence": "Consumers play a vital role in driving the economy through spending."
+    },
+    {
+      "id": 591,
+      "word": "area",
+      "meaning": "The measure of the space enclosed by a two-dimensional shape.",
+      "sentence": "The area of a square is calculated by multiplying its sides."
+    },
+    {
+      "id": 592,
+      "word": "masterpiece",
+      "meaning": "A work of exceptional skill and artistry.",
+      "sentence": "The painting was hailed as a masterpiece of modern art."
+    },
+    {
+      "id": 593,
+      "word": "exciting",
+      "meaning": "Causing a lot of interest and excitement.",
+      "sentence": "The roller coaster ride was exhilarating and exciting."
+    },
+    {
+      "id": 594,
+      "word": "feeling",
+      "meaning": "An emotional state or sensation experienced by an individual.",
+      "sentence": "Feelings are subjective emotional responses to situations."
+    },
+    {
+      "id": 595,
+      "word": "prejudice",
+      "meaning": "A negative attitude or judgment formed without adequate knowledge or understanding.",
+      "sentence": "Prejudice involves forming opinions about individuals based on biased beliefs."
+    },
+    {
+      "id": 596,
+      "word": "contemporary",
+      "meaning": "Existing or occurring in the same time period.",
+      "sentence": "The artist's work is considered contemporary and relevant to modern times."
+    },
+    {
+      "id": 597,
+      "word": "economy",
+      "meaning": "The system of production, distribution, and consumption of goods and services.",
+      "sentence": "The economy encompasses production, distribution, and consumption of goods and services."
+    },
+    {
+      "id": 598,
+      "word": "handsome",
+      "meaning": "Attractive and pleasing to look at.",
+      "sentence": "He was known for his handsome features and charming smile."
+    },
+    {
+      "id": 599,
+      "word": "liberty",
+      "meaning": "The state of being free from oppressive restrictions or control.",
+      "sentence": "Liberty is the state of being free from oppressive restrictions."
+    },
+    {
+      "id": 600,
+      "word": "quench",
+      "meaning": "To satisfy one's thirst or desire.",
+      "sentence": "The cold drink quenched her thirst on a hot day."
+    },
+    {
+      "id": 601,
+      "word": "asylum",
+      "meaning": "Protection and shelter granted by a country to individuals fleeing danger or persecution.",
+      "sentence": "Seeking asylum offers protection to those facing danger in their home countries."
+    },
+    {
+      "id": 602,
+      "word": "painting",
+      "meaning": "A visual art form created by applying colors to a surface, often using brushes or other tools.",
+      "sentence": "The vibrant colors in the painting evoked strong emotions."
+    },
+    {
+      "id": 603,
+      "word": "election",
+      "meaning": "The process of choosing individuals for public office through voting.",
+      "sentence": "Citizens participate in elections to choose their representatives."
+    },
+    {
+      "id": 604,
+      "word": "composition",
+      "meaning": "The arrangement of visual elements in a work of art or design.",
+      "sentence": "The composition of the photograph captured the beauty of the landscape."
+    },
+    {
+      "id": 605,
+      "word": "recession",
+      "meaning": "A significant decline in economic activity and employment across a country.",
+      "sentence": "The country experienced an economic recession, leading to job losses."
+    },
+    {
+      "id": 606,
+      "word": "mature",
+      "meaning": "Fully developed and grown, both physically and emotionally.",
+      "sentence": "As she grew older, her perspective became more mature and thoughtful."
+    },
+    {
+      "id": 607,
+      "word": "robotics",
+      "meaning": "The design, construction, and operation of robots.",
+      "sentence": "Robotics has revolutionized industries by introducing automated systems."
+    },
+    {
+      "id": 608,
+      "word": "novel",
+      "meaning": "A long work of fiction that tells a story.",
+      "sentence": "I stayed up all night to finish reading the captivating novel."
+    },
+    {
+      "id": 609,
+      "word": "responsible",
+      "meaning": "Accountable for one's actions and duties.",
+      "sentence": "Being responsible means taking ownership of one's actions."
+    },
+    {
+      "id": 610,
+      "word": "chemical",
+      "meaning": "A substance made up of atoms and molecules.",
+      "sentence": "Chemical reactions can create new substances with different properties."
+    },
+    {
+      "id": 611,
+      "word": "archaeology",
+      "meaning": "The scientific study of human history and prehistory through the excavation and analysis of artifacts.",
+      "sentence": "Archaeology uncovers ancient artifacts to piece together history."
+    },
+    {
+      "id": 612,
+      "word": "zigzag",
+      "meaning": "A pattern of sharp turns or angles in a line or path.",
+      "sentence": "The river flowed in a zigzag pattern through the valley."
+    },
+    {
+      "id": 613,
+      "word": "medieval",
+      "meaning": "Relating to the middle ages, a historical period between ancient and modern times.",
+      "sentence": "The medieval period was marked by castles and knights."
+    },
+    {
+      "id": 614,
+      "word": "rapid",
+      "meaning": "Happening quickly or in a short amount of time.",
+      "sentence": "The rapid growth of technology has transformed our lives."
+    },
+    {
+      "id": 615,
+      "word": "assistant",
+      "meaning": "Someone who helps someone else.",
+      "sentence": "The assistant helped manage tasks and appointments."
+    },
+    {
+      "id": 616,
+      "word": "subway",
+      "meaning": "An underground railway system found in cities for transportation.",
+      "sentence": "The subway is a convenient mode of public transportation in cities."
+    },
+    {
+      "id": 617,
+      "word": "treasure",
+      "meaning": "Something of great value and importance.",
+      "sentence": "The old map led them to a hidden treasure in the forest."
+    },
+    {
+      "id": 618,
+      "word": "research",
+      "meaning": "The systematic study and investigation of a subject to gain knowledge and understanding.",
+      "sentence": "Researchers gather data and information to expand knowledge in their field."
+    },
+    {
+      "id": 619,
+      "word": "waterfall",
+      "meaning": "A natural flowing watercourse that drops from a height, often creating a picturesque scene.",
+      "sentence": "The majestic waterfall cascaded down the mountainside."
+    },
+    {
+      "id": 620,
+      "word": "stress",
+      "meaning": "Physical, mental, or emotional tension resulting from demanding situations.",
+      "sentence": "Chronic stress can have negative impacts on both mental and physical health."
+    },
+    {
+      "id": 621,
+      "word": "highway",
+      "meaning": "A major road typically designed for high-speed travel between cities or regions.",
+      "sentence": "The highway offered a faster route for long-distance travel."
+    },
+    {
+      "id": 622,
+      "word": "revolution",
+      "meaning": "A sudden and significant change in government or society.",
+      "sentence": "The revolution led to sweeping changes in society and government."
+    },
+    {
+      "id": 623,
+      "word": "cuisine",
+      "meaning": "A style or method of cooking, often associated with a specific region or culture.",
+      "sentence": "Each culture has its own unique cuisine with distinct flavors and ingredients."
+    },
+    {
+      "id": 624,
+      "word": "vehicle",
+      "meaning": "A mode of transport used for carrying people or goods.",
+      "sentence": "A vehicle is a mode of transportation, such as a car or bus."
+    },
+    {
+      "id": 625,
+      "word": "court",
+      "meaning": "A legal institution where cases are tried and judgments are made.",
+      "sentence": "Legal disputes are settled in a court of law through due process."
+    },
+    {
+      "id": 626,
+      "word": "aesthetics",
+      "meaning": "The study of beauty and principles of artistic design.",
+      "sentence": "A sense of aesthetics guides choices in art, fashion, and design."
+    },
+    {
+      "id": 627,
+      "word": "campaign",
+      "meaning": "A series of planned actions and efforts to achieve a specific goal, often in the context of elections or social issues.",
+      "sentence": "Political campaigns aim to gain public support for a candidate or cause."
+    },
+    {
+      "id": 628,
+      "word": "discuss",
+      "meaning": "To talk about something in detail.",
+      "sentence": "They sat down to discuss the upcoming project."
+    },
+    {
+      "id": 629,
+      "word": "imitate",
+      "meaning": "To copy someone's actions or behavior.",
+      "sentence": "Children often imitate the behavior and actions of adults."
+    },
+    {
+      "id": 630,
+      "word": "yoga",
+      "meaning": "A practice that combines physical postures, breathing exercises, and meditation to promote health and relaxation.",
+      "sentence": "Practicing yoga promotes physical flexibility and mental relaxation."
+    },
+    {
+      "id": 631,
+      "word": "persevere",
+      "meaning": "To keep going and not give up, especially in the face of challenges.",
+      "sentence": "Despite setbacks, he continued to persevere toward his goals."
+    },
+    {
+      "id": 632,
+      "word": "literature",
+      "meaning": "Written works such as books, stories, and poems.",
+      "sentence": "Classic literature often holds timeless themes and insights."
+    },
+    {
+      "id": 633,
+      "word": "present",
+      "meaning": "The current moment in time.",
+      "sentence": "Focusing on the present moment helps cultivate mindfulness."
+    },
+    {
+      "id": 634,
+      "word": "testtube",
+      "meaning": "A narrow, cylindrical container used for holding and mixing small quantities of liquids in laboratory settings.",
+      "sentence": "Test tubes are used in laboratories to hold and mix small quantities of substances."
+    },
+    {
+      "id": 635,
+      "word": "jocular",
+      "meaning": "Playful and humorous, often used to describe something that is lighthearted and good.",
+      "sentence": "His jocular sense of humor kept everyone laughing."
+    },
+    {
+      "id": 636,
+      "word": "vision",
+      "meaning": "An image or idea of the future; a goal or aspiration.",
+      "sentence": "His visionary ideas brought about innovative solutions."
+    },
+    {
+      "id": 637,
+      "word": "certain",
+      "meaning": "Sure or confident about something.",
+      "sentence": "She was certain that her hard work would pay off."
+    },
+    {
+      "id": 638,
+      "word": "correct",
+      "meaning": "Free from mistakes or errors.",
+      "sentence": "She always strives to provide correct information."
+    },
+    {
+      "id": 639,
+      "word": "naturalization",
+      "meaning": "The process by which a foreign-born individual becomes a citizen of a new country.",
+      "sentence": "Naturalization allows immigrants to become full citizens of a new country."
+    },
+    {
+      "id": 640,
+      "word": "nurse",
+      "meaning": "A person trained to care for sick or injured people.",
+      "sentence": "Nurses play a crucial role in patient care and recovery."
+    },
+    {
+      "id": 641,
+      "word": "biodiversity",
+      "meaning": "The variety of living organisms in a specific area.",
+      "sentence": "Biodiversity refers to the variety of life forms in a particular ecosystem."
+    },
+    {
+      "id": 642,
+      "word": "simile",
+      "meaning": "A figure of speech that compares two unlike things using \"like\" or \"as.",
+      "sentence": "A simile compares two unlike things using \"like\" or \"as.\""
+    },
+    {
+      "id": 643,
+      "word": "focus",
+      "meaning": "To concentrate on something.",
+      "sentence": "She needed to focus on her studies to do well on the exam."
+    },
+    {
+      "id": 644,
+      "word": "compositenumber",
+      "meaning": "A positive integer with divisors other than 1 and itself.",
+      "sentence": "A composite number has more than two divisors."
+    },
+    {
+      "id": 645,
+      "word": "subtraction",
+      "meaning": "The act of taking away one number from another to find the difference.",
+      "sentence": "Subtraction is used to find the difference between numbers."
+    },
+    {
+      "id": 646,
+      "word": "impossible",
+      "meaning": "Unable to be done or achieved.",
+      "sentence": "Climbing the sheer cliff seemed impossible."
+    },
+    {
+      "id": 647,
+      "word": "paleontology",
+      "meaning": "The scientific study of fossils to understand the history of life on earth.",
+      "sentence": "Paleontology studies ancient life forms through fossils and remains."
+    },
+    {
+      "id": 648,
+      "word": "probability",
+      "meaning": "The likelihood of an event occurring, often expressed as a number between 0 and 1.",
+      "sentence": "The probability of winning the lottery is extremely low."
+    },
+    {
+      "id": 649,
+      "word": "difficult",
+      "meaning": "Hard to do or understand.",
+      "sentence": "Solving the puzzle proved to be more difficult than expected."
+    },
+    {
+      "id": 650,
+      "word": "scooter",
+      "meaning": "A small, motorized vehicle with two wheels and a step-through frame.",
+      "sentence": "Electric scooters are becoming popular for short urban commutes."
+    },
+    {
+      "id": 651,
+      "word": "rhythm",
+      "meaning": "The pattern of beats or accents in music or movement.",
+      "sentence": "The upbeat rhythm of the music got everyone on their feet."
+    },
+    {
+      "id": 652,
+      "word": "multicultural",
+      "meaning": "Relating to or including multiple cultural groups and traditions.",
+      "sentence": "The city's multicultural population contributes to its vibrant atmosphere."
+    },
+    {
+      "id": 653,
+      "word": "neutral",
+      "meaning": "Not taking sides in a conflict or dispute.",
+      "sentence": "The country remained neutral during the conflict."
+    },
+    {
+      "id": 654,
+      "word": "agree",
+      "meaning": "To have the same opinion or to accept something.",
+      "sentence": "They were able to find common ground and agree on a solution."
+    },
+    {
+      "id": 655,
+      "word": "petal",
+      "meaning": "The colorful, often fragrant part of a flower that attracts pollinators.",
+      "sentence": "The colorful petals attract pollinators to the flower."
+    },
+    {
+      "id": 656,
+      "word": "decimal",
+      "meaning": "A number expressed in base 10 with a decimal point, representing parts of a whole.",
+      "sentence": "The decimal point separates the whole number from the fractional part."
+    },
+    {
+      "id": 657,
+      "word": "resource",
+      "meaning": "Something that can be used to meet a need or achieve a goal.",
+      "sentence": "Renewable energy sources are important resources for a sustainable future."
+    },
+    {
+      "id": 658,
+      "word": "distance",
+      "meaning": "The amount of space between two things.",
+      "sentence": "The distance between the two cities was quite significant."
+    },
+    {
+      "id": 659,
+      "word": "vocabulary",
+      "meaning": "The words known and used by a person.",
+      "sentence": "Building a strong vocabulary enhances your ability to communicate effectively."
+    },
+    {
+      "id": 660,
+      "word": "discovery",
+      "meaning": "The act of finding something previously unknown or hidden.",
+      "sentence": "The scientist's groundbreaking discovery changed the field of medicine."
+    },
+    {
+      "id": 661,
+      "word": "fireworks",
+      "meaning": "Explosive devices that produce colorful and bright displays of light and sound, often used in celebrations.",
+      "sentence": "Fireworks light up the sky in vibrant colors during celebrations."
+    },
+    {
+      "id": 662,
+      "word": "equal",
+      "meaning": "The same as something else.",
+      "sentence": "Everyone deserves equal opportunities and rights."
+    },
+    {
+      "id": 663,
+      "word": "laboratory",
+      "meaning": "A controlled environment where scientific experiments and research are conducted.",
+      "sentence": "The laboratory was equipped with advanced equipment for scientific research."
+    },
+    {
+      "id": 664,
+      "word": "mental",
+      "meaning": "Relating to the mind and emotions.",
+      "sentence": "Mental health is just as important as physical health."
+    },
+    {
+      "id": 665,
+      "word": "timeline",
+      "meaning": "A visual representation of events in chronological order.",
+      "sentence": "The timeline displayed the major historical events in chronological order."
+    },
+    {
+      "id": 666,
+      "word": "counselor",
+      "meaning": "A trained professional who provides guidance and support to individuals dealing with personal or emotional challenges.",
+      "sentence": "A counselor offers guidance and support to individuals in need."
+    },
+    {
+      "id": 667,
+      "word": "multiplication",
+      "meaning": "The act of adding a number to itself a certain number of times.",
+      "sentence": "Multiplication is repeated addition and helps with scaling."
+    },
+    {
+      "id": 668,
+      "word": "tundra",
+      "meaning": "A cold, treeless biome with low-growing vegetation, found in arctic regions.",
+      "sentence": "The Arctic tundra is a harsh environment with a short growing season."
+    },
+    {
+      "id": 669,
+      "word": "astronomer",
+      "meaning": "A scientist who studies celestial objects and phenomena beyond earth's atmosphere.",
+      "sentence": "The astronomer observed distant galaxies using powerful telescopes."
+    },
+    {
+      "id": 670,
+      "word": "innovative",
+      "meaning": "Introducing new ideas or methods.",
+      "sentence": "The company was known for its innovative products."
+    },
+    {
+      "id": 671,
+      "word": "fiber",
+      "meaning": "A type of carbohydrate that aids in digestion and helps maintain a healthy gut.",
+      "sentence": "Dietary fiber aids in digestion and promotes a healthy gut."
+    },
+    {
+      "id": 672,
+      "word": "imagine",
+      "meaning": "To form pictures or ideas in the mind.",
+      "sentence": "Close your eyes and imagine a world full of endless possibilities."
+    },
+    {
+      "id": 673,
+      "word": "arrest",
+      "meaning": "The act of detaining someone by law enforcement, often due to suspicion of a crime.",
+      "sentence": "The police made an arrest based on evidence of a crime."
+    },
+    {
+      "id": 674,
+      "word": "demand",
+      "meaning": "The desire and ability of consumers to purchase a product or service.",
+      "sentence": "Demand is the desire for a product or service by consumers."
+    },
+    {
+      "id": 675,
+      "word": "candidate",
+      "meaning": "A person who seeks a position, such as in an election or job application.",
+      "sentence": "The candidate's platform addressed key issues facing the community."
+    },
+    {
+      "id": 676,
+      "word": "trustworthy",
+      "meaning": "Reliable and deserving of trust and confidence.",
+      "sentence": "Her consistent honesty made her a trustworthy friend."
+    },
+    {
+      "id": 677,
+      "word": "poetry",
+      "meaning": "A literary form characterized by metrical and rhythmic language often expressing emotions or ideas.",
+      "sentence": "Poetry uses artistic language to convey emotions and ideas."
+    },
+    {
+      "id": 678,
+      "word": "supply",
+      "meaning": "The amount of a product or service available for purchase.",
+      "sentence": "Supply refers to the quantity of goods available for purchase."
+    },
+    {
+      "id": 679,
+      "word": "hospitable",
+      "meaning": "Welcoming and friendly to guests.",
+      "sentence": "The hospitable host made the guests feel welcome."
+    },
+    {
+      "id": 680,
+      "word": "inflation",
+      "meaning": "The increase in prices of goods and services over time.",
+      "sentence": "Inflation can erode the purchasing power of currency over time."
+    },
+    {
+      "id": 681,
+      "word": "testimony",
+      "meaning": "Oral or written evidence provided by a witness in a court case.",
+      "sentence": "Witnesses provide testimony to share their perspective on a case."
+    },
+    {
+      "id": 682,
+      "word": "democracy",
+      "meaning": "A form of government in which power is vested in the people, who often elect representatives.",
+      "sentence": "In a democracy, people have the power to elect their leaders."
+    },
+    {
+      "id": 683,
+      "word": "root",
+      "meaning": "The part of a plant that absorbs water and nutrients from the soil.",
+      "sentence": "The root anchors the plant and absorbs water and nutrients."
+    },
+    {
+      "id": 684,
+      "word": "historian",
+      "meaning": "A person who studies and writes about the past, often using written records.",
+      "sentence": "The historian's research shed light on forgotten historical events."
+    },
+    {
+      "id": 685,
+      "word": "mood",
+      "meaning": "The emotional atmosphere or vibe in a particular setting or piece of art.",
+      "sentence": "The mood of a piece of writing conveys the overall emotional atmosphere."
+    },
+    {
+      "id": 686,
+      "word": "kindhearted",
+      "meaning": "Having a kind and compassionate nature.",
+      "sentence": "Her kindhearted nature made her beloved by all."
+    },
+    {
+      "id": 687,
+      "word": "airplane",
+      "meaning": "A powered flying vehicle with wings and engines that enable it to travel through the air.",
+      "sentence": "Airplanes allow fast and efficient travel between distant locations."
+    },
+    {
+      "id": 688,
+      "word": "complete",
+      "meaning": "To finish something.",
+      "sentence": "She worked diligently to complete the project on time."
+    },
+    {
+      "id": 689,
+      "word": "protein",
+      "meaning": "A vital nutrient that builds and repairs tissues in the body.",
+      "sentence": "Protein is crucial for building and repairing tissues in the body."
+    },
+    {
+      "id": 690,
+      "word": "valiant",
+      "meaning": "Brave and courageous in the face of danger.",
+      "sentence": "The valiant efforts of the firefighters saved the building from destruction."
+    },
+    {
+      "id": 691,
+      "word": "archipelago",
+      "meaning": "A group of islands clustered together.",
+      "sentence": "An archipelago is a group of islands situated close together."
+    },
+    {
+      "id": 692,
+      "word": "jury",
+      "meaning": "A group of citizens selected to hear evidence and determine verdicts in a trial.",
+      "sentence": "A jury consists of impartial citizens who decide the outcome of a trial."
+    },
+    {
+      "id": 693,
+      "word": "quarrel",
+      "meaning": "A heated argument or disagreement.",
+      "sentence": "The siblings had a quarrel over who would use the computer first."
+    },
+    {
+      "id": 694,
+      "word": "theme",
+      "meaning": "The central idea, concept, or message explored in a work of literature.",
+      "sentence": "The theme of the novel explored the complexities of human relationships."
+    },
+    {
+      "id": 695,
+      "word": "spacecraft",
+      "meaning": "A vehicle designed for travel or operation in outer space.",
+      "sentence": "A spacecraft enables humans to travel and work in outer space."
+    },
+    {
+      "id": 696,
+      "word": "appreciate",
+      "meaning": "To value and recognize the worth of something or someone.",
+      "sentence": "She took a moment to appreciate the beauty of the natural surroundings."
+    },
+    {
+      "id": 697,
+      "word": "embassy",
+      "meaning": "The official residence and office of an ambassador in a foreign country.",
+      "sentence": "The embassy serves as the official representation of a country in another nation."
+    },
+    {
+      "id": 698,
+      "word": "intersection",
+      "meaning": "The point where two or more roads or paths cross.",
+      "sentence": "The busy intersection had traffic signals to manage the flow of vehicles."
+    },
+    {
+      "id": 699,
+      "word": "investigation",
+      "meaning": "A systematic process of inquiry or examination to gather information.",
+      "sentence": "The detective's investigation led to the solving of the mystery."
+    },
+    {
+      "id": 700,
+      "word": "plot",
+      "meaning": "The sequence of events that make up a story.",
+      "sentence": "The intricate plot twists kept me hooked until the very end."
+    }
+  ]
+}

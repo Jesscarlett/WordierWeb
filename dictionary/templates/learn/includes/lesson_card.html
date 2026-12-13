@@ -1,0 +1,8 @@
+<article class="learn-course-card" data-lesson-card="{{ lesson.id }}" data-search="{{ lesson.number }} {{ lesson.title }} {{ lesson.description }} {% for word in lesson.words %}{{ word.word }} {{ word.display_word }} {{ word.meaning }} {% endfor %}">
+  <div class="learn-card-top"><span class="learn-tag">Lesson {{ lesson.number }}</span><span class="learn-status" data-lesson-status>Not started</span></div>
+  <h3>{{ lesson.title }}</h3>
+  <p>{{ lesson.description }}</p>
+  <ul class="learn-word-tags" aria-label="Words in this lesson">{% for word in lesson.words %}<li>{{ word.display_word }}</li>{% endfor %}</ul>
+  <p class="learn-card-meta">{{ lesson.words|length }} words <span aria-hidden="true">&middot;</span> {{ lesson.questions|length }} questions</p>
+  <a class="btn btn-primary" href="{{ lesson.url }}" data-lesson-link>Start lesson <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+</article>

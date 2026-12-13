@@ -1,0 +1,111 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Word Library & Vocabulary Lessons | Wordier{% endblock %}
+{% block meta_description %}Start Elementary vocabulary lessons or browse Wordier's word collections for everyday language, reading and writing.{% endblock %}
+
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'css/vocabulary-directory.css' %}?v=1">
+<style>
+  .word-library-heading { margin-bottom: 1.25rem; }
+  .word-library-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .word-library-extras { margin-top: 1.5rem; }
+  .word-library-extras summary { cursor: pointer; font-weight: 800; }
+  .word-library-extras p { color: var(--muted); }
+  @media (max-width: 1050px) {
+    .word-library-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 720px) {
+    .word-library-grid { grid-template-columns: 1fr; }
+  }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="vocabulary-directory">
+<section class="inner-hero">
+  <div class="site-shell inner-hero-grid">
+    <div>
+      <span class="eyebrow"><i class="fa fa-book" aria-hidden="true"></i> Word library</span>
+      <h1 class="inner-title">Find words for your next step.</h1>
+      <p class="inner-copy">For a guided start, learn five words at a time in Elementary lessons. To explore at your own pace, choose a collection below.</p>
+      <div class="btn-row inner-actions">
+        <a class="btn btn-primary" href="{% url 'elementary_course' %}"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Open Elementary lessons</a>
+        <a class="btn btn-secondary" href="{% url 'learn_home' %}">All Learn courses</a>
+        <a class="btn btn-secondary" href="#word-collections"><i class="fa fa-arrow-down" aria-hidden="true"></i> Browse collections</a>
+      </div>
+    </div>
+    <aside class="inner-highlight">
+      <span class="feature-icon"><i class="fa fa-leaf" aria-hidden="true"></i></span>
+      <h2>One clear learning path.</h2>
+      <p>100 short lessons, 500 words and mixed reviews. Your progress stays in this browser, with no sign-in needed.</p>
+      <a class="btn btn-secondary" href="{% url 'elementary_review' %}">Review tricky words</a>
+    </aside>
+  </div>
+</section>
+
+<section class="section-tight" id="word-collections" aria-labelledby="word-collections-heading">
+  <div class="site-shell">
+    <div class="word-library-heading">
+      <span class="eyebrow">Browse at your own pace</span>
+      <h2 id="word-collections-heading">Word collections</h2>
+      <p>Reference words and examples for different interests. These collections are separate from the saved Elementary lesson progress.</p>
+    </div>
+    <div class="feature-grid word-library-grid">
+      <a class="feature-card" href="{% url 'fivehundredwords' %}#500-words">
+        <span class="feature-icon"><i class="fa fa-list-ol" aria-hidden="true"></i></span>
+        <h3>Elementary word list</h3>
+        <p>Look up the 500 words used in the Elementary course, with meanings and examples.</p>
+      </a>
+      <a class="feature-card" href="{% url 'sixhundredwords' %}">
+        <span class="feature-icon"><i class="fa fa-leaf" aria-hidden="true"></i></span>
+        <h3>600 Junior words</h3>
+        <p>Explore the junior collection and its example sentences.</p>
+      </a>
+      <a class="feature-card" href="{% url 'sevenhundredwords' %}">
+        <span class="feature-icon"><i class="fa fa-graduation-cap" aria-hidden="true"></i></span>
+        <h3>700 Stage 2 words</h3>
+        <p>Browse more words with meanings and sentence examples.</p>
+      </a>
+      <a class="feature-card" href="{% url 'primary500' %}">
+        <span class="feature-icon"><i class="fa fa-pencil" aria-hidden="true"></i></span>
+        <h3>500 Primary Writing words</h3>
+        <p>Find descriptive and persuasive vocabulary for writing.</p>
+      </a>
+      <a class="feature-card" href="{% url 'high600' %}">
+        <span class="feature-icon"><i class="fa fa-diamond" aria-hidden="true"></i></span>
+        <h3>600 Advanced Writing words</h3>
+        <p>Explore words for more precise and expressive writing.</p>
+      </a>
+      <a class="feature-card" href="{% url 'onethousandadj' %}">
+        <span class="feature-icon"><i class="fa fa-paint-brush" aria-hidden="true"></i></span>
+        <h3>1000 Adjectives</h3>
+        <p>Browse describing words with meanings and examples.</p>
+      </a>
+      <a class="feature-card" href="{% url 'alpha' %}">
+        <span class="feature-icon"><i class="fa fa-font" aria-hidden="true"></i></span>
+        <h3>Alphabets</h3>
+        <p>Explore letters and sounds for an early start.</p>
+      </a>
+      <a class="feature-card" href="{% url 'firstwords' %}">
+        <span class="feature-icon"><i class="fa fa-star" aria-hidden="true"></i></span>
+        <h3>First Words</h3>
+        <p>Discover simple words for younger learners.</p>
+      </a>
+    </div>
+
+    <details class="inner-content-panel word-library-extras">
+      <summary>More word practice</summary>
+      <p>Prefer a random selection or a standalone spelling game? These activities remain available. They do not update your Elementary lesson progress.</p>
+      <div class="btn-row">
+        <a class="btn btn-secondary" href="{% url 'pswords' %}">Random primary words</a>
+        <a class="btn btn-secondary" href="{% url 'seniorwords' %}">Random senior words</a>
+        <a class="btn btn-secondary" href="{% url 'fivehundredgame' %}">500 Word Scramble</a>
+      </div>
+    </details>
+  </div>
+</section>
+</div>
+{% endblock %}
+
+{% block feature_strip %}{% endblock %}

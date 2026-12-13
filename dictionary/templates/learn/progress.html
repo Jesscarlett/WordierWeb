@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Back up your progress | {{ course.label }} | Wordier{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'learn/learn.css' %}?v=8">{% endblock %}
+{% block content %}
+<div class="learn-page">
+  <section class="inner-hero learn-lesson-header"><div class="site-shell learn-hero-content">
+    <a class="learn-back" href="{{ course.url }}"><i class="fa fa-arrow-left" aria-hidden="true"></i> {{ course.label }} lessons</a>
+    <span class="eyebrow">{{ course.label }} / Your progress</span><h1 class="inner-title">Keep your progress.</h1>
+    <p class="inner-copy">Download a backup to keep a copy or move your learning to another browser. No account needed.</p>
+  </div></section>
+  <section class="learn-content"><div class="site-shell learn-player-shell">
+    <noscript><p class="learn-notice">Turn on JavaScript to back up or restore the progress saved in this browser.</p></noscript>
+    <p id="progress-message" class="learn-notice" role="status" tabindex="-1" hidden></p>
+    <section class="learn-activity" aria-labelledby="backup-heading">
+      <span class="eyebrow">Save a copy</span><h2 id="backup-heading">Download your backup</h2>
+      <p id="progress-current">Your saved progress will appear here.</p>
+      <p>The file includes lesson scores and saved places, mixed reviews, and tricky-word history.</p>
+      <div class="learn-actions"><button class="btn btn-primary" type="button" id="progress-download" disabled>Download progress backup</button></div>
+    </section>
+    <section class="learn-activity learn-progress-restore" aria-labelledby="restore-heading">
+      <span class="eyebrow">Continue here</span><h2 id="restore-heading">Restore a backup</h2>
+      <p>Choose a Wordier {{ course.label }} progress file. You’ll see a preview before anything changes. The file is read in this browser.</p>
+      <label class="learn-file-label" for="progress-file">Choose backup file<input type="file" id="progress-file" accept=".json,application/json"></label>
+      <div id="progress-preview" class="learn-restart" hidden>
+        <h3 id="progress-preview-heading" tabindex="-1">Check this backup</h3>
+        <p id="progress-backup-date"></p><p id="progress-incoming"></p><p id="progress-existing"></p>
+        <p id="progress-import-notes" hidden></p>
+        <p>Restoring replaces the Learn progress in this browser for {{ course.label }} with this backup. Other courses keep their progress. Download your current progress first if you want to keep both copies.</p>
+        <label class="learn-restore-confirm"><input id="progress-confirm" type="checkbox"> Replace this browser’s {{ course.label }} progress with this backup.</label>
+        <div class="learn-actions"><button type="button" id="progress-download-current" class="btn btn-secondary">Download current progress first</button><button type="button" id="progress-restore" class="btn btn-primary" disabled>Restore this backup</button><button type="button" id="progress-cancel" class="learn-text-button">Cancel</button></div>
+      </div>
+    </section>
+    <div class="learn-actions"><a class="btn btn-secondary" href="{{ course.url }}">Back to lessons</a></div>
+  </div></section>
+</div>
+{{ lessons|json_script:'progress-lessons-data' }}
+<script src="{% static 'learn/lesson_state.js' %}?v=2"></script>
+<script src="{% static 'learn/set_review_state.js' %}?v=2"></script>
+<script src="{% static 'learn/review_state.js' %}?v=3"></script>
+<script src="{% static 'learn/progress_backup_state.js' %}?v=2"></script>
+<script src="{% static 'learn/progress_backup.js' %}?v=2"></script>
+{% endblock %}

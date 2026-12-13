@@ -180,6 +180,7 @@
       transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
     }
 
+    .nav-link[aria-current="page"],
     .nav-link:hover,
     .nav-trigger:hover,
     .nav-group:focus-within .nav-trigger,
@@ -1574,6 +1575,8 @@
 
       <nav class="desktop-nav" aria-label="Main navigation">
         <a class="nav-link" href="{% url 'home' %}">Home</a>
+        <a class="nav-link" href="{% url 'learn_home' %}"{% if request.path|slice:":7" == '/learn/' %} aria-current="page"{% endif %}>Learn</a>
+        <a class="nav-link" href="{% url 'vocabulary' %}"{% if request.resolver_match.url_name == 'vocabulary' %} aria-current="page"{% endif %}>Word library</a>
         <a class="nav-link" href="{% url 'bookshop' %}">Bookshop</a>
 
 <!--        <div class="nav-group">-->
@@ -1595,63 +1598,6 @@
 <!--            </div>-->
 <!--          </div>-->
 <!--        </div>-->
-
-        <div class="nav-group">
-          <button class="nav-trigger" type="button">Vocab <i class="fa fa-angle-down" aria-hidden="true"></i></button>
-          <div class="nav-dropdown nav-dropdown-wide" role="menu">
-            <div class="dropdown-grid">
-              <a class="dropdown-item" href="/alpha" role="menuitem">
-                <span class="dropdown-icon"><i class="fa fa-font" aria-hidden="true"></i></span>
-                <span><strong>Alphabets</strong><span>Letters, sounds and early learning.</span></span>
-              </a>
-
-              <a class="dropdown-item" href="/firstwords" role="menuitem">
-                <span class="dropdown-icon"><i class="fa fa-star" aria-hidden="true"></i></span>
-                <span><strong>First Words</strong><span>Simple words for young learners.</span></span>
-              </a>
-
-              <a class="dropdown-item" href="/fivehundredwords" role="menuitem">
-                <span class="dropdown-icon"><i class="fa fa-list-ol" aria-hidden="true"></i></span>
-                <span><strong>500 Elementary</strong><span>Core vocabulary for early learners.</span></span>
-              </a>
-
-              <a class="dropdown-item" href="/sixhundredwords" role="menuitem">
-                <span class="dropdown-icon"><i class="fa fa-leaf" aria-hidden="true"></i></span>
-                <span><strong>600 Junior</strong><span>Junior words with sentence practice.</span></span>
-              </a>
-
-              <a class="dropdown-item" href="/sevenhundredwords" role="menuitem">
-                <span class="dropdown-icon"><i class="fa fa-graduation-cap" aria-hidden="true"></i></span>
-                <span><strong>700 Stage 2</strong><span>Build stronger school vocabulary.</span></span>
-              </a>
-
-              <a class="dropdown-item" href="/onethousandadj" role="menuitem">
-                <span class="dropdown-icon"><i class="fa fa-paint-brush" aria-hidden="true"></i></span>
-                <span><strong>1000 Adjectives</strong><span>Make writing more descriptive.</span></span>
-              </a>
-
-              <a class="dropdown-item" href="/primary500" role="menuitem">
-                <span class="dropdown-icon"><i class="fa fa-pencil" aria-hidden="true"></i></span>
-                <span><strong>500 Primary Writing</strong><span>Descriptive and persuasive words.</span></span>
-              </a>
-
-              <a class="dropdown-item" href="/high600" role="menuitem">
-                <span class="dropdown-icon"><i class="fa fa-diamond" aria-hidden="true"></i></span>
-                <span><strong>600 Advanced Writing</strong><span>Advanced words for stronger expression.</span></span>
-              </a>
-
-              <a class="dropdown-item" href="/pswords" role="menuitem">
-                <span class="dropdown-icon"><i class="fa fa-book" aria-hidden="true"></i></span>
-                <span><strong>Words and Meaning</strong><span>Everyday word meanings and examples.</span></span>
-              </a>
-
-              <a class="dropdown-item" href="/seniorwords" role="menuitem">
-                <span class="dropdown-icon"><i class="fa fa-university" aria-hidden="true"></i></span>
-                <span><strong>Words and Meaning +</strong><span>Stretch your vocabulary further.</span></span>
-              </a>
-            </div>
-          </div>
-        </div>
 
         <div class="nav-group">
           <button class="nav-trigger" type="button">Games <i class="fa fa-angle-down" aria-hidden="true"></i></button>
@@ -1683,10 +1629,6 @@
                 <span><strong>2048 Word Quest</strong><span>Match meaning, spelling and speed.</span></span>
               </a>
 
-              <a class="dropdown-item" href="/fivehundredgame" role="menuitem">
-                <span class="dropdown-icon"><i class="fa fa-random" aria-hidden="true"></i></span>
-                <span><strong>500 Scramble</strong><span>Elementary word scramble practice.</span></span>
-              </a>
               <a class="dropdown-item" href="/sixhundredgame" role="menuitem">
                 <span class="dropdown-icon"><i class="fa fa-puzzle-piece" aria-hidden="true"></i></span>
                 <span><strong>600 Scramble</strong><span>Junior spelling and word challenge.</span></span>
@@ -1757,6 +1699,8 @@
       <div class="drawer-section">
         <p class="drawer-label">Start</p>
         <a class="drawer-link" href="{% url 'home' %}">Home <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+        <a class="drawer-link" href="{% url 'learn_home' %}">Learn vocabulary <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+        <a class="drawer-link" href="{% url 'vocabulary' %}">Word library <i class="fa fa-angle-right" aria-hidden="true"></i></a>
 <!--        <a class="drawer-link" href="/chat">WordierAI <i class="fa fa-angle-right" aria-hidden="true"></i></a>-->
 <!--        <a class="drawer-link" href="/hchat">WordierAI+ <i class="fa fa-angle-right" aria-hidden="true"></i></a>-->
       </div>
@@ -1774,20 +1718,6 @@
       </div>
 
       <div class="drawer-section">
-        <p class="drawer-label">Words</p>
-        <a class="drawer-link" href="/alpha">Alphabets <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/firstwords">First Words <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/fivehundredwords">500 Elementary Words <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/sixhundredwords">600 Junior Words <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/sevenhundredwords">700 Stage 2 Words <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/onethousandadj">1000 Adjectives <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/primary500">500 Primary Writing <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/high600">600 Advanced Writing <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/pswords">Junior Words <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/seniorwords">Senior Words <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-      </div>
-
-      <div class="drawer-section">
         <p class="drawer-label">Games</p>
         <a class="drawer-link" href="/hangman_junior">Hangman <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="/imposter">Wordier Imposter <i class="fa fa-angle-right" aria-hidden="true"></i></a>
@@ -1795,7 +1725,6 @@
         <a class="drawer-link" href="/forbidden_word">Forbidden Word <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="/word_chain_battle">Word Chain Battle <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="/match">2048 Word Quest <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/fivehundredgame">500 Word Scramble <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="/sixhundredgame">600 Word Scramble <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="/sevenhundredgame">700 Word Game <i class="fa fa-angle-right" aria-hidden="true"></i></a>
       </div>
@@ -1832,10 +1761,10 @@
             <h3>Word Quest Game</h3>
             <p>Guess words from meaning, spell correctly and challenge your friends.</p>
           </a>
-          <a class="feature-card" href="/fivehundredwords">
-            <span class="feature-icon"><i class="fa fa-spinner" aria-hidden="true"></i></span>
-            <h3>500 Elementary</h3>
-            <p>Early vocabulary lists, sentences and modules for young learners.</p>
+          <a class="feature-card" href="{% url 'elementary_course' %}">
+            <span class="feature-icon"><i class="fa fa-graduation-cap" aria-hidden="true"></i></span>
+            <h3>Elementary lessons</h3>
+            <p>Learn five words at a time, practise and review tricky words.</p>
           </a>
           <a class="feature-card" href="/onethousandadj">
             <span class="feature-icon"><i class="fa fa-window-restore" aria-hidden="true"></i></span>
@@ -1870,10 +1799,14 @@
         <div>
           <p class="footer-title">Learn</p>
           <ul class="footer-links">
-            <li><a href="/alpha">Alphabets</a></li>
-            <li><a href="/firstwords">First Words</a></li>
-            <li><a href="/fivehundredwords">500 Elementary</a></li>
-            <li><a href="/onethousandadj">1000 Adjectives</a></li>
+            <li><a href="{% url 'learn_home' %}">All Learn courses</a></li>
+            <li><a href="{% url 'elementary_course' %}">Elementary lessons</a></li>
+            {% if course.ready %}
+            <li><a href="{{ course.review_url }}">{{ course.label }} tricky words</a></li>
+            {% else %}
+            <li><a href="{% url 'elementary_review' %}">Elementary tricky words</a></li>
+            {% endif %}
+            <li><a href="{% url 'vocabulary' %}">Word library</a></li>
           </ul>
         </div>
 

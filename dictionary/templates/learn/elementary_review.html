@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Review tricky words | {{ course.label }} | Wordier{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'learn/learn.css' %}?v=9">{% endblock %}
+{% block content %}
+<div class="learn-page">
+  <section class="inner-hero learn-lesson-header">
+    <div class="site-shell learn-hero-content">
+      <a class="learn-back" href="{{ course.url }}"><i class="fa fa-arrow-left" aria-hidden="true"></i> {{ course.label }} lessons</a>
+      <span class="eyebrow">{{ course.label }} / Your review</span>
+      <h1 class="inner-title">Review tricky words.</h1>
+      <p class="inner-copy">Revisit missed answers from lessons and mixed reviews, up to five questions at a time. Your lesson scores stay the same.</p>
+    </div>
+  </section>
+  <section class="learn-content">
+    <div class="site-shell learn-player-shell">
+      <noscript><p class="learn-notice">Turn on JavaScript to use the saved review list in this browser. You can still <a href="{{ course.library_url }}">browse all 500 words</a>.</p></noscript>
+      <div id="review-player" hidden>
+        <p id="review-notice" class="learn-notice" role="status" hidden></p>
+        <section id="review-intro" class="learn-activity" aria-labelledby="review-intro-heading">
+          <span class="eyebrow">A little practice</span>
+          <h2 id="review-intro-heading" tabindex="-1">Your review list</h2>
+          <p id="review-queue-copy" aria-live="polite"></p>
+          <p id="review-empty-copy"></p>
+          <div class="learn-actions"><button id="review-start" class="btn btn-primary" type="button">Start review</button><a class="btn btn-secondary" href="{{ course.url }}">Back to lessons</a></div>
+        </section>
+        {% include 'learn/includes/review_question.html' %}
+        <section id="review-results" class="learn-activity learn-results" aria-labelledby="review-results-heading" hidden>
+          <span class="learn-result-icon" aria-hidden="true"><i class="fa fa-check"></i></span>
+          <p class="learn-kicker">Review complete</p><h2 id="review-results-heading" tabindex="-1">A little more practice, done.</h2>
+          <p id="review-score" class="learn-score"></p><p id="review-results-copy" aria-live="polite"></p>
+          <p>Correct answers clear words from this review list. Missed answers stay for another session.</p>
+          <div class="learn-actions"><button id="review-another" class="btn btn-primary" type="button">Start another short review</button><a class="btn btn-secondary" href="{{ course.url }}">Back to lessons</a></div>
+        </section>
+        <p class="learn-review-footer">Your review place is saved in this browser as you go.</p>
+      </div>
+    </div>
+  </section>
+</div>
+{{ lessons|json_script:'review-lessons-data' }}
+<script src="{% static 'learn/lesson_state.js' %}?v=2"></script>
+<script src="{% static 'learn/set_review_state.js' %}?v=2"></script>
+<script src="{% static 'learn/review_state.js' %}?v=2"></script>
+<script src="{% static 'learn/review_question.js' %}?v=2"></script>
+<script src="{% static 'learn/review.js' %}?v=4"></script>
+{% endblock %}

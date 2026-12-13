@@ -1,0 +1,3264 @@
+{
+  "schema_version": 1,
+  "collection_id": "junior",
+  "target_lesson_count": 120,
+  "target_set_count": 24,
+  "source_word_count": 600,
+  "source_word_map_sha256": "b5775a6afb0d44020da597759ec674f1f7e224b3b81a8b5f705fd97d4b9211a5",
+  "preserved_elementary_sources": {
+    "dictionary/data/elementary_audit_notes.json": "20f9ca74dd7950dd05cc2afe4c1dd01ece925e1f69ffafe6c9a54142f265b29b",
+    "dictionary/data/elementary_content_map.json": "db6e4001f1d830cb360ffab9414346095eda7e059ea164d4433882d5d6c5d3e5",
+    "dictionary/data/elementary_lessons.json": "d126543ed7222421c700ef474c47c3c69a02453447559c941e9e00a96b6db45d",
+    "dictionary/data/elementary_words.json": "545c8699c1bc7e6add5306807a47cff3e39a6754a64ba496eeaf81eed512bd57"
+  },
+  "preservation_baseline": {
+    "lesson_ids": [
+      "learning-together",
+      "finding-useful-details",
+      "explaining-and-replying",
+      "noticing-and-improving",
+      "facts-and-information"
+    ],
+    "lesson_hashes": {
+      "learning-together": "e130b7b63319f6955b78eecc238dede2dfe5c8fc2f56391e598c51c3cba0078d",
+      "finding-useful-details": "c8039e81134a38857b061cc04d6fb468e6155790b36a1b9ed716823b3ced924c",
+      "explaining-and-replying": "b15a3bccea3900bb095818e05da3f0197e9adfcdb1f7dd2a378ec9e285da9c93",
+      "noticing-and-improving": "ce0285ec11d6ac6e65eb28d1887ac08785728eb4c9876edba6d869858b9c8be3",
+      "facts-and-information": "7c664d1c88eb3056840e4f28a1d52f354de64d8ff617e6c2839822010735f254"
+    },
+    "word_hashes": {
+      "70": "b57905d3fe236803fd2b14a6b2f72608994c19266c0150900ec61047852461e5",
+      "89": "ea57722ced3079297371de13592251d5a5a4d6e8cb71ece90168906a5745d1e3",
+      "93": "f946d1c1e351ba45b81fc0fd409e5cb3bfaf6b4a8774f17ad40113480d392d6e",
+      "99": "968ad5fcdf4d0b862a907b0463a736cfa2a40ab5003c34931874f0038e36253a",
+      "110": "86ece9d2c578b35a60c784332b3774514da66087aab569b5842becd66c23de19",
+      "173": "d01899c4fa6b012269d2956daeb9f9592b10885b50b251d57ce7af062e6b768a",
+      "174": "daf2e4d55c94e3c62309e0e7a848c03503934c7c5a47552aff917fe50c694afe",
+      "202": "6738a3ee769a4061a314d637042a2ad505a8e5e0fe74bae1aea7d5ab2e2a9648",
+      "236": "1d2344eed5e78aced5437144e320ec13f505c1140f55eabdd5ee79f86adfe5db",
+      "272": "1c74c8bd0eba99203ea22e48b6c1ffd897f6b1bfa0122f68460bce93a420cbeb",
+      "279": "3c37de746d2e10f2fafdfe2f4cc43ab7959383b8d11155545bc68dd1104761c9",
+      "289": "03444d33a8f8fbebf961db0b4bd92a35542cce9f6a1e2b4417053a14883f081f",
+      "305": "174cb37c52f9b34c587090ce274f2f4158a0aa2b7a525d435ae9dcca80d7da88",
+      "307": "6bb203ca1791248e8db219061c63a1793f9de5c7e3ebca9bc6213c8056277d28",
+      "313": "7c6cde7c206d2ee6a983b4f57adeac5bfec4a4628c969bd4778ffef8eb0c5170",
+      "328": "fd1ce5fdafc3a86a9855af095873e390c3cdd94bd222155816eb012a40e20fa7",
+      "404": "1c416a3f5e489a02377a50015d813ff3899e9d339d17cc0b2bc03091f7b604c8",
+      "440": "eae83c8f9fa34fd22880c57dab56f550631d7704c40e7aa1f2eaa2e863f414b0",
+      "450": "aa9b67ded39d9af53a031c024a9b99bee3e01548a817513a5cfd7b3a3c95bfd4",
+      "455": "914ae1f54a205fd2c3ea02e29395d7501d1b83a4be5e389e91eaeb875c7599d0",
+      "456": "366e812b0f29e24f957e80a6f1c6aeb4b16c9881544dc7be66f05956574a04ea",
+      "470": "945fa23d197813103879d8cff11e78d3c9bb90c42aeaab0908a1e404f92fcaee",
+      "492": "bc764f88af17e9f03a1f079356845d994d30da022f04994422b631f5740a1d15",
+      "532": "34c3a210c8bd0b40dd18b263698472ab5c33112dd6e956fde88cc58e9e325b38",
+      "600": "79a59f642e9c3145a5a6564a7d7e3b67dfdee9eb08c44b3e52958fe7d47548ba"
+    }
+  },
+  "sets": [
+    {
+      "number": 1,
+      "id": "learning-and-clear-ideas",
+      "title": "Learning and clear ideas",
+      "description": "Study with others, find useful details, explain ideas and read information carefully.",
+      "lesson_ids": [
+        "learning-together",
+        "finding-useful-details",
+        "explaining-and-replying",
+        "noticing-and-improving",
+        "facts-and-information"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 2,
+      "id": "people-and-relationships",
+      "title": "People and relationships",
+      "description": "Explore people and relationships in five short lessons.",
+      "lesson_ids": [
+        "close-family",
+        "family-and-partners",
+        "people-around-us",
+        "friends-and-visitors",
+        "people-who-guide-us"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 3,
+      "id": "routines-and-plans",
+      "title": "Routines and plans",
+      "description": "Explore routines and plans in five short lessons.",
+      "lesson_ids": [
+        "starting-and-finishing",
+        "making-plans-and-choices",
+        "trying-and-following-through",
+        "effort-and-outcomes",
+        "learning-activities"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 4,
+      "id": "communication-and-writing",
+      "title": "Communication and writing",
+      "description": "Explore communication and writing in five short lessons.",
+      "lesson_ids": [
+        "speaking-and-expression",
+        "reading-and-writing",
+        "letters-and-post",
+        "messages-and-requests",
+        "preparing-written-work"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 5,
+      "id": "days-dates-and-seasons",
+      "title": "Days, dates and seasons",
+      "description": "Explore days, dates and seasons in five short lessons.",
+      "lesson_ids": [
+        "parts-of-a-day",
+        "days-and-dates",
+        "months-in-a-calendar",
+        "seasons-and-the-calendar",
+        "measuring-time"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 6,
+      "id": "home-and-places",
+      "title": "Home and places",
+      "description": "Explore home and places in five short lessons.",
+      "lesson_ids": [
+        "places-and-things-at-home",
+        "parts-of-a-place",
+        "where-something-is",
+        "paths-and-position",
+        "streets-and-built-places"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 7,
+      "id": "journeys-and-transport",
+      "title": "Journeys and transport",
+      "description": "Explore journeys and transport in five short lessons.",
+      "lesson_ids": [
+        "going-and-coming-back",
+        "vehicles-and-their-parts",
+        "travelling-on-water",
+        "tickets-and-distance",
+        "routes-and-water-transport"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 8,
+      "id": "nature-and-science",
+      "title": "Nature and science",
+      "description": "Explore nature and science in five short lessons.",
+      "lesson_ids": [
+        "living-things-and-water",
+        "weather-and-temperature",
+        "earth-space-and-size",
+        "scientific-ideas",
+        "measuring-and-explaining"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 9,
+      "id": "making-and-practical-tasks",
+      "title": "Making and practical tasks",
+      "description": "Explore making and practical tasks in five short lessons.",
+      "lesson_ids": [
+        "making-and-repairing",
+        "changing-and-sorting",
+        "materials-and-needs",
+        "actions-and-safe-use",
+        "tools-materials-and-barriers"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 10,
+      "id": "shopping-and-money",
+      "title": "Shopping and money",
+      "description": "Explore shopping and money in five short lessons.",
+      "lesson_ids": [
+        "shops-and-products",
+        "money-and-amounts",
+        "budgets-and-records",
+        "trading-and-business",
+        "companies-and-the-economy"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 11,
+      "id": "counting-and-comparing",
+      "title": "Counting and comparing",
+      "description": "Explore counting and comparing in five short lessons.",
+      "lesson_ids": [
+        "numbers-and-order",
+        "larger-numbers-and-groups",
+        "groups-and-variety",
+        "whole-groups-and-extras",
+        "amounts-and-precision"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 12,
+      "id": "describing-and-choosing",
+      "title": "Describing and choosing",
+      "description": "Explore describing and choosing in five short lessons.",
+      "lesson_ids": [
+        "similar-and-familiar",
+        "judgements-and-standards",
+        "strong-describing-words",
+        "special-and-well-known",
+        "choices-and-certainty"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 13,
+      "id": "feelings-and-kindness",
+      "title": "Feelings and kindness",
+      "description": "Explore feelings and kindness in five short lessons.",
+      "lesson_ids": [
+        "thoughts-and-feelings",
+        "worries-and-wishes",
+        "beliefs-and-understanding",
+        "polite-words",
+        "supporting-others"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 14,
+      "id": "work-and-community",
+      "title": "Work and community",
+      "description": "Explore work and community in five short lessons.",
+      "lesson_ids": [
+        "working-life",
+        "work-and-responsibilities",
+        "community-members",
+        "countries-and-cultures",
+        "shared-and-private-life"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 15,
+      "id": "health-and-care",
+      "title": "Health and care",
+      "description": "Explore health and care in five short lessons.",
+      "lesson_ids": [
+        "health-and-medical-care",
+        "injury-illness-and-recovery",
+        "prevention-and-safety",
+        "problems-and-relief",
+        "effects-and-benefits"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 16,
+      "id": "law-and-civic-words",
+      "title": "Law and civic words",
+      "description": "Explore law and civic words in five short lessons.",
+      "lesson_ids": [
+        "people-in-the-legal-system",
+        "courts-and-custody",
+        "fairness-and-government",
+        "defence-and-service",
+        "official-actions"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 17,
+      "id": "activities-performances-and-projects",
+      "title": "Activities, performances and projects",
+      "description": "Explore activities, performances and projects in five short lessons.",
+      "lesson_ids": [
+        "art-and-audiences",
+        "music-and-performance",
+        "games-and-sport",
+        "features-and-participation",
+        "organising-an-activity"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 18,
+      "id": "everyday-scenes-and-descriptions",
+      "title": "Everyday scenes and descriptions",
+      "description": "Explore everyday scenes and descriptions in five short lessons.",
+      "lesson_ids": [
+        "clothes-and-body-words",
+        "an-outdoor-trip",
+        "school-and-study",
+        "appearances-and-change",
+        "things-and-their-value"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 19,
+      "id": "actions-choices-and-ideas",
+      "title": "Actions, choices and ideas",
+      "description": "Explore actions, choices and ideas in five short lessons.",
+      "lesson_ids": [
+        "guiding-and-selecting",
+        "finding-and-understanding",
+        "requests-and-respect",
+        "planning-and-sharing-a-campaign",
+        "events-and-issues"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 20,
+      "id": "time-events-and-wider-ideas",
+      "title": "Time, events and wider ideas",
+      "description": "Explore time, events and wider ideas in five short lessons.",
+      "lesson_ids": [
+        "joining-events-in-time",
+        "timing-and-pace",
+        "past-present-and-future",
+        "organising-wider-ideas",
+        "a-community-in-change"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 21,
+      "id": "people-and-sentence-patterns",
+      "title": "People and sentence patterns",
+      "description": "Explore people and sentence patterns in five short lessons.",
+      "lesson_ids": [
+        "be-and-have-in-sentences",
+        "referring-to-ourselves-and-possession",
+        "pointing-and-referring",
+        "questions-and-alternatives",
+        "possibility-and-obligation"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 22,
+      "id": "actions-and-their-forms",
+      "title": "Actions and their forms",
+      "description": "Explore actions and their forms in five short lessons.",
+      "lesson_ids": [
+        "helping-actions-and-short-forms",
+        "past-movement-and-position",
+        "past-knowledge-and-noticing",
+        "past-actions-and-experiences",
+        "past-making-and-loss"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 23,
+      "id": "more-actions-and-connections",
+      "title": "More actions and connections",
+      "description": "Explore more actions and connections in five short lessons.",
+      "lesson_ids": [
+        "changes-and-completed-actions",
+        "taking-and-sending",
+        "actions-and-life-events",
+        "everyday-verbs-in-context",
+        "details-in-a-short-account"
+      ],
+      "status": "active"
+    },
+    {
+      "number": 24,
+      "id": "linking-and-qualifying-ideas",
+      "title": "Linking and qualifying ideas",
+      "description": "Explore linking and qualifying ideas in five short lessons.",
+      "lesson_ids": [
+        "reasons-and-contrasts",
+        "exceptions-and-opposition",
+        "emphasis-and-certainty",
+        "qualifying-actions-and-descriptions",
+        "possibilities-and-conclusions"
+      ],
+      "status": "active"
+    }
+  ],
+  "lessons": [
+    {
+      "number": 1,
+      "id": "learning-together",
+      "title": "Learning together",
+      "set_id": "learning-and-clear-ideas",
+      "word_ids": [
+        89,
+        93,
+        272,
+        99,
+        202
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {},
+      "source_revision": 1,
+      "source_definition_sha256": "e130b7b63319f6955b78eecc238dede2dfe5c8fc2f56391e598c51c3cba0078d"
+    },
+    {
+      "number": 2,
+      "id": "finding-useful-details",
+      "title": "Finding useful details",
+      "set_id": "learning-and-clear-ideas",
+      "word_ids": [
+        455,
+        236,
+        305,
+        279,
+        492
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "236": "Use the literal small-part meaning with detail present in the example."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "c8039e81134a38857b061cc04d6fb468e6155790b36a1b9ed716823b3ced924c"
+    },
+    {
+      "number": 3,
+      "id": "explaining-and-replying",
+      "title": "Explaining and replying",
+      "set_id": "learning-and-clear-ideas",
+      "word_ids": [
+        456,
+        174,
+        173,
+        450,
+        532
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {},
+      "source_revision": 1,
+      "source_definition_sha256": "b15a3bccea3900bb095818e05da3f0197e9adfcdb1f7dd2a378ec9e285da9c93"
+    },
+    {
+      "number": 4,
+      "id": "noticing-and-improving",
+      "title": "Noticing and improving",
+      "set_id": "learning-and-clear-ideas",
+      "word_ids": [
+        440,
+        470,
+        289,
+        600,
+        404
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {},
+      "source_revision": 1,
+      "source_definition_sha256": "ce0285ec11d6ac6e65eb28d1887ac08785728eb4c9876edba6d869858b9c8be3"
+    },
+    {
+      "number": 5,
+      "id": "facts-and-information",
+      "title": "Facts and information",
+      "set_id": "learning-and-clear-ideas",
+      "word_ids": [
+        70,
+        110,
+        328,
+        313,
+        307
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "70": "Retain the true/TRUE source-key normalisation and distinguish the adjective from truth."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "7c664d1c88eb3056840e4f28a1d52f354de64d8ff617e6c2839822010735f254"
+    },
+    {
+      "number": 6,
+      "id": "close-family",
+      "title": "Close family",
+      "set_id": "people-and-relationships",
+      "word_ids": [
+        249,
+        250,
+        284,
+        431,
+        326
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "249": "A group of people related to one another, including through birth, adoption or marriage.",
+        "250": "A male parent.",
+        "284": "A female parent.",
+        "431": "A boy or man who shares a parent with you.",
+        "326": "A girl or woman who shares a parent with you."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "00a9b78c723aa2a062cdee7ebf2c763b58e9da812a143d3235d3071a4d3ffde0"
+    },
+    {
+      "number": 7,
+      "id": "family-and-partners",
+      "title": "Family and partners",
+      "set_id": "people-and-relationships",
+      "word_ids": [
+        13,
+        190,
+        294,
+        468,
+        490
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "13": "A sister of your parent, or a person married to your parent's sibling.",
+        "190": "A brother of your parent, or a person married to your parent's sibling.",
+        "294": "A mother, father or another person who has that family role in a child's life.",
+        "468": "A married man, in relation to his spouse.",
+        "490": "A person you are paired with for an activity."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "6eb3ca65c90f040ac122fcb566037aad54b2c543b5d856bf56de3554ce6a6186"
+    },
+    {
+      "number": 8,
+      "id": "people-around-us",
+      "title": "People around us",
+      "set_id": "people-and-relationships",
+      "word_ids": [
+        295,
+        297,
+        124,
+        45,
+        155
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "295": "More than one person.",
+        "297": "One human being.",
+        "124": "An adult female person.",
+        "45": "A polite way of referring to a woman.",
+        "155": "An informal word for people."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "5bf073b3ec57651fce61e3827e3b3e199d1f03cd24eced3abbece5a1dcf217b8"
+    },
+    {
+      "number": 9,
+      "id": "friends-and-visitors",
+      "title": "Friends and visitors",
+      "set_id": "people-and-relationships",
+      "word_ids": [
+        257,
+        277,
+        585,
+        203,
+        526
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "257": "Someone you know well and like spending time with.",
+        "277": "A person who belongs to a group.",
+        "585": "Someone who comes to see a person or place for a short time.",
+        "203": "Any person, without specifying who.",
+        "526": "A person whose identity is not stated."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "586f6566a0ccb5e488ab04d1bc2aff75f9ad745e40bba9d931549490bc830b80"
+    },
+    {
+      "number": 10,
+      "id": "people-who-guide-us",
+      "title": "Learning and work roles",
+      "set_id": "people-and-relationships",
+      "word_ids": [
+        529,
+        535,
+        80,
+        269,
+        247
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "529": "A person who is learning at a school or on a course.",
+        "535": "A person whose work is helping others learn.",
+        "80": "The people who work for an organisation.",
+        "269": "A person who guides a group.",
+        "247": "Someone with a great deal of knowledge or skill in a subject."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "23abc8243901ea7d9b16500495bf60f3159602a1b6e037479ac5a4d5f988d168"
+    },
+    {
+      "number": 11,
+      "id": "starting-and-finishing",
+      "title": "Starting and finishing",
+      "set_id": "routines-and-plans",
+      "word_ids": [
+        83,
+        253,
+        497,
+        547,
+        357
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "83": "Begin doing something.",
+        "253": "Complete something you are doing.",
+        "497": "Get ready, or make something ready.",
+        "547": "Put things in a particular order or position.",
+        "357": "Go to and be present at an event."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "343aac6f245001e5cab3ce7f91bd750b8e9e86e86ef863fbf4959764e64a7afa"
+    },
+    {
+      "number": 12,
+      "id": "making-plans-and-choices",
+      "title": "Making plans and choices",
+      "set_id": "routines-and-plans",
+      "word_ids": [
+        387,
+        246,
+        394,
+        225,
+        233
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "387": "Have a plan to do something.",
+        "246": "Think that something will probably happen.",
+        "394": "Like one thing more than another.",
+        "225": "Select one thing from two or more possibilities.",
+        "233": "Reach a conclusion about what to do."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "937073c9b97f7bf6e069200497a0476ec8232bb46a38b43f97321c3b74f6fedb"
+    },
+    {
+      "number": 13,
+      "id": "trying-and-following-through",
+      "title": "Trying and following through",
+      "set_id": "routines-and-plans",
+      "word_ids": [
+        548,
+        572,
+        134,
+        573,
+        193
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "134": "Wait for someone or something; no 'for' is needed after this verb.",
+        "548": "Try to do something, especially something difficult.",
+        "572": "Continue or move ahead with something.",
+        "573": "Say firmly that you will do something.",
+        "193": "Agree to receive something that is offered."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "9fa8a184ac1571eec3526ca296a623cc9d634156d0688f6d7beea7519e033890"
+    },
+    {
+      "number": 14,
+      "id": "effort-and-outcomes",
+      "title": "Effort and outcomes",
+      "set_id": "routines-and-plans",
+      "word_ids": [
+        419,
+        241,
+        531,
+        314,
+        509
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "419": "The skill or power to do something.",
+        "241": "The energy and work used to do something.",
+        "531": "Achieving what you set out to do.",
+        "314": "Something that happens because of an action or event.",
+        "509": "The reason something is made or done."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "20b9f570c7a786b3f85cdc3daaa3a4ab1152063156f81cbbd841c01b5428c618"
+    },
+    {
+      "number": 15,
+      "id": "learning-activities",
+      "title": "Learning activities",
+      "set_id": "routines-and-plans",
+      "word_ids": [
+        389,
+        229,
+        587,
+        579,
+        506
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "389": "A period of teaching or learning about something.",
+        "229": "A series of lessons about a subject.",
+        "587": "Something you do, often for a particular purpose.",
+        "579": "A period of time set aside for a particular activity.",
+        "506": "A piece of planned work with a particular goal."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "1a826827b984e7141dc73085ba90e6b547ea3a500e89ec1955e4293b07a5c56e"
+    },
+    {
+      "number": 16,
+      "id": "speaking-and-expression",
+      "title": "Speaking and expression",
+      "set_id": "communication-and-writing",
+      "word_ids": [
+        77,
+        115,
+        559,
+        480,
+        329
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "77": "Use your voice to say words.",
+        "115": "The sound a person makes when speaking or singing.",
+        "559": "Show or communicate a thought or feeling.",
+        "480": "Refer to something briefly.",
+        "329": "A talk given to an audience."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "a3465db14d5f7aa7eb4e91dad1ad5513b5b5a16c5764d4781d8f7f50ebbac4ec"
+    },
+    {
+      "number": 17,
+      "id": "reading-and-writing",
+      "title": "Reading and writing",
+      "set_id": "communication-and-writing",
+      "word_ids": [
+        128,
+        210,
+        347,
+        88,
+        425
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "128": "Form words or sentences using letters.",
+        "210": "The person who creates a book or other written work.",
+        "347": "A person who writes books, articles or other texts.",
+        "88": "An account of events, which may be real or imagined.",
+        "425": "A piece of writing in a newspaper, magazine or website."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "1ba5b1630ed6716da86be6fc11540c97098b0d6225ece8d5c367afacc7448357"
+    },
+    {
+      "number": 18,
+      "id": "letters-and-post",
+      "title": "Letters and post",
+      "set_id": "communication-and-writing",
+      "word_ids": [
+        49,
+        270,
+        181,
+        421,
+        556
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "49": "Letters and parcels sent through the postal system.",
+        "270": "A written message sent to someone.",
+        "181": "A small label used to show that postage has been paid.",
+        "421": "The details that identify where someone lives or receives mail.",
+        "556": "Put something inside an envelope or package with something else."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "a9ac303be219ab4583b4f21a9d7e62470d50c329293ca370db99310162b5bcde"
+    },
+    {
+      "number": 19,
+      "id": "messages-and-requests",
+      "title": "Messages and requests",
+      "set_id": "communication-and-writing",
+      "word_ids": [
+        481,
+        385,
+        517,
+        577,
+        514
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "481": "Information sent or left for someone.",
+        "385": "Give someone information about something.",
+        "517": "Give an answer or reaction.",
+        "577": "Ask for something, often politely or formally.",
+        "514": "Get something that is sent or given to you."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "f95a11608cfbb2380d27fd100a956ea56cce4a29771a297729a16b53ebab7e0e"
+    },
+    {
+      "number": 20,
+      "id": "preparing-written-work",
+      "title": "Preparing written work",
+      "set_id": "communication-and-writing",
+      "word_ids": [
+        26,
+        171,
+        179,
+        574,
+        54
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "26": "Make another version that matches an original.",
+        "171": "Put words or images onto paper using a machine.",
+        "179": "Name or write the letters of a word in order.",
+        "574": "Make writing or other work available for people to read or use.",
+        "54": "Leave something out."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "8ffa9915b4f42c6fd90051fc8a773a6b7fc18975ddd8e62b802fcece9374f182"
+    },
+    {
+      "number": 21,
+      "id": "parts-of-a-day",
+      "title": "Parts of a day",
+      "set_id": "days-dates-and-seasons",
+      "word_ids": [
+        104,
+        484,
+        538,
+        453,
+        283
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "104": "On this day.",
+        "484": "The early part of the day, before midday.",
+        "538": "During the evening or night of this day.",
+        "453": "The part of the day between late afternoon and night.",
+        "283": "A very short period of time."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "7414aa8a64e2c27348d070d12713d0cdecb7a1fb29a84ea237446a3f9f141786"
+    },
+    {
+      "number": 22,
+      "id": "days-and-dates",
+      "title": "Days and dates",
+      "set_id": "days-dates-and-seasons",
+      "word_ids": [
+        391,
+        584,
+        382,
+        411,
+        28
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "391": "The day after Sunday and before Tuesday.",
+        "584": "The day after Monday and before Wednesday.",
+        "382": "The day after Thursday and before Saturday.",
+        "411": "The day after Saturday and before Monday.",
+        "28": "A particular day identified by its day, month and often year."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "dc3e0f128e059575bdcbe4ae7605a07c2ed8028ecf834ad82ca9bfd227deb1fd"
+    },
+    {
+      "number": 23,
+      "id": "months-in-a-calendar",
+      "title": "Months in a calendar",
+      "set_id": "days-dates-and-seasons",
+      "word_ids": [
+        566,
+        165,
+        133,
+        43,
+        42
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "566": "The first month of the year.",
+        "165": "The third month of the year.",
+        "133": "The fourth month of the year.",
+        "43": "The sixth month of the year.",
+        "42": "The seventh month of the year."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "4b83afefcf6756ee2c18210633ce2750850e0af00a85c4eaddd02fa104ebce7f"
+    },
+    {
+      "number": 24,
+      "id": "seasons-and-the-calendar",
+      "title": "Seasons and the calendar",
+      "set_id": "days-dates-and-seasons",
+      "word_ids": [
+        358,
+        330,
+        334,
+        418,
+        318
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "358": "The eighth month of the year.",
+        "330": "The season between winter and summer.",
+        "334": "The season between spring and autumn, usually the warmest.",
+        "418": "The season between autumn and spring, usually the coldest.",
+        "318": "One of the four main parts of the year: spring, summer, autumn or winter."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "4483460633a2f5e5a27ceef42eb4fd42d9516dc68ae977fbc2c92f31eee54615"
+    },
+    {
+      "number": 25,
+      "id": "measuring-time",
+      "title": "Measuring time",
+      "set_id": "days-dates-and-seasons",
+      "word_ids": [
+        281,
+        296,
+        232,
+        434,
+        352
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "281": "A unit of time equal to sixty seconds.",
+        "296": "A length of time.",
+        "232": "A period of ten years.",
+        "434": "A period of one hundred years.",
+        "352": "Happening once every year."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "8dcec03072200b3a382aa32a2834b61d7d4a2c8f4d08efaebc3cf8d57c9be521"
+    },
+    {
+      "number": 26,
+      "id": "places-and-things-at-home",
+      "title": "Places and things at home",
+      "set_id": "home-and-places",
+      "word_ids": [
+        474,
+        92,
+        343,
+        259,
+        596
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "474": "A room or area where food is prepared and cooked.",
+        "92": "A piece of furniture with a flat top and supports.",
+        "343": "An opening in a wall, usually with glass, that lets in light.",
+        "259": "An area where plants are grown and cared for.",
+        "596": "A structure with walls and usually a roof."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "31aea4d71bb1242ed735d16809857b499c42d041013a2217e057d445a0b97e12"
+    },
+    {
+      "number": 27,
+      "id": "parts-of-a-place",
+      "title": "Parts of a place",
+      "set_id": "home-and-places",
+      "word_ids": [
+        260,
+        534,
+        220,
+        280,
+        266
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "220": "The point or area equally distant from the edges. Display centre; preserve the source label and ID.",
+        "260": "The surface of the earth under your feet.",
+        "534": "The outside or top layer of something.",
+        "280": "The part between the beginning and end, or between two sides.",
+        "266": "In the inner part of something."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "82fe8e84740307ca9c4e40dbc65847eb70d0203879fcc1e4b470655bdbbbe032"
+    },
+    {
+      "number": 28,
+      "id": "where-something-is",
+      "title": "Where something is",
+      "set_id": "home-and-places",
+      "word_ids": [
+        489,
+        205,
+        362,
+        213,
+        111
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "489": "In the area beyond the outer edge or walls of something.",
+        "205": "On all or several sides of something.",
+        "362": "At the side of; next to.",
+        "213": "At the back of something or someone.",
+        "111": "In a position lower than and often covered by something."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "c9eb2d063862ea6d88ee6a8337935374b2328fc800ac6514f449f7ecfa30cddc"
+    },
+    {
+      "number": 29,
+      "id": "paths-and-position",
+      "title": "Paths and position",
+      "set_id": "home-and-places",
+      "word_ids": [
+        194,
+        537,
+        339,
+        344,
+        429
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "194": "From one side to the other.",
+        "537": "From one end or side to another within something.",
+        "339": "In the direction of something or someone.",
+        "344": "Inside the limits or boundaries of something.",
+        "429": "In the space separating two things."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "4e2dd6191d4ae8182ca29349491771d3233b0f51243df4fb885d2a7dcb79e53e"
+    },
+    {
+      "number": 30,
+      "id": "streets-and-built-places",
+      "title": "Streets and built places",
+      "set_id": "home-and-places",
+      "word_ids": [
+        359,
+        331,
+        364,
+        366,
+        377
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "359": "A street or road, often wide or lined with trees.",
+        "331": "A road in a town or city, usually with buildings along it.",
+        "364": "A structure that carries people or vehicles over a gap or obstacle.",
+        "366": "More than one city: large towns where many people live and work.",
+        "377": "A large area of land belonging to one owner, often with a large house."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "c4068dab23549b3f3a33053fb050dfc4285ee24ce87935e67d7c5c8d34ea6a7f"
+    },
+    {
+      "number": 31,
+      "id": "going-and-coming-back",
+      "title": "Going and coming back",
+      "set_id": "journeys-and-transport",
+      "word_ids": [
+        340,
+        206,
+        315,
+        114,
+        348
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "340": "Go from one place to another, especially over some distance.",
+        "206": "Reach the place you are going to.",
+        "315": "Go or come back to a place.",
+        "114": "Go to see a person or place for a limited time.",
+        "348": "On or into a ship, aircraft or other vehicle."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "e269e17fd2e50f2c267206c02874f109cf1260689456c4f7036a7c37c82d0182"
+    },
+    {
+      "number": 32,
+      "id": "vehicles-and-their-parts",
+      "title": "Vehicles and their parts",
+      "set_id": "journeys-and-transport",
+      "word_ids": [
+        14,
+        67,
+        375,
+        59,
+        380
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "14": "An informal word for a car, used especially in American English.",
+        "67": "The rubber covering around a wheel; usually written 'tyre' in Australian English. Display tyre; preserve the source label and ID.",
+        "375": "A machine that provides power to move something.",
+        "59": "Travel on or in something, such as a bicycle, horse or bus.",
+        "380": "A journey through the air, especially in an aircraft."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "642227f2562307de3b40ee77b8856e76b9960be5e01dd70fcb3387ff546d9c4d"
+    },
+    {
+      "number": 33,
+      "id": "travelling-on-water",
+      "title": "Travelling on water",
+      "set_id": "journeys-and-transport",
+      "word_ids": [
+        19,
+        46,
+        175,
+        62,
+        416
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "19": "A small vessel used for travelling on water.",
+        "46": "A large area of water surrounded by land.",
+        "175": "A large natural stream of water flowing towards another body of water.",
+        "62": "Travel across water in a vessel, often using wind power.",
+        "416": "A ship or large boat."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "2137f6e6c80d54b593c0d547844940798f498c0479e4bb8264de2ceef6f96026"
+    },
+    {
+      "number": 34,
+      "id": "tickets-and-distance",
+      "title": "Tickets and distance",
+      "set_id": "journeys-and-transport",
+      "word_ids": [
+        187,
+        528,
+        413,
+        51,
+        562
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "187": "Connected railway vehicles that carry passengers or goods.",
+        "528": "A place where trains stop for passengers or goods.",
+        "413": "A paper or electronic record that gives permission to travel or enter an event.",
+        "51": "A unit of distance equal to about 1.6 kilometres.",
+        "562": "At or to a greater distance."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "29227984285a2e856ff5ce8224e64927a68112901f88826cf7c41d3d8d7b51ba"
+    },
+    {
+      "number": 35,
+      "id": "routes-and-water-transport",
+      "title": "Routes and water transport",
+      "set_id": "journeys-and-transport",
+      "word_ids": [
+        75,
+        542,
+        461,
+        215,
+        580
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "75": "The direction opposite north.",
+        "542": "In, from or towards the west.",
+        "461": "Towards the front or ahead.",
+        "215": "Farther away than a particular place or point.",
+        "580": "A boat or ship powered by steam."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "2f76244c5895cb32bc36cfa9453db9caff613fe8741bc30ef63b5548b3510826"
+    },
+    {
+      "number": 36,
+      "id": "living-things-and-water",
+      "title": "Living things and water",
+      "set_id": "nature-and-science",
+      "word_ids": [
+        201,
+        160,
+        287,
+        125,
+        117
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "117": "The clear liquid found in rain, rivers and seas.",
+        "201": "A living thing that feeds on other living things and usually can move by itself.",
+        "160": "A large four-legged animal with hooves, often used for riding.",
+        "287": "The plants, animals and other features of the world that are not made by people.",
+        "125": "The earth and all its places and living things."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "a135f9d25153ba3accc1d47ba08484ff1555acb02c74e2ed397d445c91dcde53"
+    },
+    {
+      "number": 37,
+      "id": "weather-and-temperature",
+      "title": "Weather and temperature",
+      "set_id": "nature-and-science",
+      "word_ids": [
+        8,
+        71,
+        586,
+        18,
+        58
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "8": "Water that has frozen solid.",
+        "71": "Having a comfortably high temperature, without being hot.",
+        "586": "The conditions outside, such as rain, sunshine, wind or temperature.",
+        "18": "Move air, or be carried by moving air.",
+        "58": "Drops of water that fall from clouds."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "247ec93cbe980a6cb725aa276d653a593341b6727761991bcbedb082c6dceb3d"
+    },
+    {
+      "number": 38,
+      "id": "earth-space-and-size",
+      "title": "Earth, space and size",
+      "set_id": "nature-and-science",
+      "word_ids": [
+        183,
+        76,
+        163,
+        383,
+        388
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "183": "A small piece of hard natural rock.",
+        "76": "An empty or available area.",
+        "163": "A narrow flat shelf sticking out from a wall or rock face.",
+        "383": "The distance from the bottom to the top of something.",
+        "388": "The distance from one end of something to the other."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "c5f562e29db795829dc271a375b43b63e83bdefca2f87b04209d98be2675173d"
+    },
+    {
+      "number": 39,
+      "id": "scientific-ideas",
+      "title": "Scientific ideas",
+      "set_id": "nature-and-science",
+      "word_ids": [
+        518,
+        590,
+        243,
+        261,
+        342
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "518": "The study of the natural world using observation and evidence.",
+        "590": "A careful examination of something to understand it.",
+        "243": "The capacity to do work or cause change.",
+        "261": "The process of getting bigger or developing.",
+        "342": "How heavy something is."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "9cdfebacefa704ae93b29ab46c2e747cdd0e758991bd6254689f47dc28dfbf68"
+    },
+    {
+      "number": 40,
+      "id": "measuring-and-explaining",
+      "title": "Measuring and explaining",
+      "set_id": "nature-and-science",
+      "word_ids": [
+        192,
+        477,
+        336,
+        248,
+        417
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "417": "The amount of space something occupies or can hold.",
+        "192": "Find out how heavy something is.",
+        "477": "Find the size, amount or extent of something.",
+        "336": "An explanation supported by evidence that can be tested and refined.",
+        "248": "One of the things that helps cause a result."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "092658c962a8cac4409d26d01233d7e32a4a1c6c6814e7a6564c177a2e4a6897"
+    },
+    {
+      "number": 41,
+      "id": "making-and-repairing",
+      "title": "Making and repairing",
+      "set_id": "making-and-practical-tasks",
+      "word_ids": [
+        5,
+        401,
+        230,
+        235,
+        449
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "5": "Make something that is broken work again.",
+        "401": "Restore something damaged to a good condition.",
+        "230": "Make something new.",
+        "235": "Plan how something will look or work.",
+        "449": "Grow, or cause something to grow or become more advanced."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "236957d11e5bc97a21d377b94934ae639237c51650e10966cd2b1ded985c7292"
+    },
+    {
+      "number": 42,
+      "id": "changing-and-sorting",
+      "title": "Changing and sorting",
+      "set_id": "making-and-practical-tasks",
+      "word_ids": [
+        222,
+        312,
+        308,
+        369,
+        442
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "222": "Make or become different.",
+        "312": "Take something away or out.",
+        "308": "Make something smaller in amount or size.",
+        "369": "Separate something into parts or groups.",
+        "442": "Have or hold something inside."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "d8f178e8bde2ef95d96b12bc118e244bf500f0c80d1effe849064be4f6803b88"
+    },
+    {
+      "number": 43,
+      "id": "materials-and-needs",
+      "title": "Materials and needs",
+      "set_id": "making-and-practical-tasks",
+      "word_ids": [
+        508,
+        412,
+        503,
+        471,
+        516
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "508": "Give something that is needed or useful.",
+        "412": "An amount of something available for use.",
+        "503": "Make or grow something.",
+        "471": "Have something as part of a group or whole.",
+        "516": "Need something for a particular purpose."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "447929a7126a5448cfe24397872ce91a6a13466d3a71ccefb5e457d30a820bd5"
+    },
+    {
+      "number": 44,
+      "id": "actions-and-safe-use",
+      "title": "Actions and safe use",
+      "set_id": "making-and-practical-tasks",
+      "word_ids": [
+        554,
+        20,
+        103,
+        82,
+        149
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "554": "Damage something so badly that it can no longer be used or exist in its former form.",
+        "20": "Be on fire, or be damaged by heat or fire.",
+        "103": "Send something through the air with a movement of your hand and arm.",
+        "82": "Be upright on your feet.",
+        "149": "A tool for making holes by turning a pointed bit."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "20cf4e9a1b4b079b6bb0c72ba83405e2acfa8012d9ea1afd8d6ed8ab9e02b22d"
+    },
+    {
+      "number": 45,
+      "id": "tools-materials-and-barriers",
+      "title": "Tools, materials and barriers",
+      "set_id": "making-and-practical-tasks",
+      "word_ids": [
+        475,
+        561,
+        74,
+        141,
+        138
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "475": "A device with parts that work together to do a task.",
+        "561": "A building where goods are made, usually using machines.",
+        "74": "Metal formed into a thin flexible length.",
+        "141": "A series of connected metal rings.",
+        "138": "A solid piece of material, often with flat sides."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "55ee6b520a199c2df482471278bce2cc049ca9b2f3a46ab88bb4c5bc6f905e3e"
+    },
+    {
+      "number": 46,
+      "id": "shops-and-products",
+      "title": "Shops and products",
+      "set_id": "shopping-and-money",
+      "word_ids": [
+        87,
+        275,
+        86,
+        504,
+        510
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "87": "A shop where goods are sold.",
+        "275": "A place where people buy and sell goods, often at stalls.",
+        "86": "Goods a business has available to sell.",
+        "504": "Something made or grown to be sold.",
+        "510": "How good something is."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "6e0aee32bd85f4bf3bce3586ce3e4ecda1f6c6c30bee8517d2a2932fa104c4c9"
+    },
+    {
+      "number": 47,
+      "id": "money-and-amounts",
+      "title": "Money and amounts",
+      "set_id": "shopping-and-money",
+      "word_ids": [
+        25,
+        370,
+        169,
+        200,
+        105
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "25": "A unit of money equal to one hundredth of a dollar in currencies such as Australian dollars.",
+        "370": "A unit of money used in Australia and several other countries.",
+        "169": "A unit of money used in the United Kingdom and some other places.",
+        "200": "How much there is of something.",
+        "105": "The complete amount when everything is added together."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "a1b7dd124ddfa385a5f1d8809782844465f29ea24b3fe22c5ff2831cd3dfe4ee"
+    },
+    {
+      "number": 48,
+      "id": "budgets-and-records",
+      "title": "Budgets and records",
+      "set_id": "shopping-and-money",
+      "word_ids": [
+        216,
+        384,
+        403,
+        558,
+        575
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "216": "A plan for how much money can be spent.",
+        "384": "Money received, especially from work or a business.",
+        "403": "A regular fixed payment for a person's work.",
+        "558": "Money that must be spent on something.",
+        "575": "A written or electronic record showing that something has been paid for."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "73d97ed29dc9fb4bd8de668267659e4e85cdc1397851c17ca3ba56bc94dc18b4"
+    },
+    {
+      "number": 49,
+      "id": "trading-and-business",
+      "title": "Trading and business",
+      "set_id": "shopping-and-money",
+      "word_ids": [
+        78,
+        107,
+        223,
+        564,
+        597
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "223": "Ask someone to pay a particular price.",
+        "78": "Use money to pay for something.",
+        "107": "Buy, sell or exchange goods or services.",
+        "564": "A very large amount of money.",
+        "597": "An organisation that sells goods or services."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "c2ea099dfb8e2dcce053e0dee110df0ffae58781fa9286842318e51352e8c31e"
+    },
+    {
+      "number": 50,
+      "id": "companies-and-the-economy",
+      "title": "Companies and the economy",
+      "set_id": "shopping-and-money",
+      "word_ids": [
+        439,
+        452,
+        420,
+        432,
+        430
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "432": "Money or other resources used to start or run a business.",
+        "439": "A business organisation.",
+        "452": "The system of producing, buying and selling goods and services in a place.",
+        "420": "An arrangement with a bank for keeping and managing money.",
+        "430": "One thousand million: 1,000,000,000."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "2cd369d45ae9522536de6d14859e3d770404e870db84722e43209ddb1b79599b"
+    },
+    {
+      "number": 51,
+      "id": "numbers-and-order",
+      "title": "Numbers and order",
+      "set_id": "counting-and-comparing",
+      "word_ids": [
+        102,
+        100,
+        381,
+        154,
+        185
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "102": "The number 3.",
+        "100": "In position number three.",
+        "381": "In position number four.",
+        "154": "In position number five.",
+        "185": "In position number ten."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "23f47940f23b2f406118f4ef19ae9f549d5ef6751f5444e5c371ebe0e15c9695"
+    },
+    {
+      "number": 52,
+      "id": "larger-numbers-and-groups",
+      "title": "Larger numbers and groups",
+      "set_id": "counting-and-comparing",
+      "word_ids": [
+        156,
+        467,
+        482,
+        147,
+        290
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "156": "The number 40.",
+        "467": "The number 100.",
+        "482": "One thousand thousand: 1,000,000.",
+        "147": "A group of twelve.",
+        "290": "A word or symbol used to count or show an amount."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "6eb41e2745c303939eacd7b16c63c6291aa128f4fdccbdc830ec95d48dac243d"
+    },
+    {
+      "number": 53,
+      "id": "groups-and-variety",
+      "title": "Groups and variety",
+      "set_id": "counting-and-comparing",
+      "word_ids": [
+        56,
+        228,
+        325,
+        522,
+        541
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "56": "Two things used or considered together.",
+        "228": "Two people considered together, especially in a relationship.",
+        "325": "One only.",
+        "522": "More than two but not a large number.",
+        "541": "Of several different kinds."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "30f704449cc8e958417b8b1416c4dc7cfede639e8d2fbcbf16c4bea4944e0da9"
+    },
+    {
+      "number": 54,
+      "id": "whole-groups-and-extras",
+      "title": "Whole groups and extras",
+      "set_id": "counting-and-comparing",
+      "word_ids": [
+        152,
+        122,
+        245,
+        244,
+        424
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "152": "More than the usual or expected amount.",
+        "122": "Complete, with no part missing.",
+        "245": "Whole; including every part.",
+        "244": "As much or as many as needed.",
+        "424": "One more, or a different one."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "422b25c142e687187e9adebf0c8d8e681b36f6c880194925570eba7e7fce5a44"
+    },
+    {
+      "number": 55,
+      "id": "amounts-and-precision",
+      "title": "Amounts and precision",
+      "set_id": "counting-and-comparing",
+      "word_ids": [
+        273,
+        288,
+        198,
+        454,
+        50
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "273": "A small amount of something.",
+        "288": "Almost, but not quite.",
+        "198": "Very close to, but not completely.",
+        "454": "Precisely, with no difference or error.",
+        "50": "Only; used to emphasise how small or unimportant something is."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "c0ada2a43fb8114911754d2dfb09fcb8c062f750ef41a576452ab1f5a1ccfdec"
+    },
+    {
+      "number": 56,
+      "id": "similar-and-familiar",
+      "title": "Similar and familiar",
+      "set_id": "describing-and-choosing",
+      "word_ids": [
+        132,
+        523,
+        227,
+        191,
+        282
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "132": "Similar to each other.",
+        "523": "Having features in common, without necessarily being identical.",
+        "227": "Found often or in many places.",
+        "191": "Normal or happening most often for a particular person or situation.",
+        "282": "Belonging to recent times or using current ideas."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "1e76a4a87f7d0846aed3d68c8ad3ec772ea32179576c6a217e1fdcee773145cb"
+    },
+    {
+      "number": 57,
+      "id": "judgements-and-standards",
+      "title": "Judgements and standards",
+      "set_id": "describing-and-choosing",
+      "word_ids": [
+        214,
+        129,
+        34,
+        397,
+        570
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "214": "Of higher quality, or more satisfactory, than something else.",
+        "129": "Incorrect or mistaken.",
+        "34": "Treating people justly and without favouritism.",
+        "397": "Suitable or correct for a particular purpose.",
+        "570": "As good as possible, with no faults."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "eeb600cc7b3709f27850e0123b09be3802ce615705e59234d2cdcebbe9a60489"
+    },
+    {
+      "number": 58,
+      "id": "strong-describing-words",
+      "title": "Strong describing words",
+      "set_id": "describing-and-choosing",
+      "word_ids": [
+        301,
+        332,
+        106,
+        135,
+        560
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "301": "Attractive in a delicate or pleasing way.",
+        "332": "Having great physical power, or able to withstand force.",
+        "106": "Difficult to do or deal with.",
+        "135": "Very unpleasant or bad.",
+        "560": "Very great in degree; far from ordinary."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "d34d2992f7a76fe877352cb54e3a10627c0e6b499eda94bba651e752b49df7b0"
+    },
+    {
+      "number": 59,
+      "id": "special-and-well-known",
+      "title": "Special and well known",
+      "set_id": "describing-and-choosing",
+      "word_ids": [
+        323,
+        527,
+        496,
+        379,
+        177
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "323": "Easy to understand or do.",
+        "527": "Different from ordinary things in a valued or particular way.",
+        "496": "Liked or enjoyed by many people.",
+        "379": "Known by many people.",
+        "177": "Related to a king, queen or their family."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "a72232ce35d128223a6139d3be9c241f3c0807bda75ae68a2fca09bf39d6ef36"
+    },
+    {
+      "number": 60,
+      "id": "choices-and-certainty",
+      "title": "Choices and certainty",
+      "set_id": "describing-and-choosing",
+      "word_ids": [
+        224,
+        292,
+        221,
+        271,
+        435
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "224": "The act of selecting, or what has been selected.",
+        "292": "One possible thing that can be chosen.",
+        "221": "A possibility that something will happen.",
+        "271": "Probably going to happen or be true.",
+        "435": "Sure; having no doubt."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "d5e811086fc21d69c5d74207e44a2acf6cf9a95cce06fc55cf1d5d53357b6613"
+    },
+    {
+      "number": 61,
+      "id": "thoughts-and-feelings",
+      "title": "Thoughts and feelings",
+      "set_id": "feelings-and-kindness",
+      "word_ids": [
+        458,
+        536,
+        278,
+        569,
+        345
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "458": "An emotion or an inner experience.",
+        "536": "An idea formed in the mind.",
+        "278": "Something remembered from the past.",
+        "569": "What someone thinks or believes about something.",
+        "345": "Feel curious or ask yourself about something."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "ca14d70b5ebf15be1ac09f999dcefc03a1c7fd28808bc49ffa883f149494e213"
+    },
+    {
+      "number": 62,
+      "id": "worries-and-wishes",
+      "title": "Worries and wishes",
+      "set_id": "feelings-and-kindness",
+      "word_ids": [
+        126,
+        350,
+        146,
+        367,
+        441
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "126": "Feel anxious about a possible problem.",
+        "350": "Feeling fear.",
+        "146": "A feeling of uncertainty about whether something is true or will work.",
+        "367": "A strong wish for something.",
+        "441": "A matter that needs attention because it may cause difficulty."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "b5b580e6aff484352bb0eb61cbebed751807fdd0b49e2fb5ebc954f80b81557e"
+    },
+    {
+      "number": 63,
+      "id": "beliefs-and-understanding",
+      "title": "Beliefs and understanding",
+      "set_id": "feelings-and-kindness",
+      "word_ids": [
+        189,
+        427,
+        208,
+        582,
+        513
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "513": "Become aware of or understand something. Display realise; preserve the source label and ID.",
+        "189": "Believe that someone or something can be relied on.",
+        "427": "Accept something as true.",
+        "208": "Accept something as true without checking or having proof.",
+        "582": "Think something is probably true, without being certain."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "3deca9d92d2e092765e7a0f33985884317a2a8ea68c7fef46377415d6ad403b2"
+    },
+    {
+      "number": 64,
+      "id": "polite-words",
+      "title": "Polite words",
+      "set_id": "feelings-and-kindness",
+      "word_ids": [
+        393,
+        94,
+        178,
+        29,
+        164
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "393": "A word used to make a request polite.",
+        "94": "Tell someone you are grateful.",
+        "178": "Feeling regret, or used to apologise.",
+        "29": "A polite greeting used at the beginning of a letter.",
+        "164": "A formal, polite way of addressing a woman."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "69f0a43eb7eabe8dcb727bf6cfb02feef30388d263fbc7d51e57b1326d56634c"
+    },
+    {
+      "number": 65,
+      "id": "supporting-others",
+      "title": "Supporting others",
+      "set_id": "feelings-and-kindness",
+      "word_ids": [
+        355,
+        533,
+        131,
+        108,
+        399
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "355": "Help someone do something.",
+        "533": "Hold something up or bear its weight.",
+        "131": "Take up and start using a plan, idea or method.",
+        "108": "Behave towards someone in a particular way.",
+        "399": "Think of someone or something in a particular way."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "9b147e756e947d37271c0fa45dad4a1db1ecae0f5ad3e27afa9e8c058d841599"
+    },
+    {
+      "number": 66,
+      "id": "working-life",
+      "title": "Working life",
+      "set_id": "work-and-community",
+      "word_ids": [
+        346,
+        219,
+        291,
+        476,
+        402
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "346": "A person who does a job.",
+        "219": "A person's working life or the series of jobs they do.",
+        "291": "A room or building where people do administrative or professional work.",
+        "476": "A person responsible for running a business, team or part of an organisation.",
+        "402": "Stop working in a job or career, often after many years."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "3e18634f4179c7929c259cde8ba31ef7a3b3e121adc5cc2b3f14170c0b231af0"
+    },
+    {
+      "number": 67,
+      "id": "work-and-responsibilities",
+      "title": "Work and responsibilities",
+      "set_id": "work-and-community",
+      "word_ids": [
+        197,
+        373,
+        521,
+        479,
+        33
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "197": "An organisation that provides a particular service.",
+        "373": "Give someone paid work.",
+        "521": "Work done to help someone or meet a need.",
+        "479": "An event where people come together to discuss something.",
+        "33": "Something you are responsible for doing."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "9c6830d481121913f78677da28dc7264a9e29a3b94a524f995483c5d85b5d117"
+    },
+    {
+      "number": 68,
+      "id": "community-members",
+      "title": "Community members",
+      "set_id": "work-and-community",
+      "word_ids": [
+        142,
+        166,
+        436,
+        524,
+        327
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "142": "The person in charge of a group or organisation.",
+        "166": "The head of a town or city's local council or government.",
+        "436": "A person who legally belongs to a particular country.",
+        "524": "People living together in an organised community.",
+        "327": "Related to meeting and spending time with other people."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "3438ee74580e5eb37a9a3ffc06736e9aa94cbbfcf01007eb1d18430f4f6ef2a1"
+    },
+    {
+      "number": 69,
+      "id": "countries-and-cultures",
+      "title": "Countries and cultures",
+      "set_id": "work-and-community",
+      "word_ids": [
+        286,
+        444,
+        309,
+        445,
+        460
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "286": "A country considered as a community of people.",
+        "444": "An area with its own government and borders.",
+        "309": "A particular area of a country or the world.",
+        "445": "The shared customs, ideas, arts and ways of life of a group.",
+        "460": "From or relating to a country other than your own."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "5d643022253b57c4d31e3a8f5b6780d6132c50a20c986f0a3f2238de3b6774af"
+    },
+    {
+      "number": 70,
+      "id": "shared-and-private-life",
+      "title": "Shared and private life",
+      "set_id": "work-and-community",
+      "word_ids": [
+        226,
+        302,
+        500,
+        545,
+        349
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "226": "A building used for Christian worship.",
+        "302": "Open to or intended for people generally.",
+        "500": "For a particular person or group, rather than everyone.",
+        "545": "The state of being away or not present.",
+        "349": "An event or matter of concern."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "524caa2021a2953c93897d60b183218e98a2dce32a8f4bd0528cf079dbfb6481"
+    },
+    {
+      "number": 71,
+      "id": "health-and-medical-care",
+      "title": "Health and medical care",
+      "set_id": "health-and-care",
+      "word_ids": [
+        263,
+        238,
+        478,
+        491,
+        451
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "491": "A person receiving medical care.",
+        "263": "The condition of a person's body and mind.",
+        "238": "A person trained and qualified to diagnose and treat illness or injury.",
+        "478": "Related to medicine and the care of illness or injury.",
+        "451": "An illness that affects the body or part of it."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "9e9032ea0cba07347468943eca59ac806bceb750747357c53fd1cb5d8ca47049"
+    },
+    {
+      "number": 72,
+      "id": "injury-illness-and-recovery",
+      "title": "Injury, illness and recovery",
+      "set_id": "health-and-care",
+      "word_ids": [
+        40,
+        386,
+        333,
+        218,
+        576
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "40": "Cause or feel pain.",
+        "386": "Cause physical harm to a person or animal.",
+        "333": "Experience pain, distress or something unpleasant.",
+        "218": "A disease in which some cells grow in an uncontrolled way.",
+        "576": "Get well again after illness or injury."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "f099da134dda873aa4e98d4be75f86a141e765fa09faf7600ad541b0ff6b2b64"
+    },
+    {
+      "number": 73,
+      "id": "prevention-and-safety",
+      "title": "Prevention and safety",
+      "set_id": "health-and-care",
+      "word_ids": [
+        507,
+        499,
+        405,
+        376,
+        150
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "507": "Keep someone or something safe from harm.",
+        "499": "Stop something from happening.",
+        "405": "Firmly fixed or fastened.",
+        "376": "Get away from a place or situation where you are trapped or in danger.",
+        "150": "Die because of being unable to breathe under water."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "0b8426f025918caeb7918f46ea5cc91729d958e8c68f165825aa700b78a78f2a"
+    },
+    {
+      "number": 74,
+      "id": "problems-and-relief",
+      "title": "Problems and relief",
+      "set_id": "health-and-care",
+      "word_ids": [
+        338,
+        341,
+        209,
+        400,
+        539
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "338": "Something that could cause harm or danger.",
+        "341": "A person harmed by a crime, accident or other event.",
+        "209": "An attempt to harm someone or something.",
+        "400": "A feeling of comfort when worry or pain becomes less.",
+        "539": "A problem or difficulty."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "2839afd66199e4c775c99cc661f96fe03fc5485303a2a489543bb71cce492410"
+    },
+    {
+      "number": 75,
+      "id": "effects-and-benefits",
+      "title": "Effects and benefits",
+      "set_id": "health-and-care",
+      "word_ids": [
+        428,
+        264,
+        196,
+        240,
+        520
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "428": "An advantage or helpful result.",
+        "264": "A collision, or the force when things hit each other.",
+        "196": "Cause a change in someone or something.",
+        "240": "A change or result caused by something.",
+        "520": "Important or worrying enough to need careful attention."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "c66fb0111ef5dd543e5d86a75430f636b44cf3d06c55cee92adb59f36d838400"
+    },
+    {
+      "number": 76,
+      "id": "people-in-the-legal-system",
+      "title": "People in the legal system",
+      "set_id": "law-and-civic-words",
+      "word_ids": [
+        299,
+        488,
+        268,
+        593,
+        161
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "299": "The organisation responsible for enforcing laws and protecting the public.",
+        "488": "A person holding an official position in an organisation, such as the police.",
+        "268": "A person qualified to advise people about law or represent them in legal matters.",
+        "593": "A word for a lawyer, used especially in American English.",
+        "161": "A person who makes decisions in a court of law."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "ca0037880f1d211d714ace2b7e3e9ca31f15b2586fe87d75084d2b65ab747661"
+    },
+    {
+      "number": 77,
+      "id": "courts-and-custody",
+      "title": "Courts and custody",
+      "set_id": "law-and-civic-words",
+      "word_ids": [
+        41,
+        395,
+        354,
+        552,
+        109
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "41": "A place where people are held in custody; its use overlaps with 'prison'.",
+        "395": "A place where people are kept in legal custody, often as punishment; its use overlaps with 'jail'.",
+        "354": "Take someone into legal custody, usually by the police.",
+        "552": "Find someone guilty of a crime in a court.",
+        "109": "A court process used to examine evidence and decide a legal case."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "50c217286a992425785c8639d03667311de19c5cbd4aca2941923da6e754928a"
+    },
+    {
+      "number": 78,
+      "id": "fairness-and-government",
+      "title": "Fairness and government",
+      "set_id": "law-and-civic-words",
+      "word_ids": [
+        567,
+        568,
+        300,
+        407,
+        457
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "567": "Fair treatment, especially through the legal system.",
+        "568": "Freedom from unnecessary control or confinement.",
+        "300": "A plan or rule used to guide decisions.",
+        "407": "A law-making council, often the upper house of a parliament.",
+        "457": "Related to a system in which a central government shares power with states or regions."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "115cf32270ae528c93c791cab28b2c1fe0122cc2d7f7de2b054403ce567d6075"
+    },
+    {
+      "number": 79,
+      "id": "defence-and-service",
+      "title": "Defence and service",
+      "set_id": "law-and-civic-words",
+      "word_ids": [
+        12,
+        53,
+        525,
+        483,
+        447
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "447": "Protection against harm or attack; usually written 'defence' in Australian English. Display defence; preserve the source label and ID.",
+        "12": "The branch of armed forces trained mainly for operations on land.",
+        "53": "The branch of armed forces that operates mainly at sea.",
+        "525": "A member of an army.",
+        "483": "An important task given to a person or group."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "a7a741128bbe1aed5713947d29cf376fcdc895f6fdccb5becf517ffc2bcbf1d3"
+    },
+    {
+      "number": 80,
+      "id": "official-actions",
+      "title": "Official actions",
+      "set_id": "law-and-civic-words",
+      "word_ids": [
+        151,
+        546,
+        553,
+        351,
+        410
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "151": "Choose someone for a position by voting.",
+        "546": "Choose someone for a job or responsibility.",
+        "553": "Announce something clearly or formally.",
+        "351": "Claim that something is true, especially wrongdoing, before it has been proved.",
+        "410": "Formally call someone to come to a place."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "07d5ef87ebfe3cc33d1a772dda402dab3d2965d9ceaca2622afb3fce92694235"
+    },
+    {
+      "number": 81,
+      "id": "art-and-audiences",
+      "title": "Art and audiences",
+      "set_id": "activities-performances-and-projects",
+      "word_ids": [
+        207,
+        217,
+        495,
+        594,
+        583
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "583": "A building or space for plays and performances; usually written 'theatre' in Australian English. Display theatre; preserve the source label and ID.",
+        "207": "A person who creates art.",
+        "217": "A device used to take photographs or record video.",
+        "495": "An image, such as a drawing, painting or photograph.",
+        "594": "The people watching or listening to a performance or talk."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "7153d1887696e3c8e72fbaa9a9524f7aa3d6e18f27dc6214c77ecc616a6e12cd"
+    },
+    {
+      "number": 82,
+      "id": "music-and-performance",
+      "title": "Music and performance",
+      "set_id": "activities-performances-and-projects",
+      "word_ids": [
+        15,
+        81,
+        493,
+        24,
+        91
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "24": "The group of actors in a play or film.",
+        "15": "A group of musicians who play together.",
+        "81": "The raised area where performers appear.",
+        "493": "Present music, drama or another act for an audience.",
+        "91": "A particular way of doing or presenting something."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "d8a5f2afa51d8cdd444aeb8ead4e42a96d2ff052ddfbd1ffc9ce278bfe1c03dc"
+    },
+    {
+      "number": 83,
+      "id": "games-and-sport",
+      "title": "Games and sport",
+      "set_id": "activities-performances-and-projects",
+      "word_ids": [
+        79,
+        298,
+        116,
+        186,
+        176
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "79": "A physical activity with rules, often involving competition.",
+        "298": "A person taking part in a game or sport.",
+        "116": "Look at something for a period of time.",
+        "186": "A path or course used for running or racing.",
+        "176": "One stage in a game or competition."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "ecdc342257a60877079ce112731e3800b104eebb6408566247e3f3102f5dd895"
+    },
+    {
+      "number": 84,
+      "id": "features-and-participation",
+      "title": "Features and participation",
+      "set_id": "activities-performances-and-projects",
+      "word_ids": [
+        143,
+        374,
+        392,
+        563,
+        557
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "143": "A large group of people gathered together.",
+        "374": "Take part or become involved in something.",
+        "392": "The act or process of moving.",
+        "563": "An important or noticeable part of something.",
+        "557": "Give someone a right to something."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "690bb630dc7055f1404fe5fbfbef4fbd2dc0a1bb5b884b905532ce0044c541b9"
+    },
+    {
+      "number": 85,
+      "id": "organising-an-activity",
+      "title": "Organising an activity",
+      "set_id": "activities-performances-and-projects",
+      "word_ids": [
+        195,
+        502,
+        592,
+        335,
+        486
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "195": "Something that is done.",
+        "502": "A series of steps used to do or make something.",
+        "592": "A way of dealing with a task or problem.",
+        "335": "A set of connected parts or methods that work together.",
+        "486": "A group of connected people, places or things."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "813949e98ff0e69a1640a9bb520d9237011f4e43ac6b263dbe4607d919c9880b"
+    },
+    {
+      "number": 86,
+      "id": "clothes-and-body-words",
+      "title": "Clothes and body words",
+      "set_id": "everyday-scenes-and-descriptions",
+      "word_ids": [
+        7,
+        148,
+        66,
+        35,
+        252
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "7": "A covering worn on the head.",
+        "148": "A piece of clothing with a top and skirt joined together.",
+        "66": "A matching set of clothes, usually a jacket with trousers or a skirt.",
+        "35": "More than one foot: the parts of the body at the ends of the legs.",
+        "252": "One of the long parts of a hand, other than the thumb."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "3c7f61f20a0003ca0115b41bd11ce23112cb6cef78d974fd6a272fce852889d4"
+    },
+    {
+      "number": 87,
+      "id": "an-outdoor-trip",
+      "title": "An outdoor trip",
+      "set_id": "everyday-scenes-and-descriptions",
+      "word_ids": [
+        23,
+        16,
+        237,
+        21,
+        130
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "16": "A large mammal with thick fur, strong legs and claws.",
+        "23": "Stay in a tent or temporary shelter outdoors.",
+        "237": "The main meal of the day, often eaten in the evening.",
+        "21": "Having a lot to do.",
+        "130": "In an early stage of life or growth."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "7d3fdfa7dc775074e556738b2891f69dbc74b0b2aeeb9d97358f671230670a47"
+    },
+    {
+      "number": 88,
+      "id": "school-and-study",
+      "title": "School and study",
+      "set_id": "everyday-scenes-and-descriptions",
+      "word_ids": [
+        317,
+        438,
+        571,
+        320,
+        530
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "317": "A place where students are taught.",
+        "438": "An educational institution offering courses, often beyond the early years of school.",
+        "571": "Related to the early stage of school education.",
+        "320": "At a higher or more advanced level.",
+        "530": "An area of knowledge or study."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "3e926d5f477ca258503ff0927251d68ab03b139b1363b2d3d41cdf96aec40584"
+    },
+    {
+      "number": 89,
+      "id": "appearances-and-change",
+      "title": "Appearances and change",
+      "set_id": "everyday-scenes-and-descriptions",
+      "word_ids": [
+        204,
+        211,
+        311,
+        515,
+        121
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "204": "Become visible or come into view.",
+        "211": "Begin to be something, or change into a new state.",
+        "311": "Stay in the same place or state.",
+        "515": "Send back light, sound or an image.",
+        "121": "The colour of fresh snow or plain milk."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "8c3b8571a9df93355f3a65fa82e11821f611978ae0efe83934cb6decce04656d"
+    },
+    {
+      "number": 90,
+      "id": "things-and-their-value",
+      "title": "Things and their value",
+      "set_id": "everyday-scenes-and-descriptions",
+      "word_ids": [
+        98,
+        90,
+        555,
+        113,
+        251
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "251": "A number or amount.",
+        "98": "An object, idea or other item that can be referred to without naming it.",
+        "90": "An informal word for materials, belongings or things.",
+        "555": "A very hard precious stone, often used in jewellery.",
+        "113": "How much money something is worth."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "aa69dc791202a5f4e4686c6b4ab9c499442b4a4f87889aafb7741bc4d5c0595c"
+    },
+    {
+      "number": 91,
+      "id": "guiding-and-selecting",
+      "title": "Guiding and selecting",
+      "set_id": "actions-choices-and-ideas",
+      "word_ids": [
+        254,
+        274,
+        443,
+        368,
+        406
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "254": "Do what instructions or directions say.",
+        "274": "Organise and be responsible for running something.",
+        "443": "Determine how something works or moves.",
+        "368": "Show or tell someone which way to go.",
+        "406": "Choose something from a group."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "25bfe5e4793904bfaed5e37236ae541da0b09cffcaf2ffb507e5440f0b7d3cc0"
+    },
+    {
+      "number": 92,
+      "id": "finding-and-understanding",
+      "title": "Finding and understanding",
+      "set_id": "actions-choices-and-ideas",
+      "word_ids": [
+        255,
+        469,
+        316,
+        565,
+        550
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "255": "Fail to remember something.",
+        "469": "Form a picture or idea in your mind.",
+        "316": "Make something known or visible that was hidden.",
+        "565": "Look at something carefully to check its condition or details.",
+        "550": "Record an image, sound or moment."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "1d29716b74914327a856faea557c498cfc93215c0340b741a8f8bffd753d1d25"
+    },
+    {
+      "number": 93,
+      "id": "requests-and-respect",
+      "title": "Requests and respect",
+      "set_id": "actions-choices-and-ideas",
+      "word_ids": [
+        2,
+        398,
+        356,
+        153,
+        159
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "153": "A helpful act done for someone; usually written 'favour' in Australian English. Display favour; preserve the source label and ID.",
+        "159": "Respect or recognition given to someone; usually written 'honour' in Australian English. Display honour; preserve the source label and ID.",
+        "2": "Ask for something very earnestly.",
+        "398": "Say that you will not do or accept something.",
+        "356": "Tell someone confidently that something is true or will happen."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "de1175eceb7da33b7d9b8cf0c84ebba3b51725887493620e479d29445cdecea7"
+    },
+    {
+      "number": 94,
+      "id": "planning-and-sharing-a-campaign",
+      "title": "Planning and sharing a campaign",
+      "set_id": "actions-choices-and-ideas",
+      "word_ids": [
+        231,
+        598,
+        505,
+        599,
+        38
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "505": "A set of instructions that a computer follows.",
+        "231": "A discussion in which different views are put forward.",
+        "598": "A planned series of activities aimed at achieving a goal.",
+        "599": "An electronic machine that stores and processes information.",
+        "38": "A named collection of information stored on a computer."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "cb64e42e1ad8e78f748235d63451fb55faab005e2b6c2c92197ef32b710d6fb7"
+    },
+    {
+      "number": 95,
+      "id": "events-and-issues",
+      "title": "Events and issues",
+      "set_id": "actions-choices-and-ideas",
+      "word_ids": [
+        84,
+        276,
+        310,
+        473,
+        262
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "84": "The condition that something is in.",
+        "276": "A subject or issue that needs thought or attention.",
+        "310": "Be connected with something.",
+        "473": "Include something as a necessary part.",
+        "262": "Take place or occur."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "00a6202a0df8a640a96c3e5cebd30a1d0244825172bdeb5c1378a0bb219139fd"
+    },
+    {
+      "number": 96,
+      "id": "joining-events-in-time",
+      "title": "Joining events in time",
+      "set_id": "time-events-and-wider-ideas",
+      "word_ids": [
+        212,
+        239,
+        112,
+        120,
+        423
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "212": "Earlier than another time or event.",
+        "239": "Throughout or at some time within a period.",
+        "112": "Up to a stated time or event.",
+        "120": "At the same time as another action or event.",
+        "423": "Before now, or earlier than expected."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "54131e4cbada3e8e2bf74334c00b921079ac2522b9802c67a9306c860d8bec41"
+    },
+    {
+      "number": 97,
+      "id": "timing-and-pace",
+      "title": "Timing and pace",
+      "set_id": "time-events-and-wider-ideas",
+      "word_ids": [
+        4,
+        144,
+        396,
+        172,
+        511
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "4": "Expected or scheduled at a particular time.",
+        "144": "Make something happen later than planned.",
+        "396": "Done without delay.",
+        "172": "Happening or moving very quickly.",
+        "511": "At a fast speed or without taking much time."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "98e7bd56d37e83996df091b6affd8623f38e4dbe1ad0dd31d32d7d43f5d1689f"
+    },
+    {
+      "number": 98,
+      "id": "past-present-and-future",
+      "title": "Past, present and future",
+      "set_id": "time-events-and-wider-ideas",
+      "word_ids": [
+        256,
+        306,
+        258,
+        465,
+        498
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "256": "Belonging to an earlier time; no longer holding a particular role.",
+        "306": "Happening only a short time ago.",
+        "258": "The time that has not happened yet.",
+        "465": "Events of the past, or the study of them.",
+        "498": "The time happening now."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "b099bdf0b1801d5c558391a9af1c8d9583f7da128bf2812cd2f3819fcf94c653"
+    },
+    {
+      "number": 99,
+      "id": "organising-wider-ideas",
+      "title": "Organising wider ideas",
+      "set_id": "time-events-and-wider-ideas",
+      "word_ids": [
+        462,
+        433,
+        234,
+        519,
+        321
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "462": "Concerning the main points rather than specific details.",
+        "433": "Most important to something.",
+        "234": "The amount or level of something.",
+        "519": "One part of a larger thing.",
+        "321": "A number of related things arranged or happening in order."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "af796ba10336541d3aa732069921781ac820125cc2c89dd42aa4982770d4b661"
+    },
+    {
+      "number": 100,
+      "id": "a-community-in-change",
+      "title": "A community in change",
+      "set_id": "time-events-and-wider-ideas",
+      "word_ids": [
+        372,
+        512,
+        501,
+        595,
+        446
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "595": "The way a person or animal acts; usually written 'behaviour' in Australian English. Display behaviour; preserve the source label and ID.",
+        "372": "A group of territories or peoples controlled by one ruler or government.",
+        "512": "What actually exists or happens, rather than what is imagined.",
+        "501": "A difficulty or question that needs to be solved.",
+        "446": "Existing or happening now."
+      },
+      "authoring_requirement": "Read a short fictional historical exhibition account; explain behaviour and current in context.",
+      "source_revision": 1,
+      "source_definition_sha256": "20d60ba36c89984d16dacaa67c58fc8fa6888e335749baaaff7652a5805269f3"
+    },
+    {
+      "number": 101,
+      "id": "be-and-have-in-sentences",
+      "title": "Be and have in sentences",
+      "set_id": "people-and-sentence-patterns",
+      "word_ids": [
+        1,
+        11,
+        73,
+        17,
+        6
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "1": "A present form of 'be', used with 'you', 'we' and 'they', and with plural subjects.",
+        "11": "A past form of 'be', used with 'I', 'he', 'she' and 'it', and many singular subjects.",
+        "73": "A past form of 'be', used with 'you', 'we' and 'they', and with plural subjects.",
+        "17": "A form of 'be' used after words such as 'have', 'has' or 'had'.",
+        "6": "A form of 'have' used with 'he', 'she' or 'it', and singular subjects."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "55f406f228058304dd3bebca86f1ba95d9e201f5086255ac4faa3d5ff58741fa"
+    },
+    {
+      "number": 102,
+      "id": "referring-to-ourselves-and-possession",
+      "title": "Referring to ourselves and possession",
+      "set_id": "people-and-sentence-patterns",
+      "word_ids": [
+        285,
+        267,
+        463,
+        464,
+        52
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "52": "Belonging to me; used without a noun immediately after it.",
+        "285": "Refers back to 'I' when the same person does and receives an action.",
+        "267": "Refers back to 'it' when the same thing does and receives an action.",
+        "463": "Refers back to 'she' when the same person does and receives an action.",
+        "464": "Refers back to 'he' when the same person does and receives an action."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "e267e62c2384c5a9b5f8aac0bcc4b55daec654776fae13b381962416a12d3aaf"
+    },
+    {
+      "number": 103,
+      "id": "pointing-and-referring",
+      "title": "Pointing and referring",
+      "set_id": "people-and-sentence-patterns",
+      "word_ids": [
+        95,
+        96,
+        97,
+        101,
+        293
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "95": "Belonging to them; used before a noun, for one person or more than one.",
+        "96": "In or at that place.",
+        "97": "The plural of 'this': particular things or people near the speaker.",
+        "101": "The plural of 'that': particular things or people farther from the speaker.",
+        "293": "Other people or things, without repeating the noun."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "b819b32e96bfa152667f74f0d07bdcf72dcfaadc7c1bf400820780d134021c8a"
+    },
+    {
+      "number": 104,
+      "id": "questions-and-alternatives",
+      "title": "Questions and alternatives",
+      "set_id": "people-and-sentence-patterns",
+      "word_ids": [
+        118,
+        119,
+        123,
+        543,
+        242
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "118": "A question word asking about a place.",
+        "119": "A question word asking someone to select from a known group.",
+        "123": "A question word asking who something belongs to.",
+        "543": "Introduces alternatives or uncertainty about something.",
+        "242": "One or the other of two possibilities."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "2b235b9ad288d516a3e1f2cab6f559e69a8fb8c7e35b89feb91013cac12ddef2"
+    },
+    {
+      "number": 105,
+      "id": "possibility-and-obligation",
+      "title": "Possibility and obligation",
+      "set_id": "people-and-sentence-patterns",
+      "word_ids": [
+        127,
+        322,
+        168,
+        365,
+        414
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "127": "Used to describe what could happen in an imagined situation.",
+        "322": "Used to say what is advisable or a good idea.",
+        "168": "Used with 'to' to say what is advisable or right.",
+        "365": "Am not, is not or are not able to; the full form of 'can't'.",
+        "414": "Not able to do something; often followed by 'to'."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "13490bd1b86c5a385e5868b33e1a1e6e8a38052546916fb71b5b8c72256cf797"
+    },
+    {
+      "number": 106,
+      "id": "helping-actions-and-short-forms",
+      "title": "Helping actions and short forms",
+      "set_id": "actions-and-their-forms",
+      "word_ids": [
+        3,
+        31,
+        145,
+        32,
+        63
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "3": "The simple past form of 'do'.",
+        "31": "A present form of 'do', used with 'he', 'she' or 'it', and singular subjects.",
+        "145": "The short form of 'do not'.",
+        "32": "A form of 'do' used after words such as 'have', 'has' or 'had'.",
+        "63": "A present form of 'say', used with 'he', 'she' or 'it', and singular subjects."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "0ff638ceb99d264bda4ccd0bc49e5e1b5570a14ffe7ca6c9dbe05a805e8938f3"
+    },
+    {
+      "number": 107,
+      "id": "past-movement-and-position",
+      "title": "Past movement and position",
+      "set_id": "actions-and-their-forms",
+      "word_ids": [
+        22,
+        72,
+        10,
+        9,
+        184
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "22": "The simple past form of 'come': moved towards or arrived at a place.",
+        "72": "The simple past form of 'go': moved or travelled to a place.",
+        "10": "The simple past form of 'run': moved quickly on foot.",
+        "9": "The simple past form of 'lead': guided someone or something.",
+        "184": "The simple past form of 'stand': was upright on the feet."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "023a6a017d51fc9e34d4db248f4edaa4d65e0490048216c7f8e1db4fd902ef07"
+    },
+    {
+      "number": 108,
+      "id": "past-knowledge-and-noticing",
+      "title": "Past knowledge and noticing",
+      "set_id": "actions-and-their-forms",
+      "word_ids": [
+        44,
+        157,
+        158,
+        64,
+        162
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "44": "The simple past form of 'know': had knowledge of something.",
+        "157": "The simple past form of 'find': discovered or located something.",
+        "158": "The simple past form of 'hear': noticed a sound with the ears.",
+        "64": "A form of 'see' used after words such as 'have', 'has' or 'had'.",
+        "162": "A form of 'know' used after words such as 'have', 'has' or 'had'."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "3abac67bf7344c015df55af493f1ef00c1d6eb12c507685e7aa0c3d04b8fbd9f"
+    },
+    {
+      "number": 109,
+      "id": "past-actions-and-experiences",
+      "title": "Past actions and experiences",
+      "set_id": "actions-and-their-forms",
+      "word_ids": [
+        61,
+        68,
+        167,
+        37,
+        39
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "61": "The simple past form of 'say': expressed something in words.",
+        "68": "The simple past form of 'tell': gave someone information.",
+        "167": "The simple past form of 'mean': intended or had a particular meaning.",
+        "37": "The simple past form of 'feel': experienced an emotion or sensation.",
+        "39": "The simple past form of 'hold': kept something in the hands or arms."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "e5be7bc960d612aa0e3d10a34dd5a68f7c68e4c6057b0559902ffabe0fcf95e8"
+    },
+    {
+      "number": 110,
+      "id": "past-making-and-loss",
+      "title": "Past making and loss",
+      "set_id": "actions-and-their-forms",
+      "word_ids": [
+        48,
+        140,
+        139,
+        47,
+        182
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "48": "The simple past form of 'make': created or produced something.",
+        "140": "The simple past form of 'build': put parts together to make a structure.",
+        "139": "The simple past form of 'break': damaged something so it was no longer whole or working.",
+        "47": "The simple past form of 'lose': could no longer find something.",
+        "182": "The simple past form of 'steal': took something without permission."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "01d23e3d2c4512e15a3b2fec4a99150a686225290e9c98830f52345b76e4330b"
+    },
+    {
+      "number": 111,
+      "id": "changes-and-completed-actions",
+      "title": "Changes and completed actions",
+      "set_id": "more-actions-and-connections",
+      "word_ids": [
+        136,
+        137,
+        360,
+        363,
+        371
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "136": "The simple past form of 'begin': started.",
+        "137": "A form of 'begin' used after words such as 'have', 'has' or 'had'.",
+        "360": "The simple past form of 'become': changed into a different state.",
+        "363": "The simple past form of 'buy': got something by paying for it.",
+        "371": "A form of 'drive' used after words such as 'have', 'has' or 'had'."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "1d1595762a2753a70bda1d5d4e0c5e545f1c9ad268dc45b34b0b09204e0f775d"
+    },
+    {
+      "number": 112,
+      "id": "taking-and-sending",
+      "title": "Taking and sending",
+      "set_id": "more-actions-and-connections",
+      "word_ids": [
+        69,
+        65,
+        55,
+        180,
+        549
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "69": "The simple past form of 'take': carried or moved something from one place to another.",
+        "65": "The simple past form of 'send': caused something to go to someone or somewhere.",
+        "55": "The simple past form of 'pay': gave money for something.",
+        "180": "The simple past form of 'spend': used money to pay for something.",
+        "549": "The simple past form of 'bring': carried something to the place being talked about."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "3c0d95a5586a0ea408bb4548a6ecad35bb643f19ad6add032edaee42bd598e6f"
+    },
+    {
+      "number": 113,
+      "id": "actions-and-life-events",
+      "title": "Actions and life events",
+      "set_id": "more-actions-and-connections",
+      "word_ids": [
+        551,
+        578,
+        581,
+        408,
+        30
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "551": "The simple past form of 'carry': held and moved something.",
+        "578": "The '-ing' form of 'run': moving quickly on foot.",
+        "581": "The simple past form of 'stop': ceased moving or doing something.",
+        "408": "The simple past form of 'strike': hit something.",
+        "30": "The simple past form of 'die': stopped being alive."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "6bce715384702d5ea8b35ebd68df46acd8c80780d73c4a505440bcd5feb710b0"
+    },
+    {
+      "number": 114,
+      "id": "everyday-verbs-in-context",
+      "title": "Everyday verbs in context",
+      "set_id": "more-actions-and-connections",
+      "word_ids": [
+        27,
+        170,
+        57,
+        60,
+        361
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "status": "active",
+      "sense_notes": {
+        "170": "Push firmly on something.",
+        "57": "Send a letter or parcel through the postal system.",
+        "60": "Make a bell sound, or cause a bell to sound.",
+        "27": "Move suddenly and quickly over a short distance.",
+        "361": "Be owned by someone; used with 'to'."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "cac91496891f413082ee1d3c09f7f05a79c8818317210bf789db3e848645d0b3"
+    },
+    {
+      "number": 115,
+      "id": "details-in-a-short-account",
+      "title": "Details in a short account",
+      "set_id": "more-actions-and-connections",
+      "word_ids": [
+        390,
+        485,
+        409,
+        319,
+        36
+      ],
+      "teaching_mode": "supported_context",
+      "status": "active",
+      "sense_notes": {
+        "485": "Normal or expected in a particular situation.",
+        "390": "The way something is done.",
+        "409": "Happening quickly and unexpectedly.",
+        "319": "In position number two.",
+        "36": "The simple past form of 'fall': moved downwards."
+      },
+      "authoring_requirement": "Write a short, clear reading before publishing. Teach the listed senses in context, with non-graphic examples.",
+      "source_revision": 1,
+      "source_definition_sha256": "f26f8883de15304dc3c6b0e417c3425665f69639f1443fdd2a8f884390b8534e"
+    },
+    {
+      "number": 116,
+      "id": "reasons-and-contrasts",
+      "title": "Reasons and contrasts",
+      "set_id": "linking-and-qualifying-ideas",
+      "word_ids": [
+        426,
+        589,
+        337,
+        448,
+        466
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "426": "Introduces the reason for something.",
+        "589": "Introduces a contrast between a fact and an unexpected result.",
+        "337": "Introduces a contrast; often similar in meaning to 'although'.",
+        "448": "Shows that something happens even with a difficulty or opposing fact; followed by a noun or '-ing' form.",
+        "466": "Introduces a contrasting idea, often in a new sentence."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "8fac341955c12c61cec98014be6ed9110039bf9898f15bec2462622168e12b3b"
+    },
+    {
+      "number": 117,
+      "id": "exceptions-and-opposition",
+      "title": "Exceptions and opposition",
+      "set_id": "linking-and-qualifying-ideas",
+      "word_ids": [
+        415,
+        378,
+        472,
+        544,
+        422
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "415": "Except if; introduces the condition that would change a result.",
+        "378": "Not including a particular person or thing.",
+        "472": "As an alternative or replacement.",
+        "544": "Not having or using something.",
+        "422": "In opposition to something."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "5d572239f8f4d24c3b1e29847ca79c04322fd051c811c3ca106c91bd5659a60c"
+    },
+    {
+      "number": 118,
+      "id": "emphasis-and-certainty",
+      "title": "Emphasis and certainty",
+      "set_id": "linking-and-qualifying-ideas",
+      "word_ids": [
+        304,
+        188,
+        265,
+        588,
+        437
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "304": "Used to emphasise an adjective or adverb.",
+        "188": "Sincerely or genuinely; in a real way.",
+        "265": "Used to strongly confirm or emphasise a statement.",
+        "588": "Used to introduce a fact, often correcting an expectation.",
+        "437": "In a way that is easy to see, hear or understand."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "90b2735a4e7f1dd59eeaa49e1d0ed62f4149efced930fa29862f5b9a4ff959f6"
+    },
+    {
+      "number": 119,
+      "id": "qualifying-actions-and-descriptions",
+      "title": "Qualifying actions and descriptions",
+      "set_id": "linking-and-qualifying-ideas",
+      "word_ids": [
+        199,
+        540,
+        85,
+        303,
+        324
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "199": "Every time or on all occasions.",
+        "540": "On most occasions, but not every time.",
+        "85": "Continuing up to the time being described.",
+        "303": "To some degree; fairly or somewhat.",
+        "324": "In a plain or uncomplicated way."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "2bda5594cab84efffb99375c6ebe70a94a182702fb2e08f7be17493cbf79a392"
+    },
+    {
+      "number": 120,
+      "id": "possibilities-and-conclusions",
+      "title": "Possibilities and conclusions",
+      "set_id": "linking-and-qualifying-ideas",
+      "word_ids": [
+        494,
+        353,
+        487,
+        591,
+        459
+      ],
+      "teaching_mode": "sentence_patterns",
+      "status": "active",
+      "sense_notes": {
+        "494": "Possibly; used when something is uncertain.",
+        "353": "Used to say something happens despite a reason that might have prevented it.",
+        "487": "Not a single thing.",
+        "591": "Any thing at all, without specifying what.",
+        "459": "At last, after some time or a series of events."
+      },
+      "source_revision": 1,
+      "source_definition_sha256": "5bef0592a7de54f2392561704a298f027a4338c39edf0b030bbaba2761707f93"
+    }
+  ]
+}

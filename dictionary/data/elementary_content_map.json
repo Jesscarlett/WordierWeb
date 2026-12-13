@@ -1,0 +1,3439 @@
+{
+  "schema_version": 1,
+  "collection_id": "elementary",
+  "audit_date": "2026-12-07",
+  "purpose": "Draft content map and source-word audit; not loaded by the running course.",
+  "target": {
+    "source_entries": 500,
+    "lessons": 100,
+    "entries_per_lesson": 5,
+    "sets": 20,
+    "lessons_per_set": 5
+  },
+  "source_sha256": {
+    "elementary_lessons.json": "d126543ed7222421c700ef474c47c3c69a02453447559c941e9e00a96b6db45d",
+    "elementary_words.json": "545c8699c1bc7e6add5306807a47cff3e39a6754a64ba496eeaf81eed512bd57"
+  },
+  "preservation_policy": "Preserve all 40 lessons active before completing Sets 9Ã¢â‚¬â€œ20: IDs, order, revisions, content, word records and saved-progress keys remain unchanged. All 500 legacy entries retain their IDs and labels.",
+  "publishing_policy": "Planned lessons are not playable. Resolve editorial and exercise requirements, author content, validate it, then add it explicitly to the active course.",
+  "sets": [
+    {
+      "id": "everyday-foundations",
+      "number": 1,
+      "title": "Everyday foundations",
+      "status": "active",
+      "lesson_ids": [
+        "everyday-actions",
+        "everyday-objects",
+        "describing-things",
+        "talking-about-time",
+        "ways-to-move"
+      ],
+      "tier": "foundation"
+    },
+    {
+      "id": "home-school-and-people",
+      "number": 2,
+      "title": "Home, school and people",
+      "status": "active",
+      "lesson_ids": [
+        "at-home",
+        "school-and-learning",
+        "places-around-us",
+        "listening-and-talking",
+        "feelings-and-care"
+      ],
+      "tier": "foundation"
+    },
+    {
+      "id": "people-and-the-body",
+      "number": 3,
+      "title": "People and the body",
+      "status": "active",
+      "lesson_ids": [
+        "people-and-growing",
+        "family-and-people",
+        "body-and-appearance",
+        "arms-legs-and-actions",
+        "bodies-and-life"
+      ],
+      "tier": "foundation"
+    },
+    {
+      "id": "the-world-around-us",
+      "number": 4,
+      "title": "The world around us",
+      "status": "active",
+      "lesson_ids": [
+        "outdoors-and-living-things",
+        "finding-directions",
+        "sky-and-light",
+        "places-and-surroundings",
+        "size-and-depth"
+      ],
+      "tier": "foundation"
+    },
+    {
+      "id": "play-and-creative-activities",
+      "number": 5,
+      "title": "Play and creative activities",
+      "status": "active",
+      "lesson_ids": [
+        "playing-together",
+        "sports-and-games",
+        "making-art",
+        "performing-and-making-models",
+        "music-and-sound"
+      ],
+      "tier": "foundation"
+    },
+    {
+      "id": "everyday-tasks",
+      "number": 6,
+      "title": "Everyday tasks",
+      "status": "active",
+      "lesson_ids": [
+        "food-and-containers",
+        "making-and-creating",
+        "giving-and-placing",
+        "hands-in-action",
+        "sorting-and-organising"
+      ],
+      "tier": "foundation"
+    },
+    {
+      "id": "routines-and-time",
+      "number": 7,
+      "title": "Routines and time",
+      "status": "active",
+      "lesson_ids": [
+        "beginnings-and-endings",
+        "time-and-readiness",
+        "putting-events-in-order",
+        "how-often",
+        "everyday-routines"
+      ],
+      "tier": "foundation"
+    },
+    {
+      "id": "learning-and-solving-problems",
+      "number": 8,
+      "title": "Learning and solving problems",
+      "status": "active",
+      "lesson_ids": [
+        "noticing-and-finding",
+        "thinking-and-planning",
+        "trying-and-learning",
+        "checking-what-is-true",
+        "needs-and-abilities"
+      ],
+      "tier": "developing"
+    },
+    {
+      "id": "feelings-and-experiences",
+      "number": 9,
+      "title": "Feelings and experiences",
+      "status": "active",
+      "lesson_ids": [
+        "feelings-and-wishes",
+        "enjoying-and-expressing",
+        "how-we-treat-others",
+        "when-things-go-wrong",
+        "describing-experiences"
+      ],
+      "tier": "developing"
+    },
+    {
+      "id": "journeys-and-community",
+      "number": 10,
+      "title": "Journeys and community",
+      "status": "active",
+      "lesson_ids": [
+        "going-places",
+        "following-a-route",
+        "where-things-are",
+        "people-and-work",
+        "community-rules"
+      ],
+      "tier": "developing"
+    },
+    {
+      "id": "shopping-and-information",
+      "number": 11,
+      "title": "Shopping and information",
+      "status": "active",
+      "lesson_ids": [
+        "buying-and-selling",
+        "money-and-resources",
+        "offering-and-serving",
+        "messages-and-information",
+        "amounts-and-parts"
+      ],
+      "tier": "developing"
+    },
+    {
+      "id": "numbers-and-amounts",
+      "number": 12,
+      "title": "Numbers and amounts",
+      "status": "active",
+      "lesson_ids": [
+        "counting-small-groups",
+        "more-counting-and-amounts",
+        "comparing-amounts",
+        "groups-and-members",
+        "amounts-and-choices"
+      ],
+      "tier": "developing"
+    },
+    {
+      "id": "everyday-details-and-actions",
+      "number": 13,
+      "title": "Everyday details and actions",
+      "status": "active",
+      "lesson_ids": [
+        "colours-and-appearance",
+        "things-in-a-room",
+        "reaching-and-pointing",
+        "doing-everyday-things",
+        "movement-and-height"
+      ],
+      "tier": "developing"
+    },
+    {
+      "id": "people-events-and-choices",
+      "number": 14,
+      "title": "People, events and choices",
+      "status": "active",
+      "lesson_ids": [
+        "life-and-events",
+        "talking-and-meeting",
+        "problems-and-choices",
+        "describing-and-comparing",
+        "plans-and-events"
+      ],
+      "tier": "developing"
+    },
+    {
+      "id": "wider-reading-and-supported-topics",
+      "number": 15,
+      "title": "Wider reading and supported topics",
+      "status": "active",
+      "lesson_ids": [
+        "science-and-everyday-experiences",
+        "difficult-topics-with-support",
+        "careful-reading-about-safety",
+        "key-ideas-and-information",
+        "games-films-and-music"
+      ],
+      "tier": "stretch_supported"
+    },
+    {
+      "id": "context-actions-and-measurement",
+      "number": 16,
+      "title": "Context, actions and measurement",
+      "status": "active",
+      "lesson_ids": [
+        "counting-and-rates",
+        "looking-after-living-things",
+        "sports-actions-and-boundaries",
+        "getting-ready-for-an-outing",
+        "clues-and-explanations"
+      ],
+      "tier": "stretch_supported"
+    },
+    {
+      "id": "people-and-sentence-building",
+      "number": 17,
+      "title": "People and sentence building",
+      "status": "active",
+      "lesson_ids": [
+        "who-is-in-the-sentence",
+        "people-receiving-an-action",
+        "whose-things",
+        "referring-to-people-and-things",
+        "building-noun-phrases"
+      ],
+      "tier": "language_in_context"
+    },
+    {
+      "id": "joining-ideas-and-verb-phrases",
+      "number": 18,
+      "title": "Joining ideas and verb phrases",
+      "status": "active",
+      "lesson_ids": [
+        "joining-and-contrasting",
+        "reasons-conditions-and-time",
+        "adding-and-emphasising",
+        "ability-possibility-and-obligation",
+        "verb-phrases-and-negatives"
+      ],
+      "tier": "language_in_context"
+    },
+    {
+      "id": "position-and-questions",
+      "number": 19,
+      "title": "Position and questions",
+      "status": "active",
+      "lesson_ids": [
+        "position-and-destination",
+        "relationships-in-sentences",
+        "up-down-and-over",
+        "places-and-paths",
+        "questions-about-people-and-things"
+      ],
+      "tier": "language_in_context"
+    },
+    {
+      "id": "short-forms-and-conversation",
+      "number": 20,
+      "title": "Short forms and conversation",
+      "status": "active",
+      "lesson_ids": [
+        "short-forms-and-contractions",
+        "spoken-replies",
+        "questions-reasons-and-time",
+        "descriptions-and-comparisons",
+        "people-and-circumstances"
+      ],
+      "tier": "language_in_context"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "everyday-actions",
+      "number": 1,
+      "title": "Things we do",
+      "set_id": "everyday-foundations",
+      "status": "active",
+      "source_revision": 1,
+      "source_definition_sha256": "e9189a9d4ba4a12601ddf324554b66f55ee059a6842bf0e832dbac6e19aac5a4",
+      "word_ids": [
+        68,
+        77,
+        198,
+        242,
+        398
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "preserve_existing"
+    },
+    {
+      "id": "everyday-objects",
+      "number": 2,
+      "title": "Things we use",
+      "set_id": "everyday-foundations",
+      "status": "active",
+      "source_revision": 1,
+      "source_definition_sha256": "4abeadc485a105de8a23e70b585fff8fab4c1b8bacffb74e973fe3dd2a6570be",
+      "word_ids": [
+        43,
+        61,
+        82,
+        100,
+        228
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "preserve_existing"
+    },
+    {
+      "id": "describing-things",
+      "number": 3,
+      "title": "Words that describe",
+      "set_id": "everyday-foundations",
+      "status": "active",
+      "source_revision": 1,
+      "source_definition_sha256": "a8329352c4c7a64c4aadeecdca02027347173f2c2ac3e428bfe3bbb619ad426d",
+      "word_ids": [
+        53,
+        414,
+        208,
+        92,
+        197
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "preserve_existing"
+    },
+    {
+      "id": "talking-about-time",
+      "number": 4,
+      "title": "Talking about time",
+      "set_id": "everyday-foundations",
+      "status": "active",
+      "source_revision": 1,
+      "source_definition_sha256": "8001300fb82b8b1c5726f04465c69b0d7f9c41185bfca8b7f68069e3460c58e4",
+      "word_ids": [
+        104,
+        301,
+        475,
+        282,
+        494
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "preserve_existing"
+    },
+    {
+      "id": "ways-to-move",
+      "number": 5,
+      "title": "Ways to move",
+      "set_id": "everyday-foundations",
+      "status": "active",
+      "source_revision": 1,
+      "source_definition_sha256": "c56554fccc63432a4b3dfd9317542ce34b548ac9b9f8f56e9b1b851a8b462385",
+      "word_ids": [
+        468,
+        378,
+        114,
+        156,
+        286
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "preserve_existing"
+    },
+    {
+      "id": "at-home",
+      "number": 6,
+      "title": "At home",
+      "set_id": "home-school-and-people",
+      "status": "active",
+      "source_revision": 1,
+      "source_definition_sha256": "7cefbb528df6c8e4bda5e9198576bd21b12bcfca59fb9a653ca2bc636b9b9f12",
+      "word_ids": [
+        206,
+        211,
+        376,
+        110,
+        50
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "preserve_existing"
+    },
+    {
+      "id": "school-and-learning",
+      "number": 7,
+      "title": "School and learning",
+      "set_id": "home-school-and-people",
+      "status": "active",
+      "source_revision": 1,
+      "source_definition_sha256": "c392b5d35e48a9b539bcb319ad7643726bd52e2d4b11638b02023a2e327b9708",
+      "word_ids": [
+        88,
+        332,
+        364,
+        490,
+        438
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "preserve_existing"
+    },
+    {
+      "id": "places-around-us",
+      "number": 8,
+      "title": "Places around us",
+      "set_id": "home-school-and-people",
+      "status": "active",
+      "source_revision": 1,
+      "source_definition_sha256": "6e69aa046dbed055e56a9e010c1e609d93650a206a84d6534079b9ab5cb870e8",
+      "word_ids": [
+        85,
+        451,
+        373,
+        209,
+        492
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "preserve_existing"
+    },
+    {
+      "id": "listening-and-talking",
+      "number": 9,
+      "title": "Listening and talking",
+      "set_id": "home-school-and-people",
+      "status": "active",
+      "source_revision": 1,
+      "source_definition_sha256": "d79ba3315286b264d1ada1893684b39780e94a1efaea75bf0d0db03979e11978",
+      "word_ids": [
+        36,
+        72,
+        382,
+        434,
+        194
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "preserve_existing"
+    },
+    {
+      "id": "feelings-and-care",
+      "number": 10,
+      "title": "Feelings and care",
+      "set_id": "home-school-and-people",
+      "status": "active",
+      "source_revision": 1,
+      "source_definition_sha256": "3a0569f38a0a6983ccb818c47952b10cb5f25d9980bcdce4d0d606fa5200c02f",
+      "word_ids": [
+        189,
+        231,
+        264,
+        207,
+        76
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "preserve_existing"
+    },
+    {
+      "id": "people-and-growing",
+      "number": 11,
+      "title": "People and growing",
+      "set_id": "people-and-the-body",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        40,
+        84,
+        13,
+        229,
+        214
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "7e0b0ea6f0e40f214636bdbe859e4b72d3eb634b897ec94b1d0b03bd91114754"
+    },
+    {
+      "id": "family-and-people",
+      "number": 12,
+      "title": "Family and people",
+      "set_id": "people-and-the-body",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        65,
+        172,
+        269,
+        484,
+        418
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "4f4161513225d6a0d0786268b13f0a7e499541e13b7e5f9292a3d3a0c1f940d0"
+    },
+    {
+      "id": "body-and-appearance",
+      "number": 13,
+      "title": "Body and appearance",
+      "set_id": "people-and-the-body",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        60,
+        193,
+        134,
+        185,
+        413
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "7a452fd04e564fb92b3e95255c6934b116d5e6c44dd2fb32aa73dcd83f6132e0"
+    },
+    {
+      "id": "arms-legs-and-actions",
+      "number": 14,
+      "title": "Arms, legs and actions",
+      "set_id": "people-and-the-body",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        33,
+        187,
+        246,
+        159,
+        285
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "e468d31ed18707eadcc4ed54931ab3c45075cd869ddead3ca68d5cf888026261"
+    },
+    {
+      "id": "bodies-and-life",
+      "number": 15,
+      "title": "Bodies and life",
+      "set_id": "people-and-the-body",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        133,
+        195,
+        57,
+        252,
+        16
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "c8bc8efac9ba8e3fe60dd0b4bae4a3ff6daab9e2ea917ebdb3a31c7654ed069b"
+    },
+    {
+      "id": "outdoors-and-living-things",
+      "number": 16,
+      "title": "Outdoors and living things",
+      "set_id": "the-world-around-us",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        21,
+        385,
+        452,
+        374,
+        153
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "cdac2e23d164311b6f99bb4768267f0790f874648ac9f4003cd4b89cc3271810"
+    },
+    {
+      "id": "finding-directions",
+      "number": 17,
+      "title": "Finding directions",
+      "set_id": "the-world-around-us",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        305,
+        499,
+        119,
+        477,
+        472
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "3f15dc311f56f7daa4aff5cba1c357459132c0d1b1c84ec1b3b9e9159dc9d05b"
+    },
+    {
+      "id": "sky-and-light",
+      "number": 18,
+      "title": "Sky and light",
+      "set_id": "the-world-around-us",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        423,
+        500,
+        253,
+        487,
+        102
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "ee529b63e87d461431f4bd8f8f90f85d9ced84534ca840f157a398112b76c99d"
+    },
+    {
+      "id": "places-and-surroundings",
+      "number": 19,
+      "title": "Places and surroundings",
+      "set_id": "the-world-around-us",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        31,
+        345,
+        409,
+        143,
+        258
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "bb7de3f545810433fef46d50975a1709320c47af88ec83776fc66aeedf3469b1"
+    },
+    {
+      "id": "size-and-depth",
+      "number": 20,
+      "title": "Size and depth",
+      "set_id": "the-world-around-us",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        411,
+        234,
+        213,
+        483,
+        107
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "fead2844ecde61e1d3cc32f7071cfbe4752cdf2e679ad5672acbfd65c208b485"
+    },
+    {
+      "id": "playing-together",
+      "number": 21,
+      "title": "Playing together",
+      "set_id": "play-and-creative-activities",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        348,
+        169,
+        433,
+        180,
+        225
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "451d25627b252ced257b68a48e7477d9b667733066bf3d42bb73102f0e270734"
+    },
+    {
+      "id": "sports-and-games",
+      "number": 22,
+      "title": "Sports and games",
+      "set_id": "play-and-creative-activities",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        44,
+        91,
+        97,
+        358,
+        384
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "5a5a0c6951fca82b1b33753de0b7bc83181392cdf99177c1090cfe32763a48d7"
+    },
+    {
+      "id": "making-art",
+      "number": 23,
+      "title": "Making art",
+      "set_id": "play-and-creative-activities",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        34,
+        112,
+        93,
+        334,
+        217
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "897c705ba061b87b00bef7ff8d9c5a21263533711ebe1876606447572465b175"
+    },
+    {
+      "id": "performing-and-making-models",
+      "number": 24,
+      "title": "Performing and making models",
+      "set_id": "play-and-creative-activities",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        10,
+        375,
+        383,
+        403,
+        280
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "0dc065fe17be911c5e0edaa8af08faed01edfdafdcf481e2aff4bd7f60ddd6a0"
+    },
+    {
+      "id": "music-and-sound",
+      "number": 25,
+      "title": "Music and sound",
+      "set_id": "play-and-creative-activities",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        289,
+        419,
+        407,
+        422,
+        359
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "sentence_choice",
+        "mistake_review",
+        "word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "fd0c6e6b90ea9a1ae5388964749dfe44771f04fa5b6f0844920e279f79d0c6de"
+    },
+    {
+      "id": "food-and-containers",
+      "number": 26,
+      "title": "Food and containers",
+      "set_id": "everyday-tasks",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        158,
+        121,
+        174,
+        315,
+        167
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "e98c5939d3812daa8b4e466409260e68d5fcc8778bc4f71436b31114c109c219"
+    },
+    {
+      "id": "making-and-creating",
+      "number": 27,
+      "title": "Making and creating",
+      "set_id": "everyday-tasks",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        268,
+        101,
+        396,
+        162,
+        458
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "c092baddf4d8917df4918783e5fa72fdc7a3c78c85209c2f0f88ac8ff24b54fb"
+    },
+    {
+      "id": "giving-and-placing",
+      "number": 28,
+      "title": "Giving and placing",
+      "set_id": "everyday-tasks",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        67,
+        173,
+        429,
+        356,
+        205
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "7459884e5c2f8ac1d62e2de975d672fe63659a8569d8354caf9364b51c6fb31d"
+    },
+    {
+      "id": "hands-in-action",
+      "number": 29,
+      "title": "Hands in action",
+      "set_id": "everyday-tasks",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        355,
+        354,
+        343,
+        115,
+        397
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "12ab2a1d88a54d867c0925325b8270d2b3f2d834f0643b96093197ba51bd1124"
+    },
+    {
+      "id": "sorting-and-organising",
+      "number": 30,
+      "title": "Sorting and organising",
+      "set_id": "everyday-tasks",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        64,
+        78,
+        222,
+        256,
+        421
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "f7c6359df235f657702288782a53419d3db588477c20ef9d5266d7002f2a25d7"
+    },
+    {
+      "id": "beginnings-and-endings",
+      "number": 31,
+      "title": "Beginnings and endings",
+      "set_id": "routines-and-time",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        51,
+        125,
+        152,
+        235,
+        147
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "d39badaacd599c00c78a8afa1810bf33fd5e54fa401ba797808189731dcc5dc8"
+    },
+    {
+      "id": "time-and-readiness",
+      "number": 32,
+      "title": "Time and readiness",
+      "set_id": "routines-and-time",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        447,
+        210,
+        118,
+        236,
+        420
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "1d659753f445a99f5bf583ae2836159ca87afed3b2f6d0ffd32c5ce8fc543319"
+    },
+    {
+      "id": "putting-events-in-order",
+      "number": 33,
+      "title": "Putting events in order",
+      "set_id": "routines-and-time",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        14,
+        237,
+        299,
+        443,
+        308
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "f3409defd14c30e047eb28f3eb7798ae61905b118afc71f62fb7fb7f4b751422"
+    },
+    {
+      "id": "how-often",
+      "number": 34,
+      "title": "How often?",
+      "set_id": "routines-and-time",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        15,
+        313,
+        319,
+        130,
+        296
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "c78ef86a77ce65ab3bfc5674c489c127c1d5d360475bb01d828503f8960eb5c6"
+    },
+    {
+      "id": "everyday-routines",
+      "number": 35,
+      "title": "Everyday routines",
+      "set_id": "routines-and-time",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        323,
+        90,
+        408,
+        424,
+        368
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "9eaf8f2bb7804dc5ef94760cbd7356c9555124bc2d91cb7b750bbaab0d61afe8"
+    },
+    {
+      "id": "noticing-and-finding",
+      "number": 36,
+      "title": "Noticing and finding",
+      "set_id": "learning-and-solving-problems",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        387,
+        260,
+        148,
+        388,
+        182
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "abbadabcad5ad615b2d3e31d24c2ad9e742559d6d692e7a6aad0c8d744bc3f5c"
+    },
+    {
+      "id": "thinking-and-planning",
+      "number": 37,
+      "title": "Thinking and planning",
+      "set_id": "learning-and-solving-problems",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        215,
+        232,
+        278,
+        157,
+        346
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "7ef4d4a444150ef44e55368212d0f53e40a17afd3733b2b897e3901218c7766b"
+    },
+    {
+      "id": "trying-and-learning",
+      "number": 38,
+      "title": "Trying and learning",
+      "set_id": "learning-and-solving-problems",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        455,
+        136,
+        337,
+        412,
+        431
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "6c3eb7747ab470786d7e8c65fcd444389c1ce8864ca73b2d2ef091fc0a8abc66"
+    },
+    {
+      "id": "checking-what-is-true",
+      "number": 39,
+      "title": "Checking what is true",
+      "set_id": "learning-and-solving-problems",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        135,
+        454,
+        353,
+        83,
+        428
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "14589d2a3fb241579a732b7c0eb01a0c6d31d09794955653df234a59f1f4d917"
+    },
+    {
+      "id": "needs-and-abilities",
+      "number": 40,
+      "title": "Needs and abilities",
+      "set_id": "learning-and-solving-problems",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        295,
+        470,
+        7,
+        365,
+        463
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "704846bfc7c6efd14ea90c7af5cc883fc20911e800dd8792d17be4dfbb63004b"
+    },
+    {
+      "id": "feelings-and-wishes",
+      "number": 41,
+      "title": "Feelings and wishes",
+      "set_id": "feelings-and-experiences",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        141,
+        140,
+        333,
+        279,
+        488
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "d0a1baa7a4c94493b92365eb765c7fffe4edd6454d415213c37289e5da1d67f1"
+    },
+    {
+      "id": "enjoying-and-expressing",
+      "number": 42,
+      "title": "Enjoying and expressing",
+      "set_id": "feelings-and-experiences",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        238,
+        415,
+        126,
+        113,
+        254
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "831f1847eeddacc7c3cb2baaf83d98a0c0387163d1917706923f42cd921114e2"
+    },
+    {
+      "id": "how-we-treat-others",
+      "number": 43,
+      "title": "How we treat others",
+      "set_id": "feelings-and-experiences",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        177,
+        42,
+        300,
+        274,
+        86
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "251b444a8a9fb222787cdff3075a18f14896c8beb546fa2e3e0494ae6ddcecb3"
+    },
+    {
+      "id": "when-things-go-wrong",
+      "number": 44,
+      "title": "When things go wrong",
+      "set_id": "feelings-and-experiences",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        261,
+        262,
+        66,
+        137,
+        372
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "989fa7485db80cdee7dbc1c5ea4d1fd0cd92d26a945ff01f26019f545e9ce5d0"
+    },
+    {
+      "id": "describing-experiences",
+      "number": 45,
+      "title": "Describing experiences",
+      "set_id": "feelings-and-experiences",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        190,
+        120,
+        149,
+        476,
+        178
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "6db44336afe91b4b1ec442ed30a51178616bf21b59432d27c052c9962b5dcba5"
+    },
+    {
+      "id": "going-places",
+      "number": 46,
+      "title": "Going places",
+      "set_id": "journeys-and-community",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        74,
+        453,
+        175,
+        94,
+        244
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "82e3ed491956579ad28c344b50645f80cbcd9ee3dfbd1aaf909ae9b387ab8a98"
+    },
+    {
+      "id": "following-a-route",
+      "number": 47,
+      "title": "Following a route",
+      "set_id": "journeys-and-community",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        294,
+        138,
+        20,
+        39,
+        25
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "8e7f8c70b390ca8418d3557fefddea49e7b8cfb141becbef443c0e52138918d9"
+    },
+    {
+      "id": "where-things-are",
+      "number": 48,
+      "title": "Where things are",
+      "set_id": "journeys-and-community",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        200,
+        41,
+        166,
+        245,
+        370
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "cef315dba3e35a222b642c4c9d9c85d057ecffc3d868eb3cf26c19360d208a4a"
+    },
+    {
+      "id": "people-and-work",
+      "number": 49,
+      "title": "People and work",
+      "set_id": "journeys-and-community",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        224,
+        491,
+        17,
+        331,
+        151
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "7d9477c11378b2176ef1b3032b94a69ae17081081a2bbbe612b65374fd9c1cfb"
+    },
+    {
+      "id": "community-rules",
+      "number": 50,
+      "title": "Community rules",
+      "set_id": "journeys-and-community",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        239,
+        377,
+        247,
+        466,
+        432
+      ],
+      "teaching_mode": "supported_context",
+      "practice_plan": [
+        "supported_reading",
+        "meaning_in_context"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "2e51a4f6401841394a308a57558e58dc28323d165ffa5aeed234cbbeaf4cbead"
+    },
+    {
+      "id": "buying-and-selling",
+      "number": 51,
+      "title": "Buying and selling",
+      "set_id": "shopping-and-information",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        70,
+        390,
+        339,
+        352,
+        95
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "1215fea68dad6f8a924057186fb161b3f3ec874070ceb79fb19e67857eab4ec3"
+    },
+    {
+      "id": "money-and-resources",
+      "number": 52,
+      "title": "Money and resources",
+      "set_id": "shopping-and-information",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        281,
+        45,
+        54,
+        168,
+        369
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "b60b2010e348aa9e116dd644a7c9eac8ef11719368efe062e34a6068bd867abd"
+    },
+    {
+      "id": "offering-and-serving",
+      "number": 53,
+      "title": "Offering and serving",
+      "set_id": "shopping-and-information",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        312,
+        105,
+        325,
+        393,
+        381
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "cd64d4168c389290c7d2cffdf8203c82700891fd49bf303bb98d7413de7802e4"
+    },
+    {
+      "id": "messages-and-information",
+      "number": 54,
+      "title": "Messages and information",
+      "set_id": "shopping-and-information",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        75,
+        307,
+        342,
+        298,
+        275
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "50c0a7d54ddc9f7d9a13ce7de7351185b77fbe0f2daa96cc4200ae1fb3b6222a"
+    },
+    {
+      "id": "amounts-and-parts",
+      "number": 55,
+      "title": "Amounts and parts",
+      "set_id": "shopping-and-information",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        55,
+        344,
+        335,
+        186,
+        459
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "81336871669699dfea2b7f15bfb218d9a5d9da55525d1bd04019a844844a07dc"
+    },
+    {
+      "id": "counting-small-groups",
+      "number": 56,
+      "title": "Counting small groups",
+      "set_id": "numbers-and-amounts",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        320,
+        457,
+        163,
+        154,
+        410
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "0ce91a9bd76ad423d32200cbaad140912807ae07d881bccf9200be4003205159"
+    },
+    {
+      "id": "more-counting-and-amounts",
+      "number": 57,
+      "title": "More counting and amounts",
+      "set_id": "numbers-and-amounts",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        395,
+        123,
+        435,
+        270,
+        288
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "339d6be7d46035787b7966c7b313ebea72d30ef372ae30f340176170fe2e6ed4"
+    },
+    {
+      "id": "comparing-amounts",
+      "number": 58,
+      "title": "Comparing amounts",
+      "set_id": "numbers-and-amounts",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        283,
+        284,
+        248,
+        243,
+        142
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "34c6fd4e550b2bd8d17cb3d08f56bfe29578986faff8e244af3897f35d0c21b1"
+    },
+    {
+      "id": "groups-and-members",
+      "number": 59,
+      "title": "Groups and members",
+      "set_id": "numbers-and-amounts",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        22,
+        263,
+        117,
+        131,
+        417
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "7127ab895eb1c8e24f4b0c9db173c5e6fe1d997ba502611b6161b1f2befa3249"
+    },
+    {
+      "id": "amounts-and-choices",
+      "number": 60,
+      "title": "Amounts and choices",
+      "set_id": "numbers-and-amounts",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        29,
+        303,
+        321,
+        326,
+        380
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "6d932314b992924230e152cb5eb1e6ece3b612dcba7a649ec7f8ee1a2e5f7649"
+    },
+    {
+      "id": "colours-and-appearance",
+      "number": 61,
+      "title": "Colours and appearance",
+      "set_id": "everyday-details-and-actions",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        56,
+        58,
+        179,
+        367,
+        89
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "4cca9a5220bab63f47f4645ed4c796cb3096524a0eef1fc317f15aaae8d4433b"
+    },
+    {
+      "id": "things-in-a-room",
+      "number": 62,
+      "title": "Things in a room",
+      "set_id": "everyday-details-and-actions",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        469,
+        155,
+        59,
+        386,
+        98
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "f093671b969bfef597069b99b3b05f1e448a333728cb92abd0a0db491d661f51"
+    },
+    {
+      "id": "reaching-and-pointing",
+      "number": 63,
+      "title": "Reaching and pointing",
+      "set_id": "everyday-details-and-actions",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        79,
+        204,
+        363,
+        360,
+        349
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "be3014df2b4405e429d2fc5a8f9e368ad0aff4819549fc26838f909564e6502d"
+    },
+    {
+      "id": "doing-everyday-things",
+      "number": 64,
+      "title": "Doing everyday things",
+      "set_id": "everyday-details-and-actions",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        171,
+        227,
+        145,
+        188,
+        474
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "d9395879398c566c8d717434ffb15c70c5bb72306719953439cc46bc5946a726"
+    },
+    {
+      "id": "movement-and-height",
+      "number": 65,
+      "title": "Movement and height",
+      "set_id": "everyday-details-and-actions",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        371,
+        425,
+        127,
+        426,
+        233
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "875eaa1dba116fcaaa9e257721c356e17fae1cd7c70469152f2ce67f858f8dc6"
+    },
+    {
+      "id": "life-and-events",
+      "number": 66,
+      "title": "Life and events",
+      "set_id": "people-events-and-choices",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        62,
+        181,
+        257,
+        132,
+        309
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "a76a089ed59bcb7c67194d58bb8a9bbdb9f4a35e18fde3694e3cc3e7c39918a2"
+    },
+    {
+      "id": "talking-and-meeting",
+      "number": 67,
+      "title": "Talking and meeting",
+      "set_id": "people-events-and-choices",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        430,
+        276,
+        391,
+        12,
+        19
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "358effcfa1200f2b745d9ec8ac94ca2eda788838a4a43dab3b10017db27401ef"
+    },
+    {
+      "id": "problems-and-choices",
+      "number": 68,
+      "title": "Problems and choices",
+      "set_id": "people-events-and-choices",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        32,
+        23,
+        38,
+        249,
+        87
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "539dbc99b87e7cfddecdf76f1d9de6831ce5ac286426af75cd034d62d16fcfec"
+    },
+    {
+      "id": "describing-and-comparing",
+      "number": 69,
+      "title": "Describing and comparing",
+      "set_id": "people-events-and-choices",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        259,
+        401,
+        201,
+        265,
+        52
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "0ee0343b35dfbfe74e1f15aecb378ab26b7f543290cfc8f15209c1abb441e9c5"
+    },
+    {
+      "id": "plans-and-events",
+      "number": 70,
+      "title": "Plans and events",
+      "set_id": "people-events-and-choices",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        336,
+        129,
+        176,
+        456,
+        467
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "46cf9801fb1b6d9ca1e91ad81c3bb39d295f8ab5cd91d92a297e5e3bb005287b"
+    },
+    {
+      "id": "science-and-everyday-experiences",
+      "number": 71,
+      "title": "Science and everyday experiences",
+      "set_id": "wider-reading-and-supported-topics",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        81,
+        351,
+        196,
+        161,
+        392
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "5879ed910195759a7800ceb540b4625ec24c2c92b2b7f3d18df8d75a717beb61"
+    },
+    {
+      "id": "difficult-topics-with-support",
+      "number": 72,
+      "title": "Difficult topics with support",
+      "set_id": "wider-reading-and-supported-topics",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        106,
+        471,
+        99,
+        144,
+        230
+      ],
+      "teaching_mode": "supported_context",
+      "practice_plan": [
+        "supported_reading",
+        "meaning_in_context"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "24d4814b116da20fee550709b2b9e8f5f8e9558553ff0edc97831d5574e2dc60"
+    },
+    {
+      "id": "careful-reading-about-safety",
+      "number": 73,
+      "title": "Careful reading about safety",
+      "set_id": "wider-reading-and-supported-topics",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        150,
+        183,
+        116,
+        402,
+        170
+      ],
+      "teaching_mode": "supported_context",
+      "practice_plan": [
+        "supported_reading",
+        "meaning_in_context"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "d41b91af240b75b389ac37b81c4b5dc9eb390d425144b3e35f5a92dda8f8afa9"
+    },
+    {
+      "id": "key-ideas-and-information",
+      "number": 74,
+      "title": "Key ideas and information",
+      "set_id": "wider-reading-and-supported-topics",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        103,
+        220,
+        437,
+        266,
+        267
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "8ba260f3271fb7ee9a640e07236c71c604c15c8caece592818f2c8d3bb15f3ce"
+    },
+    {
+      "id": "games-films-and-music",
+      "number": 75,
+      "title": "Games, films and music",
+      "set_id": "wider-reading-and-supported-topics",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        146,
+        287,
+        465,
+        49,
+        47
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "3bb3de7a320096bd3a112fb1049b70807fb7ea574a1f6ab453c59377bc8eaec7"
+    },
+    {
+      "id": "counting-and-rates",
+      "number": 76,
+      "title": "Counting and rates",
+      "set_id": "context-actions-and-measurement",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        11,
+        250,
+        361,
+        362,
+        341
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "8e411435addda4a40e388ff27851141712aaebb1ac95065465260790abd5ebdf"
+    },
+    {
+      "id": "looking-after-living-things",
+      "number": 77,
+      "title": "Looking after living things",
+      "set_id": "context-actions-and-measurement",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        109,
+        347,
+        436,
+        379,
+        164
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "4fba867aa32c393e942b53ab46c5c43ac9a31d626c13037d21f838e5aad053d9"
+    },
+    {
+      "id": "sports-actions-and-boundaries",
+      "number": 78,
+      "title": "Sports actions and boundaries",
+      "set_id": "context-actions-and-measurement",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        400,
+        486,
+        139,
+        255,
+        122
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "2e1a8395ca515fbf1dc6817d75cf0023934eea374430bb56f8dfe607ff49f3c4"
+    },
+    {
+      "id": "getting-ready-for-an-outing",
+      "number": 79,
+      "title": "Getting ready for an outing",
+      "set_id": "context-actions-and-measurement",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        30,
+        240,
+        241,
+        394,
+        46
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "c02ca0ab0030f4671f53a6b3d2ac80cebb0d50d582d8807f271adbccd888b955"
+    },
+    {
+      "id": "clues-and-explanations",
+      "number": 80,
+      "title": "Clues and explanations",
+      "set_id": "context-actions-and-measurement",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        80,
+        251,
+        366,
+        389,
+        405
+      ],
+      "teaching_mode": "guided_vocabulary",
+      "practice_plan": [
+        "meaning_choice",
+        "sentence_choice",
+        "eligible_word_scramble"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "f91bb1e155e8f5b4644a51db9b0e8a4daf9917cb91d5814a4d9069670584595f"
+    },
+    {
+      "id": "who-is-in-the-sentence",
+      "number": 81,
+      "title": "Who is in the sentence?",
+      "set_id": "people-and-sentence-building",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        1,
+        497,
+        192,
+        399,
+        221
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "cc23cfd2ed3ade13767e4e3c80e3eab708ff5bfaefca7276d3adcea522dca2f6"
+    },
+    {
+      "id": "people-receiving-an-action",
+      "number": 82,
+      "title": "People receiving an action",
+      "set_id": "people-and-sentence-building",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        273,
+        202,
+        199,
+        462,
+        442
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "6654e3b24746e40144e0e2407dcb68e68b0f556a7d60c909b1e139a6b10916a2"
+    },
+    {
+      "id": "whose-things",
+      "number": 83,
+      "title": "Whose things?",
+      "set_id": "people-and-sentence-building",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        291,
+        498,
+        203,
+        327,
+        223
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "ddc2c181b9e4f1957a1bbb1576f166a081e9106ec6e0a85f7ffd2c6cd7d2cb3e"
+    },
+    {
+      "id": "referring-to-people-and-things",
+      "number": 84,
+      "title": "Referring to people and things",
+      "set_id": "people-and-sentence-building",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        473,
+        444,
+        445,
+        440,
+        63
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "57f304c4f2477d3f5de30af40cb171de7e1ea9a5f5126cbeaad48909e51c0295"
+    },
+    {
+      "id": "building-noun-phrases",
+      "number": 85,
+      "title": "Building noun phrases",
+      "set_id": "people-and-sentence-building",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        6,
+        441,
+        310,
+        160,
+        489
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "dcb75c73ce7630d58a18d92cd335b2993a5af904b5613b81aa37ab2887271120"
+    },
+    {
+      "id": "joining-and-contrasting",
+      "number": 86,
+      "title": "Joining and contrasting",
+      "set_id": "joining-ideas-and-verb-phrases",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        28,
+        69,
+        324,
+        304,
+        416
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "b316faeb1f6c0913feac8e6e81959b29783a441c10d49ae51054d2fb1701cfbd"
+    },
+    {
+      "id": "reasons-conditions-and-time",
+      "number": 87,
+      "title": "Reasons, conditions and time",
+      "set_id": "joining-ideas-and-verb-phrases",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        35,
+        216,
+        406,
+        446,
+        496
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "da0f02d2701089e79494d1787eb91ee295174d99ce0eb1ede1fc792961d4983c"
+    },
+    {
+      "id": "adding-and-emphasising",
+      "number": 88,
+      "title": "Adding and emphasising",
+      "set_id": "joining-ideas-and-verb-phrases",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        26,
+        449,
+        226,
+        128,
+        427
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "bee765a0ca0d2715cd5f59f86c6530415ac1da6ab43d4cc68b3cadd2aceb9854"
+    },
+    {
+      "id": "ability-possibility-and-obligation",
+      "number": 89,
+      "title": "Ability, possibility and obligation",
+      "set_id": "joining-ideas-and-verb-phrases",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        73,
+        96,
+        271,
+        277,
+        290
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "2e7f94c712d20a144fbb6861a7b368f5ad02bc65869e6cba0b1dd0c5c84d554a"
+    },
+    {
+      "id": "verb-phrases-and-negatives",
+      "number": 90,
+      "title": "Verb phrases and negatives",
+      "set_id": "joining-ideas-and-verb-phrases",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        48,
+        108,
+        191,
+        485,
+        306
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "a30de80fba0290beccc1b2f390b363a978d46036849ea9f6eea64df8f3739337"
+    },
+    {
+      "id": "position-and-destination",
+      "number": 91,
+      "title": "Position and destination",
+      "set_id": "position-and-questions",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        218,
+        219,
+        318,
+        322,
+        461
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "562ee6b4a221067b80070e8b86ac760e55049ee66d20adecc573e929a2ca3dbb"
+    },
+    {
+      "id": "relationships-in-sentences",
+      "number": 92,
+      "title": "Relationships in sentences",
+      "set_id": "position-and-questions",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        37,
+        71,
+        448,
+        165,
+        8
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "95bc96a52143ce86b1eb613cd75c6683901754c72630de68b68c45e558e3a4d0"
+    },
+    {
+      "id": "up-down-and-over",
+      "number": 93,
+      "title": "Up, down and over",
+      "set_id": "position-and-questions",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        9,
+        329,
+        111,
+        460,
+        311
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "d12477f74f74c97835701bd8aa8b15f7b910cdef178091e95e11150fc11bbe6e"
+    },
+    {
+      "id": "places-and-paths",
+      "number": 94,
+      "title": "Places and paths",
+      "set_id": "position-and-questions",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        27,
+        328,
+        338,
+        404,
+        450
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "7b2fcf67beb2519471610cbeff719c1c076b4c80d52800d5c61808d94dd0adfb"
+    },
+    {
+      "id": "questions-about-people-and-things",
+      "number": 95,
+      "title": "Questions about people and things",
+      "set_id": "position-and-questions",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        478,
+        480,
+        481,
+        124,
+        293
+      ],
+      "teaching_mode": "question_patterns",
+      "practice_plan": [
+        "question_matching",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "9a10a5f9001a0d6a9c31cf077f06c598a527a40d868c87da3670b2cfb2d604d4"
+    },
+    {
+      "id": "short-forms-and-contractions",
+      "number": 96,
+      "title": "Short forms and contractions",
+      "set_id": "short-forms-and-conversation",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        2,
+        3,
+        4,
+        5,
+        292
+      ],
+      "teaching_mode": "short_forms_and_contractions",
+      "practice_plan": [
+        "form_matching",
+        "case_and_punctuation_cloze"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "50df9d740431177cf4eabbdbcae87174c8397cd654a2e3baebfe099e6e948dde"
+    },
+    {
+      "id": "spoken-replies",
+      "number": 97,
+      "title": "Spoken replies",
+      "set_id": "short-forms-and-conversation",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        495,
+        302,
+        316,
+        493,
+        314
+      ],
+      "teaching_mode": "dialogue_choices",
+      "practice_plan": [
+        "dialogue_matching",
+        "reply_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "0d889c133425c9529e44420cd0b626d0ac27496836b907d76ae55c4d692c1e78"
+    },
+    {
+      "id": "questions-reasons-and-time",
+      "number": 98,
+      "title": "Questions, reasons and time",
+      "set_id": "short-forms-and-conversation",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        212,
+        479,
+        482,
+        18,
+        272
+      ],
+      "teaching_mode": "question_patterns",
+      "practice_plan": [
+        "question_matching",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "6cd58101927276f762ae05fc80bbb9e9fc0c976bcd5fdcd8de4e3f73aa86095e"
+    },
+    {
+      "id": "descriptions-and-comparisons",
+      "number": 99,
+      "title": "Descriptions and comparisons",
+      "set_id": "short-forms-and-conversation",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        464,
+        357,
+        439,
+        297,
+        317
+      ],
+      "teaching_mode": "sentence_patterns",
+      "practice_plan": [
+        "phrase_cloze",
+        "sentence_choice"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "94ff921adb74cb83825a001551ffdaa45a1910b6848e4a4b925df148bafbdb0f"
+    },
+    {
+      "id": "people-and-circumstances",
+      "number": 100,
+      "title": "People and circumstances",
+      "set_id": "short-forms-and-conversation",
+      "status": "active",
+      "source_revision": 1,
+      "word_ids": [
+        24,
+        184,
+        350,
+        330,
+        340
+      ],
+      "teaching_mode": "supported_context",
+      "practice_plan": [
+        "supported_reading",
+        "meaning_in_context"
+      ],
+      "authoring_status": "authored",
+      "source_definition_sha256": "bb4a16770094c974903408b1dc2f6963c08792f1c5ff19d018378b01e40f6f51"
+    }
+  ],
+  "preservation_baseline": {
+    "recorded_on": "2026-12-07",
+    "lessons": [
+      {
+        "id": "everyday-actions",
+        "revision": 1,
+        "word_ids": [
+          68,
+          77,
+          198,
+          242,
+          398
+        ],
+        "definition_sha256": "e9189a9d4ba4a12601ddf324554b66f55ee059a6842bf0e832dbac6e19aac5a4"
+      },
+      {
+        "id": "everyday-objects",
+        "revision": 1,
+        "word_ids": [
+          43,
+          61,
+          82,
+          100,
+          228
+        ],
+        "definition_sha256": "4abeadc485a105de8a23e70b585fff8fab4c1b8bacffb74e973fe3dd2a6570be"
+      },
+      {
+        "id": "describing-things",
+        "revision": 1,
+        "word_ids": [
+          53,
+          414,
+          208,
+          92,
+          197
+        ],
+        "definition_sha256": "a8329352c4c7a64c4aadeecdca02027347173f2c2ac3e428bfe3bbb619ad426d"
+      },
+      {
+        "id": "talking-about-time",
+        "revision": 1,
+        "word_ids": [
+          104,
+          301,
+          475,
+          282,
+          494
+        ],
+        "definition_sha256": "8001300fb82b8b1c5726f04465c69b0d7f9c41185bfca8b7f68069e3460c58e4"
+      },
+      {
+        "id": "ways-to-move",
+        "revision": 1,
+        "word_ids": [
+          468,
+          378,
+          114,
+          156,
+          286
+        ],
+        "definition_sha256": "c56554fccc63432a4b3dfd9317542ce34b548ac9b9f8f56e9b1b851a8b462385"
+      },
+      {
+        "id": "at-home",
+        "revision": 1,
+        "word_ids": [
+          206,
+          211,
+          376,
+          110,
+          50
+        ],
+        "definition_sha256": "7cefbb528df6c8e4bda5e9198576bd21b12bcfca59fb9a653ca2bc636b9b9f12"
+      },
+      {
+        "id": "school-and-learning",
+        "revision": 1,
+        "word_ids": [
+          88,
+          332,
+          364,
+          490,
+          438
+        ],
+        "definition_sha256": "c392b5d35e48a9b539bcb319ad7643726bd52e2d4b11638b02023a2e327b9708"
+      },
+      {
+        "id": "places-around-us",
+        "revision": 1,
+        "word_ids": [
+          85,
+          451,
+          373,
+          209,
+          492
+        ],
+        "definition_sha256": "6e69aa046dbed055e56a9e010c1e609d93650a206a84d6534079b9ab5cb870e8"
+      },
+      {
+        "id": "listening-and-talking",
+        "revision": 1,
+        "word_ids": [
+          36,
+          72,
+          382,
+          434,
+          194
+        ],
+        "definition_sha256": "d79ba3315286b264d1ada1893684b39780e94a1efaea75bf0d0db03979e11978"
+      },
+      {
+        "id": "feelings-and-care",
+        "revision": 1,
+        "word_ids": [
+          189,
+          231,
+          264,
+          207,
+          76
+        ],
+        "definition_sha256": "3a0569f38a0a6983ccb818c47952b10cb5f25d9980bcdce4d0d606fa5200c02f"
+      },
+      {
+        "id": "people-and-growing",
+        "revision": 1,
+        "word_ids": [
+          40,
+          84,
+          13,
+          229,
+          214
+        ],
+        "definition_sha256": "7e0b0ea6f0e40f214636bdbe859e4b72d3eb634b897ec94b1d0b03bd91114754"
+      },
+      {
+        "id": "family-and-people",
+        "revision": 1,
+        "word_ids": [
+          65,
+          172,
+          269,
+          484,
+          418
+        ],
+        "definition_sha256": "4f4161513225d6a0d0786268b13f0a7e499541e13b7e5f9292a3d3a0c1f940d0"
+      },
+      {
+        "id": "body-and-appearance",
+        "revision": 1,
+        "word_ids": [
+          60,
+          193,
+          134,
+          185,
+          413
+        ],
+        "definition_sha256": "7a452fd04e564fb92b3e95255c6934b116d5e6c44dd2fb32aa73dcd83f6132e0"
+      },
+      {
+        "id": "arms-legs-and-actions",
+        "revision": 1,
+        "word_ids": [
+          33,
+          187,
+          246,
+          159,
+          285
+        ],
+        "definition_sha256": "e468d31ed18707eadcc4ed54931ab3c45075cd869ddead3ca68d5cf888026261"
+      },
+      {
+        "id": "bodies-and-life",
+        "revision": 1,
+        "word_ids": [
+          133,
+          195,
+          57,
+          252,
+          16
+        ],
+        "definition_sha256": "c8bc8efac9ba8e3fe60dd0b4bae4a3ff6daab9e2ea917ebdb3a31c7654ed069b"
+      },
+      {
+        "id": "outdoors-and-living-things",
+        "revision": 1,
+        "word_ids": [
+          21,
+          385,
+          452,
+          374,
+          153
+        ],
+        "definition_sha256": "cdac2e23d164311b6f99bb4768267f0790f874648ac9f4003cd4b89cc3271810"
+      },
+      {
+        "id": "finding-directions",
+        "revision": 1,
+        "word_ids": [
+          305,
+          499,
+          119,
+          477,
+          472
+        ],
+        "definition_sha256": "3f15dc311f56f7daa4aff5cba1c357459132c0d1b1c84ec1b3b9e9159dc9d05b"
+      },
+      {
+        "id": "sky-and-light",
+        "revision": 1,
+        "word_ids": [
+          423,
+          500,
+          253,
+          487,
+          102
+        ],
+        "definition_sha256": "ee529b63e87d461431f4bd8f8f90f85d9ced84534ca840f157a398112b76c99d"
+      },
+      {
+        "id": "places-and-surroundings",
+        "revision": 1,
+        "word_ids": [
+          31,
+          345,
+          409,
+          143,
+          258
+        ],
+        "definition_sha256": "bb7de3f545810433fef46d50975a1709320c47af88ec83776fc66aeedf3469b1"
+      },
+      {
+        "id": "size-and-depth",
+        "revision": 1,
+        "word_ids": [
+          411,
+          234,
+          213,
+          483,
+          107
+        ],
+        "definition_sha256": "fead2844ecde61e1d3cc32f7071cfbe4752cdf2e679ad5672acbfd65c208b485"
+      },
+      {
+        "id": "playing-together",
+        "revision": 1,
+        "word_ids": [
+          348,
+          169,
+          433,
+          180,
+          225
+        ],
+        "definition_sha256": "451d25627b252ced257b68a48e7477d9b667733066bf3d42bb73102f0e270734"
+      },
+      {
+        "id": "sports-and-games",
+        "revision": 1,
+        "word_ids": [
+          44,
+          91,
+          97,
+          358,
+          384
+        ],
+        "definition_sha256": "5a5a0c6951fca82b1b33753de0b7bc83181392cdf99177c1090cfe32763a48d7"
+      },
+      {
+        "id": "making-art",
+        "revision": 1,
+        "word_ids": [
+          34,
+          112,
+          93,
+          334,
+          217
+        ],
+        "definition_sha256": "897c705ba061b87b00bef7ff8d9c5a21263533711ebe1876606447572465b175"
+      },
+      {
+        "id": "performing-and-making-models",
+        "revision": 1,
+        "word_ids": [
+          10,
+          375,
+          383,
+          403,
+          280
+        ],
+        "definition_sha256": "0dc065fe17be911c5e0edaa8af08faed01edfdafdcf481e2aff4bd7f60ddd6a0"
+      },
+      {
+        "id": "music-and-sound",
+        "revision": 1,
+        "word_ids": [
+          289,
+          419,
+          407,
+          422,
+          359
+        ],
+        "definition_sha256": "fd0c6e6b90ea9a1ae5388964749dfe44771f04fa5b6f0844920e279f79d0c6de"
+      },
+      {
+        "id": "food-and-containers",
+        "revision": 1,
+        "word_ids": [
+          158,
+          121,
+          174,
+          315,
+          167
+        ],
+        "definition_sha256": "e98c5939d3812daa8b4e466409260e68d5fcc8778bc4f71436b31114c109c219"
+      },
+      {
+        "id": "making-and-creating",
+        "revision": 1,
+        "word_ids": [
+          268,
+          101,
+          396,
+          162,
+          458
+        ],
+        "definition_sha256": "c092baddf4d8917df4918783e5fa72fdc7a3c78c85209c2f0f88ac8ff24b54fb"
+      },
+      {
+        "id": "giving-and-placing",
+        "revision": 1,
+        "word_ids": [
+          67,
+          173,
+          429,
+          356,
+          205
+        ],
+        "definition_sha256": "7459884e5c2f8ac1d62e2de975d672fe63659a8569d8354caf9364b51c6fb31d"
+      },
+      {
+        "id": "hands-in-action",
+        "revision": 1,
+        "word_ids": [
+          355,
+          354,
+          343,
+          115,
+          397
+        ],
+        "definition_sha256": "12ab2a1d88a54d867c0925325b8270d2b3f2d834f0643b96093197ba51bd1124"
+      },
+      {
+        "id": "sorting-and-organising",
+        "revision": 1,
+        "word_ids": [
+          64,
+          78,
+          222,
+          256,
+          421
+        ],
+        "definition_sha256": "f7c6359df235f657702288782a53419d3db588477c20ef9d5266d7002f2a25d7"
+      },
+      {
+        "id": "beginnings-and-endings",
+        "revision": 1,
+        "word_ids": [
+          51,
+          125,
+          152,
+          235,
+          147
+        ],
+        "definition_sha256": "d39badaacd599c00c78a8afa1810bf33fd5e54fa401ba797808189731dcc5dc8"
+      },
+      {
+        "id": "time-and-readiness",
+        "revision": 1,
+        "word_ids": [
+          447,
+          210,
+          118,
+          236,
+          420
+        ],
+        "definition_sha256": "1d659753f445a99f5bf583ae2836159ca87afed3b2f6d0ffd32c5ce8fc543319"
+      },
+      {
+        "id": "putting-events-in-order",
+        "revision": 1,
+        "word_ids": [
+          14,
+          237,
+          299,
+          443,
+          308
+        ],
+        "definition_sha256": "f3409defd14c30e047eb28f3eb7798ae61905b118afc71f62fb7fb7f4b751422"
+      },
+      {
+        "id": "how-often",
+        "revision": 1,
+        "word_ids": [
+          15,
+          313,
+          319,
+          130,
+          296
+        ],
+        "definition_sha256": "c78ef86a77ce65ab3bfc5674c489c127c1d5d360475bb01d828503f8960eb5c6"
+      },
+      {
+        "id": "everyday-routines",
+        "revision": 1,
+        "word_ids": [
+          323,
+          90,
+          408,
+          424,
+          368
+        ],
+        "definition_sha256": "9eaf8f2bb7804dc5ef94760cbd7356c9555124bc2d91cb7b750bbaab0d61afe8"
+      },
+      {
+        "id": "noticing-and-finding",
+        "revision": 1,
+        "word_ids": [
+          387,
+          260,
+          148,
+          388,
+          182
+        ],
+        "definition_sha256": "abbadabcad5ad615b2d3e31d24c2ad9e742559d6d692e7a6aad0c8d744bc3f5c"
+      },
+      {
+        "id": "thinking-and-planning",
+        "revision": 1,
+        "word_ids": [
+          215,
+          232,
+          278,
+          157,
+          346
+        ],
+        "definition_sha256": "7ef4d4a444150ef44e55368212d0f53e40a17afd3733b2b897e3901218c7766b"
+      },
+      {
+        "id": "trying-and-learning",
+        "revision": 1,
+        "word_ids": [
+          455,
+          136,
+          337,
+          412,
+          431
+        ],
+        "definition_sha256": "6c3eb7747ab470786d7e8c65fcd444389c1ce8864ca73b2d2ef091fc0a8abc66"
+      },
+      {
+        "id": "checking-what-is-true",
+        "revision": 1,
+        "word_ids": [
+          135,
+          454,
+          353,
+          83,
+          428
+        ],
+        "definition_sha256": "14589d2a3fb241579a732b7c0eb01a0c6d31d09794955653df234a59f1f4d917"
+      },
+      {
+        "id": "needs-and-abilities",
+        "revision": 1,
+        "word_ids": [
+          295,
+          470,
+          7,
+          365,
+          463
+        ],
+        "definition_sha256": "704846bfc7c6efd14ea90c7af5cc883fc20911e800dd8792d17be4dfbb63004b"
+      }
+    ],
+    "word_record_sha256": {
+      "36": "8ea7f6623d1799ae11ea26be71b5532eed7783d399fc9cb3c8abd4f1cf85d6f8",
+      "43": "a111a9ca2f95c5a9fd4d253e84aa868f99a7df644113a10ad7545c8892ab06a2",
+      "50": "66f1e6e69ea77a2fb8302c5c4023f98999cdf825adbd4a91c77e2b66223f2744",
+      "53": "ea39cda8c74afffecacc15541a5c73ec3a4c973d607c99107320453b2836447f",
+      "61": "e8e13e5d536e29709f1d8b579bb4a75214e3708c69ba5213f706d773f9725c53",
+      "68": "6f52f686890c58e48f7a2f024d31ed2675136e7e50464fdc150a90bfa7418923",
+      "72": "a1dc39cc0e237d86266bafae16873be383f4d97256dfee2dcbe4793eabad8933",
+      "76": "17511fc71ed2d6e3315a858f71b87a61e541a693a3f4c546280510d8004b278d",
+      "77": "d026642e40e4ecbcae572d4ee61405c4c5712aaae2fb432429228b14a2444d8f",
+      "82": "6b7001246de0dfa87e876d622fcf4b9c7fb886a2206e0dbd02cff375845c6b6a",
+      "85": "c5afa096c66da5e7de26a3608406f11afb81c986cf6cbde5155a47a089a69087",
+      "88": "a1cb7b17612d0022c9be09dd8f83eb3ddf6b9883fafe257de5992ea44a75c26d",
+      "92": "aca79135b274b81e85ccd6b456f1503f6f4bab108818e0d352b9650020e19bce",
+      "100": "96142ad1ba861751d374c96455267076ac46a2d38353a8faf1a0c3db4005d864",
+      "104": "4f74e90a4ceee41376a07e411e8fc57102322296e5ea98bf2d97056a4aaa99ec",
+      "110": "0655d837511d7b2437a0d1072de90134140333ae59c77a1984dec505d063a267",
+      "114": "1f4f35bcbaa661ea7844fdc4749becfd97159984f5921a8d7abbc08ebc0dcdc3",
+      "156": "4983289daf957116aa7a2152760344281c2bc0b11aa608145ad3203d6089cc35",
+      "189": "4e4f15104a18dec73c8f522221e14a2d6203f535eda1dca583da9541cf39106e",
+      "194": "c486a68d88fd21235c27f82619c806b34d5ec5da925b22d089af894ca4261731",
+      "197": "ba9b3001143abd380520f76bc28f806364d8bb207bfd11ab5931cdbd3fc331e8",
+      "198": "d59081c514cdd5fbed791753050d6774feb4774fdd6342f944da9d3266b02d59",
+      "206": "4aa957b4c72e81890fe13499b5df508050ab3f7b69e17e7b51194f968db25515",
+      "207": "770b96e3e73f816a30420dcb17a36b23e1d15ccec18d646ff1192f122c3c6f52",
+      "208": "b3946f1c1326c63222e9b12f4979fd50ae20a2a38edff26039e5db0b854d8b8a",
+      "209": "8bb41ab25dcad95343dfda027dbc69b4bfd565a6648c76dc81c79a510b9a4583",
+      "211": "2182a78edfcc4c0e8e0f41eb953b59e2d73f64178b40f7054e80b545fbe39ab2",
+      "228": "0b4f5aeecc4ae881923e76c9f4e6269b61638f358a754170205eae272972e65d",
+      "231": "4a61b631de318fed1924c84faa0e2c5d791922ec4d26d19b6faaa82738c477b5",
+      "242": "09627626f6e7aab67acfe9c5f11b8ab5de38e6f5b26a9681ec688a5c80eef517",
+      "264": "77e7038b99434ebdb7409a58ee1c18686c9014c7aecdd51a93b69d908aa89f9b",
+      "282": "10e5dbc30412d4feb9aa529ad56bf702586388abc6c14c789795e7782c8d5b1a",
+      "286": "6e1b3cfa9fe5a40b374c07df4145cb884794009e536ceff9b25899b8b63ab984",
+      "301": "8beb4368224477b45de2381b265cbbf686d33d62a5f5c64c72397888bd1e369d",
+      "332": "b1b4c17e21437a27f63aa2afea1226a1c7313ef4b4920e05a91194b2fd118d1d",
+      "364": "a5eb460b7c1bb4d72c75c36c9a242eb8473a64028784de4e869c207448c177c1",
+      "373": "51e0ed8e0b1a2d356eb5625bc8ef6970d404c6ec1a0d869219188265c269403d",
+      "376": "054c38f3de3b07aa0e0134e762e71871d49715994a546887fdf73ba60a66b983",
+      "378": "7185c2648a16f58ae1f6990c24a89e10ee7ff93bc178f6849fb0f3da26fde389",
+      "382": "bf9fd2b1423250a122d6b3aafeb8ac718dba7458d3f232aea0e79b9b3cfeee95",
+      "398": "914d008b696ddd12a4170bb2ed1d2123013291a2f7000693598948b252166472",
+      "414": "8a38103a216eeec60cba8534a501b4357bab685baaa4da83e5ab92f2ee6c0995",
+      "434": "c7d84bfef84de527df76dec4543e9585c3a5b271581d63aaff96a5633085b9f3",
+      "438": "3555031264039865a2f90f2fd84362c22c122c4d859e565b5b2db31ff484833c",
+      "451": "1b9c36da2b18b0900535bed815b37979194960b5ff7bd4fdb783e6d93ae07e07",
+      "468": "ffd89ac32324f9862ce8cc11cb20e34bbb9acbf43d51a7ac435729fe4eca4bae",
+      "475": "5c6d4ef75545d903de72a9d6a0f9d13dbd95046de23b048374fb394605b64134",
+      "490": "02dea4a933d1eb78c430cca8c9b23e6b29f8babc03cd74cd9489d27c3836842e",
+      "492": "4de51e58bf8333ca4d01529699e29fe41ebafa69c1641c2a2f2200a35671ba52",
+      "494": "8711d8cba11f07ed8fd7f4d75ec558d9598aee2f75901703d56eb104f5667667",
+      "13": "7d2692c1a1856a9121f342b9074e9b34cb6c346ae9836cbc027e715fca93d166",
+      "16": "857da06a3871f11d37e0563af4f87fabf6f2fe164c4322b4af63860438e39324",
+      "33": "1b9de9cc228a1e2cd416551d69cb24d7fe3d105a1a6157a7c2e0d044b35267d0",
+      "40": "5f5bba80d0e6803ced43ff68c871132409a71a0c332ef57312879142843e3537",
+      "57": "cee51981c53c60c65a30d07acb7b74415e7a466b4239561379b0ef8c266418ce",
+      "60": "37bd401a1ec858a4733fb1ab05f13552979b9727a3e1c457bb8cb9c08c4ed4e2",
+      "65": "1d6ef794141d9a96ee836cad02f30f15ef8cb514821f2566daaf73c94a19b900",
+      "84": "21f0aa8daf152a941a7b3b260beca8bb504dbf7826d145838544b41ee8d5801a",
+      "133": "2d643ef91e3c086305cd48070db35325254ee94dd8e7b8bd9e2ce5edde3e3639",
+      "134": "5b652d47bc5eead5673efb02d6463bc76619100f35b8d3c801e9939d0eb91a6d",
+      "159": "9583f98cc193497ab1325db7a53ea78242cce5d74623ea56b1626efaacf363e9",
+      "172": "94410f8879db35d5ed9f6a71ccb38a6ba3e5a4ebca1be8992d11358679f504e2",
+      "185": "5bf20d91d8725f1188afffdc203be6e819412c41228d421af93fc5d0b4082bf7",
+      "187": "dfa76de51edd779ba30403df97f7b55bf3ae1091b758cc1ea9ec23af9f3a4a75",
+      "193": "9e26c4cae3d403d97f088ae7cd039ad41cf09406ecddbb03d4de11f99557b9f5",
+      "195": "05b48071d6495598113fd8e0ff2e3e42cf6773ee84f08b0091d94bb7bc333180",
+      "214": "5727f2e3afb1a43e6d4a6ff12336ca8bd85991cc7a817f67a4875651aa58129b",
+      "229": "62b99da690ca254b037c65532f3b86fecf8cd8dfcdf42255526efef64d32a29a",
+      "246": "58c06ca55c5d12150ab0716a24c0d745452073128481d2f54b2466a467f2d178",
+      "252": "3018bebd1a217c3abbe6eed7f749f540582036987998efbe26f2f8c05ad2b6d9",
+      "269": "b0972352eab41282a4ebf8a7e395eca4afb90200c1f5ce577003d6ee464d297e",
+      "285": "a68ba9f7c7f12ae5af7aa665fe1b8e2ec189ff8cd5728efe86bc8ac9f74b6e42",
+      "413": "062c30f126511082233591b4bfe5271b58e6b14ec3f842c0ecc218bfe7ff669f",
+      "418": "3dd587984818bc194e7397c4879e3b2d39660a1e7b5dadc3dd88be2988584597",
+      "484": "4914d5acf05dc0cbf43eeb9defbdfa80dcd20aeaddfffcb412f3981f75793d5a",
+      "21": "4f9b93647a6b3e13df050f89b3844baabd8f2edc35403aaddc9231d927a20007",
+      "31": "39e3fae6bc9745c0f48e85e1fa0c349db9e60f0d533c3448000153221eaa6e78",
+      "102": "d25d827d6668f35b773b64c971de00a0494e939771d23ef63e49c6c17feb0c6d",
+      "107": "08d07a3dd3032d414f7dc34b34862e86f05607bfb422f45e1f4743294653796b",
+      "119": "f43990c839b0e9e7cbfe23a14306e446f8715bf8d23211575cbed39e7a798e57",
+      "143": "e3e7fc321211fde301666f25e2ec10ad2c307bbb9e9bde07a5ee326b477348bb",
+      "153": "bfecc6c4c435821b0b1707205cd12b9cd2e1672ad20a974589d509a627cddbb8",
+      "213": "5dd2e0b59e44ce9b387df1a92a87430f66a5de9ef707d09b71f8e1d084684a19",
+      "234": "4833ad324fcc329c1cbc39551c6ea8da42fdc7ba039394de48eba7ce9cc4f069",
+      "253": "686d555c0c10e3a95cd8def71909639a6bf18f6b250c2b1f09c61cb39ad25ad5",
+      "258": "fbc32a0e54f8a2b6f975998452e4bd9908fa1400d7bf8097883349469939d70b",
+      "305": "b78705653312a27e1ce225770fd7da8e893833ec7f393d6b4fba1625bab8eff9",
+      "345": "ce16c23de8e7cec62bca7d15719bb383bb3cf9cef262a4f266419ad891546332",
+      "374": "8a33bf1034c09017e58b62e787bf6c90db5d7f981aa8b1ce22ff6784f1f59732",
+      "385": "df6a8f46fb797d7d3badac626f52eeda3af53e8302fe6fa22ee97fc9230b4c38",
+      "409": "4e389b5fdecefbd16d58410ae21216d1c9c4ff6c71f76fc07ef11a4069ff1f29",
+      "411": "738a6ed4762897296d5eaf123275ffe9d0976967e196a78d2271a7bc9f22f934",
+      "423": "32e95f2ee3cfcf69889be2f92c2dba591a0f7cb2069352329e6c8480009261c2",
+      "452": "0c7e7aa545dc5ab908f5a9eaf3294d1973d8cde0b47f59345047d83b9c7ba4c3",
+      "472": "5d4a88decdb19ed146ce98573e31fe2e02355a55246fb5316949180e86e21d46",
+      "477": "1b19595a1248ef729d94cede6e4d5723be2b62b1de246d9950970a5f526a2c40",
+      "483": "740a87ae133c35c583b0c777556353f9d760622b763fbb08641d324d045753bd",
+      "487": "33bf4946b0dde22a0c3b87065297085b17d4cbf983420bc704d511fd7f151551",
+      "499": "6f173bbda054c3b6cf10a4fe124be66b7c93cc895b0f54aad142dc8ceec5bec4",
+      "500": "dd2285c309b0d77f56795498ffef47e191edabda8ce3525a5f894720f0501526",
+      "348": "8f0746e2b5cf40f70fad675c8989602759492562f7f4292bb10306f2da2e5cb9",
+      "169": "dee7120677203db7b39d528861585421d0bd040b5a565ce5ff3d0d1fc9f63da4",
+      "433": "f571f7f36e429c34f9517db4b24f8a9746bba284173e5575bf22d6ed8dd9c75e",
+      "180": "6c61cd4ffdb0df701aa79cd73a32e389578ddf7ac5461fa9fa2e77be9a82233e",
+      "225": "f52d1221e40e7123fdbb3f83bf46ca532aaf21770ff5d6acd9723cf274238d17",
+      "44": "675af4c526292875137e8f7201fac05ed5b49e7908f9aa4217a0c82d94d9046c",
+      "91": "7be5b7ecb281c69639a2b3c95db35071ce679aac5cbf706a12598bd545f0bd81",
+      "97": "921e4cf71aa9eb8559370cbc1661cf27aea1142fcc74f435b254d76ecd04d9d8",
+      "358": "1e97ee22970a375b87451377937a84fe4c35e6a5d0725f8cede995d8088f7a81",
+      "384": "e8077dedd5c0a50649a5ba8ef089cd0498dec76a7be13f740de95e5924d08e1b",
+      "34": "7de65826ee3af11a8421d53bc0f1cd79fe710a0e93d278ef8307b8da6174db69",
+      "112": "9f05fdc205577b3cb0bdf14b5cdc2614382bf66adc96168dcace3257594a0e97",
+      "93": "ad4baa9bda3b05de3feba1d4a87fdc90ec665c397a81a6ac86e25ff485044ab9",
+      "334": "b30e907d811297bfaf4ecd22a2a871e5c438dd1e4836789c2a7ee36f5507c47f",
+      "217": "b6a0f135130bf126a05caa433d372b5c9cef8c1790478237c8bed53773d90aaf",
+      "10": "226efa27c32939fe28f5b5f864a402fbabae17f288a67434aaa019048d0ec193",
+      "375": "33e1d4ec5d051ac012c52faafcc7772b8e75dac3a25c3eed1441273a475a5039",
+      "383": "460c3beaae56101a4c3f75adbb513e4f6d0210fdca542e547f575bf1033b5b6c",
+      "403": "222091cf52f465770916c0003517c94352487c6fc4a6efb9e051c209d60c2a93",
+      "280": "5a6cbafaf8f0b6da8edd8a77b2027f5a23c029e981506c6e874934df213fa0e1",
+      "289": "0377281139317c8109276a104cc43a52032a0addbf18de8e96509f50b47a7411",
+      "419": "17cc720da8dbc91e69ba572cf7e75335d73118264c7202c129e12c0b345cdd8d",
+      "407": "8ace4031c8a35158ee33906ed9c27f0a90f729291277e3674e93882f23bdb718",
+      "422": "dbd82fb3fd6b7340c93238754c96aad509d215cdf7dea7b24d4f00319e4cbba1",
+      "359": "b063cf4b7b3ed15ba85df269f2fe740b97706636a400e50ebe46c92da5a927a5",
+      "158": "f0709a64ae48f460a9cd1d38bb53e0079edbe3bcc374df19bf2cafc0258416b4",
+      "121": "eecb24f117af6caaf58adae73846d74fee93ccb6ae6bf5978c0f882636cac50d",
+      "174": "8302cef25d68285883ee8329598da781678a5f57997de347765bf7e4c49c9f11",
+      "315": "9f23ee18834ad5db2ff1054a3071a43d375466e99c3c6b98283780c7c6493e07",
+      "167": "742c6f3bc2e0460e75855ae4eb5c626312d6774faf58a833165850cefb3dbbb5",
+      "268": "0443c4419a1d14999a600c5851e8dbbbfbf60a6413eb2d18d544ad61b7960b2a",
+      "101": "cb1729a8d966683373e83378fc354cfc69a004d35dae71b1c15974355a190dc3",
+      "396": "ed86aaa7762f537fbce19c11c957cc4cc263d3506b599d0e5388d93cfe56c812",
+      "162": "0c05555550dec8991c89f53420748f217b20881e675b9524e96c8d90e5469ff2",
+      "458": "4e8ce62e981c1b186dacf8ad2209078c7bf5b5e1e038a11097a9d36a04df2ee4",
+      "67": "8cbdeb6673f6ef13fce0d281430222a1532a4d7cd420e4bbd8e6183656fe356c",
+      "173": "b9c8f73d75dbdfbf95ee239017d457b58d58aaf6aa620402053a3e5150291d56",
+      "429": "193438c1cab4f3befd72d9daad6bb74510225f5757568617a5a80a0636dab843",
+      "356": "800c42a3b785813b60c6e37f55edf4804ad853623ab224f04ae15eab3f053501",
+      "205": "ec4087a5d5e631107f95800946226192c07eb95cce2015e97244e70eedf6e712",
+      "355": "c0a77b543d6e2228db17cce12d5d508ff5c3420afbd211c8aed1e08f9669209c",
+      "354": "efcf9f472193b0f2a17ecbc07d53385f5f5b25711556ea9a63600232e190da07",
+      "343": "ef05058769645cf04219e85a8759f4bdabe213353b29497c1494c3731134e71d",
+      "115": "d533622e395fdf5eec36c4c019cb7bb43e7709804747ed4345c15019e07ccc32",
+      "397": "4199b3451d38ef6a5ba4c053bca9c2bf964737d2da6e634531300ca0364c8595",
+      "64": "6310a8f475d85491209ff031f0cc5d03af3ead5d1dbc7d21ac15dde23caf45af",
+      "78": "bad9c9687be9fa89ad57c6a01814ea04b8684cd30e78bf252ba38200e1bd1ebb",
+      "222": "108fa360a8a2b824b58fab5ac268bf63a0aa094fa03b8e1f0bcce1d934ef571b",
+      "256": "930a5a198fe179390bd2152f7e7f9a29224085b9d9733749c8e33794c12754c6",
+      "421": "d3e835f572223c9a9f4dffcd91755ea51687e0239ec0ec02f435b6ce1f88ce6b",
+      "51": "4605cb910d4d63a25160591d85fce04c4a77a2a1470bf209c0f870c45ab712f0",
+      "125": "34a215793da5ae2bc3a238f782578f4a5f5b9b5804976643fde21553a27a9fe7",
+      "152": "6dc709a108253582146ac0a83d8131b625cbf2613ee3216426936888d153d27c",
+      "235": "f5a2c6599725e4f46440868051a26f89448afe9b543189ad26777d6ff8728bbf",
+      "147": "1f520dae81e6fd93e2226bcff70102cdfe42b0e338811890d92c1a23d8a7c2b0",
+      "447": "9476ca3b17bebb408179124cf342369be09b43e4e5150790268333e630204cd5",
+      "210": "2d517ced7350fcdfc878a4c137bb40e06fa852cd0566dac7446bf460bf3b9eae",
+      "118": "529e624d02646cb7d76568b94d435573c47184ac6ca31f9c157f54b0a7630f76",
+      "236": "2d077961c8e5df91622aafc58768f75e7e161eb79e99c465b7bf2a3f8209002b",
+      "420": "1a47487630ca3769fd187feade5b2fbf06b68c4a943ef9f570f08971515e5f02",
+      "14": "77134276b491c187043e02a110a7a82f95f773993b325a48d99b811d7064c7c0",
+      "237": "2cb871adef3ac1c25f1bbb4388d5498c882da5afe6e77d0315a347229e1e921c",
+      "299": "57f500f438d4b7189221acf9a9ebd8dedc59f1a1894cb51058d4d56a27cd309a",
+      "443": "5d0eb1e0e39e3b06a8d3a27fbde0454098a53059549c2ceb05427488453d0170",
+      "308": "940d451afd76340babbda9fc3d52e51dcfc4fe6737326816c594f28dc1b9d8fe",
+      "15": "468222fda051edf19380a01432adc3782618310dc3aea8f4656e01cf642330b0",
+      "313": "0cf0648c9528d3d381b35436acad9556e2d9c09e7926a1b5cf5ad595000dd3b9",
+      "319": "760d3e758fb102560d184de29d9d80fc66d083f5bb742f3b476120160601810a",
+      "130": "8d606a3686daee8913b8f30490e7bb4b6aa7ac095466304fa3ebbdd6b16ee1b1",
+      "296": "ee604e45762eff4ddfb0afcc0d6c55415eb4c355921fa8fdb1ffb9cc8862aa2e",
+      "323": "89bc9f98c14ef562e7a3edbe60c5af2b9a463c956dc9b4be8ce453f7e59e8520",
+      "90": "f2407beae0bcc306c0cd259689e668c4803569096395a114ebce3e987981d72e",
+      "408": "14ca3728789357c4c8c119d19f4dbccc8c696f7d59326f853734a689ef9b11a1",
+      "424": "2eef5d7b9dcc6f2973ee051f924b1e4f9b3211f6ce2321a54f3a26476c613a9d",
+      "368": "442d9f6734eb071db9b56377622bcdd7c951dca12e50f04f1cf8c37e3845a47c",
+      "387": "dc4921a69929b25707c277272da1192553b82ddc630a652185401535b5951b3d",
+      "260": "9f1212e8620b657aa15cb192b5486028f7bf86e154e907559b7bc6bf63c89dfd",
+      "148": "8d2d4811a5d72ec339b2e06be3010dc5bd631a3a4b58650aba7abbab80a56a89",
+      "388": "1e6c4a9aee422ffeed182772a0ce07b41338a8385ebde66475dd8e79b0f4e152",
+      "182": "5767abdbc7572d2e9e5e99784438b24dfe9e5729dd1ffdb3a3ffa6f48cd9209c",
+      "215": "a71e785d2dacec15f6823deed28f8aa9b2607d5b2b5442a347a4165b915b166f",
+      "232": "d1d012adfaf234d7ed1cc7d2a03785b4357f9bf1fe00cc96f2c1790bb730c0eb",
+      "278": "cb14fc587ef38c5fe7f8691f6584bcdd1d2c547dcb11f250973fb600ed1d54db",
+      "157": "7e1bd7d329b17fb44836aba3356f50ea597bf77142079155d700c29007a430e2",
+      "346": "dfe63eba17b3cafa044957cfc67f1e11d2540743464ffedba432ef15dd329963",
+      "455": "4c483a2e0ff1ca13d6178ec5411f603dd447e78f458ae894c1bca6428d084e26",
+      "136": "9c1b823fee01f31b77b2e3a50990ffe748cd9025b21dd658364a01814d7d0332",
+      "337": "7abf6dc72bf6e301b0966540a71d89716140856420fe240c45b18d4107bc42c5",
+      "412": "8d3b0bb8225efb824296057e790ace8f478bc6687d7c3e13725344297962279e",
+      "431": "39cbe3efc6e08fcc4a664f7668c7ec284e9fa6443dc63775048cee91e11321c2",
+      "135": "0d65df8d719303b20af2ca1502f20489baeee3e877c433f6b9f1cb9847670d48",
+      "454": "2ab8264c8691d5a06b9e3eb5bf14e334c2bceb2baa8d130dddd0c2d3dec5c8f7",
+      "353": "b44525af5a9981ac28181ee2feb32c5fac0959ff56544bfe7c4e8b3424c645ae",
+      "83": "b1aa156bf7727af8260e0044de2357e11b126df46f0a60606f58757a50b0397d",
+      "428": "a755744e81b01a4218c7f06441b4d8fd054ce483312c6f53aea4dc6b0108d3f2",
+      "295": "38942f9163ad6d5fc3e62ba4aea9f72537a409e5c387b2c9554b760c5a5020c2",
+      "470": "f27042662b6b5e17322bbf927a85bc254f8edc6b0d0cce3e1f12c64830334cd2",
+      "7": "beb46cdc11ddab4166a2fe27a5cec02ac84059230a43235584c6ff617aa513a4",
+      "365": "cc89bb1e927d347e7f688af2c7549761c1721bc8a1f584b08cb5ba3ea5350a00",
+      "463": "3a6fd2aa0f26d048aa168461a55da39a7afb3fb4647218de56cdbac34ffb38a1"
+    }
+  },
+  "last_activation": {
+    "date": "2026-12-07",
+    "set_ids": [
+      "feelings-and-experiences",
+      "journeys-and-community",
+      "shopping-and-information",
+      "numbers-and-amounts",
+      "everyday-details-and-actions",
+      "people-events-and-choices",
+      "wider-reading-and-supported-topics",
+      "context-actions-and-measurement",
+      "people-and-sentence-building",
+      "joining-ideas-and-verb-phrases",
+      "position-and-questions",
+      "short-forms-and-conversation"
+    ],
+    "lesson_numbers": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "preserved_lesson_count": 40,
+    "corrected_example_word_ids": [
+      2,
+      3,
+      17,
+      20,
+      24,
+      30,
+      41,
+      46,
+      52,
+      56,
+      59,
+      79,
+      86,
+      87,
+      96,
+      99,
+      105,
+      106,
+      116,
+      120,
+      122,
+      123,
+      128,
+      132,
+      139,
+      144,
+      149,
+      151,
+      154,
+      161,
+      163,
+      170,
+      183,
+      186,
+      190,
+      199,
+      202,
+      204,
+      220,
+      230,
+      240,
+      241,
+      243,
+      244,
+      247,
+      250,
+      261,
+      265,
+      267,
+      284,
+      293,
+      294,
+      303,
+      304,
+      309,
+      312,
+      316,
+      318,
+      328,
+      329,
+      333,
+      341,
+      350,
+      351,
+      352,
+      361,
+      362,
+      366,
+      367,
+      369,
+      370,
+      380,
+      390,
+      391,
+      395,
+      402,
+      404,
+      415,
+      425,
+      427,
+      432,
+      445,
+      446,
+      459,
+      460,
+      464,
+      466,
+      471,
+      476,
+      481
+    ]
+  }
+}

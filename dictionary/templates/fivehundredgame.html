@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}500 Word Scramble | Wordier{% endblock %}
+{% block title %}{% if lesson %}{{ lesson.title }} | Lesson Word Scramble{% else %}500 Word Scramble{% endif %} | Wordier{% endblock %}
 
 
 {% block extra_head %}
@@ -121,19 +121,29 @@
 <section class="inner-hero">
   <div class="site-shell inner-hero-grid">
     <div>
-      <span class="eyebrow"><i class="fa fa-gamepad" aria-hidden="true"></i> 500 word scramble</span>
+      <span class="eyebrow"><i class="fa fa-gamepad" aria-hidden="true"></i> {% if lesson %}Lesson {{ lesson.number }} word scramble{% else %}500 word scramble{% endif %}</span>
       <h1 class="inner-title">Practise spelling one letter at a time.</h1>
       <p class="inner-copy">Use the letter buttons to rebuild the hidden word, then submit your answer or reveal the solution.</p>
       <div class="btn-row inner-actions">
         <a class="btn btn-primary" href="#500-words"><i class="fa fa-arrow-down" aria-hidden="true"></i> Start game</a>
+        {% if lesson %}
+        <a class="btn btn-secondary" href="{{ lesson.url }}"><i class="fa fa-arrow-left" aria-hidden="true"></i> Back to lesson</a>
+        <a class="btn btn-secondary" href="{{ course.url }}"><i class="fa fa-list" aria-hidden="true"></i> All lessons</a>
+        {% else %}
         <a class="btn btn-secondary" href="/fivehundredwords"><i class="fa fa-list" aria-hidden="true"></i> 500 word list</a>
+        {% endif %}
       </div>
     </div>
 
     <aside class="inner-highlight">
       <span class="feature-icon"><i class="fa fa-random" aria-hidden="true"></i></span>
+      {% if lesson %}
+      <h2>{{ lesson.title }}</h2>
+      <p>A little extra spelling practice with the {{ scramble_total }} words from this lesson. Your lesson result stays the same.</p>
+      {% else %}
       <h2>500 Word Scramble</h2>
       <p>A simple spelling challenge for elementary vocabulary practice.</p>
+      {% endif %}
     </aside>
   </div>
 </section>
@@ -141,7 +151,8 @@
 <section class="section-tight" id="500-words">
   <div class="site-shell">
     <div class="learning-panel scramble-game-panel">
-      <span class="eyebrow"><i class="fa fa-keyboard-o" aria-hidden="true"></i> Build the word</span>
+      <span class="eyebrow"><i class="fa fa-keyboard-o" aria-hidden="true"></i> {% if lesson %}Word {{ scramble_position }} of {{ scramble_total }}{% else %}Build the word{% endif %}</span>
+      {% if lesson %}<p class="inner-copy">{{ scramble_meaning }}</p>{% endif %}
       <p class="scramble-mixed-word" id="fh_gameword"><strong>{{ fh_gameword }}</strong></p>
       <p class="inner-title scramble-answer-line" id="fh_word_cell"><strong>{{ fh_word_cell }}</strong></p>
       <div class="icon-actions scramble-letter-grid" aria-label="Letter choices">
@@ -180,7 +191,16 @@
 
       <div class="btn-row inner-actions scramble-button-row">
         <button class="btn btn-primary" type="button" onclick="compare_word(); location.hash='500-words';"><i class="fa fa-arrow-up" aria-hidden="true"></i> Submit</button>
+        {% if lesson %}
+        {% if scramble_next_url %}
+        <a class="btn btn-secondary" href="{{ scramble_next_url }}"><i class="fa fa-arrow-right" aria-hidden="true"></i> Next word</a>
+        {% else %}
+        <a class="btn btn-secondary" href="{{ lesson.url }}"><i class="fa fa-arrow-left" aria-hidden="true"></i> Back to lesson</a>
+        <a class="btn btn-secondary" href="{{ scramble_restart_url }}"><i class="fa fa-refresh" aria-hidden="true"></i> Play again</a>
+        {% endif %}
+        {% else %}
         <button class="btn btn-secondary" type="button" onclick="location.hash='500-words'; location.reload();"><i class="fa fa-refresh" aria-hidden="true"></i> Next</button>
+        {% endif %}
         <button class="btn btn-secondary" type="button" onclick="clear_word(); location.hash='500-words';"><i class="fa fa-eraser" aria-hidden="true"></i> Clear</button>
         <button class="btn btn-secondary" type="button" onclick="answer_word(); location.hash='500-words';"><i class="fa fa-eye" aria-hidden="true"></i> Answer</button>
       </div>

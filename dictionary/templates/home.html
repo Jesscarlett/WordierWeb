@@ -1056,6 +1056,11 @@
       <h1 class="display-title">Build better <span class="gradient-text">words</span> every day.</h1>
       <p class="hero-copy">Supercharge vocabulary, reading and writing with Wordier. Play word games, chat with AI, explore classic literature, learn from bite-sized book summaries and laugh while you learn.</p>
 
+      <div class="btn-row hero-actions" aria-label="Start learning vocabulary">
+        <a class="btn btn-primary" href="{% url 'learn_home' %}"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Learn vocabulary</a>
+        <a class="btn btn-secondary" href="{% url 'vocabulary' %}"><i class="fa fa-book" aria-hidden="true"></i> Browse word library</a>
+      </div>
+
       <div class="store-row" aria-label="Download apps">
         <a class="store-link" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Wordier on iOS</a>
         <a class="store-link" href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Wordier on Android</a>
@@ -1191,10 +1196,10 @@
       <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
     </a>
 
-    <a class="quick-card" href="/vocabulary">
+    <a class="quick-card" href="{% url 'learn_home' %}">
       <span class="feature-icon"><i class="fa fa-graduation-cap" aria-hidden="true"></i></span>
       <h2>Learn Vocabulary</h2>
-      <p>Choose from different vocabulary levels designed for young learners, primary students and advanced learners.</p>
+      <p>Choose a course, learn five words at a time and revisit tricky words. Elementary lessons are ready now.</p>
       <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
     </a>
   </div>
@@ -1256,18 +1261,11 @@
       <article class="path-card">
         <span class="feature-icon"><i class="fa fa-pencil" aria-hidden="true"></i></span>
         <h3>Vocabulary & writing</h3>
-        <p>Move from simple words to stronger descriptive writing with staged word modules.</p>
+        <p>Start with short Elementary lessons, revisit tricky words or explore word collections for reading and writing.</p>
         <div class="path-links">
-          <a class="chip" href="/fivehundredwords">500 Elementary</a>
-          <a class="chip" href="/sixhundredwords">600 Junior</a>
-          <a class="chip" href="/sevenhundredwords">700 Stage 2</a>
-          <a class="chip" href="/onethousandadj">1000 Adjectives</a>
-          <a class="chip" href="/primary500">500 Primary Writing</a>
-          <a class="chip" href="/high600">600 Advanced Writing</a>
-          <a class="chip" href="/pswords">Words and Meaning</a>
-          <a class="chip" href="/seniorwords">Words and Meaning +</a>
-          <a class="chip" href="/alpha">Alphabets</a>
-          <a class="chip" href="/firstwords">First Words</a>
+          <a class="chip" href="{% url 'elementary_course' %}">Elementary lessons</a>
+          <a class="chip" href="{% url 'elementary_review' %}">Review tricky words</a>
+          <a class="chip" href="{% url 'vocabulary' %}">Word library</a>
         </div>
       </article>
 
@@ -1283,7 +1281,6 @@
           <a class="chip" href="/forbidden_word">Forbidden Word</a>
           <a class="chip" href="/word_chain_battle">Word Chain Battle</a>
           <a class="chip" href="/match">2048 Word Quest</a>
-          <a class="chip" href="/fivehundredgame">500 Scramble</a>
           <a class="chip" href="/sixhundredgame">600 Scramble</a>
           <a class="chip" href="/sevenhundredgame">700 Scramble</a>
 

@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}{{ course.label }} Vocabulary | Wordier{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'learn/learn.css' %}?v=10">{% endblock %}
+{% block content %}
+<div class="learn-page">
+  <section class="inner-hero learn-hero">
+    <div class="site-shell learn-hero-content">
+      <a class="learn-back" href="{% url 'learn_home' %}"><i class="fa fa-arrow-left" aria-hidden="true"></i> All courses</a>
+      <span class="eyebrow">{{ course.label }} / {% if course.status == 'preparing' %}In preparation{% else %}Planned{% endif %}</span>
+      <h1 class="inner-title">More words are on the way.</h1>
+      <p class="inner-copy">{{ course.label }} guided lessons are not available yet. You can explore the existing {{ course.source_word_count }}-word collection, or continue learning with Elementary.</p>
+      <div class="learn-actions">
+        <a class="btn btn-primary" href="{{ course.library_url }}">Browse {{ course.label }} words</a>
+        <a class="btn btn-secondary" href="{% url 'elementary_course' %}">Open Elementary lessons</a>
+      </div>
+    </div>
+  </section>
+</div>
+{% endblock %}
+{% block feature_strip %}{% endblock %}

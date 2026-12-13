@@ -1,0 +1,98 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ course.label }} Vocabulary Lessons | Wordier{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'learn/learn.css' %}?v=9">{% endblock %}
+
+{% block content %}
+<div class="learn-page">
+  <section class="inner-hero learn-hero">
+    <div class="site-shell learn-hero-content">
+      <a class="learn-back" href="{% url 'learn_home' %}"><i class="fa fa-arrow-left" aria-hidden="true"></i> All courses</a>
+      <span class="eyebrow">Everyday Vocabulary / {{ course.label }}</span>
+      <h1 class="inner-title">{% for line in course.headline %}{{ line }}{% if not forloop.last %}<br>{% endif %}{% endfor %}</h1>
+      <p class="inner-copy">{{ course.introduction }}</p>
+      <p class="learn-course-meta">{{ course.lesson_count }} short lessons <span aria-hidden="true">&middot;</span> {{ course.word_count }} everyday words</p>
+      {% if course.planned_lesson_count > course.lesson_count %}
+      <p class="learn-course-meta">{{ course.lesson_count }} of {{ course.planned_lesson_count }} planned lessons are available now. More lessons will be added in complete sets.</p>
+      {% endif %}
+      <ol class="learn-journey" aria-label="How a lesson works">
+        <li><span>1</span> Learn five words</li>
+        <li><span>2</span> Try five questions</li>
+        <li><span>3</span> Review and finish</li>
+      </ol>
+    </div>
+  </section>
+  <section class="learn-content">
+    <div class="site-shell">
+      <section class="learn-course-progress" aria-labelledby="course-progress-heading">
+        <div>
+          <span class="eyebrow">Your progress</span>
+          <h2 id="course-progress-heading">Ready for your first lesson?</h2>
+          <p id="course-progress-copy" aria-live="polite">0 of {{ course.lesson_count }} lessons complete.</p>
+          <p id="course-next-copy">Five words, five questions and feedback as you go.</p>
+        </div>
+        <div class="learn-course-progress-action">
+          <progress id="course-completion" value="0" max="{{ course.lesson_count }}" aria-label="Completed lessons"></progress>
+          <a class="btn btn-primary" id="course-continue" href="{{ lessons.0.url }}">Start lesson 1</a>
+        </div>
+      </section>
+      <div class="learn-course-tools" role="group" aria-label="More practice">
+        <a class="learn-text-button" id="course-review-link" href="{{ course.review_url }}">Review tricky words</a>
+        <p id="course-review-copy">Revisit missed answers from lessons and mixed reviews in short sessions.</p>
+      </div>
+      <div class="section-heading-compact learn-section-heading">
+        <div><span class="eyebrow">Your lessons</span><h2>Start small. Keep going.</h2></div>
+        <p>Progress stays in this browser. No account needed.<br><a href="{{ course.progress_url }}">Back up or restore progress</a></p>
+      </div>
+      <p id="course-storage-notice" class="learn-notice" role="status" hidden></p>
+      <div class="learn-course-filters">
+        <label for="lesson-search">Find a lesson or word<input id="lesson-search" type="search" placeholder="Try a word, topic or lesson number" autocomplete="off"></label>
+        <label for="lesson-set-filter">Show a set<select id="lesson-set-filter"><option value="">All sets</option>{% for group in lesson_sets %}<option value="{{ group.id }}">Set {{ group.number }}: {{ group.title }}</option>{% endfor %}</select></label>
+        <p id="lesson-search-status" role="status" aria-live="polite">{{ course.lesson_count }} lessons available. Open a set to see its lessons.</p>
+      </div>
+      <div id="lesson-list">
+        {% for group in lesson_sets %}
+        <details class="learn-lesson-set" id="set-{{ group.id }}" data-set-id="{{ group.id }}" aria-labelledby="set-heading-{{ group.id }}"{% if forloop.first %} open{% endif %}>
+          <summary class="learn-set-heading">
+            <div>
+              <span class="eyebrow">Set {{ group.number }} &middot; Lessons {{ group.first_lesson_number }}&ndash;{{ group.last_lesson_number }}</span>
+              <h2 id="set-heading-{{ group.id }}">{{ group.title }}</h2>
+              <p>{{ group.description }}</p>
+            </div>
+            <p class="learn-set-progress" data-set-progress aria-live="polite">0 of {{ group.lesson_count }} lessons complete.</p>
+          </summary>
+          <div class="learn-course-grid">
+            {% for lesson in group.lessons %}
+            {% include 'learn/includes/lesson_card.html' %}
+            {% endfor %}
+          </div>
+          <div class="learn-set-review">
+            <div><h3>Bring this set together</h3><p data-set-review-status>10 questions &middot; Two from each lesson.</p></div>
+            <a class="btn btn-secondary" href="{{ group.review_url }}" data-set-review-link>Start mixed review</a>
+          </div>
+        </details>
+        {% endfor %}
+      </div>
+      <aside class="inner-highlight learn-library-card learn-course-library">
+        <div>
+          <span class="feature-icon learn-library-icon" aria-hidden="true"><i class="fa fa-book"></i></span>
+          <h3>Looking for a particular word?</h3>
+          <p>The full collection is here too. Explore all {{ course.source_word_count }} words and their example sentences at your own pace.</p>
+        </div>
+        <a class="btn btn-secondary" href="{{ course.library_url }}">Browse all {{ course.source_word_count }} words</a>
+      </aside>
+      <noscript><p class="learn-notice">Lessons need JavaScript. You can still <a href="{{ course.library_url }}">open the {{ course.label }} word collection</a>.</p></noscript>
+    </div>
+  </section>
+</div>
+{{ lessons|json_script:"course-lessons-data" }}
+<script src="{% static 'learn/lesson_state.js' %}?v=2"></script>
+<script src="{% static 'learn/set_review_state.js' %}?v=2"></script>
+<script src="{% static 'learn/review_state.js' %}?v=2"></script>
+<script src="{% static 'learn/course_recommendation.js' %}?v=1"></script>
+<script src="{% static 'learn/course.js' %}?v=4"></script>
+<script src="{% static 'learn/course_navigation.js' %}?v=2"></script>
+<script src="{% static 'learn/review_dashboard.js' %}?v=2"></script>
+<script src="{% static 'learn/set_review_dashboard.js' %}?v=1"></script>
+{% endblock %}

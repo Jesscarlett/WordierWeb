@@ -1,0 +1,38 @@
+# Local configuration and databases
+dictionary/config.py
+.env
+.env.*
+!.env.example
+/db.sqlite3
+/db.sqlite3-*
+
+# Python environments, including the older environment at the project root
+/Wordierenv/
+/env/
+/venv/
+/.venv/
+/Lib/
+/Include/
+/pyvenv.cfg
+/get-pip.py
+
+# Keep project audit tools in Scripts; ignore installed command launchers
+/Scripts/*
+!/Scripts/audit_*.py
+!/Scripts/test_audit_*.py
+
+# Generated Python and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+test-results/
+playwright-report/
+*.log
+
+# Editor settings and JavaScript dependencies
+.idea/
+node_modules/

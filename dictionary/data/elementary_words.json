@@ -1,0 +1,3479 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "word": "I",
+      "sentence": "I like to eat pizza for lunch.",
+      "meaning": "The pronoun used by a speaker to refer to themselves; always capitalised."
+    },
+    {
+      "id": 2,
+      "word": "Mr",
+      "sentence": "Mr Green is our teacher.",
+      "meaning": "A title used before a surname by a person who chooses Mr."
+    },
+    {
+      "id": 3,
+      "word": "Mrs",
+      "sentence": "Mrs Green is our teacher.",
+      "scramble_order": 1,
+      "meaning": "A title used before a surname by a woman who chooses Mrs, often a married woman."
+    },
+    {
+      "id": 4,
+      "word": "PM",
+      "sentence": "We have a meeting at 2 PM.",
+      "meaning": "A time abbreviation for after midday and before midnight."
+    },
+    {
+      "id": 5,
+      "word": "TV",
+      "sentence": "I watch cartoons on TV after school.",
+      "meaning": "A short form of television."
+    },
+    {
+      "id": 6,
+      "word": "a",
+      "sentence": "I have a pencil in a pencil case.",
+      "meaning": "An indefinite article before a consonant sound; use an before a vowel sound."
+    },
+    {
+      "id": 7,
+      "word": "able",
+      "sentence": "I am able to read and write.",
+      "scramble_order": 2,
+      "meaning": "Having the ability to do something."
+    },
+    {
+      "id": 8,
+      "word": "about",
+      "sentence": "I like to learn about different animals in the jungle.",
+      "scramble_order": 3,
+      "meaning": "On the subject of; concerning."
+    },
+    {
+      "id": 9,
+      "word": "above",
+      "sentence": "The bird flew above the clouds in the sky.",
+      "scramble_order": 4,
+      "meaning": "At a higher position than something else."
+    },
+    {
+      "id": 10,
+      "word": "act",
+      "sentence": "I like to act in the school play.",
+      "scramble_order": 5,
+      "meaning": "To play a character in a story, play or film."
+    },
+    {
+      "id": 11,
+      "word": "add",
+      "sentence": "I can add numbers in my head.",
+      "scramble_order": 6,
+      "meaning": "To combine numbers or amounts to find a total."
+    },
+    {
+      "id": 12,
+      "word": "admit",
+      "sentence": "It's important to admit when we make a mistake.",
+      "scramble_order": 7,
+      "meaning": "To say that something is true, especially a mistake you made."
+    },
+    {
+      "id": 13,
+      "word": "adult",
+      "sentence": "My mom and dad are adults and they take care of me.",
+      "scramble_order": 8,
+      "meaning": "A fully grown person."
+    },
+    {
+      "id": 14,
+      "word": "after",
+      "sentence": "After school, I like to play with my friends in the park.",
+      "scramble_order": 9,
+      "meaning": "Following an event or time."
+    },
+    {
+      "id": 15,
+      "word": "again",
+      "sentence": "Can we play that game again?",
+      "scramble_order": 10,
+      "meaning": "One more time."
+    },
+    {
+      "id": 16,
+      "word": "age",
+      "sentence": "My brother and I are the same age.",
+      "scramble_order": 11,
+      "meaning": "How old a person, animal or thing is."
+    },
+    {
+      "id": 17,
+      "word": "agent",
+      "sentence": "The travel agent helped the family book a trip.",
+      "scramble_order": 12,
+      "meaning": "A person who acts or arranges things for someone else."
+    },
+    {
+      "id": 18,
+      "word": "ago",
+      "sentence": "We went to the beach two weeks ago.",
+      "scramble_order": 13,
+      "meaning": "Before the present time, used after a period of time."
+    },
+    {
+      "id": 19,
+      "word": "agree",
+      "sentence": "My friends and I agree that pizza is the best food ever!",
+      "scramble_order": 14,
+      "meaning": "To have the same opinion or accept a suggestion."
+    },
+    {
+      "id": 20,
+      "word": "ahead",
+      "sentence": "The gate is ahead of us on the path.",
+      "scramble_order": 15,
+      "meaning": "In front of you in the direction you are going."
+    },
+    {
+      "id": 21,
+      "word": "air",
+      "sentence": "We need air to breathe.",
+      "scramble_order": 16,
+      "meaning": "The mixture of gases around us that we breathe."
+    },
+    {
+      "id": 22,
+      "word": "all",
+      "sentence": "All of my friends are in my class.",
+      "scramble_order": 17,
+      "meaning": "Every member of a group considered together."
+    },
+    {
+      "id": 23,
+      "word": "allow",
+      "sentence": "My parents allow me to watch TV for an hour after I finish my homework.",
+      "scramble_order": 18,
+      "meaning": "To give permission for something; often followed by someone to."
+    },
+    {
+      "id": 24,
+      "word": "alone",
+      "sentence": "I read alone in a quiet room.",
+      "scramble_order": 19,
+      "meaning": "Without other people; not necessarily lonely."
+    },
+    {
+      "id": 25,
+      "word": "along",
+      "sentence": "I like to walk along the beach and collect seashells.",
+      "scramble_order": 20,
+      "meaning": "Following the length or direction of something."
+    },
+    {
+      "id": 26,
+      "word": "also",
+      "sentence": "I also like to play basketball.",
+      "scramble_order": 21,
+      "meaning": "In addition; often placed before the main verb."
+    },
+    {
+      "id": 27,
+      "word": "among",
+      "sentence": "I like to hide among the bushes and play hide-and-seek with my friends.",
+      "scramble_order": 22,
+      "meaning": "In the middle of, or surrounded by, several things."
+    },
+    {
+      "id": 28,
+      "word": "and",
+      "sentence": "I have a cat and a dog at home.",
+      "scramble_order": 23,
+      "meaning": "Joins words or ideas together."
+    },
+    {
+      "id": 29,
+      "word": "any",
+      "sentence": "Do you have any brothers or sisters?",
+      "scramble_order": 24,
+      "meaning": "An unspecified amount or number, often in questions or negatives."
+    },
+    {
+      "id": 30,
+      "word": "apply",
+      "sentence": "We apply glue to the paper.",
+      "scramble_order": 25,
+      "meaning": "To put a substance onto a surface."
+    },
+    {
+      "id": 31,
+      "word": "area",
+      "sentence": "The play area is beside the school.",
+      "scramble_order": 26,
+      "meaning": "A part of a place or space."
+    },
+    {
+      "id": 32,
+      "word": "argue",
+      "sentence": "My sister and I argue sometimes, but we still love each other.",
+      "scramble_order": 27,
+      "meaning": "To disagree with someone in words, sometimes angrily."
+    },
+    {
+      "id": 33,
+      "word": "arm",
+      "sentence": "I hurt my arm playing soccer.",
+      "scramble_order": 28,
+      "meaning": "The part of your body between your shoulder and your hand."
+    },
+    {
+      "id": 34,
+      "word": "art",
+      "sentence": "We make art by drawing and painting.",
+      "scramble_order": 29,
+      "meaning": "Creative work such as drawing, painting or sculpture."
+    },
+    {
+      "id": 35,
+      "word": "as",
+      "sentence": "I dress warmly as it's cold outside.",
+      "meaning": "Used here to introduce a reason, like because."
+    },
+    {
+      "id": 36,
+      "word": "ask",
+      "sentence": "I can ask my teacher if I need help.",
+      "scramble_order": 30,
+      "meaning": "To say or write a question because you want an answer."
+    },
+    {
+      "id": 37,
+      "word": "at",
+      "sentence": "I meet my friends at the park.",
+      "meaning": "Used here for a location or meeting point."
+    },
+    {
+      "id": 38,
+      "word": "avoid",
+      "sentence": "I try to avoid eating too much candy because it's not good for my teeth.",
+      "scramble_order": 31,
+      "meaning": "To keep away from something or prevent it from happening."
+    },
+    {
+      "id": 39,
+      "word": "away",
+      "sentence": "The dog ran away from the house.",
+      "scramble_order": 32,
+      "meaning": "At or towards a different place."
+    },
+    {
+      "id": 40,
+      "word": "baby",
+      "sentence": "My baby brother is so cute.",
+      "scramble_order": 33,
+      "meaning": "A very young child."
+    },
+    {
+      "id": 41,
+      "word": "back",
+      "sentence": "Please stand at the back of the line.",
+      "scramble_order": 34,
+      "meaning": "The part opposite the front."
+    },
+    {
+      "id": 42,
+      "word": "bad",
+      "sentence": "It's bad to talk with your mouth full.",
+      "scramble_order": 35,
+      "meaning": "Harmful, unpleasant or not suitable."
+    },
+    {
+      "id": 43,
+      "word": "bag",
+      "sentence": "I carry my books in my school bag.",
+      "scramble_order": 36,
+      "meaning": "A container used to hold and carry things."
+    },
+    {
+      "id": 44,
+      "word": "ball",
+      "sentence": "Let's play ball in the park.",
+      "scramble_order": 37,
+      "meaning": "A round object used in many games and sports."
+    },
+    {
+      "id": 45,
+      "word": "bank",
+      "sentence": "My mom went to the bank to get some money.",
+      "scramble_order": 38,
+      "meaning": "An organisation that keeps money and provides money services."
+    },
+    {
+      "id": 46,
+      "word": "bar",
+      "sentence": "I packed a chocolate bar for the picnic.",
+      "scramble_order": 39,
+      "meaning": "A solid block of something, often long and narrow."
+    },
+    {
+      "id": 47,
+      "word": "base",
+      "sentence": "The baseball player is running to the base.",
+      "scramble_order": 40,
+      "meaning": "One of the marked places players run to in baseball."
+    },
+    {
+      "id": 48,
+      "word": "be",
+      "sentence": "I want to be a firefighter when I grow up.",
+      "meaning": "The base form used to describe a state or identity."
+    },
+    {
+      "id": 49,
+      "word": "beat",
+      "sentence": "I can hear the beat of the music.",
+      "scramble_order": 41,
+      "meaning": "A regular pulse in music."
+    },
+    {
+      "id": 50,
+      "word": "bed",
+      "sentence": "I sleep in my bed at night.",
+      "scramble_order": 42,
+      "meaning": "A piece of furniture that you sleep on."
+    },
+    {
+      "id": 51,
+      "word": "begin",
+      "sentence": "The game will begin after lunch.",
+      "scramble_order": 43,
+      "meaning": "To start doing something or to start happening."
+    },
+    {
+      "id": 52,
+      "word": "best",
+      "sentence": "Of my three jumps, this was my best jump.",
+      "scramble_order": 44,
+      "meaning": "Better than all the others in a particular comparison."
+    },
+    {
+      "id": 53,
+      "word": "big",
+      "sentence": "The elephant is very big.",
+      "scramble_order": 45,
+      "meaning": "Large in size."
+    },
+    {
+      "id": 54,
+      "word": "bill",
+      "sentence": "My dad pays the electricity bill every month.",
+      "scramble_order": 46,
+      "meaning": "A document showing money owed for goods or services."
+    },
+    {
+      "id": 55,
+      "word": "bit",
+      "sentence": "I ate a bit of pizza for lunch.",
+      "scramble_order": 47,
+      "meaning": "A small amount; often used in a bit of."
+    },
+    {
+      "id": 56,
+      "word": "black",
+      "sentence": "The ink in this pen is black.",
+      "scramble_order": 48,
+      "meaning": "The darkest colour, like coal."
+    },
+    {
+      "id": 57,
+      "word": "blood",
+      "sentence": "The diagram shows blood moving around the body.",
+      "scramble_order": 49,
+      "meaning": "The red liquid that moves around inside your body."
+    },
+    {
+      "id": 58,
+      "word": "blue",
+      "sentence": "The sky is blue on a sunny day.",
+      "scramble_order": 50,
+      "meaning": "The colour of a clear daytime sky."
+    },
+    {
+      "id": 59,
+      "word": "board",
+      "sentence": "The teacher wrote a word on the board.",
+      "scramble_order": 51,
+      "meaning": "A flat surface used for writing or displaying information."
+    },
+    {
+      "id": 60,
+      "word": "body",
+      "sentence": "My body needs food, water and rest.",
+      "scramble_order": 52,
+      "meaning": "All the physical parts of a person or animal together."
+    },
+    {
+      "id": 61,
+      "word": "book",
+      "sentence": "I love to read books before bedtime.",
+      "scramble_order": 53,
+      "meaning": "Pages joined together for reading."
+    },
+    {
+      "id": 62,
+      "word": "born",
+      "sentence": "I was born in the month of June.",
+      "scramble_order": 54,
+      "meaning": "Brought into life at birth; usually used with be."
+    },
+    {
+      "id": 63,
+      "word": "both",
+      "sentence": "Both of my parents love me.",
+      "scramble_order": 55,
+      "meaning": "The two people or things together."
+    },
+    {
+      "id": 64,
+      "word": "box",
+      "sentence": "I keep my toys in a box.",
+      "scramble_order": 56,
+      "meaning": "A container with a flat base and sides, often made of cardboard."
+    },
+    {
+      "id": 65,
+      "word": "boy",
+      "sentence": "My friend is a boy.",
+      "scramble_order": 57,
+      "meaning": "A male child."
+    },
+    {
+      "id": 66,
+      "word": "break",
+      "sentence": "I like to take a break and have a snack in the afternoon.",
+      "scramble_order": 58,
+      "meaning": "A short pause from work or another activity."
+    },
+    {
+      "id": 67,
+      "word": "bring",
+      "sentence": "Can you bring me a glass of water, please?",
+      "scramble_order": 59,
+      "meaning": "To carry something towards a person or place, often the person speaking."
+    },
+    {
+      "id": 68,
+      "word": "build",
+      "sentence": "My dad likes to build things with his tools in the garage.",
+      "scramble_order": 60,
+      "meaning": "To make something by putting pieces together."
+    },
+    {
+      "id": 69,
+      "word": "but",
+      "sentence": "I am tired, but I still want to play.",
+      "scramble_order": 61,
+      "meaning": "Joins contrasting ideas."
+    },
+    {
+      "id": 70,
+      "word": "buy",
+      "sentence": "I want to buy a new toy.",
+      "scramble_order": 62,
+      "meaning": "To get something by paying for it."
+    },
+    {
+      "id": 71,
+      "word": "by",
+      "sentence": "I go to school by bus every day.",
+      "meaning": "Used here to show a means of transport."
+    },
+    {
+      "id": 72,
+      "word": "call",
+      "sentence": "I will call you when I get home.",
+      "scramble_order": 63,
+      "meaning": "To contact someone by phone."
+    },
+    {
+      "id": 73,
+      "word": "can",
+      "sentence": "I can ride a bike without training wheels.",
+      "scramble_order": 64,
+      "meaning": "A modal verb used here for present ability."
+    },
+    {
+      "id": 74,
+      "word": "car",
+      "sentence": "I went to school in a car today.",
+      "scramble_order": 65,
+      "meaning": "A road vehicle that usually carries a few people."
+    },
+    {
+      "id": 75,
+      "word": "card",
+      "sentence": "I made a birthday card for my friend.",
+      "scramble_order": 66,
+      "meaning": "A small piece of stiff paper, often with a message or picture."
+    },
+    {
+      "id": 76,
+      "word": "care",
+      "sentence": "We should always take care of our environment.",
+      "scramble_order": 67,
+      "meaning": "Attention and help that keep someone or something well."
+    },
+    {
+      "id": 77,
+      "word": "carry",
+      "sentence": "I can carry my backpack all by myself.",
+      "scramble_order": 68,
+      "meaning": "To hold something and take it from one place to another."
+    },
+    {
+      "id": 78,
+      "word": "case",
+      "sentence": "I keep my pencils in a case.",
+      "scramble_order": 69,
+      "meaning": "A container or cover made to hold or protect particular things."
+    },
+    {
+      "id": 79,
+      "word": "catch",
+      "sentence": "I can catch the ball with both hands.",
+      "scramble_order": 70,
+      "meaning": "To stop and hold something moving through the air."
+    },
+    {
+      "id": 80,
+      "word": "cause",
+      "sentence": "My friends and I want to help the environment and cause less pollution.",
+      "scramble_order": 71,
+      "meaning": "To make something happen."
+    },
+    {
+      "id": 81,
+      "word": "cell",
+      "sentence": "Our body is made up of many cells.",
+      "scramble_order": 72,
+      "meaning": "A tiny basic unit that makes up living things."
+    },
+    {
+      "id": 82,
+      "word": "chair",
+      "sentence": "I like to sit on a comfortable chair and read my favorite book.",
+      "scramble_order": 73,
+      "meaning": "A seat for one person, usually with a back."
+    },
+    {
+      "id": 83,
+      "word": "check",
+      "sentence": "I like to check my homework before turning it in to my teacher.",
+      "scramble_order": 74,
+      "meaning": "To examine something to see whether it is correct or as expected."
+    },
+    {
+      "id": 84,
+      "word": "child",
+      "sentence": "I am a child and I like to play and have fun.",
+      "scramble_order": 75,
+      "meaning": "A young person who has not grown into an adult."
+    },
+    {
+      "id": 85,
+      "word": "city",
+      "sentence": "I live in a big city with lots of buildings.",
+      "scramble_order": 76,
+      "meaning": "A large place with many streets, homes and other buildings."
+    },
+    {
+      "id": 86,
+      "word": "civil",
+      "sentence": "We stayed civil and took turns explaining our ideas.",
+      "scramble_order": 77,
+      "meaning": "Polite and respectful, even when people disagree."
+    },
+    {
+      "id": 87,
+      "word": "claim",
+      "sentence": "I can claim my lost bag by showing my name on it.",
+      "scramble_order": 78,
+      "meaning": "To state that something belongs to you or that you have a right to it."
+    },
+    {
+      "id": 88,
+      "word": "class",
+      "sentence": "I love to go to my music class and learn new songs.",
+      "scramble_order": 79,
+      "meaning": "A lesson that people take together."
+    },
+    {
+      "id": 89,
+      "word": "clear",
+      "sentence": "The water in the glass is clear.",
+      "scramble_order": 80,
+      "meaning": "Transparent; easy to see through."
+    },
+    {
+      "id": 90,
+      "word": "close",
+      "sentence": "Please close the door when you leave.",
+      "scramble_order": 81,
+      "meaning": "To shut something."
+    },
+    {
+      "id": 91,
+      "word": "coach",
+      "sentence": "The football coach trains the team.",
+      "scramble_order": 82,
+      "meaning": "A person who teaches and trains players in a sport."
+    },
+    {
+      "id": 92,
+      "word": "cold",
+      "sentence": "It's very cold outside today, so wear a warm jacket.",
+      "scramble_order": 83,
+      "meaning": "Having a low temperature."
+    },
+    {
+      "id": 93,
+      "word": "color",
+      "sentence": "I like to color pictures with crayons.",
+      "scramble_order": 84,
+      "meaning": "To add colour to a picture. Color is the US spelling of colour."
+    },
+    {
+      "id": 94,
+      "word": "come",
+      "sentence": "Can you come to my birthday party?",
+      "scramble_order": 85,
+      "meaning": "To move or travel towards a person or place, often the speaker."
+    },
+    {
+      "id": 95,
+      "word": "cost",
+      "sentence": "The cost of the toy is ten dollars.",
+      "scramble_order": 86,
+      "meaning": "The amount of money needed to get or do something."
+    },
+    {
+      "id": 96,
+      "word": "could",
+      "sentence": "When I was younger, I could swim well.",
+      "scramble_order": 87,
+      "meaning": "A modal verb used here for ability in the past."
+    },
+    {
+      "id": 97,
+      "word": "court",
+      "sentence": "The basketball court is where we play basketball.",
+      "scramble_order": 88,
+      "meaning": "A marked area where sports such as basketball or tennis are played."
+    },
+    {
+      "id": 98,
+      "word": "cover",
+      "sentence": "The blanket will cover you when you sleep.",
+      "scramble_order": 89,
+      "meaning": "To put something over another thing."
+    },
+    {
+      "id": 99,
+      "word": "crime",
+      "sentence": "In the story, stealing the painting was a crime.",
+      "scramble_order": 90,
+      "meaning": "An act that breaks a law."
+    },
+    {
+      "id": 100,
+      "word": "cup",
+      "sentence": "I drank juice from a cup.",
+      "scramble_order": 91,
+      "meaning": "A small container that you drink from."
+    },
+    {
+      "id": 101,
+      "word": "cut",
+      "sentence": "We cut the paper into small squares.",
+      "scramble_order": 92,
+      "meaning": "To divide or shape something using scissors, a knife or another sharp tool."
+    },
+    {
+      "id": 102,
+      "word": "dark",
+      "sentence": "The room was dark when we turned off the lamp.",
+      "scramble_order": 93,
+      "meaning": "With little or no light."
+    },
+    {
+      "id": 103,
+      "word": "data",
+      "sentence": "We use data to learn about the weather.",
+      "scramble_order": 94,
+      "meaning": "Facts or measurements collected to learn about something."
+    },
+    {
+      "id": 104,
+      "word": "day",
+      "sentence": "Today is a sunny day.",
+      "scramble_order": 95,
+      "meaning": "A period of twenty-four hours."
+    },
+    {
+      "id": 105,
+      "word": "deal",
+      "sentence": "We made a deal to swap our cards.",
+      "scramble_order": 96,
+      "meaning": "An agreement between people."
+    },
+    {
+      "id": 106,
+      "word": "death",
+      "sentence": "The story discusses the death of an old tree.",
+      "scramble_order": 97,
+      "meaning": "The end of a living thing's life."
+    },
+    {
+      "id": 107,
+      "word": "deep",
+      "sentence": "The ocean is very deep.",
+      "scramble_order": 98,
+      "meaning": "Going a long way down from the surface or top."
+    },
+    {
+      "id": 108,
+      "word": "do",
+      "sentence": "I like to do puzzles on the weekends.",
+      "meaning": "To carry out an activity."
+    },
+    {
+      "id": 109,
+      "word": "dog",
+      "sentence": "My dog loves to play fetch with me.",
+      "scramble_order": 99,
+      "meaning": "A common domestic animal that barks."
+    },
+    {
+      "id": 110,
+      "word": "door",
+      "sentence": "Please close the door when you leave the room.",
+      "scramble_order": 100,
+      "meaning": "A part of a building that opens and closes so you can go in or out."
+    },
+    {
+      "id": 111,
+      "word": "down",
+      "sentence": "The cat climbed down the tree.",
+      "scramble_order": 101,
+      "meaning": "Towards a lower position."
+    },
+    {
+      "id": 112,
+      "word": "draw",
+      "sentence": "I love to draw pictures of animals.",
+      "scramble_order": 102,
+      "meaning": "To make a picture using lines."
+    },
+    {
+      "id": 113,
+      "word": "dream",
+      "sentence": "I had a dream that I was flying like a bird.",
+      "scramble_order": 103,
+      "meaning": "A series of pictures or events in your mind while you sleep."
+    },
+    {
+      "id": 114,
+      "word": "drive",
+      "sentence": "My dad can drive us to the park in his car.",
+      "scramble_order": 104,
+      "meaning": "To control and steer a car or another vehicle."
+    },
+    {
+      "id": 115,
+      "word": "drop",
+      "sentence": "Please do not drop the glass.",
+      "scramble_order": 105,
+      "meaning": "To let something fall."
+    },
+    {
+      "id": 116,
+      "word": "drug",
+      "sentence": "The label describes the drug as a medicine.",
+      "scramble_order": 106,
+      "meaning": "A substance that changes how the body works; here, a medicine."
+    },
+    {
+      "id": 117,
+      "word": "each",
+      "sentence": "Each person is unique and special.",
+      "scramble_order": 107,
+      "meaning": "Every individual member of a group considered separately."
+    },
+    {
+      "id": 118,
+      "word": "early",
+      "sentence": "I wake up early in the morning to get ready for school.",
+      "scramble_order": 108,
+      "meaning": "Before the expected or planned time."
+    },
+    {
+      "id": 119,
+      "word": "east",
+      "sentence": "The sun rises in the east.",
+      "scramble_order": 109,
+      "meaning": "A main compass direction, opposite west."
+    },
+    {
+      "id": 120,
+      "word": "easy",
+      "sentence": "This puzzle is easy for me to solve.",
+      "scramble_order": 110,
+      "meaning": "Not difficult to do or understand."
+    },
+    {
+      "id": 121,
+      "word": "eat",
+      "sentence": "I like to eat pizza for dinner.",
+      "scramble_order": 111,
+      "meaning": "To put food in your mouth, chew it and swallow it."
+    },
+    {
+      "id": 122,
+      "word": "edge",
+      "sentence": "I drew a border near the edge of the page.",
+      "scramble_order": 112,
+      "meaning": "The outside boundary of an object or surface."
+    },
+    {
+      "id": 123,
+      "word": "eight",
+      "sentence": "We put eight blocks in a row.",
+      "scramble_order": 113,
+      "meaning": "The number 8; seven plus one."
+    },
+    {
+      "id": 124,
+      "word": "else",
+      "sentence": "What else do you want to do today?",
+      "scramble_order": 114,
+      "meaning": "In addition; used after words such as what or who."
+    },
+    {
+      "id": 125,
+      "word": "end",
+      "sentence": "We reached the end of the story.",
+      "scramble_order": 115,
+      "meaning": "The point where something finishes or stops."
+    },
+    {
+      "id": 126,
+      "word": "enjoy",
+      "sentence": "I enjoy playing with my friends at recess.",
+      "scramble_order": 116,
+      "meaning": "To take pleasure in doing something."
+    },
+    {
+      "id": 127,
+      "word": "enter",
+      "sentence": "Please knock before you enter someone's room.",
+      "scramble_order": 117,
+      "meaning": "To go or come into a place."
+    },
+    {
+      "id": 128,
+      "word": "even",
+      "sentence": "Even the youngest child joined the game.",
+      "scramble_order": 118,
+      "meaning": "Used to emphasise something surprising or unexpected."
+    },
+    {
+      "id": 129,
+      "word": "event",
+      "sentence": "We are going to have a school event tomorrow.",
+      "scramble_order": 119,
+      "meaning": "Something that happens, often a planned occasion."
+    },
+    {
+      "id": 130,
+      "word": "ever",
+      "sentence": "Have you ever seen a rainbow?",
+      "scramble_order": 120,
+      "meaning": "At any time; often used in questions."
+    },
+    {
+      "id": 131,
+      "word": "every",
+      "sentence": "I brush my teeth every morning and every night.",
+      "scramble_order": 121,
+      "meaning": "All members of a group, used before a singular noun."
+    },
+    {
+      "id": 132,
+      "word": "exist",
+      "sentence": "Real trees exist; the talking tree in this story is imaginary.",
+      "scramble_order": 122,
+      "meaning": "To be real or present."
+    },
+    {
+      "id": 133,
+      "word": "eye",
+      "sentence": "I can see with my eyes.",
+      "scramble_order": 123,
+      "meaning": "A part of your face that you use to see."
+    },
+    {
+      "id": 134,
+      "word": "face",
+      "sentence": "I can make a happy face and a sad face.",
+      "scramble_order": 124,
+      "meaning": "The front of your head, where your eyes, nose and mouth are."
+    },
+    {
+      "id": 135,
+      "word": "fact",
+      "sentence": "A fact is something that is true.",
+      "scramble_order": 125,
+      "meaning": "Something that is true and can be checked using evidence."
+    },
+    {
+      "id": 136,
+      "word": "fail",
+      "sentence": "If you fail at a task, you can ask for help and try again.",
+      "scramble_order": 126,
+      "meaning": "To not succeed in doing something you tried to do."
+    },
+    {
+      "id": 137,
+      "word": "fall",
+      "sentence": "The leaves fall off the trees in autumn.",
+      "scramble_order": 127,
+      "meaning": "To move downwards, often because of gravity."
+    },
+    {
+      "id": 138,
+      "word": "far",
+      "sentence": "The moon is very far away from the Earth.",
+      "scramble_order": 128,
+      "meaning": "A long distance away."
+    },
+    {
+      "id": 139,
+      "word": "fast",
+      "sentence": "The runner can move fast.",
+      "scramble_order": 129,
+      "meaning": "Moving at a high speed."
+    },
+    {
+      "id": 140,
+      "word": "fear",
+      "sentence": "I have a fear of spiders.",
+      "scramble_order": 130,
+      "meaning": "A feeling of being afraid."
+    },
+    {
+      "id": 141,
+      "word": "feel",
+      "sentence": "I feel happy when I am with my friends.",
+      "scramble_order": 131,
+      "meaning": "To experience an emotion or a physical sensation."
+    },
+    {
+      "id": 142,
+      "word": "few",
+      "sentence": "I have a few pencils in my pencil case.",
+      "scramble_order": 132,
+      "meaning": "A small number of countable things."
+    },
+    {
+      "id": 143,
+      "word": "field",
+      "sentence": "We can play soccer in the field.",
+      "scramble_order": 133,
+      "meaning": "An open piece of land where crops grow or games can be played."
+    },
+    {
+      "id": 144,
+      "word": "fight",
+      "sentence": "The friends chose to talk instead of fight.",
+      "scramble_order": 134,
+      "meaning": "To argue or quarrel; the conflict sense used here."
+    },
+    {
+      "id": 145,
+      "word": "fill",
+      "sentence": "Can you fill up my water bottle, please?",
+      "scramble_order": 135,
+      "meaning": "To put enough into a container to make it full."
+    },
+    {
+      "id": 146,
+      "word": "film",
+      "sentence": "Let's watch a movie, also called a film.",
+      "scramble_order": 136,
+      "meaning": "A story shown in moving pictures; often called a movie."
+    },
+    {
+      "id": 147,
+      "word": "final",
+      "sentence": "The final exam is coming up soon.",
+      "scramble_order": 137,
+      "meaning": "Coming at the end; the last."
+    },
+    {
+      "id": 148,
+      "word": "find",
+      "sentence": "I need to find my backpack before I go to school.",
+      "scramble_order": 138,
+      "meaning": "To discover something or locate it, often after looking for it."
+    },
+    {
+      "id": 149,
+      "word": "fine",
+      "sentence": "The arrangement is fine with me.",
+      "scramble_order": 139,
+      "meaning": "Acceptable or satisfactory; all right."
+    },
+    {
+      "id": 150,
+      "word": "fire",
+      "sentence": "We need to be careful with fire because it can be dangerous.",
+      "scramble_order": 140,
+      "meaning": "Burning that produces heat and often flames."
+    },
+    {
+      "id": 151,
+      "word": "firm",
+      "sentence": "The design firm has a small office.",
+      "scramble_order": 141,
+      "meaning": "A business or company."
+    },
+    {
+      "id": 152,
+      "word": "first",
+      "sentence": "The first day of school is always exciting.",
+      "scramble_order": 142,
+      "meaning": "Coming before all others in an order."
+    },
+    {
+      "id": 153,
+      "word": "fish",
+      "sentence": "A fish swam past the rocks.",
+      "scramble_order": 143,
+      "meaning": "An animal that lives in water and uses gills to breathe."
+    },
+    {
+      "id": 154,
+      "word": "five",
+      "sentence": "There are five stars on the card.",
+      "scramble_order": 144,
+      "meaning": "The number 5; four plus one."
+    },
+    {
+      "id": 155,
+      "word": "floor",
+      "sentence": "We walk on the floor in our house.",
+      "scramble_order": 145,
+      "meaning": "The surface at the bottom of a room that you walk on."
+    },
+    {
+      "id": 156,
+      "word": "fly",
+      "sentence": "A butterfly can fly very fast.",
+      "scramble_order": 146,
+      "meaning": "To move through the air."
+    },
+    {
+      "id": 157,
+      "word": "focus",
+      "sentence": "It is important to focus on our work in class.",
+      "scramble_order": 147,
+      "meaning": "To give your attention to one thing."
+    },
+    {
+      "id": 158,
+      "word": "food",
+      "sentence": "We need to eat healthy food to grow strong.",
+      "scramble_order": 148,
+      "meaning": "Things that people or animals eat."
+    },
+    {
+      "id": 159,
+      "word": "foot",
+      "sentence": "I hurt my foot when I tripped on a rock.",
+      "scramble_order": 149,
+      "meaning": "The part at the end of your leg that you put a shoe on."
+    },
+    {
+      "id": 160,
+      "word": "for",
+      "sentence": "I went to the store for some milk.",
+      "scramble_order": 150,
+      "meaning": "Used here to show the intended recipient."
+    },
+    {
+      "id": 161,
+      "word": "force",
+      "sentence": "Our experiment compares the force of two pushes.",
+      "scramble_order": 151,
+      "meaning": "A push or pull that can change how something moves."
+    },
+    {
+      "id": 162,
+      "word": "form",
+      "sentence": "Can you fill out this form with your name and address?",
+      "scramble_order": 152,
+      "meaning": "A document with spaces to fill in information."
+    },
+    {
+      "id": 163,
+      "word": "four",
+      "sentence": "There are four wheels on this toy car.",
+      "scramble_order": 153,
+      "meaning": "The number 4; two plus two."
+    },
+    {
+      "id": 164,
+      "word": "free",
+      "sentence": "The bird is free to fly in the sky.",
+      "scramble_order": 154,
+      "meaning": "Not confined or trapped; able to move without that restriction."
+    },
+    {
+      "id": 165,
+      "word": "from",
+      "sentence": "I am from Canada.",
+      "scramble_order": 155,
+      "meaning": "Shows an origin or starting point."
+    },
+    {
+      "id": 166,
+      "word": "front",
+      "sentence": "Please stand in front of me when we take a picture.",
+      "scramble_order": 156,
+      "meaning": "The part that faces forwards or comes first."
+    },
+    {
+      "id": 167,
+      "word": "full",
+      "sentence": "The jar is full of candy.",
+      "scramble_order": 157,
+      "meaning": "Holding as much as it can, with no room for more."
+    },
+    {
+      "id": 168,
+      "word": "fund",
+      "sentence": "We are raising money for a charity fund.",
+      "scramble_order": 158,
+      "meaning": "Money collected or set aside for a particular purpose."
+    },
+    {
+      "id": 169,
+      "word": "game",
+      "sentence": "Let's play a game of hide and seek.",
+      "scramble_order": 159,
+      "meaning": "An activity with rules that people do for fun."
+    },
+    {
+      "id": 170,
+      "word": "gas",
+      "sentence": "The balloon is filled with gas.",
+      "scramble_order": 160,
+      "meaning": "A substance that spreads to fill a space, such as the air in a balloon."
+    },
+    {
+      "id": 171,
+      "word": "get",
+      "sentence": "I want to get a toy for my birthday.",
+      "scramble_order": 161,
+      "meaning": "To obtain or receive something."
+    },
+    {
+      "id": 172,
+      "word": "girl",
+      "sentence": "My best friend is a girl.",
+      "scramble_order": 162,
+      "meaning": "A female child."
+    },
+    {
+      "id": 173,
+      "word": "give",
+      "sentence": "It's always good to give to others in need.",
+      "scramble_order": 163,
+      "meaning": "To let someone have something without asking them to pay for it."
+    },
+    {
+      "id": 174,
+      "word": "glass",
+      "sentence": "We drink water from a glass.",
+      "scramble_order": 164,
+      "meaning": "A container made of glass that you drink from."
+    },
+    {
+      "id": 175,
+      "word": "go",
+      "sentence": "I want to go to the beach in the summer.",
+      "meaning": "To move or travel away to another place."
+    },
+    {
+      "id": 176,
+      "word": "goal",
+      "sentence": "My goal is to learn how to play the guitar.",
+      "scramble_order": 165,
+      "meaning": "Something you want to achieve."
+    },
+    {
+      "id": 177,
+      "word": "good",
+      "sentence": "Eating vegetables is good for our health.",
+      "scramble_order": 166,
+      "meaning": "Helpful, suitable or beneficial."
+    },
+    {
+      "id": 178,
+      "word": "great",
+      "sentence": "The beach is a great place to have fun.",
+      "scramble_order": 167,
+      "meaning": "Very good or impressive."
+    },
+    {
+      "id": 179,
+      "word": "green",
+      "sentence": "The leaves on the trees are green in the summer.",
+      "scramble_order": 168,
+      "meaning": "The colour of many leaves and grass."
+    },
+    {
+      "id": 180,
+      "word": "group",
+      "sentence": "We work together in a group for our project.",
+      "scramble_order": 169,
+      "meaning": "Several people or things together."
+    },
+    {
+      "id": 181,
+      "word": "grow",
+      "sentence": "Plants need water and sunlight to grow.",
+      "scramble_order": 170,
+      "meaning": "To become bigger or develop over time."
+    },
+    {
+      "id": 182,
+      "word": "guess",
+      "sentence": "Can you guess what animal I'm thinking of?",
+      "scramble_order": 171,
+      "meaning": "To give an answer without being sure it is correct."
+    },
+    {
+      "id": 183,
+      "word": "gun",
+      "sentence": "The museum displayed an old gun.",
+      "scramble_order": 172,
+      "meaning": "A weapon that fires bullets; here, an object in a museum."
+    },
+    {
+      "id": 184,
+      "word": "guy",
+      "sentence": "My friend is a nice guy.",
+      "scramble_order": 173,
+      "meaning": "An informal word often used for a man."
+    },
+    {
+      "id": 185,
+      "word": "hair",
+      "sentence": "My hair is long and curly.",
+      "scramble_order": 174,
+      "meaning": "Thin strands that grow on your head and other parts of your body."
+    },
+    {
+      "id": 186,
+      "word": "half",
+      "sentence": "We cut the sandwich into two equal parts and took half each.",
+      "scramble_order": 175,
+      "meaning": "One of two equal parts."
+    },
+    {
+      "id": 187,
+      "word": "hand",
+      "sentence": "I use my hand to write and draw.",
+      "scramble_order": 176,
+      "meaning": "The part at the end of your arm with fingers and a thumb."
+    },
+    {
+      "id": 188,
+      "word": "hang",
+      "sentence": "I like to hang my artwork on the wall.",
+      "scramble_order": 177,
+      "meaning": "To attach something so it is supported from above."
+    },
+    {
+      "id": 189,
+      "word": "happy",
+      "sentence": "I feel happy when I spend time with my family.",
+      "scramble_order": 178,
+      "meaning": "Feeling pleased or glad."
+    },
+    {
+      "id": 190,
+      "word": "hard",
+      "sentence": "This puzzle is hard, so I will ask for a hint.",
+      "scramble_order": 179,
+      "meaning": "Difficult to do or understand."
+    },
+    {
+      "id": 191,
+      "word": "have",
+      "sentence": "I have a toy car that I love to play with.",
+      "scramble_order": 180,
+      "meaning": "To possess or own something; the meaning used here."
+    },
+    {
+      "id": 192,
+      "word": "he",
+      "sentence": "He has a dog named Max.",
+      "meaning": "A subject pronoun used for someone who uses he/him pronouns."
+    },
+    {
+      "id": 193,
+      "word": "head",
+      "sentence": "I wear a hat on my head.",
+      "scramble_order": 181,
+      "meaning": "The part of your body above your neck."
+    },
+    {
+      "id": 194,
+      "word": "hear",
+      "sentence": "Can you hear the birds singing outside?",
+      "scramble_order": 182,
+      "meaning": "To notice a sound with your ears."
+    },
+    {
+      "id": 195,
+      "word": "heart",
+      "sentence": "Our heart helps pump blood through our body.",
+      "scramble_order": 183,
+      "meaning": "A part inside your chest that pumps blood around your body."
+    },
+    {
+      "id": 196,
+      "word": "heat",
+      "sentence": "The sun gives off heat to keep us warm.",
+      "scramble_order": 184,
+      "meaning": "Energy that makes things warmer."
+    },
+    {
+      "id": 197,
+      "word": "heavy",
+      "sentence": "The box is too heavy for me to lift alone.",
+      "scramble_order": 185,
+      "meaning": "Weighing a lot."
+    },
+    {
+      "id": 198,
+      "word": "help",
+      "sentence": "It's always good to help others in need.",
+      "scramble_order": 186,
+      "meaning": "To make something easier for someone."
+    },
+    {
+      "id": 199,
+      "word": "her",
+      "sentence": "I lent her a pencil.",
+      "scramble_order": 187,
+      "meaning": "The object pronoun for someone who uses she/her pronouns."
+    },
+    {
+      "id": 200,
+      "word": "here",
+      "sentence": "I am here, ready to play with you.",
+      "scramble_order": 188,
+      "meaning": "In or at this place."
+    },
+    {
+      "id": 201,
+      "word": "high",
+      "sentence": "The airplane flies very high in the sky.",
+      "scramble_order": 189,
+      "meaning": "Far above the ground or another reference point."
+    },
+    {
+      "id": 202,
+      "word": "him",
+      "sentence": "I gave him a book.",
+      "scramble_order": 190,
+      "meaning": "The object pronoun for someone who uses he/him pronouns."
+    },
+    {
+      "id": 203,
+      "word": "his",
+      "sentence": "His favorite color is blue.",
+      "scramble_order": 191,
+      "meaning": "Used for something belonging to someone who uses he/him pronouns."
+    },
+    {
+      "id": 204,
+      "word": "hit",
+      "sentence": "The bat hit the ball.",
+      "scramble_order": 192,
+      "meaning": "To strike something."
+    },
+    {
+      "id": 205,
+      "word": "hold",
+      "sentence": "I will hold your hand so you don't get lost.",
+      "scramble_order": 193,
+      "meaning": "To keep something in your hand or arms."
+    },
+    {
+      "id": 206,
+      "word": "home",
+      "sentence": "I feel safe and comfortable at home.",
+      "scramble_order": 194,
+      "meaning": "The place where you live and feel you belong."
+    },
+    {
+      "id": 207,
+      "word": "hope",
+      "sentence": "I hope we can go to the park tomorrow.",
+      "scramble_order": 195,
+      "meaning": "To want something good to happen."
+    },
+    {
+      "id": 208,
+      "word": "hot",
+      "sentence": "The sun is hot in the summer.",
+      "scramble_order": 196,
+      "meaning": "Having a high temperature."
+    },
+    {
+      "id": 209,
+      "word": "hotel",
+      "sentence": "We can stay at a hotel when we travel to a new place.",
+      "scramble_order": 197,
+      "meaning": "A building where people pay to stay in a room when they travel."
+    },
+    {
+      "id": 210,
+      "word": "hour",
+      "sentence": "There are 60 minutes in one hour.",
+      "scramble_order": 198,
+      "meaning": "A period of 60 minutes."
+    },
+    {
+      "id": 211,
+      "word": "house",
+      "sentence": "I live in a house with my family.",
+      "scramble_order": 199,
+      "meaning": "A building where people live."
+    },
+    {
+      "id": 212,
+      "word": "how",
+      "sentence": "How do you spell your name?",
+      "scramble_order": 200,
+      "meaning": "A question word asking about a method or way."
+    },
+    {
+      "id": 213,
+      "word": "huge",
+      "sentence": "The elephant is a huge animal.",
+      "scramble_order": 201,
+      "meaning": "Very large in size."
+    },
+    {
+      "id": 214,
+      "word": "human",
+      "sentence": "We are all human and have feelings.",
+      "scramble_order": 202,
+      "meaning": "A person of any age."
+    },
+    {
+      "id": 215,
+      "word": "idea",
+      "sentence": "I have an idea for a fun game we can play.",
+      "scramble_order": 203,
+      "meaning": "A thought or suggestion."
+    },
+    {
+      "id": 216,
+      "word": "if",
+      "sentence": "If it rains, we will stay inside.",
+      "meaning": "Introduces a condition."
+    },
+    {
+      "id": 217,
+      "word": "image",
+      "sentence": "The camera saved an image of the tree.",
+      "scramble_order": 204,
+      "meaning": "A picture, such as a photograph or drawing."
+    },
+    {
+      "id": 218,
+      "word": "in",
+      "sentence": "I put my toys in the toy box.",
+      "meaning": "Inside a place or container."
+    },
+    {
+      "id": 219,
+      "word": "into",
+      "sentence": "The cat jumped into the box.",
+      "scramble_order": 205,
+      "meaning": "Shows movement from outside to inside."
+    },
+    {
+      "id": 220,
+      "word": "issue",
+      "sentence": "The class discussed the issue of litter in the playground.",
+      "scramble_order": 206,
+      "meaning": "A topic or problem that needs attention."
+    },
+    {
+      "id": 221,
+      "word": "it",
+      "sentence": "It is raining outside.",
+      "meaning": "A pronoun often used for a thing or the weather."
+    },
+    {
+      "id": 222,
+      "word": "item",
+      "sentence": "I want to buy a new item of clothing.",
+      "scramble_order": 207,
+      "meaning": "One thing in a group, collection or list."
+    },
+    {
+      "id": 223,
+      "word": "its",
+      "sentence": "The cat licked its paw.",
+      "scramble_order": 208,
+      "meaning": "Used for something belonging to a thing or animal; has no apostrophe."
+    },
+    {
+      "id": 224,
+      "word": "job",
+      "sentence": "My dad has a job at a bank.",
+      "scramble_order": 209,
+      "meaning": "Paid work that a person does, often a particular position."
+    },
+    {
+      "id": 225,
+      "word": "join",
+      "sentence": "Can I join your game, please?",
+      "scramble_order": 210,
+      "meaning": "To become part of a group or take part in an activity."
+    },
+    {
+      "id": 226,
+      "word": "just",
+      "sentence": "I just finished eating my breakfast.",
+      "scramble_order": 211,
+      "meaning": "Very recently; the meaning used here."
+    },
+    {
+      "id": 227,
+      "word": "keep",
+      "sentence": "We need to keep our room clean and tidy.",
+      "scramble_order": 212,
+      "meaning": "To continue to have something or maintain a condition."
+    },
+    {
+      "id": 228,
+      "word": "key",
+      "sentence": "I use a key to unlock my front door.",
+      "scramble_order": 213,
+      "meaning": "A small object used to lock or unlock something."
+    },
+    {
+      "id": 229,
+      "word": "kid",
+      "sentence": "I am a kid and I love to play games.",
+      "scramble_order": 214,
+      "meaning": "An informal word for a child."
+    },
+    {
+      "id": 230,
+      "word": "kill",
+      "sentence": "The frost can kill a young plant.",
+      "scramble_order": 215,
+      "meaning": "To cause a living thing to die."
+    },
+    {
+      "id": 231,
+      "word": "kind",
+      "sentence": "It's important to be kind to others.",
+      "scramble_order": 216,
+      "meaning": "Friendly, gentle and helpful towards others."
+    },
+    {
+      "id": 232,
+      "word": "know",
+      "sentence": "I know the answer to this question.",
+      "scramble_order": 217,
+      "meaning": "To have information or understanding about something."
+    },
+    {
+      "id": 233,
+      "word": "land",
+      "sentence": "The airplane landed safely at the airport.",
+      "scramble_order": 218,
+      "meaning": "To come down onto the ground or another surface."
+    },
+    {
+      "id": 234,
+      "word": "large",
+      "sentence": "The elephant is a large animal.",
+      "scramble_order": 219,
+      "meaning": "Big in size."
+    },
+    {
+      "id": 235,
+      "word": "last",
+      "sentence": "This is the last biscuit in the tin.",
+      "scramble_order": 220,
+      "meaning": "Coming after all others, or the only one remaining."
+    },
+    {
+      "id": 236,
+      "word": "late",
+      "sentence": "We are late for school.",
+      "scramble_order": 221,
+      "meaning": "After the expected or planned time."
+    },
+    {
+      "id": 237,
+      "word": "later",
+      "sentence": "I will do my homework later after I finish my snack.",
+      "scramble_order": 222,
+      "meaning": "At a future time, rather than now."
+    },
+    {
+      "id": 238,
+      "word": "laugh",
+      "sentence": "It is good to laugh and have fun with our friends.",
+      "scramble_order": 223,
+      "meaning": "To make sounds with your voice when something is funny."
+    },
+    {
+      "id": 239,
+      "word": "law",
+      "sentence": "We need to follow the law to be safe.",
+      "scramble_order": 224,
+      "meaning": "A rule made and enforced by a government."
+    },
+    {
+      "id": 240,
+      "word": "lay",
+      "sentence": "Please lay the blanket on the grass.",
+      "scramble_order": 225,
+      "meaning": "To put something down in a position; this verb needs an object."
+    },
+    {
+      "id": 241,
+      "word": "lead",
+      "sentence": "The teacher will lead the group along the path.",
+      "scramble_order": 226,
+      "meaning": "To guide someone or go in front to show the way."
+    },
+    {
+      "id": 242,
+      "word": "learn",
+      "sentence": "We go to school to learn new things.",
+      "scramble_order": 227,
+      "meaning": "To find out or understand something new."
+    },
+    {
+      "id": 243,
+      "word": "least",
+      "sentence": "This jar has the least water.",
+      "scramble_order": 228,
+      "meaning": "The smallest number or amount in a comparison."
+    },
+    {
+      "id": 244,
+      "word": "leave",
+      "sentence": "We will leave the park after lunch.",
+      "scramble_order": 229,
+      "meaning": "To go away from a place."
+    },
+    {
+      "id": 245,
+      "word": "left",
+      "sentence": "I have one shoe on my right foot, and one shoe on my left foot.",
+      "scramble_order": 230,
+      "meaning": "The side opposite right."
+    },
+    {
+      "id": 246,
+      "word": "leg",
+      "sentence": "I hurt my leg while playing soccer.",
+      "scramble_order": 231,
+      "meaning": "The part of your body between your hip and your foot."
+    },
+    {
+      "id": 247,
+      "word": "legal",
+      "sentence": "The club checked that its rules were legal.",
+      "scramble_order": 232,
+      "meaning": "Allowed by the law."
+    },
+    {
+      "id": 248,
+      "word": "less",
+      "sentence": "I want less sugar in my tea, please.",
+      "scramble_order": 233,
+      "meaning": "A smaller amount."
+    },
+    {
+      "id": 249,
+      "word": "let",
+      "sentence": "Can you let me borrow your pen?",
+      "scramble_order": 234,
+      "meaning": "To allow someone to do something; followed by an action without to."
+    },
+    {
+      "id": 250,
+      "word": "level",
+      "sentence": "This game has a beginner level.",
+      "scramble_order": 235,
+      "meaning": "A stage of difficulty or progress."
+    },
+    {
+      "id": 251,
+      "word": "lie",
+      "sentence": "It is not nice to lie to your friends.",
+      "scramble_order": 236,
+      "meaning": "To deliberately say something you know is untrue."
+    },
+    {
+      "id": 252,
+      "word": "life",
+      "sentence": "We should cherish and enjoy our life.",
+      "scramble_order": 237,
+      "meaning": "The state of being alive."
+    },
+    {
+      "id": 253,
+      "word": "light",
+      "sentence": "The sun gives us light and warmth.",
+      "scramble_order": 238,
+      "meaning": "What makes it possible for us to see things."
+    },
+    {
+      "id": 254,
+      "word": "like",
+      "sentence": "I like to eat pizza and ice cream.",
+      "scramble_order": 239,
+      "meaning": "To find something pleasant or enjoyable."
+    },
+    {
+      "id": 255,
+      "word": "line",
+      "sentence": "Let's form a line and take turns.",
+      "scramble_order": 240,
+      "meaning": "A row of people or things one behind another."
+    },
+    {
+      "id": 256,
+      "word": "list",
+      "sentence": "I need to make a list of things to buy at the grocery store.",
+      "scramble_order": 241,
+      "meaning": "Words or names written one after another to record things."
+    },
+    {
+      "id": 257,
+      "word": "live",
+      "sentence": "I live in a house with my family.",
+      "scramble_order": 242,
+      "meaning": "To have your home in a place."
+    },
+    {
+      "id": 258,
+      "word": "local",
+      "sentence": "We can buy local fruits and vegetables at the farmer's market.",
+      "scramble_order": 243,
+      "meaning": "Belonging to or happening in the nearby area."
+    },
+    {
+      "id": 259,
+      "word": "long",
+      "sentence": "The giraffe has a long neck.",
+      "scramble_order": 244,
+      "meaning": "Extending a large distance from one end to the other."
+    },
+    {
+      "id": 260,
+      "word": "look",
+      "sentence": "Look at the beautiful sunset in the sky.",
+      "scramble_order": 245,
+      "meaning": "To direct your eyes towards something."
+    },
+    {
+      "id": 261,
+      "word": "lose",
+      "sentence": "I do not want to lose my favourite toy.",
+      "scramble_order": 246,
+      "meaning": "To no longer have something, often because you cannot find it."
+    },
+    {
+      "id": 262,
+      "word": "loss",
+      "sentence": "We feel sadness when we experience a loss.",
+      "scramble_order": 247,
+      "meaning": "The experience of no longer having something."
+    },
+    {
+      "id": 263,
+      "word": "lot",
+      "sentence": "I have a lot of toys in my room.",
+      "scramble_order": 248,
+      "meaning": "A large amount or number in the phrase a lot of."
+    },
+    {
+      "id": 264,
+      "word": "love",
+      "sentence": "I love spending time with my friends and family.",
+      "scramble_order": 249,
+      "meaning": "To feel strong liking and care for someone or something."
+    },
+    {
+      "id": 265,
+      "word": "low",
+      "sentence": "The shelf is low enough for me to reach.",
+      "scramble_order": 250,
+      "meaning": "Near the ground or below the usual height."
+    },
+    {
+      "id": 266,
+      "word": "main",
+      "sentence": "The main character in the story is a brave knight.",
+      "scramble_order": 251,
+      "meaning": "Most important or central."
+    },
+    {
+      "id": 267,
+      "word": "major",
+      "sentence": "Finishing the group project was a major achievement.",
+      "scramble_order": 252,
+      "meaning": "Very important, large or serious."
+    },
+    {
+      "id": 268,
+      "word": "make",
+      "sentence": "I want to make a sandwich for lunch.",
+      "scramble_order": 253,
+      "meaning": "To create or produce something."
+    },
+    {
+      "id": 269,
+      "word": "man",
+      "sentence": "My dad is a hardworking man.",
+      "scramble_order": 254,
+      "meaning": "An adult male."
+    },
+    {
+      "id": 270,
+      "word": "many",
+      "sentence": "There are many different kinds of animals in the world.",
+      "scramble_order": 255,
+      "meaning": "A large number of countable things."
+    },
+    {
+      "id": 271,
+      "word": "may",
+      "sentence": "May I have a glass of water, please?",
+      "scramble_order": 256,
+      "meaning": "A modal verb used here to ask permission politely."
+    },
+    {
+      "id": 272,
+      "word": "maybe",
+      "sentence": "Maybe we can go to the park tomorrow if it's not raining.",
+      "scramble_order": 257,
+      "meaning": "Perhaps; showing uncertainty."
+    },
+    {
+      "id": 273,
+      "word": "me",
+      "sentence": "My mom takes me to school every day.",
+      "meaning": "The object pronoun for the speaker."
+    },
+    {
+      "id": 274,
+      "word": "mean",
+      "sentence": "It's not nice to be mean to others.",
+      "scramble_order": 258,
+      "meaning": "Unkind or deliberately hurtful."
+    },
+    {
+      "id": 275,
+      "word": "media",
+      "sentence": "We can watch the news on the TV or read it in the newspaper or online media.",
+      "scramble_order": 259,
+      "meaning": "Ways of sharing information with many people, such as television or newspapers."
+    },
+    {
+      "id": 276,
+      "word": "meet",
+      "sentence": "I am excited to meet my new teacher.",
+      "scramble_order": 260,
+      "meaning": "To come together with someone, sometimes for the first time."
+    },
+    {
+      "id": 277,
+      "word": "might",
+      "sentence": "I might go to the pool with my friends later.",
+      "scramble_order": 261,
+      "meaning": "A modal verb expressing an uncertain possibility."
+    },
+    {
+      "id": 278,
+      "word": "mind",
+      "sentence": "I can picture the garden in my mind.",
+      "scramble_order": 262,
+      "meaning": "The part of you that thinks, understands and remembers."
+    },
+    {
+      "id": 279,
+      "word": "miss",
+      "sentence": "I miss my grandma who lives far away.",
+      "scramble_order": 263,
+      "meaning": "To feel sad because a person or thing is not with you."
+    },
+    {
+      "id": 280,
+      "word": "model",
+      "sentence": "We built a model of a volcano in science class.",
+      "scramble_order": 264,
+      "meaning": "A smaller or simpler copy of something."
+    },
+    {
+      "id": 281,
+      "word": "money",
+      "sentence": "I save my money in my piggy bank to buy toys.",
+      "scramble_order": 265,
+      "meaning": "Coins, notes or amounts used to pay for things."
+    },
+    {
+      "id": 282,
+      "word": "month",
+      "sentence": "There are twelve months in a year, like January, February, and March.",
+      "scramble_order": 266,
+      "meaning": "One of the twelve named parts of a year."
+    },
+    {
+      "id": 283,
+      "word": "more",
+      "sentence": "Can I have more ice cream, please?",
+      "scramble_order": 267,
+      "meaning": "A greater number or amount."
+    },
+    {
+      "id": 284,
+      "word": "most",
+      "sentence": "This basket has the most apples.",
+      "scramble_order": 268,
+      "meaning": "The greatest number or amount in a comparison."
+    },
+    {
+      "id": 285,
+      "word": "mouth",
+      "sentence": "We use our mouth to eat and talk.",
+      "scramble_order": 269,
+      "meaning": "The opening in your face used for eating and speaking."
+    },
+    {
+      "id": 286,
+      "word": "move",
+      "sentence": "I like to move my body by dancing to my favorite songs.",
+      "scramble_order": 270,
+      "meaning": "To change position or go from one place to another."
+    },
+    {
+      "id": 287,
+      "word": "movie",
+      "sentence": "I like to watch a movie with my family on the weekends.",
+      "scramble_order": 271,
+      "meaning": "A story shown in moving pictures; another word for film."
+    },
+    {
+      "id": 288,
+      "word": "much",
+      "sentence": "I don't have much time to play because I have to do my homework.",
+      "scramble_order": 272,
+      "meaning": "A large amount of something not counted as separate items."
+    },
+    {
+      "id": 289,
+      "word": "music",
+      "sentence": "We can listen to music and sing along.",
+      "scramble_order": 273,
+      "meaning": "Sounds put together to make tunes or rhythms."
+    },
+    {
+      "id": 290,
+      "word": "must",
+      "sentence": "I must brush my teeth every morning and night to keep them healthy.",
+      "scramble_order": 274,
+      "meaning": "A modal verb expressing a strong requirement or obligation."
+    },
+    {
+      "id": 291,
+      "word": "my",
+      "sentence": "My favorite color is blue.",
+      "meaning": "Used before a noun for something belonging to the speaker."
+    },
+    {
+      "id": 292,
+      "word": "n't",
+      "sentence": "I can't go to the park today.",
+      "scramble_order": 275,
+      "meaning": "A written part of contractions that usually stands for not, as in don't or can't."
+    },
+    {
+      "id": 293,
+      "word": "name",
+      "sentence": "My name is Sarah. What is your name?",
+      "scramble_order": 276,
+      "meaning": "The word or words used to identify a person or thing."
+    },
+    {
+      "id": 294,
+      "word": "near",
+      "sentence": "The library is near my house.",
+      "scramble_order": 277,
+      "meaning": "Not far away."
+    },
+    {
+      "id": 295,
+      "word": "need",
+      "sentence": "I need a pencil to write down my answer.",
+      "scramble_order": 278,
+      "meaning": "To require something because it is necessary."
+    },
+    {
+      "id": 296,
+      "word": "never",
+      "sentence": "It is not good to lie, and we should never do it.",
+      "scramble_order": 279,
+      "meaning": "At no time; not even once."
+    },
+    {
+      "id": 297,
+      "word": "new",
+      "sentence": "I got a new bike for my birthday.",
+      "scramble_order": 280,
+      "meaning": "Recently made or acquired, or not used before."
+    },
+    {
+      "id": 298,
+      "word": "news",
+      "sentence": "My mom watches the news every morning to know what's happening in the world.",
+      "scramble_order": 281,
+      "meaning": "Information about recent events."
+    },
+    {
+      "id": 299,
+      "word": "next",
+      "sentence": "Our next lesson is on Friday.",
+      "scramble_order": 282,
+      "meaning": "Immediately following in an order."
+    },
+    {
+      "id": 300,
+      "word": "nice",
+      "sentence": "It's nice to share my toys with my friends.",
+      "scramble_order": 283,
+      "meaning": "Pleasant and kind."
+    },
+    {
+      "id": 301,
+      "word": "night",
+      "sentence": "The stars and moon come out at night when it gets dark.",
+      "scramble_order": 284,
+      "meaning": "The part of the day when it is dark outside."
+    },
+    {
+      "id": 302,
+      "word": "no",
+      "sentence": "No, I cannot come to your house today.",
+      "meaning": "A negative reply."
+    },
+    {
+      "id": 303,
+      "word": "none",
+      "sentence": "There were biscuits earlier, but none are left.",
+      "scramble_order": 285,
+      "meaning": "Not one; not any."
+    },
+    {
+      "id": 304,
+      "word": "nor",
+      "sentence": "I like neither peas nor carrots.",
+      "scramble_order": 286,
+      "meaning": "Used with neither to join two negative alternatives."
+    },
+    {
+      "id": 305,
+      "word": "north",
+      "sentence": "The compass can help us find which way is north.",
+      "scramble_order": 287,
+      "meaning": "A main compass direction, opposite south."
+    },
+    {
+      "id": 306,
+      "word": "not",
+      "sentence": "I am not feeling well today.",
+      "scramble_order": 288,
+      "meaning": "Used to make a phrase or statement negative."
+    },
+    {
+      "id": 307,
+      "word": "note",
+      "sentence": "I wrote a note to remind myself to bring my book to school.",
+      "scramble_order": 289,
+      "meaning": "A short written message or reminder."
+    },
+    {
+      "id": 308,
+      "word": "now",
+      "sentence": "We are ready to eat now.",
+      "scramble_order": 290,
+      "meaning": "At this present moment."
+    },
+    {
+      "id": 309,
+      "word": "occur",
+      "sentence": "The next event will occur after lunch.",
+      "scramble_order": 291,
+      "meaning": "To happen; a more formal word."
+    },
+    {
+      "id": 310,
+      "word": "of",
+      "sentence": "I have a piece of cake for dessert.",
+      "meaning": "Used to show a part, amount or relationship."
+    },
+    {
+      "id": 311,
+      "word": "off",
+      "sentence": "The light switch is off.",
+      "scramble_order": 292,
+      "meaning": "Not operating or producing power; the switch meaning used here."
+    },
+    {
+      "id": 312,
+      "word": "offer",
+      "sentence": "I will offer my friend a piece of cake.",
+      "scramble_order": 293,
+      "meaning": "To ask whether someone would like something you are willing to give."
+    },
+    {
+      "id": 313,
+      "word": "often",
+      "sentence": "I often go to bed early so that I can wake up on time for school.",
+      "scramble_order": 294,
+      "meaning": "Many times; frequently."
+    },
+    {
+      "id": 314,
+      "word": "oh",
+      "sentence": "Oh no, I forgot my homework at home!",
+      "meaning": "An expression of surprise, discovery or a reaction."
+    },
+    {
+      "id": 315,
+      "word": "oil",
+      "sentence": "We use oil to cook food.",
+      "scramble_order": 295,
+      "meaning": "A liquid, often made from plants, used in cooking."
+    },
+    {
+      "id": 316,
+      "word": "ok",
+      "sentence": "OK, I will meet you at the park at 3 PM.",
+      "meaning": "OK or okay; a reply accepting or acknowledging something."
+    },
+    {
+      "id": 317,
+      "word": "old",
+      "sentence": "My grandma has an old photo album.",
+      "scramble_order": 296,
+      "meaning": "Having existed or been used for a long time."
+    },
+    {
+      "id": 318,
+      "word": "on",
+      "sentence": "The book is on the table.",
+      "meaning": "Resting on or touching a surface."
+    },
+    {
+      "id": 319,
+      "word": "once",
+      "sentence": "I went to Disneyland once and it was so much fun!",
+      "scramble_order": 297,
+      "meaning": "One time."
+    },
+    {
+      "id": 320,
+      "word": "one",
+      "sentence": "I have one pencil left.",
+      "scramble_order": 298,
+      "meaning": "The number 1; a single thing."
+    },
+    {
+      "id": 321,
+      "word": "only",
+      "sentence": "I am the only child in my family.",
+      "scramble_order": 299,
+      "meaning": "No more than the person or thing named."
+    },
+    {
+      "id": 322,
+      "word": "onto",
+      "sentence": "The cat jumped onto the couch and took a nap.",
+      "scramble_order": 300,
+      "meaning": "Shows movement to a position on a surface."
+    },
+    {
+      "id": 323,
+      "word": "open",
+      "sentence": "Can you please open the door for me?",
+      "scramble_order": 301,
+      "meaning": "To move something so it is no longer shut."
+    },
+    {
+      "id": 324,
+      "word": "or",
+      "sentence": "Do you want pizza or pasta for dinner?",
+      "meaning": "Shows a choice between alternatives."
+    },
+    {
+      "id": 325,
+      "word": "order",
+      "sentence": "I would like to order a pizza with pepperoni and cheese.",
+      "scramble_order": 302,
+      "meaning": "To ask a shop or restaurant to supply something."
+    },
+    {
+      "id": 326,
+      "word": "other",
+      "sentence": "The other students in my class are my friends.",
+      "scramble_order": 303,
+      "meaning": "Different from the one already mentioned."
+    },
+    {
+      "id": 327,
+      "word": "our",
+      "sentence": "Our class is going on a field trip.",
+      "scramble_order": 304,
+      "meaning": "Used before a noun for something belonging to a group including the speaker."
+    },
+    {
+      "id": 328,
+      "word": "out",
+      "sentence": "Please take the box out.",
+      "scramble_order": 305,
+      "meaning": "From inside to outside."
+    },
+    {
+      "id": 329,
+      "word": "over",
+      "sentence": "A bird flew over the fence.",
+      "scramble_order": 306,
+      "meaning": "Across and above something."
+    },
+    {
+      "id": 330,
+      "word": "own",
+      "sentence": "I have my own room in the house.",
+      "scramble_order": 307,
+      "meaning": "Used after a possessive word to emphasise personal possession."
+    },
+    {
+      "id": 331,
+      "word": "owner",
+      "sentence": "The owner of the dog takes good care of him.",
+      "scramble_order": 308,
+      "meaning": "A person who has something that belongs to them."
+    },
+    {
+      "id": 332,
+      "word": "page",
+      "sentence": "I am reading a book and I'm on page 10.",
+      "scramble_order": 309,
+      "meaning": "One side of a sheet of paper in a book."
+    },
+    {
+      "id": 333,
+      "word": "pain",
+      "sentence": "My knee hurt, and I told an adult about the pain.",
+      "scramble_order": 310,
+      "meaning": "An unpleasant feeling in your body when something hurts."
+    },
+    {
+      "id": 334,
+      "word": "paper",
+      "sentence": "We can write and draw on paper with a pencil or crayons.",
+      "scramble_order": 311,
+      "meaning": "A thin material used for writing, drawing or printing."
+    },
+    {
+      "id": 335,
+      "word": "part",
+      "sentence": "The engine is an important part of a car.",
+      "scramble_order": 312,
+      "meaning": "One section or component of a whole."
+    },
+    {
+      "id": 336,
+      "word": "party",
+      "sentence": "We can have a birthday party with balloons and cake.",
+      "scramble_order": 313,
+      "meaning": "A social gathering to celebrate or enjoy time together."
+    },
+    {
+      "id": 337,
+      "word": "pass",
+      "sentence": "I studied hard for my test and I hope to pass it.",
+      "scramble_order": 314,
+      "meaning": "To achieve the required result in a test."
+    },
+    {
+      "id": 338,
+      "word": "past",
+      "sentence": "I walked past the store on my way to the park.",
+      "scramble_order": 315,
+      "meaning": "Beyond a place while moving along."
+    },
+    {
+      "id": 339,
+      "word": "pay",
+      "sentence": "My mom will pay for my ice cream.",
+      "scramble_order": 316,
+      "meaning": "To give money for something you receive or owe."
+    },
+    {
+      "id": 340,
+      "word": "peace",
+      "sentence": "We should try to be kind to others and live in peace.",
+      "scramble_order": 317,
+      "meaning": "A state without war or serious conflict."
+    },
+    {
+      "id": 341,
+      "word": "per",
+      "sentence": "The sign says ten cents per sticker.",
+      "scramble_order": 318,
+      "meaning": "For each; used in amounts and rates."
+    },
+    {
+      "id": 342,
+      "word": "phone",
+      "sentence": "We can call our friends and family on the phone.",
+      "scramble_order": 319,
+      "meaning": "A device used to speak to people at a distance."
+    },
+    {
+      "id": 343,
+      "word": "pick",
+      "sentence": "I want to pick the red apple from the tree.",
+      "scramble_order": 320,
+      "meaning": "To remove a fruit, flower or leaf from the plant it grows on."
+    },
+    {
+      "id": 344,
+      "word": "piece",
+      "sentence": "Can I have a piece of chocolate, please?",
+      "scramble_order": 321,
+      "meaning": "One separate portion of something."
+    },
+    {
+      "id": 345,
+      "word": "place",
+      "sentence": "We can go to the park and play in a fun place.",
+      "scramble_order": 322,
+      "meaning": "A location or somewhere that a person or thing can be."
+    },
+    {
+      "id": 346,
+      "word": "plan",
+      "sentence": "We will plan a day trip together.",
+      "scramble_order": 323,
+      "meaning": "To decide what to do and how to do it before starting."
+    },
+    {
+      "id": 347,
+      "word": "plant",
+      "sentence": "Plants need sunlight and water to grow big and strong.",
+      "scramble_order": 324,
+      "meaning": "A living thing such as a tree, flower or grass."
+    },
+    {
+      "id": 348,
+      "word": "play",
+      "sentence": "I love to play with my toys and my friends.",
+      "scramble_order": 325,
+      "meaning": "To do something for fun, such as using toys or taking part in a game."
+    },
+    {
+      "id": 349,
+      "word": "point",
+      "sentence": "We use our finger to point at things we want to show others.",
+      "scramble_order": 326,
+      "meaning": "To show a direction or object with your finger."
+    },
+    {
+      "id": 350,
+      "word": "poor",
+      "sentence": "The story describes a poor character and their daily life.",
+      "scramble_order": 327,
+      "meaning": "Having little money or few financial resources."
+    },
+    {
+      "id": 351,
+      "word": "power",
+      "sentence": "The lamp needs power to work.",
+      "scramble_order": 328,
+      "meaning": "Energy supplied to make a device work."
+    },
+    {
+      "id": 352,
+      "word": "price",
+      "sentence": "The price on the tag is five dollars.",
+      "scramble_order": 329,
+      "meaning": "The amount a seller asks for an item."
+    },
+    {
+      "id": 353,
+      "word": "prove",
+      "sentence": "We can prove that two plus two is four by counting blocks.",
+      "scramble_order": 330,
+      "meaning": "To show that something is true using evidence or reasoning."
+    },
+    {
+      "id": 354,
+      "word": "pull",
+      "sentence": "I need to pull the door to open it.",
+      "scramble_order": 331,
+      "meaning": "To draw something towards you."
+    },
+    {
+      "id": 355,
+      "word": "push",
+      "sentence": "I need to push the shopping cart to move it.",
+      "scramble_order": 332,
+      "meaning": "To press against something to move it away from you."
+    },
+    {
+      "id": 356,
+      "word": "put",
+      "sentence": "Can you please put your toys away?",
+      "scramble_order": 333,
+      "meaning": "To place something in a position or place."
+    },
+    {
+      "id": 357,
+      "word": "quite",
+      "sentence": "I am feeling quite tired after playing outside all day.",
+      "scramble_order": 334,
+      "meaning": "Fairly or rather in quite tired; the degree can depend on context."
+    },
+    {
+      "id": 358,
+      "word": "race",
+      "sentence": "The runners are in a race to see who is the fastest.",
+      "scramble_order": 335,
+      "meaning": "A contest to see who reaches a place or finishes first."
+    },
+    {
+      "id": 359,
+      "word": "radio",
+      "sentence": "We can listen to music and news on the radio in the car.",
+      "scramble_order": 336,
+      "meaning": "A device that lets you listen to programmes such as music and news."
+    },
+    {
+      "id": 360,
+      "word": "raise",
+      "sentence": "I would like to raise my hand to ask a question in class.",
+      "scramble_order": 337,
+      "meaning": "To lift something to a higher position."
+    },
+    {
+      "id": 361,
+      "word": "range",
+      "sentence": "The numbers are in the range from one to ten.",
+      "scramble_order": 338,
+      "meaning": "The interval between a lowest and highest value."
+    },
+    {
+      "id": 362,
+      "word": "rate",
+      "sentence": "The tap dripped at a rate of one drop each second.",
+      "scramble_order": 339,
+      "meaning": "An amount of something for each unit of another thing, often time."
+    },
+    {
+      "id": 363,
+      "word": "reach",
+      "sentence": "I can reach the top shelf with the help of a stool.",
+      "scramble_order": 340,
+      "meaning": "To stretch out far enough to touch or get something."
+    },
+    {
+      "id": 364,
+      "word": "read",
+      "sentence": "I like to read books about animals and adventures.",
+      "scramble_order": 341,
+      "meaning": "To look at written words and understand what they mean."
+    },
+    {
+      "id": 365,
+      "word": "ready",
+      "sentence": "I am ready to go to school with my backpack and lunch.",
+      "scramble_order": 342,
+      "meaning": "Prepared to do something."
+    },
+    {
+      "id": 366,
+      "word": "real",
+      "sentence": "The animal in the photograph is real.",
+      "scramble_order": 343,
+      "meaning": "Existing as a fact, rather than imagined."
+    },
+    {
+      "id": 367,
+      "word": "red",
+      "sentence": "The ripe strawberry is red.",
+      "scramble_order": 344,
+      "meaning": "The colour of a ripe strawberry."
+    },
+    {
+      "id": 368,
+      "word": "rest",
+      "sentence": "After a long day, I like to rest in my bed and watch a movie.",
+      "scramble_order": 345,
+      "meaning": "To stop working or being active for a while to relax or recover."
+    },
+    {
+      "id": 369,
+      "word": "rich",
+      "sentence": "The character in the story is rich.",
+      "scramble_order": 346,
+      "meaning": "Having a lot of money or valuable things."
+    },
+    {
+      "id": 370,
+      "word": "right",
+      "sentence": "The blue arrow points to the right.",
+      "scramble_order": 347,
+      "meaning": "The side opposite left."
+    },
+    {
+      "id": 371,
+      "word": "rise",
+      "sentence": "The sun rises in the morning and sets in the evening.",
+      "scramble_order": 348,
+      "meaning": "To move upwards or become higher."
+    },
+    {
+      "id": 372,
+      "word": "risk",
+      "sentence": "It's important to wear a helmet when riding a bike to reduce the risk of injury.",
+      "scramble_order": 349,
+      "meaning": "The possibility that something unwanted or harmful may happen."
+    },
+    {
+      "id": 373,
+      "word": "road",
+      "sentence": "I saw a big truck on the road while driving with my family.",
+      "scramble_order": 350,
+      "meaning": "A path with a surface that vehicles travel on."
+    },
+    {
+      "id": 374,
+      "word": "rock",
+      "sentence": "I found a shiny rock on the beach while playing with my friends.",
+      "scramble_order": 351,
+      "meaning": "A hard piece of natural stone."
+    },
+    {
+      "id": 375,
+      "word": "role",
+      "sentence": "In our school play, I played the role of a tree.",
+      "scramble_order": 352,
+      "meaning": "The part or character someone plays in a story or performance."
+    },
+    {
+      "id": 376,
+      "word": "room",
+      "sentence": "My bedroom is my favorite room in the house.",
+      "scramble_order": 353,
+      "meaning": "A separate space inside a building."
+    },
+    {
+      "id": 377,
+      "word": "rule",
+      "sentence": "It's important to follow the rule of wearing a seatbelt in the car.",
+      "scramble_order": 354,
+      "meaning": "An instruction saying what is allowed or expected in a group."
+    },
+    {
+      "id": 378,
+      "word": "run",
+      "sentence": "I love to run in the park.",
+      "scramble_order": 355,
+      "meaning": "To move quickly on foot."
+    },
+    {
+      "id": 379,
+      "word": "safe",
+      "sentence": "The lifeguard keeps the beach safe for swimmers.",
+      "scramble_order": 356,
+      "meaning": "Protected from danger or unlikely to be harmed."
+    },
+    {
+      "id": 380,
+      "word": "same",
+      "sentence": "The two bags are the same colour.",
+      "scramble_order": 357,
+      "meaning": "Exactly alike, or not different."
+    },
+    {
+      "id": 381,
+      "word": "save",
+      "sentence": "I like to save my money in my piggy bank to buy toys later.",
+      "scramble_order": 358,
+      "meaning": "To keep money or resources for use later."
+    },
+    {
+      "id": 382,
+      "word": "say",
+      "sentence": "It's important to always say \"please\" and \"thank you.\"",
+      "scramble_order": 359,
+      "meaning": "To speak words aloud."
+    },
+    {
+      "id": 383,
+      "word": "scene",
+      "sentence": "We can act out a scene from a play in drama class.",
+      "scramble_order": 360,
+      "meaning": "A part of a play, film or story where events happen."
+    },
+    {
+      "id": 384,
+      "word": "score",
+      "sentence": "The basketball team scored many points in the game.",
+      "scramble_order": 361,
+      "meaning": "To win or gain points in a game."
+    },
+    {
+      "id": 385,
+      "word": "sea",
+      "sentence": "I saw a big fish in the sea.",
+      "scramble_order": 362,
+      "meaning": "A large area of salty water."
+    },
+    {
+      "id": 386,
+      "word": "seat",
+      "sentence": "I sat in the front seat of the car on our road trip.",
+      "scramble_order": 363,
+      "meaning": "A place designed or used for sitting."
+    },
+    {
+      "id": 387,
+      "word": "see",
+      "sentence": "I can see my house from here.",
+      "scramble_order": 364,
+      "meaning": "To notice something using your eyes."
+    },
+    {
+      "id": 388,
+      "word": "seek",
+      "sentence": "We seek help when a task is difficult.",
+      "scramble_order": 365,
+      "meaning": "To look for or try to get something; a more formal word."
+    },
+    {
+      "id": 389,
+      "word": "seem",
+      "sentence": "The stars in the sky seem like they are twinkling.",
+      "scramble_order": 366,
+      "meaning": "To appear to be a certain way, without being certain."
+    },
+    {
+      "id": 390,
+      "word": "sell",
+      "sentence": "Our neighbour will sell lemonade at the fair.",
+      "scramble_order": 367,
+      "meaning": "To give something to someone in exchange for money."
+    },
+    {
+      "id": 391,
+      "word": "send",
+      "sentence": "I will send a postcard to my grandparents.",
+      "scramble_order": 368,
+      "meaning": "To arrange for something to go to another person or place."
+    },
+    {
+      "id": 392,
+      "word": "sense",
+      "sentence": "We can use our senses like smell and taste to explore the world.",
+      "scramble_order": 369,
+      "meaning": "One of the ways the body notices things, such as sight or smell."
+    },
+    {
+      "id": 393,
+      "word": "serve",
+      "sentence": "The waiter will serve us our food at the restaurant.",
+      "scramble_order": 370,
+      "meaning": "To bring food or drink to someone."
+    },
+    {
+      "id": 394,
+      "word": "set",
+      "sentence": "Let's set the table for dinner.",
+      "scramble_order": 371,
+      "meaning": "To arrange or put things in position."
+    },
+    {
+      "id": 395,
+      "word": "seven",
+      "sentence": "There are seven days in a week.",
+      "scramble_order": 372,
+      "meaning": "The number 7; six plus one."
+    },
+    {
+      "id": 396,
+      "word": "sew",
+      "sentence": "My grandmother loves to sew quilts in her free time.",
+      "scramble_order": 373,
+      "meaning": "To join or repair cloth using a needle and thread."
+    },
+    {
+      "id": 397,
+      "word": "shake",
+      "sentence": "I can shake my friend's hand to say hello.",
+      "scramble_order": 374,
+      "meaning": "To move something quickly back and forth or up and down."
+    },
+    {
+      "id": 398,
+      "word": "share",
+      "sentence": "We should share our toys and things with our friends.",
+      "scramble_order": 375,
+      "meaning": "To let someone use or have some of what you have."
+    },
+    {
+      "id": 399,
+      "word": "she",
+      "sentence": "She is my best friend.",
+      "scramble_order": 376,
+      "meaning": "A subject pronoun used for someone who uses she/her pronouns."
+    },
+    {
+      "id": 400,
+      "word": "shoot",
+      "sentence": "We can shoot a basketball into the hoop to score a point.",
+      "scramble_order": 377,
+      "meaning": "To throw or hit a ball towards a goal; here, a basketball hoop."
+    },
+    {
+      "id": 401,
+      "word": "short",
+      "sentence": "The grass is short after we cut it with a lawnmower.",
+      "scramble_order": 378,
+      "meaning": "Not extending far from one end to the other."
+    },
+    {
+      "id": 402,
+      "word": "shot",
+      "sentence": "The story mentions a shot at the clinic.",
+      "scramble_order": 379,
+      "meaning": "An injection; the clinic meaning used here."
+    },
+    {
+      "id": 403,
+      "word": "show",
+      "sentence": "Please show us how you made the model.",
+      "scramble_order": 380,
+      "meaning": "To let someone see something or demonstrate how to do it."
+    },
+    {
+      "id": 404,
+      "word": "side",
+      "sentence": "Please stand on this side of the path.",
+      "scramble_order": 381,
+      "meaning": "A lateral part of something, rather than its top or bottom."
+    },
+    {
+      "id": 405,
+      "word": "sign",
+      "sentence": "The stop sign tells us to stop our car before crossing the road.",
+      "scramble_order": 382,
+      "meaning": "A mark, picture or board that gives information."
+    },
+    {
+      "id": 406,
+      "word": "since",
+      "sentence": "I have been friends with my best friend since kindergarten.",
+      "scramble_order": 383,
+      "meaning": "From a starting point in time until a later time."
+    },
+    {
+      "id": 407,
+      "word": "sing",
+      "sentence": "I like to sing my favorite song in the shower every morning.",
+      "scramble_order": 384,
+      "meaning": "To make musical sounds with your voice."
+    },
+    {
+      "id": 408,
+      "word": "sit",
+      "sentence": "Please sit down and listen to the teacher.",
+      "scramble_order": 385,
+      "meaning": "To rest your body on a seat or another surface, rather than stand."
+    },
+    {
+      "id": 409,
+      "word": "site",
+      "sentence": "We went to the park for a picnic and found a good site to set up our blanket.",
+      "scramble_order": 386,
+      "meaning": "A particular place used for a purpose."
+    },
+    {
+      "id": 410,
+      "word": "six",
+      "sentence": "I have six crayons in my pencil case.",
+      "scramble_order": 387,
+      "meaning": "The number 6; five plus one."
+    },
+    {
+      "id": 411,
+      "word": "size",
+      "sentence": "The two boxes are the same size.",
+      "scramble_order": 388,
+      "meaning": "How big or small something is."
+    },
+    {
+      "id": 412,
+      "word": "skill",
+      "sentence": "We can learn new skills like painting or playing an instrument.",
+      "scramble_order": 389,
+      "meaning": "An ability to do something well, developed through learning or practice."
+    },
+    {
+      "id": 413,
+      "word": "skin",
+      "sentence": "The skin on my hands is soft and smooth after I put on lotion.",
+      "scramble_order": 390,
+      "meaning": "The outer covering of your body."
+    },
+    {
+      "id": 414,
+      "word": "small",
+      "sentence": "The ladybug is a small insect.",
+      "scramble_order": 391,
+      "meaning": "Little in size."
+    },
+    {
+      "id": 415,
+      "word": "smile",
+      "sentence": "I smile when I see my friend.",
+      "scramble_order": 392,
+      "meaning": "To turn up the corners of your mouth, often when pleased."
+    },
+    {
+      "id": 416,
+      "word": "so",
+      "sentence": "I am tired, so I will go to bed early tonight.",
+      "meaning": "Introduces a result or consequence."
+    },
+    {
+      "id": 417,
+      "word": "some",
+      "sentence": "I like to have some fruit for a snack in the afternoon.",
+      "scramble_order": 393,
+      "meaning": "An unspecified number or amount, usually more than none."
+    },
+    {
+      "id": 418,
+      "word": "son",
+      "sentence": "Their son is in my class.",
+      "scramble_order": 394,
+      "meaning": "Someone's male child."
+    },
+    {
+      "id": 419,
+      "word": "song",
+      "sentence": "We learnt a new song and sang the words together.",
+      "scramble_order": 395,
+      "meaning": "A piece of music with words that can be sung."
+    },
+    {
+      "id": 420,
+      "word": "soon",
+      "sentence": "I will finish my homework soon and then I can play with my toys.",
+      "scramble_order": 396,
+      "meaning": "After only a short time from now."
+    },
+    {
+      "id": 421,
+      "word": "sort",
+      "sentence": "We sort the toys by colour.",
+      "scramble_order": 397,
+      "meaning": "To put things into groups or a particular order."
+    },
+    {
+      "id": 422,
+      "word": "sound",
+      "sentence": "We can make different sounds with musical instruments or our voices.",
+      "scramble_order": 398,
+      "meaning": "Something you can hear."
+    },
+    {
+      "id": 423,
+      "word": "star",
+      "sentence": "The star shone brightly in the night sky.",
+      "scramble_order": 399,
+      "meaning": "A very hot object in space that gives off its own light."
+    },
+    {
+      "id": 424,
+      "word": "stay",
+      "sentence": "I like to stay at home and watch movies with my family on weekends.",
+      "scramble_order": 400,
+      "meaning": "To remain in a place rather than leave."
+    },
+    {
+      "id": 425,
+      "word": "step",
+      "sentence": "I took one step forwards.",
+      "scramble_order": 401,
+      "meaning": "One movement made by lifting a foot and putting it down elsewhere."
+    },
+    {
+      "id": 426,
+      "word": "stop",
+      "sentence": "I stopped running because I was tired and needed a break.",
+      "scramble_order": 402,
+      "meaning": "To cease moving or doing something."
+    },
+    {
+      "id": 427,
+      "word": "such",
+      "sentence": "It is such a tall tree!",
+      "scramble_order": 403,
+      "meaning": "Used before a noun phrase to emphasise a quality."
+    },
+    {
+      "id": 428,
+      "word": "sure",
+      "sentence": "I am sure the keys are in my bag.",
+      "scramble_order": 404,
+      "meaning": "Certain; feeling no doubt about something."
+    },
+    {
+      "id": 429,
+      "word": "take",
+      "sentence": "Can I take a piece of candy from the bowl?",
+      "scramble_order": 405,
+      "meaning": "To carry or move something away from where it is."
+    },
+    {
+      "id": 430,
+      "word": "talk",
+      "sentence": "I like to talk to my friends about my favorite toys and games.",
+      "scramble_order": 406,
+      "meaning": "To speak with someone or say things aloud."
+    },
+    {
+      "id": 431,
+      "word": "task",
+      "sentence": "My task for today is to clean my room and make my bed.",
+      "scramble_order": 407,
+      "meaning": "A piece of work or an activity that needs to be done."
+    },
+    {
+      "id": 432,
+      "word": "tax",
+      "sentence": "The receipt lists the price and the tax.",
+      "scramble_order": 408,
+      "meaning": "Money collected by a government under its rules."
+    },
+    {
+      "id": 433,
+      "word": "team",
+      "sentence": "My friends and I are a team when we play games together.",
+      "scramble_order": 409,
+      "meaning": "People working or playing together towards a shared goal."
+    },
+    {
+      "id": 434,
+      "word": "tell",
+      "sentence": "Can you tell me a story before I go to bed?",
+      "scramble_order": 410,
+      "meaning": "To give someone information or a story using words."
+    },
+    {
+      "id": 435,
+      "word": "ten",
+      "sentence": "I can count up to ten.",
+      "scramble_order": 411,
+      "meaning": "The number 10; five plus five."
+    },
+    {
+      "id": 436,
+      "word": "tend",
+      "sentence": "I like to tend to my garden by watering my plants every day.",
+      "scramble_order": 412,
+      "meaning": "To look after something carefully."
+    },
+    {
+      "id": 437,
+      "word": "term",
+      "sentence": "My teacher gave us a new vocabulary term to learn for our next lesson.",
+      "scramble_order": 413,
+      "meaning": "A word or phrase with a particular meaning in a subject."
+    },
+    {
+      "id": 438,
+      "word": "test",
+      "sentence": "I have a spelling test at school tomorrow.",
+      "scramble_order": 414,
+      "meaning": "Questions or tasks that show what you know or can do."
+    },
+    {
+      "id": 439,
+      "word": "than",
+      "sentence": "I like pizza more than I like salad for dinner.",
+      "scramble_order": 415,
+      "meaning": "Used to connect two things being compared."
+    },
+    {
+      "id": 440,
+      "word": "that",
+      "sentence": "The toy that I want for my birthday is a remote control car.",
+      "scramble_order": 416,
+      "meaning": "Used here to introduce information identifying a thing."
+    },
+    {
+      "id": 441,
+      "word": "the",
+      "sentence": "The cat is sleeping on the chair.",
+      "scramble_order": 417,
+      "meaning": "The definite article, used for a specific person or thing."
+    },
+    {
+      "id": 442,
+      "word": "them",
+      "sentence": "I like to play with my toys and share them with my friends.",
+      "scramble_order": 418,
+      "meaning": "The object pronoun for a group or things already mentioned."
+    },
+    {
+      "id": 443,
+      "word": "then",
+      "sentence": "I finished my breakfast and then brushed my teeth.",
+      "scramble_order": 419,
+      "meaning": "After that; at the next point in a sequence."
+    },
+    {
+      "id": 444,
+      "word": "they",
+      "sentence": "They are my classmates and friends in my class.",
+      "scramble_order": 420,
+      "meaning": "A subject pronoun for other people or things already mentioned."
+    },
+    {
+      "id": 445,
+      "word": "this",
+      "sentence": "This is the toy I play with every day.",
+      "scramble_order": 421,
+      "meaning": "Used to point to one thing close to the speaker."
+    },
+    {
+      "id": 446,
+      "word": "thus",
+      "sentence": "The bridge was closed; thus, we took another road.",
+      "scramble_order": 422,
+      "meaning": "Therefore; a formal word introducing a result."
+    },
+    {
+      "id": 447,
+      "word": "time",
+      "sentence": "I woke up at 7 o'clock in the morning to get ready for school on time.",
+      "scramble_order": 423,
+      "meaning": "What we measure in minutes, hours and days."
+    },
+    {
+      "id": 448,
+      "word": "to",
+      "sentence": "I like to go to the library to read books.",
+      "meaning": "Shows a destination."
+    },
+    {
+      "id": 449,
+      "word": "too",
+      "sentence": "I want to go to the park too.",
+      "scramble_order": 424,
+      "meaning": "In addition; often placed at the end of a sentence."
+    },
+    {
+      "id": 450,
+      "word": "top",
+      "sentence": "The bird is sitting on the top of the tree.",
+      "scramble_order": 425,
+      "meaning": "The highest part or upper surface."
+    },
+    {
+      "id": 451,
+      "word": "town",
+      "sentence": "I like to go to the town park to play on the swings and slide.",
+      "scramble_order": 426,
+      "meaning": "A place with homes and shops that is usually smaller than a city."
+    },
+    {
+      "id": 452,
+      "word": "tree",
+      "sentence": "The tree in my backyard has green leaves and a brown trunk.",
+      "scramble_order": 427,
+      "meaning": "A plant with a woody trunk and branches."
+    },
+    {
+      "id": 453,
+      "word": "trip",
+      "sentence": "My family and I are going on a trip to the beach this summer.",
+      "scramble_order": 428,
+      "meaning": "A journey to a place and back, or from one place to another."
+    },
+    {
+      "id": 454,
+      "word": "true",
+      "sentence": "It's true that I love to read books.",
+      "scramble_order": 429,
+      "meaning": "Correct and matching what really happened or exists."
+    },
+    {
+      "id": 455,
+      "word": "try",
+      "sentence": "I will try to solve the puzzle.",
+      "scramble_order": 430,
+      "meaning": "To make an attempt to do something."
+    },
+    {
+      "id": 456,
+      "word": "turn",
+      "sentence": "It's my turn to play with the toy car now.",
+      "scramble_order": 431,
+      "meaning": "A person's opportunity to act in an order."
+    },
+    {
+      "id": 457,
+      "word": "two",
+      "sentence": "I have two siblings, a brother and a sister.",
+      "scramble_order": 432,
+      "meaning": "The number 2; one plus one."
+    },
+    {
+      "id": 458,
+      "word": "type",
+      "sentence": "I like to type on the computer to write my stories.",
+      "scramble_order": 433,
+      "meaning": "To write letters or words by pressing keys on a keyboard."
+    },
+    {
+      "id": 459,
+      "word": "unit",
+      "sentence": "A metre is a unit of length.",
+      "scramble_order": 434,
+      "meaning": "An agreed amount used for measuring or counting."
+    },
+    {
+      "id": 460,
+      "word": "up",
+      "sentence": "The balloon went up.",
+      "meaning": "Towards a higher position."
+    },
+    {
+      "id": 461,
+      "word": "upon",
+      "sentence": "I saw a butterfly resting upon a flower in the garden.",
+      "scramble_order": 435,
+      "meaning": "On; a more formal or storybook word."
+    },
+    {
+      "id": 462,
+      "word": "us",
+      "sentence": "Can you play with us at recess?",
+      "meaning": "The object pronoun for a group that includes the speaker."
+    },
+    {
+      "id": 463,
+      "word": "use",
+      "sentence": "We use a spoon to eat soup.",
+      "scramble_order": 436,
+      "meaning": "To do something with a tool or object for a purpose."
+    },
+    {
+      "id": 464,
+      "word": "very",
+      "sentence": "I am very excited about our holiday.",
+      "scramble_order": 437,
+      "meaning": "To a high degree."
+    },
+    {
+      "id": 465,
+      "word": "view",
+      "sentence": "I climbed to the top of the hill to see the beautiful view of the city.",
+      "scramble_order": 438,
+      "meaning": "What you can see from a particular place."
+    },
+    {
+      "id": 466,
+      "word": "vote",
+      "sentence": "We vote to choose a class representative.",
+      "scramble_order": 439,
+      "meaning": "To make a choice in an election or group decision."
+    },
+    {
+      "id": 467,
+      "word": "wait",
+      "sentence": "I will wait for my turn to play the game with my friends.",
+      "scramble_order": 440,
+      "meaning": "To remain until something happens or someone arrives."
+    },
+    {
+      "id": 468,
+      "word": "walk",
+      "sentence": "I like to walk my dog around the neighborhood every day.",
+      "scramble_order": 441,
+      "meaning": "To move on foot by taking steps."
+    },
+    {
+      "id": 469,
+      "word": "wall",
+      "sentence": "The picture on the wall is a painting of a beautiful landscape.",
+      "scramble_order": 442,
+      "meaning": "An upright structure forming a side of a room or building."
+    },
+    {
+      "id": 470,
+      "word": "want",
+      "sentence": "I want a new toy for my birthday next month.",
+      "scramble_order": 443,
+      "meaning": "To wish for something, whether or not it is necessary."
+    },
+    {
+      "id": 471,
+      "word": "war",
+      "sentence": "The book describes a war that happened long ago.",
+      "scramble_order": 444,
+      "meaning": "Armed conflict between countries or organised groups."
+    },
+    {
+      "id": 472,
+      "word": "way",
+      "sentence": "Which way should we go to get to the store?",
+      "scramble_order": 445,
+      "meaning": "A direction or route to follow."
+    },
+    {
+      "id": 473,
+      "word": "we",
+      "sentence": "We are going to the zoo on Saturday.",
+      "meaning": "The subject pronoun for a group including the speaker."
+    },
+    {
+      "id": 474,
+      "word": "wear",
+      "sentence": "I like to wear my favorite dress on special occasions.",
+      "scramble_order": 446,
+      "meaning": "To have clothing or another item on your body."
+    },
+    {
+      "id": 475,
+      "word": "week",
+      "sentence": "There are seven days in a week and today is Wednesday.",
+      "scramble_order": 447,
+      "meaning": "A period of seven days."
+    },
+    {
+      "id": 476,
+      "word": "well",
+      "sentence": "I feel well today.",
+      "scramble_order": 448,
+      "meaning": "In good health."
+    },
+    {
+      "id": 477,
+      "word": "west",
+      "sentence": "The sun sets in the west in the evening.",
+      "scramble_order": 449,
+      "meaning": "A main compass direction, opposite east."
+    },
+    {
+      "id": 478,
+      "word": "what",
+      "sentence": "What is your favorite color?",
+      "scramble_order": 450,
+      "meaning": "A question word asking for information about a thing."
+    },
+    {
+      "id": 479,
+      "word": "when",
+      "sentence": "When is your birthday?",
+      "scramble_order": 451,
+      "meaning": "A question word asking about time."
+    },
+    {
+      "id": 480,
+      "word": "who",
+      "sentence": "Who is your favorite singer?",
+      "scramble_order": 452,
+      "meaning": "A question word asking which person; often a subject."
+    },
+    {
+      "id": 481,
+      "word": "whom",
+      "sentence": "To whom did you give the book?",
+      "scramble_order": 453,
+      "meaning": "The formal object form of who."
+    },
+    {
+      "id": 482,
+      "word": "why",
+      "sentence": "Why is the sky blue?",
+      "scramble_order": 454,
+      "meaning": "A question word asking for a reason."
+    },
+    {
+      "id": 483,
+      "word": "wide",
+      "sentence": "The bridge is wide enough for two cars.",
+      "scramble_order": 455,
+      "meaning": "Having a large distance from one side to the other."
+    },
+    {
+      "id": 484,
+      "word": "wife",
+      "sentence": "His wife is a teacher.",
+      "scramble_order": 456,
+      "meaning": "A woman who is married to someone."
+    },
+    {
+      "id": 485,
+      "word": "will",
+      "sentence": "I will finish my homework before dinner.",
+      "scramble_order": 457,
+      "meaning": "A modal verb used here for a future action."
+    },
+    {
+      "id": 486,
+      "word": "win",
+      "sentence": "It feels great to win a game.",
+      "scramble_order": 458,
+      "meaning": "To finish first or achieve victory in a contest."
+    },
+    {
+      "id": 487,
+      "word": "wind",
+      "sentence": "The wind blew my hat off my head.",
+      "scramble_order": 459,
+      "meaning": "Air moving from one place to another."
+    },
+    {
+      "id": 488,
+      "word": "wish",
+      "sentence": "I wish I could fly like a bird in the sky.",
+      "scramble_order": 460,
+      "meaning": "To hope for something you would like to happen."
+    },
+    {
+      "id": 489,
+      "word": "with",
+      "sentence": "I like to play with my toys and my friends.",
+      "scramble_order": 461,
+      "meaning": "Together with; accompanied by."
+    },
+    {
+      "id": 490,
+      "word": "word",
+      "sentence": "Can you teach me a new word today?",
+      "scramble_order": 462,
+      "meaning": "Letters or sounds put together to carry a meaning."
+    },
+    {
+      "id": 491,
+      "word": "work",
+      "sentence": "My mom and dad go to work every day to earn money for our family.",
+      "scramble_order": 463,
+      "meaning": "Activity done to achieve something, often as part of a job."
+    },
+    {
+      "id": 492,
+      "word": "yard",
+      "sentence": "I like to play soccer in the backyard with my friends.",
+      "scramble_order": 464,
+      "meaning": "An outdoor space beside a house or another building."
+    },
+    {
+      "id": 493,
+      "word": "yeah",
+      "sentence": "Yeah, I like ice cream too!",
+      "scramble_order": 465,
+      "meaning": "An informal spoken way to say yes."
+    },
+    {
+      "id": 494,
+      "word": "year",
+      "sentence": "I am in first grade this year and I love my teacher.",
+      "scramble_order": 466,
+      "meaning": "A period of twelve months."
+    },
+    {
+      "id": 495,
+      "word": "yes",
+      "sentence": "Yes, I would like some ice cream.",
+      "scramble_order": 467,
+      "meaning": "A neutral affirmative reply."
+    },
+    {
+      "id": 496,
+      "word": "yet",
+      "sentence": "I haven't finished my homework yet.",
+      "scramble_order": 468,
+      "meaning": "Up to now; used here in a negative sentence."
+    },
+    {
+      "id": 497,
+      "word": "you",
+      "sentence": "You are my friend.",
+      "scramble_order": 469,
+      "meaning": "The pronoun for the person or people being spoken to."
+    },
+    {
+      "id": 498,
+      "word": "your",
+      "sentence": "Is this your backpack?",
+      "scramble_order": 470,
+      "meaning": "Used before a noun for something belonging to the person addressed."
+    },
+    {
+      "id": 499,
+      "word": "south",
+      "sentence": "We went on a vacation to the south and saw the beach.",
+      "scramble_order": 471,
+      "meaning": "A main compass direction, opposite north."
+    },
+    {
+      "id": 500,
+      "word": "space",
+      "sentence": "The astronauts went to space and saw the stars.",
+      "scramble_order": 472,
+      "meaning": "The region beyond Earth's atmosphere, where stars and planets are."
+    }
+  ],
+  "additional_sentences": {
+    "speak": "I like to speak with my friends and tell them stories."
+  }
+}

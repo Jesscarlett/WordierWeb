@@ -21,6 +21,7 @@ from dictionary.bookshop import bookshop, leo_ivy_bookshop, original_bookshop
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('learn/', include('dictionary.learning_urls')),
     path('', include('dictionary.urls')),
     path('dictionary/', include('dictionary.urls')),
     path('reading/', include('reading.urls')),

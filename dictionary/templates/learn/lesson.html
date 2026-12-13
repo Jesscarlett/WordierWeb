@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ lesson.title }} | {{ course.label }} Vocabulary | Wordier{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'learn/learn.css' %}?v=9">{% endblock %}
+
+{% block content %}
+<div class="learn-page">
+  <section class="inner-hero learn-lesson-header">
+    <div class="site-shell learn-hero-content">
+      <a class="learn-back" href="{{ course.url }}"><i class="fa fa-arrow-left" aria-hidden="true"></i> {{ course.label }} lessons</a>
+      <div class="learn-lesson-title"><div><span class="eyebrow">{{ course.label }} / Lesson {{ lesson.number }}</span><h1 class="inner-title">{{ lesson.title }}</h1></div><span class="learn-tag">{{ lesson.words|length }} words &middot; {{ lesson.questions|length }} questions</span></div>
+      <p class="inner-copy">{{ lesson.description }}</p>
+    </div>
+  </section>
+  <section class="learn-content">
+    <div class="site-shell learn-player-shell">
+      {% if lesson.reading %}
+      <aside class="learn-reading learn-activity" aria-labelledby="reading-title">
+        <p class="learn-kicker">Read in context</p>
+        <h2 id="reading-title">{{ lesson.reading.title }}</h2>
+        <p>{{ lesson.reading.text }}</p>
+      </aside>
+      {% endif %}
+      <noscript><p class="learn-notice">Turn on JavaScript to take this lesson, or <a href="{{ course.library_url }}">open the {{ course.label }} word collection</a>.</p></noscript>
+      <div id="lesson-player" hidden>
+        <ol class="learn-stepper" aria-label="Lesson stages">
+          <li data-stage="learn"><span>1</span> Learn</li>
+          <li data-stage="practice"><span>2</span> Practise</li>
+          <li data-stage="review"><span>3</span> Review</li>
+          <li data-stage="results"><i class="fa fa-check" aria-hidden="true"></i> Done</li>
+        </ol>
+        <div class="learn-progress-row"><p id="lesson-position"></p><progress id="lesson-progress" value="1" max="5" aria-label="Progress through this stage"></progress></div>
+
+        <section id="word-stage" class="learn-activity" aria-labelledby="word-heading" hidden>
+          <p id="word-stage-label" class="learn-kicker">Meet the word</p>
+          <h2 id="word-heading" class="learning-letter learn-big-word" tabindex="-1"></h2>
+          <p id="word-meaning" class="learn-meaning"></p>
+          <blockquote><span class="learn-example-label">In a sentence</span><p id="word-example"></p></blockquote>
+          <p id="word-tip" class="learn-tip"></p>
+          <div class="learn-actions"><button class="btn btn-secondary" id="previous-word" type="button">Previous word</button><button class="btn btn-primary" id="next-word" type="button">Next word <i class="fa fa-arrow-right" aria-hidden="true"></i></button></div>
+        </section>
+
+        <section id="practice-stage" class="learn-activity" aria-labelledby="question-heading" hidden>
+          <p class="learn-kicker">{{ lesson.practice_label|default:'Choose the best word that fits' }}</p>
+          <h2 id="question-heading" class="learn-question" tabindex="-1"></h2>
+          <div id="answer-options" class="learn-options" role="group" aria-labelledby="question-heading"></div>
+          <div id="answer-feedback" class="learn-feedback" role="status" hidden><h3 id="feedback-heading" tabindex="-1"></h3><p id="feedback-copy"></p></div>
+          <div class="learn-actions learn-actions-end"><button class="btn btn-primary" id="next-question" type="button" hidden>Next question <i class="fa fa-arrow-right" aria-hidden="true"></i></button></div>
+        </section>
+
+        <section id="results-stage" class="learn-activity learn-results" aria-labelledby="results-heading" hidden>
+          <span class="learn-result-icon" aria-hidden="true"><i class="fa fa-check"></i></span>
+          <p class="learn-kicker">Lesson complete</p>
+          <h2 id="results-heading" tabindex="-1">{% if lesson.allow_scramble %}Five words to take with you.{% else %}Five words and forms to take with you.{% endif %}</h2>
+          <p id="results-score" class="learn-score"></p>
+          <p id="results-copy"></p>
+          <ul id="results-words" class="learn-result-list"></ul>
+          <div class="learn-actions">
+            {% if lesson.next_lesson %}
+            <a class="btn btn-primary learn-next-lesson" href="{{ lesson.next_lesson.url }}"><span>Next lesson: {{ lesson.next_lesson.title }}</span><i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-secondary" href="{{ course.url }}">All lessons</a>
+            {% else %}
+            <a class="btn btn-primary" href="{{ course.url }}">Back to lessons <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+            {% endif %}
+            <a class="btn btn-secondary" id="lesson-review-link" href="{{ course.review_url }}">Review tricky words</a>
+          </div>
+          <details class="learn-extra-practice"><summary>More practice options</summary><div class="learn-actions">
+            {% if lesson.scramble_url %}<a class="btn btn-secondary" href="{{ lesson.scramble_url }}"><i class="fa fa-random" aria-hidden="true"></i> Practise these words</a>{% endif %}
+            <button class="btn btn-secondary" id="practise-again" type="button">Practise again</button>
+          </div></details>
+        </section>
+
+        <p id="lesson-storage-notice" class="learn-notice" role="status" hidden></p>
+        <div class="learn-session-footer"><p>Your place is saved in this browser as you go.</p><button id="restart-request" class="learn-text-button" type="button">Restart lesson</button></div>
+        <div id="restart-confirmation" class="learn-restart" role="group" aria-labelledby="restart-heading" hidden>
+          <h2 id="restart-heading" tabindex="-1">Start this lesson again?</h2>
+          <p>This replaces your saved place and result for this lesson.</p>
+          <div class="learn-actions"><button class="btn btn-primary" id="restart-confirm" type="button">Yes, start again</button><button class="btn btn-secondary" id="restart-cancel" type="button">Keep my place</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+{{ lesson|json_script:"lesson-data" }}
+<script src="{% static 'learn/lesson_state.js' %}?v=2"></script>
+<script src="{% static 'learn/set_review_state.js' %}?v=2"></script>
+<script src="{% static 'learn/review_state.js' %}?v=2"></script>
+<script src="{% static 'learn/lesson.js' %}?v=4"></script>
+{% endblock %}

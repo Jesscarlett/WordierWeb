@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Set {{ group.number }} mixed review | {{ course.label }} | Wordier{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'learn/learn.css' %}?v=9">{% endblock %}
+{% block content %}
+<div class="learn-page">
+  <section class="inner-hero learn-lesson-header">
+    <div class="site-shell learn-hero-content">
+      <a class="learn-back" href="{{ course.url }}#set-{{ group.id }}"><i class="fa fa-arrow-left" aria-hidden="true"></i> Back to Set {{ group.number }}</a>
+      <span class="eyebrow">{{ course.label }} / Set {{ group.number }} mixed review</span>
+      <h1 class="inner-title">{{ group.title }}</h1>
+      <p class="inner-copy">Ten questions, two from each lesson. Bring the set together with a little mixed practice.</p>
+    </div>
+  </section>
+  <section class="learn-content"><div class="site-shell learn-player-shell">
+    <noscript><p class="learn-notice">Turn on JavaScript to take this review, or <a href="{{ course.url }}#set-{{ group.id }}">return to the set</a>.</p></noscript>
+    <div id="review-player" hidden>
+      <p id="review-notice" class="learn-notice" role="status" hidden></p>
+      <section id="review-intro" class="learn-activity" aria-labelledby="review-intro-heading">
+        <span class="eyebrow">Mix it up</span><h2 id="review-intro-heading" tabindex="-1">Ready to bring it together?</h2>
+        <p>Practise words and forms from all five lessons. Each new session rotates through more of the set’s 25 entries.</p>
+        <p>Your mixed review has its own score. Missed answers join your tricky-word list, and your lesson results stay the same.</p>
+        <div class="learn-actions"><button id="review-start" class="btn btn-primary" type="button">Start 10-question review</button><a class="btn btn-secondary" href="{{ course.url }}#set-{{ group.id }}">Back to this set</a></div>
+      </section>
+      {% include 'learn/includes/review_question.html' %}
+      <section id="review-results" class="learn-activity learn-results" aria-labelledby="review-results-heading" hidden>
+        <span class="learn-result-icon" aria-hidden="true"><i class="fa fa-check"></i></span>
+        <p class="learn-kicker">Mixed review complete</p><h2 id="review-results-heading" tabindex="-1">Five lessons, brought together.</h2>
+        <p id="review-score" class="learn-score"></p><p id="set-review-best"></p>
+        <p id="set-review-summary"></p><ul id="set-review-missed" class="learn-result-list"></ul>
+        <div class="learn-actions"><button id="review-another" class="btn btn-primary" type="button">Try another mixed review</button><a id="set-review-tricky-link" class="btn btn-secondary" href="{{ course.review_url }}">Review tricky words</a><a class="btn btn-secondary" href="{{ course.url }}#set-{{ group.id }}">Back to this set</a></div>
+      </section>
+      <p class="learn-review-footer">Your mixed-review place is saved in this browser as you go.</p>
+    </div>
+  </div></section>
+</div>
+{{ lessons|json_script:'set-review-lessons-data' }}
+{{ group|json_script:'set-review-data' }}
+<script src="{% static 'learn/set_review_state.js' %}?v=2"></script>
+<script src="{% static 'learn/review_question.js' %}?v=2"></script>
+<script src="{% static 'learn/set_review.js' %}?v=2"></script>
+{% endblock %}

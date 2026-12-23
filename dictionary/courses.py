@@ -35,6 +35,36 @@ COURSE_REGISTRY = {
         'headline': ['Choose your words.', 'Express more.'],
         'introduction': 'Read in context and discover the differences between related words.',
     },
+    'primary-writing': {
+        'id': 'primary-writing', 'label': 'Primary Writing', 'title': 'Primary Writing Vocabulary',
+        'description': 'Choose words for vivid descriptions, clear reasons and persuasive writing.',
+        'status': 'available', 'source_word_count': 500, 'learning_group': 'writing',
+        'word_unit': 'word entries', 'word_summary': 'writing entries',
+        'catalog_file': 'primary_writing_words.json', 'lessons_file': 'primary_writing_lessons.json',
+        'library_route': 'primary500', 'library_fragment': 'p500s',
+        'headline': ['Describe your ideas.', 'Give your words purpose.'],
+        'introduction': 'Explore the Primary collection in five-word exercises: 250 descriptive entries and 250 persuasive entries. Try their meanings in context, then use them in a sentence of your own.',
+    },
+    'advanced-writing': {
+        'id': 'advanced-writing', 'label': 'Advanced Writing', 'title': 'Advanced Writing Vocabulary',
+        'description': 'Explore precise descriptions, nuanced ideas and vocabulary for a stronger argument.',
+        'status': 'available', 'source_word_count': 600, 'learning_group': 'writing',
+        'word_unit': 'word entries', 'word_summary': 'writing entries',
+        'catalog_file': 'advanced_writing_words.json', 'lessons_file': 'advanced_writing_lessons.json',
+        'library_route': 'high600', 'library_fragment': 'h600s',
+        'headline': ['Choose precise words.', 'Shape a stronger argument.'],
+        'introduction': 'Explore the Advanced collection in five-word exercises: 300 descriptive entries and 300 persuasive entries. Read examples, practise meaning and discover how each word can work in your writing.',
+    },
+    'adjectives': {
+        'id': 'adjectives', 'label': 'Adjectives', 'title': 'Adjectives for Writing',
+        'description': 'Build vivid descriptions and explore how descriptive words work in a sentence.',
+        'status': 'available', 'source_word_count': 1150, 'learning_group': 'writing',
+        'word_unit': 'entries', 'word_summary': 'descriptive entries',
+        'catalog_file': 'adjective_words.json', 'lessons_file': 'adjective_lessons.json',
+        'library_route': 'onethousandadj', 'library_fragment': '1000-adjs',
+        'headline': ['Make your descriptions vivid.', 'Choose words with care.'],
+        'introduction': 'Explore the full collection known as 1000 Adjectives: 1,150 descriptive entries in 230 five-word exercises. Learn adjectives and related word forms, with examples and usage notes, then try a sentence of your own.',
+    },
 }
 
 

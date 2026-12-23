@@ -33,11 +33,11 @@
     "static/learn/set_review_dashboard.js": "5d38ced3b8e60d2064b98b12e098118fd1cceeac0f9d2eca6ec45fc93369430a",
     "static/learn/set_review_state.js": "7fed91b44369a24586ced5255ecf8c7a6dd83b01b89ca3328c4fff228ed6f471",
     "static/700words.json": "a8110e60256d1b0e50e5810ff6e0d0d3fded032af07edb594f7455225ebb60d1",
-    "dictionary/courses.py": "2633aef1f5ebcf442eef24a5f18c87ac92c14ef6a79852dd9472dc21b590ccb6",
-    "dictionary/learning.py": "6dbf768d4cec57fdf5810e147c9e3df5169224c421b231e02562e4eff4651704",
+    "dictionary/courses.py": "d0f90dc035bd3a3b1f85b8b6e42aca5d079068ce28019cac274bce58f08ca8dc",
+    "dictionary/learning.py": "366ce6113c96cd186193a517b082e14ee6cf92df8efd79b70d31bec0e8e85246",
     "dictionary/urls.py": "f330e264d8c71cecfb932634c61294c8e4317ced606da907bd4e94912fbb8341",
-    "dictionary/views.py": "94ca848c69fc9d66f44cae0f1c6eb1f4a601e4d65ed4c2b5977abd85cf65008a",
-    "dictionary/templates/learn/index.html": "db67c82e150b8fdb2d4a908fec7daa07f3e5f7d1a069070739a3f59ece723350"
+    "dictionary/views.py": "c7674c0dcd5878836ba7ad2a3e0c8baa728c738030ef72f99290abff31a9123b",
+    "dictionary/templates/learn/index.html": "402ad94ab6a0a291ae4d8dbf51101ab20f918322921d07f96f6746a416e12b3c"
   },
   "sets": [
     {
@@ -6233,12 +6233,24 @@
   "publication_changes": {
     "dictionary/courses.py": {
       "before_sha256": "bf3108c26e41414671abcf4bde11c0da5e55ccec9fadb8362a9578dc27551a45",
-      "after_sha256": "2633aef1f5ebcf442eef24a5f18c87ac92c14ef6a79852dd9472dc21b590ccb6",
-      "reason": "Register only the Stage 2 teaching catalogue and published lessons."
+      "after_sha256": "d0f90dc035bd3a3b1f85b8b6e42aca5d079068ce28019cac274bce58f08ca8dc",
+      "reason": "Register only the Stage 2 teaching catalogue and published lessons.",
+      "updates": [
+        {
+          "before_sha256": "2633aef1f5ebcf442eef24a5f18c87ac92c14ef6a79852dd9472dc21b590ccb6",
+          "after_sha256": "9149fc08964baad69612dcfdd6358385a11d886d6fd216e058fe94b2fb97c349",
+          "reason": "Add Primary Writing and Advanced Writing courses and chooser entry points; preserve existing course definitions, lesson data and storage formats."
+        },
+        {
+          "before_sha256": "9149fc08964baad69612dcfdd6358385a11d886d6fd216e058fe94b2fb97c349",
+          "after_sha256": "d0f90dc035bd3a3b1f85b8b6e42aca5d079068ce28019cac274bce58f08ca8dc",
+          "reason": "Register the complete Adjectives Learn course and refresh the three-card writing chooser; preserve all existing course definitions, lesson data and progress formats."
+        }
+      ]
     },
     "dictionary/templates/learn/index.html": {
       "before_sha256": "3051510a6e500c3272cb67b14a53b1a0530146b120a2f4e9633963c94cf8a3dc",
-      "after_sha256": "db67c82e150b8fdb2d4a908fec7daa07f3e5f7d1a069070739a3f59ece723350",
+      "after_sha256": "402ad94ab6a0a291ae4d8dbf51101ab20f918322921d07f96f6746a416e12b3c",
       "reason": "Make the chooser introduction include all available courses.",
       "updates": [
         {
@@ -6255,6 +6267,16 @@
           "before_sha256": "417f2006fe412c5eb873ecd8b5944d1c126ca10798f4602f804ab28b6495fda9",
           "after_sha256": "db67c82e150b8fdb2d4a908fec7daa07f3e5f7d1a069070739a3f59ece723350",
           "reason": "User-requested matching typography for the Learn chooser and Word library; load the shared page-scoped stylesheet."
+        },
+        {
+          "before_sha256": "db67c82e150b8fdb2d4a908fec7daa07f3e5f7d1a069070739a3f59ece723350",
+          "after_sha256": "d9189e862220712d18f2eeae851ba80586ba82ecd5304632694349f2fe50758b",
+          "reason": "Add Primary Writing and Advanced Writing courses and chooser entry points; preserve existing course definitions, lesson data and storage formats."
+        },
+        {
+          "before_sha256": "d9189e862220712d18f2eeae851ba80586ba82ecd5304632694349f2fe50758b",
+          "after_sha256": "402ad94ab6a0a291ae4d8dbf51101ab20f918322921d07f96f6746a416e12b3c",
+          "reason": "Register the complete Adjectives Learn course and refresh the three-card writing chooser; preserve all existing course definitions, lesson data and progress formats."
         }
       ]
     }
@@ -7298,6 +7320,60 @@
         }
       ],
       "shared_stylesheet": "static/css/vocabulary-directory.css"
+    },
+    {
+      "date": "2026-12-13",
+      "scope": "Repair PythonAnywhere startup after the private config was removed from Git; retain legacy keys and allow ordinary pages to start without an optional Google API key. Lesson content and storage are unchanged.",
+      "files": [
+        {
+          "path": "dictionary/views.py",
+          "before_sha256": "94ca848c69fc9d66f44cae0f1c6eb1f4a601e4d65ed4c2b5977abd85cf65008a",
+          "after_sha256": "c7674c0dcd5878836ba7ad2a3e0c8baa728c738030ef72f99290abff31a9123b",
+          "reason": "Import KEY through the optional config loader rather than requiring the ignored dictionary.config module."
+        }
+      ],
+      "new_module": "dictionary/api_config.py"
+    },
+    {
+      "date": "2026-12-14",
+      "scope": "Add two writing collections with five entries per exercise; old learning engines and saved progress remain unchanged.",
+      "files": [
+        {
+          "path": "dictionary/courses.py",
+          "before_sha256": "2633aef1f5ebcf442eef24a5f18c87ac92c14ef6a79852dd9472dc21b590ccb6",
+          "after_sha256": "9149fc08964baad69612dcfdd6358385a11d886d6fd216e058fe94b2fb97c349",
+          "reason": "Add Primary Writing and Advanced Writing courses and chooser entry points; preserve existing course definitions, lesson data and storage formats."
+        },
+        {
+          "path": "dictionary/learning.py",
+          "before_sha256": "6dbf768d4cec57fdf5810e147c9e3df5169224c421b231e02562e4eff4651704",
+          "after_sha256": "366ce6113c96cd186193a517b082e14ee6cf92df8efd79b70d31bec0e8e85246",
+          "reason": "Add Primary Writing and Advanced Writing courses and chooser entry points; preserve existing course definitions, lesson data and storage formats."
+        },
+        {
+          "path": "dictionary/templates/learn/index.html",
+          "before_sha256": "db67c82e150b8fdb2d4a908fec7daa07f3e5f7d1a069070739a3f59ece723350",
+          "after_sha256": "d9189e862220712d18f2eeae851ba80586ba82ecd5304632694349f2fe50758b",
+          "reason": "Add Primary Writing and Advanced Writing courses and chooser entry points; preserve existing course definitions, lesson data and storage formats."
+        }
+      ]
+    },
+    {
+      "scope": "Publish all 1150 adjective collection entries as 230 five-word exercises and 46 review sets.",
+      "files": [
+        {
+          "path": "dictionary/courses.py",
+          "before_sha256": "9149fc08964baad69612dcfdd6358385a11d886d6fd216e058fe94b2fb97c349",
+          "after_sha256": "d0f90dc035bd3a3b1f85b8b6e42aca5d079068ce28019cac274bce58f08ca8dc",
+          "reason": "Register the complete Adjectives Learn course and refresh the three-card writing chooser; preserve all existing course definitions, lesson data and progress formats."
+        },
+        {
+          "path": "dictionary/templates/learn/index.html",
+          "before_sha256": "d9189e862220712d18f2eeae851ba80586ba82ecd5304632694349f2fe50758b",
+          "after_sha256": "402ad94ab6a0a291ae4d8dbf51101ab20f918322921d07f96f6746a416e12b3c",
+          "reason": "Register the complete Adjectives Learn course and refresh the three-card writing chooser; preserve all existing course definitions, lesson data and progress formats."
+        }
+      ]
     }
   ]
 }

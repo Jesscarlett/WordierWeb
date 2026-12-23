@@ -13,6 +13,8 @@ The two destinations have different purposes:
 - **Learn:** a course chooser leading to the 100-lesson Elementary course, 120-lesson Junior course and all 140 Stage 2 lessons across 28 sets. Reviews and saved progress stay separate for each course.
 - **Word library:** reference collections for browsing, plus optional older practice activities.
 
+Learn also has Primary Writing and Advanced Writing courses, with 100 and 120 five-word exercises respectively. They reuse the existing writing collections and keep separate course progress, mixed reviews and backups. The reference cards and original writing-page addresses remain available, with new links into Learn. See [the writing-course report](writing-courses.md) for source repetitions, corrections and coverage.
+
 The course's All courses link returns to the chooser; its Browse all 500 words link still opens the Elementary catalogue. The chooser links to Word Library. Lesson content, IDs, revisions, answer keys and progress storage are unchanged. The shared-course implementation and Junior audit are documented in [Shared courses](shared-courses.md).
 
 ## First consolidation implemented
@@ -34,7 +36,7 @@ Reading, writing tools, other games, bookshop and app promotions keep their exis
 | Random primary and senior word pages | Candidate for merging into optional practice within the library. | The two views share a random-word presentation pattern and both load junior and senior pools. Those pools are separate from the Elementary lesson source; presentation overlap does not prove their content is redundant. Keep source data until an overlap and coverage audit is done. |
 | 600 Junior and 700 Stage 2 collections | Keep in the library. | Both now have complete guided Learn courses. Their word collections remain useful for reference and keep their existing addresses. |
 | Primary Writing 500 and Advanced Writing 600 | Keep as writing collections. | Descriptive and persuasive writing have a different purpose from the Elementary course. Do not equate Primary Writing 500 with Elementary 500. |
-| 1000 Adjectives | Keep as a reference collection. | It supports descriptive writing; overlap should be measured before reducing its entries. |
+| 1000 Adjectives | Keep as a reference collection with a full Learn course. | Its actual 1,150 descriptive entries now have 230 five-word exercises and 46 mixed-review sets. Reference URLs and source IDs remain intact. See [coverage and audit](adjective-course.md). |
 | Alphabets and First Words | Keep in an early-learning role. | They serve learners before the Elementary reading and question flow. |
 
 ## Recommended next code change

@@ -1,0 +1,14 @@
+<article class="feature-card">
+  <span class="feature-icon"><i class="fa {% if course.learning_group == 'writing' %}fa-pencil{% elif course.ready %}fa-leaf{% else %}fa-book{% endif %}" aria-hidden="true"></i></span>
+  <span class="learn-tag">{% if course.planned_lesson_count > course.lesson_count and course.ready %}{{ course.sets|length }} set{{ course.sets|length|pluralize }} available{% elif course.ready %}Ready to learn{% elif course.status == 'preparing' %}In preparation{% else %}Planned{% endif %}</span>
+  {% if course.learning_group == 'writing' %}<h3>{{ course.label }}</h3>{% else %}<h2>{{ course.label }}</h2>{% endif %}
+  <p>{{ course.description }}</p>
+  {% if course.ready %}
+  <p>{{ course.word_count }} {{ course.word_unit|default:'words' }} &middot; {{ course.lesson_count }} short lessons &middot; {{ course.sets|length }} set{{ course.sets|length|pluralize }}</p>
+  {% if course.planned_lesson_count > course.lesson_count %}<p>{{ course.lesson_count }} of {{ course.planned_lesson_count }} planned lessons available.</p>{% endif %}
+  <div class="learn-actions"><a class="btn btn-primary" href="{{ course.url }}">Open {{ course.label }} lessons</a></div>
+  {% else %}
+  <p>{{ course.source_word_count }} words in the existing collection. Guided lessons are not available yet.</p>
+  <div class="learn-actions"><a class="btn btn-secondary" href="{{ course.url }}">About {{ course.label }}</a></div>
+  {% endif %}
+</article>

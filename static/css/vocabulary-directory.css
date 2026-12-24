@@ -28,7 +28,8 @@
   letter-spacing: -.025em;
 }
 
-.vocabulary-directory .word-library-heading h2 {
+.vocabulary-directory .word-library-heading h2,
+.vocabulary-directory .learn-writing-heading h2 {
   margin: .85rem 0 .75rem;
   color: var(--ink);
   font-family: var(--directory-heading-font);
@@ -41,6 +42,7 @@
 .vocabulary-directory .feature-card p,
 .vocabulary-directory .inner-highlight p,
 .vocabulary-directory .word-library-heading > p,
+.vocabulary-directory .learn-writing-heading > p,
 .vocabulary-directory .word-library-extras p {
   color: var(--muted);
   font-size: 1rem;
@@ -51,4 +53,12 @@
 .vocabulary-directory .btn,
 .vocabulary-directory .word-library-extras summary {
   font-family: var(--directory-body-font);
+}
+
+.vocabulary-directory .learn-writing-heading { margin-bottom: 1.5rem; }
+.vocabulary-directory .learn-writing-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.vocabulary-directory .word-library-writing { margin: 1.5rem 0; }
+
+@media (max-width: 900px) {
+  .vocabulary-directory .learn-writing-choices { grid-template-columns: 1fr; }
 }

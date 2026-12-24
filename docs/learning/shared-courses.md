@@ -10,9 +10,15 @@ flowchart TD
     Hub --> Elementary[Elementary: 100 published lessons]
     Hub --> Junior[Junior: 120 published lessons]
     Hub --> Stage2[Stage 2: 140 published lessons]
+    Hub --> PrimaryWriting[Primary Writing: 100 published lessons]
+    Hub --> AdvancedWriting[Advanced Writing: 120 published lessons]
+    Hub --> Adjectives[Adjectives: 230 published lessons]
     Elementary --> Shared[Shared lesson, mixed review and tricky-word engines]
     Junior --> Shared
     Stage2 --> Shared
+    PrimaryWriting --> Shared
+    AdvancedWriting --> Shared
+    Adjectives --> Shared
     Shared --> Progress[Progress and backups scoped to the selected course]
     Junior --> JuniorList[Existing Junior word collection]
     Stage2 --> StageList[Existing Stage 2 word collection]
@@ -24,6 +30,9 @@ flowchart TD
 | `/learn/elementary/` | Existing course and saved places, with all 100 lessons. |
 | `/learn/junior/` | Full Junior course: 120 lessons, 600 words, 24 searchable sets. |
 | `/learn/stage-2/` | Full Stage 2 course: 700 words, 140 lessons and 28 searchable sets. |
+| `/learn/primary-writing/` | 500 source entries in 100 five-word exercises and 20 sets, split into descriptive and persuasive writing. |
+| `/learn/advanced-writing/` | 600 source entries in 120 five-word exercises and 24 sets, split into descriptive and persuasive writing. |
+| `/learn/adjectives/` | All 1,150 descriptive entries from the historical 1000 Adjectives collection: 230 exercises and 46 sets. See [coverage and audit](adjective-course.md). |
 | `/learn/<course>/lessons/<lesson>/` | Shared player, available only when that course has published lessons. |
 | `/learn/<course>/sets/<set>/review/` | Shared mixed review for the selected course and set. |
 | `/learn/<course>/review/` | Selected course's tricky-word list. |

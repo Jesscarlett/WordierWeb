@@ -9,7 +9,7 @@ from django.http import JsonResponse
 import google.generativeai as genai
 import markdown
 from django.utils.safestring import mark_safe
-from .config import KEY
+from .api_config import KEY
 from .elementary import get_elementary_catalog, fh_word_dict, fh_dict, fh_word_dict1
 
 

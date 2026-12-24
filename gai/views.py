@@ -4,7 +4,7 @@ from rest_framework import status
 import google.generativeai as ggai
 import markdown
 from django.utils.safestring import mark_safe
-from dictionary.config import KEY
+from dictionary.api_config import KEY
 from .serializers import ChatRequestSerializer, ChatResponseSerializer
 
 

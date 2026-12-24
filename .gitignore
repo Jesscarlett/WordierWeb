@@ -20,6 +20,8 @@ dictionary/config.py
 /Scripts/*
 !/Scripts/audit_*.py
 !/Scripts/test_audit_*.py
+!/Scripts/build_writing_courses.py
+!/Scripts/build_adjective_course.py
 
 # Generated Python and test output
 __pycache__/

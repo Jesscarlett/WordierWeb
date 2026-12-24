@@ -5,7 +5,7 @@
 {% block meta_description %}Start Elementary vocabulary lessons or browse Wordier's word collections for everyday language, reading and writing.{% endblock %}
 
 {% block extra_head %}
-<link rel="stylesheet" href="{% static 'css/vocabulary-directory.css' %}?v=1">
+<link rel="stylesheet" href="{% static 'css/vocabulary-directory.css' %}?v=3">
 <style>
   .word-library-heading { margin-bottom: 1.25rem; }
   .word-library-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -80,7 +80,7 @@
       <a class="feature-card" href="{% url 'onethousandadj' %}">
         <span class="feature-icon"><i class="fa fa-paint-brush" aria-hidden="true"></i></span>
         <h3>1000 Adjectives</h3>
-        <p>Browse describing words with meanings and examples.</p>
+        <p>Browse the full collection of 1,150 descriptive entries with meanings and examples.</p>
       </a>
       <a class="feature-card" href="{% url 'alpha' %}">
         <span class="feature-icon"><i class="fa fa-font" aria-hidden="true"></i></span>
@@ -93,6 +93,16 @@
         <p>Discover simple words for younger learners.</p>
       </a>
     </div>
+
+    <aside class="inner-highlight word-library-writing" aria-labelledby="writing-practice-heading">
+      <h2 id="writing-practice-heading">Practise your writing vocabulary.</h2>
+      <p>Learn five descriptive or persuasive words at a time, with questions, feedback and saved progress.</p>
+      <div class="btn-row inner-actions">
+        <a class="btn btn-primary" href="{% url 'learn_course' course_id='primary-writing' %}">Primary Writing lessons</a>
+        <a class="btn btn-secondary" href="{% url 'learn_course' course_id='advanced-writing' %}">Advanced Writing lessons</a>
+        <a class="btn btn-secondary" href="{% url 'learn_course' course_id='adjectives' %}">Adjectives lessons</a>
+      </div>
+    </aside>
 
     <details class="inner-content-panel word-library-extras">
       <summary>More word practice</summary>

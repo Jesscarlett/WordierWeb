@@ -9,10 +9,10 @@
   <section class="inner-hero learn-hero">
     <div class="site-shell learn-hero-content">
       <a class="learn-back" href="{% url 'learn_home' %}"><i class="fa fa-arrow-left" aria-hidden="true"></i> All courses</a>
-      <span class="eyebrow">Everyday Vocabulary / {{ course.label }}</span>
+      <span class="eyebrow">{% if course.learning_group == 'writing' %}Writing Vocabulary{% else %}Everyday Vocabulary{% endif %} / {{ course.label }}</span>
       <h1 class="inner-title">{% for line in course.headline %}{{ line }}{% if not forloop.last %}<br>{% endif %}{% endfor %}</h1>
       <p class="inner-copy">{{ course.introduction }}</p>
-      <p class="learn-course-meta">{{ course.lesson_count }} short lessons <span aria-hidden="true">&middot;</span> {{ course.word_count }} everyday words</p>
+      <p class="learn-course-meta">{{ course.lesson_count }} short lessons <span aria-hidden="true">&middot;</span> {{ course.word_count }} {{ course.word_summary|default:'everyday words' }}</p>
       {% if course.planned_lesson_count > course.lesson_count %}
       <p class="learn-course-meta">{{ course.lesson_count }} of {{ course.planned_lesson_count }} planned lessons are available now. More lessons will be added in complete sets.</p>
       {% endif %}

@@ -92,7 +92,10 @@ def _lesson_context(lesson, following=None):
 
 def learn_home(request):
     cards = [_course_context(get_course(course_id)) for course_id in COURSE_REGISTRY]
-    return render(request, 'learn/index.html', {'courses': cards})
+    return render(request, 'learn/index.html', {
+        'courses': [course for course in cards if course.get('learning_group') != 'writing'],
+        'writing_courses': [course for course in cards if course.get('learning_group') == 'writing'],
+    })
 
 
 def course_page(request, course_id):

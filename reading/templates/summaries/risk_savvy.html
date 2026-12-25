@@ -1,0 +1,150 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}Risk Savvy by Gerd Gigerenzer — Book Summary | Wordier{% endblock %}
+{% block meta_description %}Explore Risk Savvy by Gerd Gigerenzer: risk and uncertainty, relative and absolute changes, natural frequencies, base rates, and practical rules for informed decisions.{% endblock %}
+{% block og_title %}Risk Savvy — Gerd Gigerenzer | Wordier{% endblock %}
+{% block og_description %}A detailed guide to risk literacy, with original numerical examples, a frequency table, questions for assessing claims, and related Wordier books.{% endblock %}
+
+{% block content %}
+
+{% include 'includes/header.html' %}
+
+<!-- Summary Section -->
+<div class="w3-row-padding" style="margin-top:30px; padding-left: 24px; padding-right: 24px;">
+  <div class="content">
+    <p class="w3-xlarge"><strong>Day 417: Risk Savvy by Gerd Gigerenzer</strong></p>
+    <audio controls preload="none" aria-label="Audio summary of Risk Savvy">
+      <source src="{% static 'risk_savvy.mp3' %}" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <p class="w3-large"><strong>Introduction</strong></p>
+    <p><em>Risk Savvy: How to Make Good Decisions</em> by Gerd Gigerenzer examines how people understand uncertainty and the numerical information used to describe it. The book argues for risk literacy: practical skills for interpreting claims, asking useful questions, and taking an informed part in decisions.</p>
+    <p>Gigerenzer gives particular attention to the format of information and the fit between a decision method and its environment. His discussion includes natural frequencies, simple rules, experienced judgement, and the limits of prediction.</p>
+    <p>The numerical examples below are fictional teaching exercises. The publishing and learning scenarios are original applications, rather than reproductions of the book's case studies.</p>
+
+    <p class="w3-large"><strong>Risk Literacy Is a Skill You Can Practise</strong></p>
+    <p>A risk claim can sound precise while leaving its meaning unclear. Understanding it requires attention to what is being counted, which group is involved, and the conditions under which the estimate applies.</p>
+    <p>Imagine a service claiming that most readers prefer its summaries. Ask which readers were surveyed, what alternatives they considered, and how preference was measured. The answers help establish what the claim supports.</p>
+    <p>For an everyday exercise, choose one numerical claim and explain it in ordinary language. Identify the group, outcome, timeframe, and comparison. Mark any missing information as a question to investigate.</p>
+
+    <p class="w3-large"><strong>Distinguish Risk from Uncertainty</strong></p>
+    <p>Gigerenzer uses risk for situations in which the relevant possibilities, consequences, and probabilities are known. Uncertainty involves gaps in that knowledge. Many everyday decisions contain a mixture of calculable elements and unresolved possibilities.</p>
+    <p>Suppose you are planning a new reading event. Earlier attendance gives you a starting point, but the topic, audience, and competing commitments may differ. A previous percentage does not settle how the new situation will develop.</p>
+    <p>As an original application, separate what you can establish from what you must judge. Record the venue capacity and confirmed replies, then list assumptions about additional attendance. Review those assumptions as new information arrives.</p>
+
+    <p class="w3-large"><strong>Find the Reference Group and Timeframe</strong></p>
+    <p>A probability needs an interpretation. Ask what event the number describes, which cases it refers to, and over what period. A percentage on its own may leave these questions open.</p>
+    <p>For example, a statement that thirty percent of readers return could refer to everyone who opened a page, people who completed a survey, or a particular group of subscribers. Returning once within a year differs from returning each week.</p>
+    <p>Before comparing two figures, check that their definitions and periods match. If they do not, explain the difference and identify the comparison the decision actually needs.</p>
+
+    <p class="w3-large"><strong>Relative and Absolute Changes Tell Different Parts of the Story</strong></p>
+    <p>Relative change describes a difference in relation to the starting level. Absolute change describes the difference between the levels themselves. Both can be correct while creating different impressions.</p>
+    <p>Consider this fictional comparison: four entries per thousand need correction under one process, while two per thousand need correction under another.</p>
+    <ul>
+      <li><strong>Starting level:</strong> 4 out of 1,000, or 0.4%.</li>
+      <li><strong>Ending level:</strong> 2 out of 1,000, or 0.2%.</li>
+      <li><strong>Absolute difference:</strong> 2 fewer entries per 1,000, or 0.2 percentage points.</li>
+      <li><strong>Relative reduction:</strong> 2 divided by the original 4, or 50%.</li>
+    </ul>
+    <p>To assess the practical value, ask what a correction costs, how serious the error is, and what the alternative process requires. Also examine how the groups were compared before attributing the difference to the process.</p>
+
+    <p class="w3-large"><strong>Natural Frequencies: Follow the Cases</strong></p>
+    <p>Gigerenzer emphasises natural frequencies as a way to make relationships between groups easier to follow. Begin with a group and keep track of how many cases fall into each relevant category.</p>
+    <p>This is especially useful when percentages refer to different starting groups. A statement about how often a checker detects actual errors answers a different question from how often a flagged entry genuinely contains an error.</p>
+    <p>As an original exercise, draw the groups or put their counts in a table. Label every number with what it counts. Check which group belongs in the denominator of the question you are answering.</p>
+
+    <p class="w3-large"><strong>A Frequency Example: What Does a Flag Mean?</strong></p>
+    <p>Imagine a fictional proofreading checker assessing 1,000 entries. Exactly 100 contain an error and 900 do not. The checker flags 80 of the 100 erroneous entries and also flags 90 of the 900 correct entries.</p>
+    <div class="w3-responsive">
+      <table class="w3-table w3-bordered">
+        <caption>Fictional proofreading example: counts from one group of 1,000 entries</caption>
+        <thead>
+          <tr><th scope="col">Checker result</th><th scope="col">Contains an error</th><th scope="col">No error</th><th scope="col">Total</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Flagged</th><td>80</td><td>90</td><td>170</td></tr>
+          <tr><th scope="row">Not flagged</th><td>20</td><td>810</td><td>830</td></tr>
+          <tr><th scope="row">All entries</th><td>100</td><td>900</td><td>1,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Among the 170 flagged entries, 80 contain an error. The proportion is 80 divided by 170, approximately 47.1%. Detecting 80% of actual errors is therefore different from an 80% chance that a flagged entry contains an error.</p>
+    <p>The table also shows missed errors and false alarms. Each matters to the decision about how the checker will be used.</p>
+
+    <p class="w3-large"><strong>Keep Base Rates in the Explanation</strong></p>
+    <p>The base rate describes how common the condition of interest is in the relevant group. It helps explain why the meaning of a signal depends on the population in which it occurs.</p>
+    <p>In the fictional example, correct entries greatly outnumber erroneous ones. Flagging a fraction of that larger group produces enough false alarms to affect the composition of all flagged entries.</p>
+    <p>For an original review question, ask whether a tool's reported performance comes from entries like yours. Check what counts as an error, how common those errors were, and whether the same definitions apply to the work you intend to review.</p>
+
+    <p class="w3-large"><strong>Simple Rules Can Be Useful</strong></p>
+    <p>Gigerenzer argues that simple heuristics can work effectively when they fit the environment. Adding information or complexity does not automatically improve a decision, particularly when the future differs from the data used to build a prediction.</p>
+    <p>For a publishing workflow, an original rule might be to send flagged claims for a source check before changing them. The rule defines a next action while leaving room for judgement about the evidence.</p>
+    <p>Try the rule on a manageable set of work. Ask which important problems it finds, what it misses, and how much review effort it creates. Revise the rule when the experience reveals a weakness.</p>
+
+    <p class="w3-large"><strong>Match the Method to the Situation</strong></p>
+    <p>The book's discussion of heuristics asks when a method works and why. An effective approach in one setting may fit another poorly. The relevant question concerns the relationship between the tool, available information, and decision.</p>
+    <p>Imagine using last year's attendance to plan a meeting after the group has changed substantially. A detailed calculation may conceal an uncertain assumption about the new audience.</p>
+    <p>As an original exercise, identify what would need to remain stable for the comparison to help. Then check those conditions. Use a small trial, direct questions, or a revisable plan where important uncertainty remains.</p>
+
+    <p class="w3-large"><strong>Experienced Intuition and Relevant Feedback</strong></p>
+    <p>Gigerenzer takes intuitive expertise seriously, including knowledge developed through experience. A useful review asks what experience supports a judgement and how that judgement has encountered feedback.</p>
+    <p>For example, an experienced editor may notice a passage likely to confuse readers. Ask which feature prompted the concern, then compare it with what readers report.</p>
+    <p>Confidence or familiarity alone leaves the quality of the judgement unresolved. Consider whether the person has relevant experience, whether earlier assessments were checked, and whether this task resembles the work they know.</p>
+
+    <p class="w3-large"><strong>Ask Experts Questions You Can Understand</strong></p>
+    <p>Risk literacy supports an active conversation with expertise. Ask for a clear explanation of the number, the assumptions behind it, and the alternatives that matter to your choice.</p>
+    <ul>
+      <li><strong>Meaning:</strong> What does the estimate count, and for which group?</li>
+      <li><strong>Scale:</strong> What are the starting and ending levels?</li>
+      <li><strong>Evidence:</strong> How was the estimate produced, and does it fit this situation?</li>
+      <li><strong>Uncertainty:</strong> Which assumptions or possible developments remain unresolved?</li>
+      <li><strong>Trade-offs:</strong> What effort, drawbacks, or alternatives belong in the comparison?</li>
+    </ul>
+    <p>These original questions help make advice discussable. If an answer remains unclear, ask for counts, an example, or a description of what would change the assessment.</p>
+    <p>If you are preparing an explanation for others, ask a reader to restate the numerical claim in their own words. Check which group they think the percentage describes and whether they can identify the comparison. Revise any wording that leaves those relationships unclear.</p>
+
+    <p class="w3-large"><strong>A Worked Example: Choosing a Proofreading Workflow</strong></p>
+    <p>Imagine deciding whether to add the fictional checker to a publishing process. Its claim about detecting errors attracts attention, but the decision needs a fuller comparison.</p>
+    <ol>
+      <li><strong>Define the purpose:</strong> Identify the errors the team most needs to catch.</li>
+      <li><strong>Inspect the groups:</strong> Separate actual errors, correct entries, flags, and missed errors.</li>
+      <li><strong>Check the fit:</strong> Ask whether the example resembles the team's content and definitions.</li>
+      <li><strong>Specify a rule:</strong> Decide how a flag will lead to review rather than an automatic verdict.</li>
+      <li><strong>Try a limited batch:</strong> Compare relevant errors found and the review effort required.</li>
+      <li><strong>Review the choice:</strong> Adjust the process using the observations and remaining uncertainty.</li>
+    </ol>
+    <p>The useful result is a clearer account of what the tool contributes and what people still need to check. Keep those responsibilities visible in the workflow.</p>
+
+    <p class="w3-large"><strong>Key Study Points</strong></p>
+    <ul>
+      <li><strong>Identify uncertainty:</strong> State what is known and what remains an assumption.</li>
+      <li><strong>Find the reference group:</strong> Ask what a percentage refers to and over which period.</li>
+      <li><strong>Compare scales:</strong> Examine absolute levels alongside relative changes.</li>
+      <li><strong>Follow the counts:</strong> Make the relationships between groups visible.</li>
+      <li><strong>Include base rates:</strong> Consider how common the condition is in the relevant population.</li>
+      <li><strong>Check the fit:</strong> Evaluate a simple rule or complex model in its actual setting.</li>
+      <li><strong>Make advice understandable:</strong> Ask for evidence, alternatives, and a clear explanation.</li>
+    </ul>
+
+    <p class="w3-large"><strong>Real-Life Application: Examine One Numerical Claim</strong></p>
+    <p>Choose a claim you encounter this week. Identify the outcome, reference group, timeframe, and comparison. Rewrite it using counts where the information allows.</p>
+    <p>List what the claim helps you decide and what it leaves unanswered. Seek one useful clarification, then explain whether it changes your assessment. Keep the conclusion proportionate to the evidence.</p>
+
+    <p class="w3-large"><strong>Conclusion</strong></p>
+    <p><em>Risk Savvy</em> encourages a practical understanding of numbers, uncertainty, and the methods used to make choices. Its value lies in making information clearer and asking whether a decision tool fits the situation.</p>
+    <p>Find the groups behind the figures, compare the alternatives, and make your assumptions explicit. Those habits give your next decision a more understandable basis.</p>
+
+    <p class="w3-large"><strong>Further reading</strong></p>
+    <ul>
+      <li><a href="{% url 'summary_book' book_name='thinking_in_bets' %}">Thinking in Bets by Annie Duke</a> — A companion on expressing uncertainty, examining beliefs, and learning from the reasoning behind outcomes.</li>
+      <li><a href="{% url 'summary_book' book_name='super_thinking' %}">Super Thinking by Gabriel Weinberg and Lauren McCann</a> — A related guide to mental models for evidence, assumptions, trade-offs, and complex situations.</li>
+    </ul>
+  </div>
+</div>
+
+{% include 'includes/banner1.html' %}
+
+{% endblock %}

@@ -1,0 +1,139 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}The Design of Everyday Things by Don Norman — Book Summary | Wordier{% endblock %}
+{% block meta_description %}Explore The Design of Everyday Things by Don Norman: discoverability, affordances, signifiers, mapping, feedback, conceptual models, constraints, and human-centred design.{% endblock %}
+{% block og_title %}The Design of Everyday Things — Don Norman | Wordier{% endblock %}
+{% block og_description %}A detailed guide to understandable interactions and designing for error, with original examples from a fictional reading app and practical observation exercises.{% endblock %}
+
+{% block content %}
+
+{% include 'includes/header.html' %}
+
+<!-- Summary Section -->
+<div class="w3-row-padding" style="margin-top:30px; padding-left: 24px; padding-right: 24px;">
+  <div class="content">
+    <p class="w3-xlarge"><strong>Day 442: The Design of Everyday Things by Don Norman</strong></p>
+    <audio controls preload="none" aria-label="Audio summary of The Design of Everyday Things">
+      <source src="{% static 'the_design_of_everyday_things.mp3' %}" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <p class="w3-large"><strong>Introduction</strong></p>
+    <p><em>The Design of Everyday Things</em> by Don Norman examines how products and services help people understand what they can do and what happens when they act. This guide draws on the revised and expanded edition.</p>
+    <p>Norman connects everyday confusion with discoverability, feedback, conceptual models, and the conditions in which people use a design. He also explores error, learning, and a human-centred process for improving interactions.</p>
+    <p>The examples below are original applications, including a fictional reading app. They illustrate the principles without reproducing the book's product stories or describing features currently available on Wordier.</p>
+
+    <p class="w3-large"><strong>Start with the Person's Goal</strong></p>
+    <p>A useful design enquiry begins with what someone is trying to accomplish. Norman asks designers to investigate the relationship between that purpose, the available actions, and the information people encounter.</p>
+    <p>Imagine trying to save a note about a book. You choose a control that seems relevant, but the screen gives no clear response. The uncertainty concerns both what the control does and whether the note now exists.</p>
+    <p>For an original reflection, describe the task without naming a proposed feature. “Keep this observation so I can find it later” gives you a purpose against which to examine several possible designs.</p>
+
+    <p class="w3-large"><strong>Discoverability: Make Actions Findable</strong></p>
+    <p>Discoverability concerns whether people can work out what actions are possible and how to begin. A feature may exist while remaining difficult to locate or interpret.</p>
+    <p>In the fictional reading app, an action labelled “Save note” gives a clearer starting point than an unexplained symbol whose purpose a newcomer must guess.</p>
+    <p>Ask someone to attempt the task and observe where they look. Do they find the action, hesitate between controls, or leave the screen? Use the observation to identify the difficulty before choosing a revision.</p>
+    <p>More visible controls are not always the answer. Consider which actions matter at this moment and how their wording and arrangement support the person's goal.</p>
+
+    <p class="w3-large"><strong>Affordances and Signifiers</strong></p>
+    <p>An affordance concerns an action made possible by the relationship between an actor and an object or environment. A signifier is a perceivable clue that communicates where or how to act.</p>
+    <p>For an original physical example, a shelf can support books that a person can place on it. A label reading “Returns” communicates the shelf's intended use. The physical possibility and the message play different roles.</p>
+    <p>In a screen-based interaction, inspect the signals around an action: the label, appearance, position, and surrounding explanation. Ask what someone can reasonably infer from them.</p>
+    <p>Do not assume that making something look interactive establishes that it works as expected. Check the actual behaviour and whether the clues describe it accurately.</p>
+
+    <p class="w3-large"><strong>Mapping: Connect Controls with Effects</strong></p>
+    <p>Mapping concerns the relationship between controls and the results they produce. A clear arrangement helps someone predict which part of a situation their action will change.</p>
+    <p>Imagine filters for author, topic, and reading length. Each control should make its scope understandable. Keeping a chosen filter visible helps connect the selection with the resulting list.</p>
+    <p>For an original exercise, ask a reader to predict the effect before using a control. Compare the prediction with the outcome. A mismatch identifies something to investigate in the wording, arrangement, or behaviour.</p>
+
+    <p class="w3-large"><strong>Feedback: Show What Happened</strong></p>
+    <p>Feedback provides information about the result or current state of an action. It helps people understand whether to continue, wait, try again, or correct something.</p>
+    <p>For the fictional note-saving task, distinguish saving, successful completion, and failure. A saved state should reflect an actual completed operation. If the operation fails, explain what happened and provide a useful next step.</p>
+    <p>Review the amount and timing of feedback. Too little leaves the person uncertain; unnecessary interruption can make a routine action cumbersome. Ask which information the person needs at this stage of the task.</p>
+
+    <p class="w3-large"><strong>Conceptual Models: Explain How It Works</strong></p>
+    <p>A conceptual model gives someone a usable understanding of a product. They infer it from the information and behaviour they encounter, which may differ from what the designer intended.</p>
+    <p>Suppose a reading list appears to be a collection of references to books. A person may expect removing a book to change the list while leaving their separate notes intact.</p>
+    <p>If the product behaves differently, that relationship needs to be clear before the action. Inspect the labels, explanation, and available recovery. Ask someone what they expect, then compare that model with the actual design.</p>
+    <p>The goal is an explanation suited to use. A person can understand the relevant relationship without learning every technical detail behind it.</p>
+
+    <p class="w3-large"><strong>The Gulfs of Execution and Evaluation</strong></p>
+    <p>Norman describes difficulties in moving from an intention to an action and in interpreting the result. These are the gulfs of execution and evaluation.</p>
+    <div class="w3-responsive">
+      <table class="w3-table w3-bordered">
+        <thead><tr><th scope="col">Gap</th><th scope="col">Original example</th><th scope="col">Question for review</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Execution</th><td>The reader wants to save a note but cannot identify the relevant action.</td><td>Are the available actions and their meaning clear?</td></tr>
+          <tr><th scope="row">Evaluation</th><td>The reader uses the action but cannot tell whether the note was saved.</td><td>Can they perceive and interpret the result?</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Follow a complete task through choosing, acting, and understanding the outcome. A clear control solves only part of the interaction if the result remains ambiguous.</p>
+
+    <p class="w3-large"><strong>Constraints: Make the Choices Understandable</strong></p>
+    <p>The book examines physical, cultural, semantic, and logical constraints. Constraints can limit possible actions or help people infer which action fits the situation.</p>
+    <p>For an original form example, explain required information beside the relevant field. If the person enters something that needs correction, identify the specific issue and preserve the rest of their work.</p>
+    <p>Ask whether the constraint helps with the task. A disabled control with no explanation may prevent an action while leaving the person unable to understand what is missing. Make the reason available where it is needed.</p>
+
+    <p class="w3-large"><strong>Knowledge in Memory and in the Surroundings</strong></p>
+    <p>Norman considers how people combine what they know with information available in the world. Labels, visible state, and consistent arrangements can reduce unnecessary reliance on memory.</p>
+    <p>Imagine returning to a catalogue after viewing a book description. Preserving the active filters and the earlier position helps the reader resume the activity.</p>
+    <p>For an original review, list the details someone must remember to complete a task. Which could remain visible instead? Keep the information relevant, so that the screen supports orientation without burying the next action.</p>
+
+    <p class="w3-large"><strong>Slips and Mistakes Need Different Responses</strong></p>
+    <p>The book distinguishes slips from mistakes. A slip can occur when the intention is appropriate but the action goes wrong. A mistake can involve a faulty plan or understanding.</p>
+    <p>Choosing a neighbouring control by accident is an example of a slip. Expecting “Remove” to have a different effect from the product's actual behaviour illustrates a possible misunderstanding.</p>
+    <p>Investigate the interaction before choosing a response. Clearer separation and an undo option may address one problem. Better wording or a clearer conceptual model may address another.</p>
+    <p>Consider the wider conditions too, including interruptions and competing demands. A repeated error is an opportunity to examine how the task and design fit together.</p>
+
+    <p class="w3-large"><strong>Design for Recovery</strong></p>
+    <p>Norman gives recovery an important place in designing for error. People need ways to notice a problem, understand its effects, and return to the task where possible.</p>
+    <p>For an original example, removing an item from a reading list could offer a clear undo action if the operation is reversible. The response should explain what changed and make the recovery practical.</p>
+    <p>Match interruptions and confirmations to consequences. Requiring confirmation for every ordinary action can add effort without resolving the source of confusion. Examine which actions need explanation, which need protection, and which can support easy reversal.</p>
+
+    <p class="w3-large"><strong>Human-Centred Design as an Iterative Process</strong></p>
+    <p>The book connects design principles with observing activities, generating ideas, prototyping, testing, and revising. A proposal improves when evidence about actual use changes the design.</p>
+    <p>Sketch a simple reading-list screen and ask someone to find a book, apply a filter, and return to the list. Observe what they attempt and where their expectations differ from the sketch.</p>
+    <p>Ask about a confusing moment after observing it. Revise one relevant part and try the task again. The prototype can remain simple while the question being tested is clear.</p>
+
+    <p class="w3-large"><strong>Solve the Right Problem</strong></p>
+    <p>Norman encourages designers to investigate the underlying activity before settling on a requested solution. An initial request may describe one interpretation of the difficulty.</p>
+    <p>Suppose someone asks for another search feature because they cannot locate a book. The difficulty might involve unclear categories, unfamiliar wording, or lost filter state.</p>
+    <p>For an original exercise, watch the task and state the problem in terms of what the person cannot accomplish. Compare several small responses against that problem. Choose what to test based on the observation rather than the attractiveness of a new feature.</p>
+
+    <p class="w3-large"><strong>Design in Practical and Business Conditions</strong></p>
+    <p>The revised edition examines the conditions in which products are developed, including competing requirements and the pressures surrounding new features. Useful design has to be delivered within those conditions.</p>
+    <p>Ask which task a proposed addition serves, what it changes for existing users, and what support it requires. More capability can be valuable while also introducing choices that need explanation.</p>
+    <p>For an original planning exercise, describe the benefit of one change and how you would check it. Keep attention on the quality of the resulting interaction and the resources needed to maintain it.</p>
+
+    <p class="w3-large"><strong>Key Study Points</strong></p>
+    <ul>
+      <li><strong>Begin with the goal:</strong> Describe what someone wants to accomplish.</li>
+      <li><strong>Distinguish possibility and signal:</strong> Affordances concern possible actions; signifiers communicate how to act.</li>
+      <li><strong>Connect actions and effects:</strong> Examine mapping and the resulting visible state.</li>
+      <li><strong>Explain the result:</strong> Provide feedback that matches what actually happened.</li>
+      <li><strong>Support a useful model:</strong> Make important relationships understandable.</li>
+      <li><strong>Investigate errors:</strong> Consider intention, action, understanding, and conditions.</li>
+      <li><strong>Observe and revise:</strong> Let evidence from use inform the next design.</li>
+    </ul>
+
+    <p class="w3-large"><strong>Real-Life Application: Review One Confusing Interaction</strong></p>
+    <p>Choose an ordinary interaction and state the goal. Record how you found the action, what you expected, and what feedback appeared. Identify whether the difficulty concerned execution, interpretation, or both.</p>
+    <p>Sketch one change that addresses the observed problem. Ask someone to attempt the same task and review what became clearer. Use the result to refine the proposal.</p>
+
+    <p class="w3-large"><strong>Conclusion</strong></p>
+    <p><em>The Design of Everyday Things</em> connects understandable interactions with discoverability, information, feedback, and support for error. Norman invites designers to examine the experience of the person using the product.</p>
+    <p>Make the next action clear, show its result, and provide a workable route back when something goes wrong. Observe the activity and keep learning from the people carrying it out.</p>
+
+    <p class="w3-large"><strong>Further reading</strong></p>
+    <ul>
+      <li><a href="{% url 'summary_book' book_name='thinking_in_systems' %}">Thinking in Systems by Donella H. Meadows</a> — A companion on feedback, information, recurring patterns, and changing the structures around an activity.</li>
+      <li><a href="{% url 'summary_book' book_name='the_friction_project' %}">The Friction Project by Robert I. Sutton and Huggy Rao</a> — A related exploration of obstacles, useful effort, and improving the processes people work within.</li>
+    </ul>
+  </div>
+</div>
+
+{% include 'includes/banner1.html' %}
+
+{% endblock %}

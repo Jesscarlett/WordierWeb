@@ -2,6 +2,62 @@
 
 {% load static %}
 
+{% block extra_head %}
+<style>
+    .daily-book-covers {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        align-items: end;
+        gap: 16px;
+        padding: 20px;
+        background: #fff;
+    }
+
+    .daily-book-covers a {
+        display: block;
+        border-radius: 3px;
+        transition: transform 0.18s ease;
+    }
+
+    .daily-book-covers a:hover {
+        transform: translateY(-3px);
+    }
+
+    .daily-book-covers a:focus-visible {
+        outline: 3px solid var(--brand-dark);
+        outline-offset: 5px;
+    }
+
+    .daily-book-covers img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 3;
+        object-fit: contain;
+    }
+
+    @media (max-width: 700px) {
+        .daily-book-covers {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+    }
+
+    @media (max-width: 420px) {
+        .daily-book-covers {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+            padding: 16px;
+        }
+
+        .daily-book-covers a:last-child {
+            grid-column: 1 / -1;
+            justify-self: center;
+            width: calc((100% - 16px) / 2);
+        }
+    }
+</style>
+{% endblock %}
+
 {% block content %}
 
 <!-- Header with full-height image -->
@@ -22,13 +78,29 @@
     <div class="content inner-content-panel book-index-card">
     <p class="w3-xlarge"><strong>Daily Book Picks<br></strong></p>
     <ul>
-        <li><a href="{% url 'the_body' %}">Day 96: The Body: A Guide for Occupants by Bill Bryson</a></li>
-        <li><a href="{% url 'the_lean_startup' %}">Day 32: The Lean Startup by Eric Ries</a></li>
-        <li><a href="{% url 'the_happiness_hypothesis' %}">Day 75: The Happiness Hypothesis by Jonathan Haidt</a></li>
-        <li><a href="{% url 'summary_book' book_name='future_self' %}">Day 323: Future Self by Hal Hershfield (2023)</a></li>
-        <li><a href="{% url 'summary_book' book_name='great_expectations' %}">Day 347: Great Expectations by Charles Dickens</a></li>
+        <li><a href="{% url 'summary_book' book_name='four_thousand_weeks' %}">Day 397: Four Thousand Weeks by Oliver Burkeman</a></li>
+        <li><a href="{% url 'summary_book' book_name='quiet' %}">Day 423: Quiet by Susan Cain</a></li>
+        <li><a href="{% url 'summary_book' book_name='invisible_women' %}">Day 444: Invisible Women by Caroline Criado Perez</a></li>
+        <li><a href="{% url 'summary_book' book_name='the_psychology_of_money' %}">Day 445: The Psychology of Money by Morgan Housel</a></li>
+        <li><a href="{% url 'summary_book' book_name='co_intelligence' %}">Day 448: Co-Intelligence by Ethan Mollick</a></li>
     </ul>
-    <img class="book-index-image" src="{% static 'daily-books1.png' %}" alt="Daily Book Picks">
+    <div class="book-index-image daily-book-covers" role="group" aria-label="Daily Book Picks covers">
+        <a href="{% url 'summary_book' book_name='four_thousand_weeks' %}" aria-label="Read the summary of Four Thousand Weeks by Oliver Burkeman">
+            <img src="{% static 'book-covers/four_thousand_weeks.jpg' %}" alt="Four Thousand Weeks by Oliver Burkeman book cover" width="327" height="500" loading="lazy" decoding="async">
+        </a>
+        <a href="{% url 'summary_book' book_name='quiet' %}" aria-label="Read the summary of Quiet by Susan Cain">
+            <img src="{% static 'book-covers/quiet.jpg' %}" alt="Quiet by Susan Cain book cover" width="296" height="450" loading="lazy" decoding="async">
+        </a>
+        <a href="{% url 'summary_book' book_name='invisible_women' %}" aria-label="Read the summary of Invisible Women by Caroline Criado Perez">
+            <img src="{% static 'book-covers/invisible_women.jpg' %}" alt="Invisible Women by Caroline Criado Perez book cover" width="920" height="1387" loading="lazy" decoding="async">
+        </a>
+        <a href="{% url 'summary_book' book_name='the_psychology_of_money' %}" aria-label="Read the summary of The Psychology of Money by Morgan Housel">
+            <img src="{% static 'book-covers/the_psychology_of_money.jpg' %}" alt="The Psychology of Money by Morgan Housel book cover" width="350" height="541" loading="lazy" decoding="async">
+        </a>
+        <a href="{% url 'summary_book' book_name='co_intelligence' %}" aria-label="Read the summary of Co-Intelligence by Ethan Mollick">
+            <img src="{% static 'book-covers/co_intelligence.jpg' %}" alt="Co-Intelligence by Ethan Mollick book cover" width="298" height="450" loading="lazy" decoding="async">
+        </a>
+    </div>
     </div>
 </div>
 

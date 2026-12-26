@@ -1,0 +1,117 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}Co-Intelligence by Ethan Mollick — Book Summary | Wordier{% endblock %}
+{% block meta_description %}Explore Co-Intelligence by Ethan Mollick: human–AI collaboration, four guiding principles, uneven capabilities, creativity, learning, and responsible judgement.{% endblock %}
+{% block og_title %}Co-Intelligence — Ethan Mollick | Wordier{% endblock %}
+{% block og_description %}A detailed guide to experimenting with AI at work and in education, including centaur and cyborg workflows, evaluating results, and preserving human purpose.{% endblock %}
+
+{% block content %}
+
+{% include 'includes/header.html' %}
+
+<!-- Summary Section -->
+<div class="w3-row-padding" style="margin-top:30px; padding-left: 24px; padding-right: 24px;">
+  <div class="content">
+    <p class="w3-xlarge"><strong>Day 448: Co-Intelligence by Ethan Mollick</strong></p>
+    <audio controls preload="none" aria-label="Audio summary of Co-Intelligence">
+      <source src="{% static 'co_intelligence.mp3' %}" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <p class="w3-large"><strong>Introduction</strong></p>
+    <p><em>Co-Intelligence: Living and Working with AI</em> by Ethan Mollick examines how people can think, create, learn, and work alongside generative artificial intelligence. First published in 2024, it combines practical experimentation with questions about responsibility and the changing organisation of human activity.</p>
+    <p>Mollick encourages readers to investigate AI through use rather than rely entirely on predictions about its future. The aim is to understand how particular combinations of people and technology perform. This guide explains the book's main principles and develops an original fictional example involving the design of a community workshop.</p>
+
+    <p class="w3-large"><strong>Collaboration as the Starting Question</strong></p>
+    <p>The book shifts attention from a simple contest between humans and machines towards the possibilities of working together. An AI system might contribute suggestions, drafts, critiques, or practice interactions, while a person supplies purpose, context, judgement, and accountability.</p>
+    <p>The combination should be examined as a process. A useful contribution at one stage does not establish that the whole outcome is good. Nor does one disappointing answer establish that the technology has no role in the activity.</p>
+    <p>This makes tasks an important unit of investigation. A job contains several activities with different demands. Understanding where AI helps requires looking at those activities and the relationships between them, rather than assuming that an entire occupation is either unaffected or automatically replaceable.</p>
+
+    <p class="w3-large"><strong>Principle 1: Explore through Practical Experiments</strong></p>
+    <p>Mollick's first principle encourages broad experimentation with AI. Users may discover possibilities they would not have predicted from a description of the technology. Familiarity can reveal useful questions as well as useful answers.</p>
+    <p>A productive experiment needs a purpose and a way to assess the result. For an ordinary writing task, that might mean comparing two structures against a stated audience and goal. The point is to learn what the system contributed, not simply observe that it produced fluent text.</p>
+    <p>Keep the scope suitable for the experiment and use material appropriate to the setting. A small trial with fictional information can reveal something about a working method without requiring a consequential decision to depend on the output.</p>
+
+    <p class="w3-large"><strong>Principle 2: Retain Active Human Judgement</strong></p>
+    <p>The second principle concerns the human role in the process. AI can produce an answer that sounds persuasive while containing errors, unsupported claims, or invented details. Presentation and reliability need separate evaluation.</p>
+    <p>Human involvement therefore means doing work: checking important claims, interpreting the result in context, and deciding what should be used. A quick approval of a polished response is a weak substitute for that engagement.</p>
+    <p>An application is to identify the parts of a task that require independent evidence before starting. If an output makes a factual claim, locate the supporting material and examine whether it supports that claim. If it proposes an idea, judge its suitability against the purpose rather than treating plausibility as validation.</p>
+
+    <p class="w3-large"><strong>Principle 3: Give Context, Purpose, and a Useful Role</strong></p>
+    <p>Mollick recommends communicating with AI in the language of a task assigned to a person. Explain what you want to achieve, who the audience is, what constraints matter, and which kind of contribution would help.</p>
+    <p>A role can provide direction. Asking for the perspective of a careful editor or a curious learner can shape the response. The role is part of an instruction; it does not establish that the system possesses human experience or the authority associated with that role.</p>
+    <p>For example, a request to examine a fictional workshop outline could specify that the audience is new to the topic and ask for places where an explanation needs another example. This is more focused than asking whether the outline is good. The response still needs evaluation.</p>
+
+    <p class="w3-large"><strong>Principle 4: Revisit Assumptions as Capabilities Change</strong></p>
+    <p>The fourth principle reflects Mollick's expectation that AI will become more capable. He encourages readers not to build their understanding entirely around the limitations of the systems available when they first experiment.</p>
+    <p>This is a position about technological development, not a guarantee that every later system will improve on every task. The practical implication is to revisit a method when the tool or task changes and evaluate what happens.</p>
+    <p>Keep the distinction between a durable habit and a dated example. Defining a goal and checking results remain useful habits; a claim about what a particular model could do in 2024 describes a particular context.</p>
+
+    <p class="w3-large"><strong>The Jagged Frontier of Capability</strong></p>
+    <p>One of the book's most useful ideas is the jagged frontier: the uneven boundary between activities AI handles usefully and those where its performance fails. Tasks that appear similar to a person may fall on different sides of that boundary.</p>
+    <p>The concept is connected with research on knowledge work involving Mollick and collaborators. Its significance is that success in one setting cannot simply be extended to a neighbouring task. Capability must be examined in relation to what is actually being attempted.</p>
+    <p>An original application is to break a task into proposal, evidence, explanation, and evaluation. A system may contribute well to one part while requiring substantial correction in another. Recording those differences produces a more useful picture than assigning one overall label of capable or incapable.</p>
+
+    <p class="w3-large"><strong>Centaur Work: A Clear Division of Responsibilities</strong></p>
+    <p>Mollick uses the centaur image for an approach with a more visible division between the person's contribution and the AI's contribution. Responsibilities are allocated according to what the task needs and what each participant can contribute usefully.</p>
+    <p>In an original writing example, a person might choose the argument and evidence, then ask AI to suggest alternative arrangements. The person evaluates the options and writes or revises the final piece. The handovers are relatively clear.</p>
+    <p>The benefit of this lens is that it makes the division of work available for examination. Which stage benefited from assistance? Where was human knowledge essential? The arrangement can be revised based on the answers.</p>
+
+    <p class="w3-large"><strong>Cyborg Work: A More Interwoven Process</strong></p>
+    <p>The cyborg image describes a closer pattern of interaction. The person and the AI contribute through repeated exchanges rather than a few clearly separated stages. A suggestion may prompt a human revision, followed by a request for another perspective.</p>
+    <p>This pattern can support exploration, but the frequency of interaction does not establish the quality of the work. A person still needs to notice when an appealing response is moving away from the intended purpose.</p>
+    <p>These are descriptions of collaboration, not a ranking of users. A clear handover may fit one task, while a more interwoven exchange fits another. The appropriate question is whether the chosen pattern improves the result and remains understandable to the person responsible for it.</p>
+
+    <p class="w3-large"><strong>Creativity: Develop Possibilities into Something Specific</strong></p>
+    <p>Mollick explores AI as a creative partner that can generate possibilities, suggest comparisons, and help someone move past a blank page. This makes idea development an important area for experimentation.</p>
+    <p>Generating options and choosing a worthwhile direction are different activities. A list becomes useful when someone connects it with a purpose, develops the strongest possibilities, and removes what is generic or unsuitable.</p>
+    <p>An original exercise is to write your own initial idea before requesting alternatives. Compare the responses with what you were trying to express. Identify which suggestion adds something valuable and explain why. This keeps selection and development active parts of the process.</p>
+
+    <p class="w3-large"><strong>Learning: Support Thinking as Well as Answers</strong></p>
+    <p>The book also considers AI as a tutor and coach. Conversation can be used to explore an explanation, attempt a problem, or practise applying an idea. The educational purpose should shape the interaction.</p>
+    <p>A completed answer and a learner's developing understanding are different outcomes. A useful learning activity can leave room for the person to attempt, explain, question, and revise. Recognising a clear explanation does not itself show that the learner can use the idea independently.</p>
+    <p>An original application is to request a question, attempt it before seeing help, and then compare the reasoning with reliable course material. Check the feedback as well as the answer. The technology becomes part of a learning process rather than the final measure of understanding.</p>
+
+    <p class="w3-large"><strong>Work, Organisations, and the Purpose of Productivity</strong></p>
+    <p>Mollick's argument reaches beyond individual prompting. When a technology changes one activity, organisations need to consider the surrounding process: how work is allocated, how results are assessed, and what people are encouraged to share and learn.</p>
+    <p>Time saved has several possible uses. It could support more careful review, better service, experimentation, or greater output. The choice depends on organisational goals and incentives. The tool does not settle which use is most worthwhile.</p>
+    <p>This connects practical adoption with human purpose. Ask what improvement would mean to the people doing the work and the people receiving it. Evaluating only the speed of an isolated step may miss the experience created by the complete process.</p>
+
+    <p class="w3-large"><strong>Original Example: Planning a Community Workshop</strong></p>
+    <p>Imagine a fictional community educator preparing a short workshop. She first states what participants should be able to do afterwards. She then asks AI for several activities that might support that goal.</p>
+    <p>She evaluates the suggestions against the available time, the audience, and the learning objective. After selecting one, she asks for likely points of confusion and considers whether they reveal weaknesses in her explanation.</p>
+    <p>Finally, she tries the activity with a small group. Their questions and attempts provide evidence about the actual experience. She uses that evidence to revise the workshop rather than treating the AI's simulated audience as a substitute for participants.</p>
+    <p>The AI contributes options and prompts for reflection. The educator remains responsible for the content, the interpretation of feedback, and the final design. This example illustrates a working method; it is not a case study from the book.</p>
+
+    <p class="w3-large"><strong>Key Study Points</strong></p>
+    <ul>
+      <li><strong>Investigate actual tasks:</strong> Examine a specific activity and its purpose.</li>
+      <li><strong>Experiment and evaluate:</strong> A generated response is evidence to assess, not proof of success.</li>
+      <li><strong>Provide useful context:</strong> Explain the audience, goal, constraints, and desired contribution.</li>
+      <li><strong>Retain responsibility:</strong> Check the claims and decisions that matter.</li>
+      <li><strong>Expect uneven performance:</strong> Success on one task does not establish reliability on another.</li>
+      <li><strong>Choose a working pattern:</strong> Compare separated handovers with more interwoven collaboration.</li>
+      <li><strong>Protect the purpose:</strong> Ask whether the process improves learning, creativity, or the work itself.</li>
+    </ul>
+
+    <p class="w3-large"><strong>Real-Life Application: Run One Small Experiment</strong></p>
+    <p>Choose a familiar task and define what a good result would look like. Use AI for one part, keeping enough of your usual process to make a meaningful comparison.</p>
+    <p>Record what helped, what needed correction, and what you still contributed. Use that record to decide whether to repeat, revise, or stop the method. A specific lesson about the task is more useful than a general impression formed from one answer.</p>
+
+    <p class="w3-large"><strong>Conclusion</strong></p>
+    <p><em>Co-Intelligence</em> presents collaboration with AI as a skill developed through curiosity, experimentation, and judgement. Mollick encourages readers to explore practical possibilities while remaining responsible for the purposes and outcomes of their work.</p>
+    <p>The lasting invitation is to keep learning about the relationship between person, tool, and task. Define what matters, examine what happens, and use the evidence to improve the next attempt.</p>
+
+    <p class="w3-large"><strong>Further reading</strong></p>
+    <ul>
+      <li><a href="{% url 'summary_book' book_name='make_it_stick' %}">Make It Stick by Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel</a> — A companion on practice, feedback, and building understanding that can be used independently.</li>
+      <li><a href="{% url 'summary_book' book_name='chip_war' %}">Chip War by Chris Miller</a> — A related history of the physical technology, specialised capabilities, and global networks supporting the digital world.</li>
+    </ul>
+  </div>
+</div>
+
+{% include 'includes/banner1.html' %}
+
+{% endblock %}

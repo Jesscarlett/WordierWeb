@@ -48,6 +48,8 @@ urlpatterns = [
     path("forbidden_word", views.forbidden_word, name="forbidden_word"),
     path("boothkin_privacy", views.boothkin_privacy, name="boothkin_privacy"),
     path("boothkin/", views.boothkin, name="boothkin"),
+    path("riddlejam/", views.riddlejam, name="riddlejam"),
+    path("riddlejam_privacy", views.riddlejam_privacy, name="riddlejam_privacy"),
     path("pictkin_privacy", views.pictkin_privacy, name="pictkin_privacy"),
     path("pictkin/", views.pictkin, name="pictkin"),
 

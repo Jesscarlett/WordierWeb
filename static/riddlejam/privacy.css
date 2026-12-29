@@ -1,0 +1,169 @@
+.rjp {
+  --ink: #082b35;
+  --teal: #045d57;
+  --line: #dbe6e2;
+  --offset: calc(var(--header-height) + 1.4rem);
+  max-width: 1234px;
+  margin: auto;
+  padding: 32px;
+  color: #2c454b;
+  font: 1.085rem/1.7 system-ui, -apple-system, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+#main-content { background: white; scroll-margin-top: var(--header-height); container: policy / inline-size; }
+/* Let Wordier switch to its compact navigation when larger text needs more room. */
+.nav-wrap { container: wordier-nav / inline-size; }
+@container wordier-nav (max-width: 69rem) {
+  .desktop-nav { display: none; }
+  .menu-button { display: block; }
+}
+.skip-link:not(:focus) { transform: translateY(-100%); }
+.mobile-drawer[aria-hidden="true"] { visibility: hidden; }
+.rjp :is(article, h2, a) { scroll-margin-top: var(--offset); }
+.rjp a {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: .19em;
+  text-decoration-thickness: .08em;
+}
+.rjp a:hover { text-decoration-thickness: .14em; }
+.rjp :focus-visible { outline: 3px solid #af500d; outline-offset: 4px; }
+.rjp :is(h1, h2) {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.rjp header {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 34px;
+  background: linear-gradient(108deg, #edf8ef, #e0f2e6 57%, #fff2c9);
+}
+.rjp-summary { padding: clamp(2rem, 4vw, 3.6rem) 0 clamp(2rem, 4vw, 3.6rem) clamp(2rem, 4.5vw, 4rem); }
+.rjp-label {
+  display: inline-flex;
+  gap: .55rem;
+  align-items: center;
+  color: var(--teal);
+  font-size: .76rem;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+.rjp h1 {
+  font-size: clamp(3rem, 5.3vw, 4.8rem);
+  letter-spacing: -.045em;
+  line-height: 1.01;
+  margin: 1rem 0 1.18rem;
+}
+.rjp h1 span { color: var(--teal); display: block; }
+.rjp-summary p { margin: 0; max-width: 31rem; line-height: 1.55; font-size: 1.16rem; }
+.rjp-actions { margin-top: 1.7rem; display: flex; flex-wrap: wrap; gap: .8rem; }
+.rjp-actions a {
+  display: inline-flex;
+  gap: .7rem;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: .96rem;
+  padding: .74rem 1.45rem;
+  border-radius: 3rem;
+  background: var(--teal);
+  color: white;
+}
+.rjp-actions a + a { background: white; color: var(--teal); border: 1px solid #bdd5ca; }
+.rjp-actions a:hover { background: #022c2d; color: white; }
+.rjp-art { position: relative; width: 88%; justify-self: center; }
+.rjp-art img { width: 100%; position: relative; }
+.rjp-trail { position: absolute; width: 120%; height: 100%; left: -10%; top: 0; }
+
+.rjp-layout {
+  display: grid;
+  grid-template-columns: 27% 1fr;
+  gap: 7%;
+  padding: 3.2rem 4% 2rem;
+}
+.rjp nav { align-self: start; font-size: .96rem; }
+@media (min-width: 901px) and (min-height: 38rem) {
+  .rjp nav { position: sticky; top: var(--offset); }
+}
+.rjp nav b { display: block; color: var(--ink); font-size: 1.16rem; margin-bottom: .55rem; }
+.rjp ul { list-style: none; padding: 0; margin: 0; }
+.rjp li { border-bottom: 1px solid var(--line); }
+.rjp li a { display: block; text-decoration: none; padding: .68rem 0; font-weight: 550; }
+.rjp li a:hover { text-decoration: underline; }
+.rjp article { max-width: 70ch; }
+.rjp article p { margin: 1rem 0; }
+.rjp article > p:first-child { margin-top: 0; }
+.rjp h2 {
+  font-size: clamp(1.65rem, 2.5vw, 2.17rem);
+  line-height: 1.17;
+  letter-spacing: -.03em;
+  margin: 2.15rem 0 .8rem;
+  padding-top: 2.15rem;
+  border-top: 1px solid var(--line);
+}
+.rjp h2:target { color: var(--teal); }
+.rjp footer {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.6rem;
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .rjp { padding: 20px; }
+  .rjp-layout { grid-template-columns: 1fr; gap: 2rem; padding: 2rem 3%; }
+  .rjp :is(nav, article) { width: 100%; max-width: 70ch; margin: auto; }
+  .rjp ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1rem; }
+  .rjp-art { width: 100%; }
+}
+@container policy (max-width: 42rem) {
+  .rjp { padding: 12px; font-size: 1rem; }
+  .rjp header { grid-template-columns: 70% 30%; border-radius: 24px; padding: 1.65rem 1.15rem 1.5rem; }
+  .rjp-summary { display: contents; }
+  .rjp-summary p, .rjp-actions, .rjp-label { grid-column: 1 / -1; }
+  .rjp h1 { font-size: clamp(1.6rem, 6.65vw, 2.8rem); margin: 1rem 0 1.45rem; line-height: 1.08; }
+  .rjp-summary p { font-size: 1.025rem; }
+  .rjp-art { width: 111%; grid-area: 2 / 2; margin-bottom: .7rem; }
+  .rjp-trail { display: none; }
+  .rjp-actions { margin-top: 1.3rem; gap: .48rem; }
+  .rjp-actions a { padding: .73rem .98rem; font-size: .875rem; }
+  .rjp-label { font-size: .66rem; }
+  .rjp ul { grid-template-columns: 1fr; }
+  .rjp-layout { padding: 1.7rem .65rem; }
+  .rjp h2 { margin-top: 1.7rem; padding-top: 1.7rem; }
+}
+@container policy (max-width: 22.85rem) {
+  .rjp header { grid-template-columns: 1fr; padding-inline: min(5vw, 1.15rem); }
+  .rjp h1 { font-size: min(1.6rem, 14vw); }
+  .rjp-art { display: none; }
+  .rjp-actions a { padding: .64rem .77rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+@media print {
+  body { background: white; }
+  .site-header, .site-footer, .mobile-drawer, .mobile-scrim, .skip-link,
+  .rjp nav, .rjp-actions, .rjp-art, .rjp-label, .rjp footer { display: none; }
+  .back-to-top { display: none !important; }
+  .rjp { font: 11pt/1.45 Georgia, serif; color: #111; }
+  .rjp, .rjp-summary, .rjp-layout, .rjp header { display: block; padding: 0; background: none; overflow: visible; }
+  .rjp h1 { font-size: 25pt; }
+  .rjp h1 span { display: inline; color: inherit; }
+  .rjp article, .rjp-summary p { max-width: none; }
+  .rjp h2 { break-after: avoid; font-size: 17pt; margin: 1.5rem 0 .5rem; padding: 0; border: none; }
+  .rjp a[href^="https"]::after { content: " (" attr(href) ")"; }
+}

@@ -1,0 +1,210 @@
+{
+  "metadata": {
+    "title": "RiddleJam | Family treasure hunts for iPhone and iPad",
+    "description": "Turn your home into a treasure hunt. Read riddles aloud, find clues and solve puzzles together on one iPhone or iPad. Two free hunts for ages 5–12.",
+    "proposedPath": "/riddlejam/",
+    "shareImage": "assets/share.jpg"
+  },
+  "links": {
+    "appStore": null,
+    "support": null,
+    "wordier": "https://www.wordier.com.au/dictionary/"
+  },
+  "navigation": [
+    [
+      "How it works",
+      "#how"
+    ],
+    [
+      "Adventures",
+      "#adventures"
+    ],
+    [
+      "For parents",
+      "#parents"
+    ]
+  ],
+  "primary": [
+    "Try a riddle",
+    "#riddle"
+  ],
+  "hero": {
+    "brand": "RiddleJam",
+    "icon": "assets/art/icon.webp",
+    "desktop": "assets/art/hero.webp",
+    "mobile": "assets/art/hero-mobile.webp",
+    "eyebrow": "Family games for iPhone & iPad",
+    "mobileEyebrow": "For iPhone & iPad",
+    "title": [
+      "A treasure hunt",
+      "in your home."
+    ],
+    "body": "You read the clues. The kids search the room, act out riddles and solve the mystery together.",
+    "secondary": [
+      "See how it works",
+      "#how"
+    ],
+    "facts": [
+      "Two free hunts",
+      "Ages 5–12",
+      "Offline play"
+    ]
+  },
+  "how": {
+    "title": "One device. One team.",
+    "steps": [
+      {
+        "image": "assets/art/books.webp",
+        "title": "Pick a story",
+        "body": "Choose a hunt and a level for your young detectives."
+      },
+      {
+        "image": "assets/art/map.webp",
+        "title": "Follow the clues",
+        "body": "Read aloud while the kids spot objects and act out clues."
+      },
+      {
+        "image": "assets/art/chest.webp",
+        "title": "Find the treasure",
+        "body": "Solve the last puzzle together and earn a team badge."
+      }
+    ]
+  },
+  "riddle": {
+    "eyebrow": "Try a riddle",
+    "title": "I have a back and a seat, but I never sit down.",
+    "prompt": "What am I?",
+    "choices": [
+      "A book",
+      "A chair",
+      "A clock"
+    ],
+    "answer": "A chair",
+    "hint": "Think of something you can pull up to the table.",
+    "success": "You found it! A chair has a back and a seat. Can you point to one in your room?",
+    "reset": "Try again",
+    "next": [
+      "Pick a mystery",
+      "#adventures"
+    ],
+    "image": "assets/art/phone.webp",
+    "alt": "The picnic case puzzle asks players to use three clues to open a combination lock.",
+    "decoration": "assets/art/detective.webp",
+    "mobileDecoration": "assets/art/lens.webp"
+  },
+  "adventures": {
+    "eyebrow": "The adventures",
+    "title": "Pick a mystery.",
+    "intro": [
+      "Start with two free hunts.",
+      "Five more in the Adventure Collection."
+    ],
+    "stories": [
+      {
+        "id": "cookie",
+        "title": "The Missing Cookie",
+        "duration": "5–10 min",
+        "access": "Free",
+        "caption": "Follow the shapes to find Crumb.",
+        "image": "assets/stories/cookie.webp",
+        "alt": "Pip the mouse bakes in a sunny kitchen."
+      },
+      {
+        "id": "teddy",
+        "title": "The Lost Teddy Bear",
+        "duration": "15–20 min",
+        "access": "Free",
+        "caption": "Crack the code on Teddy’s picnic case.",
+        "image": "assets/stories/teddy.webp",
+        "alt": "Teddy waves beside his open picnic case."
+      },
+      {
+        "id": "pirate",
+        "title": "Pirate King’s Treasure",
+        "duration": "30–40 min",
+        "access": "Collection",
+        "caption": "Mend the map and sail to the Moon Pearl.",
+        "image": "assets/stories/pirate.webp",
+        "alt": "King Clack scans the sea through a telescope."
+      },
+      {
+        "id": "birthday",
+        "title": "The Missing Birthday Treasure",
+        "duration": "30–40 min",
+        "access": "Collection",
+        "caption": "Help Mallow deliver a birthday wish.",
+        "image": "assets/stories/birthday.webp",
+        "alt": "Mallow the rabbit carries a parcel under the moon."
+      },
+      {
+        "id": "dinosaur",
+        "title": "Dinosaur Island",
+        "duration": "25–35 min",
+        "access": "Collection",
+        "caption": "Trace the herd’s steps through the mist.",
+        "image": "assets/stories/dinosaur.webp",
+        "alt": "Three young dinosaurs follow a forest trail."
+      },
+      {
+        "id": "mars",
+        "title": "Mission to Mars",
+        "duration": "30–40 min",
+        "access": "Collection",
+        "caption": "Power up the ship with Bop.",
+        "image": "assets/stories/mars.webp",
+        "alt": "Bop holds a starflower aboard the Sunbeam."
+      },
+      {
+        "id": "dragon",
+        "title": "The Dragon’s Lost Egg",
+        "duration": "25–35 min",
+        "access": "Collection",
+        "caption": "Guide a lost egg home to Moss.",
+        "image": "assets/stories/dragon.webp",
+        "alt": "Moss the dragon looks into an empty nest."
+      }
+    ]
+  },
+  "parents": {
+    "eyebrow": "For parents",
+    "title": "Before you play",
+    "intro": "A grown-up holds the device. Everyone can join in, even while seated.",
+    "decorations": [
+      "assets/art/crumb.webp",
+      "assets/art/egg.webp"
+    ],
+    "faq": [
+      [
+        "What ages are the hunts for?",
+        "Choose Little Explorers for ages 5–6, Adventurers for 7–9 or Master Detectives for 10–12. Pick the level that suits your team."
+      ],
+      [
+        "What do I need to set up?",
+        "You need one iPhone or iPad. For a quick start, try The Missing Cookie. For longer hunts, the app helps you choose objects in the room and a surprise to hide, hold or reveal on screen."
+      ],
+      [
+        "Which hunts are free?",
+        "The Missing Cookie and The Lost Teddy Bear are free. The Adventure Collection has five more stories to explore."
+      ],
+      [
+        "Can we play offline?",
+        "Yes. Once the app is installed, you can play the free hunts offline."
+      ],
+      [
+        "Does my child need an account?",
+        "No. One grown-up runs the game on a shared device. RiddleJam saves your hunt on that device without asking for the children’s names."
+      ]
+    ]
+  },
+  "closing": {
+    "title": "Ready for your first clue?",
+    "mobileTitle": "Ready to play?",
+    "credit": "Made by Wordier in Australia"
+  },
+  "launchOnly": {
+    "primary": "Download RiddleJam",
+    "secondary": "Try a riddle",
+    "collection": "Unlock all five Adventure Collection stories with one purchase. No subscription.",
+    "offline": "Play unlocked hunts offline. Connect to the internet to buy or restore the collection."
+  }
+}

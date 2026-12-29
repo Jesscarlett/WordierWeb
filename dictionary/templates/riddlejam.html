@@ -1,0 +1,174 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ metadata.title }}{% endblock %}
+{% block meta_description %}{{ metadata.description }}{% endblock %}
+{% block og_title %}{{ metadata.title }}{% endblock %}
+{% block og_description %}{{ metadata.description }}{% endblock %}
+{% block og_image %}https://www.wordier.com.au{% static 'riddlejam/'|add:metadata.shareImage %}{% endblock %}
+
+{% block extra_head %}
+<meta name="theme-color" content="#022c2d">
+<meta property="og:url" content="https://www.wordier.com.au{{ metadata.proposedPath }}">
+<link rel="canonical" href="https://www.wordier.com.au{{ metadata.proposedPath }}">
+<link rel="stylesheet" href="{% static 'riddlejam/riddlejam.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="rj" id="riddlejam-top">
+  <div class="rj-hero">
+    <nav class="rj-nav rj-shell" aria-label="RiddleJam">
+      <a class="rj-brand" href="#riddlejam-top">
+        <img src="{% static 'riddlejam/'|add:hero.icon %}" alt="" width="42" height="42">
+        {{ hero.brand }}
+      </a>
+      <button type="button" class="rj-toggle" aria-label="RiddleJam menu" aria-expanded="false" aria-controls="rj-links">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 5h20M2 12h20M2 19h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div id="rj-links">
+        {% for label, href in navigation %}<a href="{{ href }}">{{ label }}</a>{% endfor %}
+      </div>
+      <a class="rj-button" href="{{ primary.1 }}">{{ primary.0 }}</a>
+    </nav>
+    <div class="rj-shell rj-intro">
+      <p class="rj-label">
+        <span class="rj-wide">{{ hero.eyebrow }}</span>
+        <span class="rj-small">{{ hero.mobileEyebrow }}</span>
+      </p>
+      <h1>{{ hero.title.0 }} <span>{{ hero.title.1 }}</span></h1>
+      <p class="rj-lead">{{ hero.body }}</p>
+      <div class="rj-actions">
+        <a class="rj-button" href="{{ primary.1 }}">{{ primary.0 }} <span aria-hidden="true">↓</span></a>
+        <a href="{{ hero.secondary.1 }}">
+          <span class="rj-wide">{{ hero.secondary.0 }}</span>
+          <span class="rj-small">{{ navigation.0.0 }}</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+      <ul class="rj-facts">
+        {% for fact in hero.facts %}<li>{{ fact }}</li>{% endfor %}
+      </ul>
+    </div>
+    <picture>
+      <source media="(max-width: 899px)" srcset="{% static 'riddlejam/'|add:hero.mobile %}" width="1050" height="836">
+      <img src="{% static 'riddlejam/'|add:hero.desktop %}" alt="" width="1881" height="836" fetchpriority="high">
+    </picture>
+  </div>
+
+  <section class="rj-how" id="how" aria-labelledby="rj-how-title">
+    <div class="rj-shell">
+      <p class="rj-label">{{ navigation.0.0 }}</p>
+      <h2 id="rj-how-title">{{ how.title }}</h2>
+      <ol class="rj-steps">
+        {% for step in how.steps %}
+          <li>
+            <img src="{% static 'riddlejam/'|add:step.image %}" loading="lazy" width="152" height="152" alt="">
+            <div>
+              <h3>{{ step.title }}</h3>
+              <p>{{ step.body }}</p>
+            </div>
+          </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </section>
+
+  <section class="rj-riddle" id="riddle" aria-labelledby="rj-question">
+    <div class="rj-shell">
+      <div class="rj-quiz">
+        <img class="rj-small" src="{% static 'riddlejam/'|add:riddle.mobileDecoration %}" alt="" width="100" height="100" loading="lazy">
+        <p class="rj-label">{{ riddle.eyebrow }}</p>
+        <h2 id="rj-question">{{ riddle.title }}</h2>
+        <p class="rj-prompt" id="rj-prompt">{{ riddle.prompt }}</p>
+        <div class="rj-answers" role="group" aria-labelledby="rj-question rj-prompt">
+          {% for choice in riddle.choices %}
+            <button type="button" value="{{ choice }}">{{ choice }}</button>
+          {% endfor %}
+        </div>
+        <p class="rj-feedback" role="status" aria-live="polite" aria-atomic="true"
+           data-answer="{{ riddle.answer }}" data-hint="{{ riddle.hint }}" data-success="{{ riddle.success }}"></p>
+        <div class="rj-actions" hidden>
+          <a class="rj-button" href="{{ riddle.next.1 }}">{{ riddle.next.0 }} <span aria-hidden="true">↓</span></a>
+          <button type="button">{{ riddle.reset }}</button>
+        </div>
+      </div>
+      <div class="rj-demo">
+        <img src="{% static 'riddlejam/'|add:riddle.image %}" alt="{{ riddle.alt }}" width="300" height="597" loading="lazy">
+        <img class="rj-teddy" src="{% static 'riddlejam/'|add:riddle.decoration %}" alt="" width="216" height="216" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="adventures" aria-labelledby="rj-gallery-title" aria-roledescription="carousel">
+    <div class="rj-shell rj-gallery">
+      <div>
+        <p class="rj-label">{{ adventures.eyebrow }}</p>
+        <h2 id="rj-gallery-title">{{ adventures.title }}</h2>
+        <p>{{ adventures.intro.0 }}<br>{{ adventures.intro.1 }}</p>
+      </div>
+      <ul class="rj-stories" id="rj-stories" tabindex="0" aria-label="Adventures">
+        {% for story in adventures.stories %}
+          <li>
+            <img src="{% static 'riddlejam/'|add:story.image %}" alt="{{ story.alt }}" loading="lazy">
+            <p class="rj-label">{{ story.access }} <span>·</span> {{ story.duration }}</p>
+            <h3>{{ story.title }}</h3>
+            <p>{{ story.caption }}</p>
+          </li>
+        {% endfor %}
+      </ul>
+      <div class="rj-controls">
+        <button type="button" aria-label="Previous adventure" aria-controls="rj-stories" disabled>←</button>
+        <span role="status" aria-live="polite" aria-atomic="true">1 of {{ adventures.stories|length }}</span>
+        <button type="button" aria-label="Next adventure" aria-controls="rj-stories">→</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="rj-parents" id="parents" aria-labelledby="rj-parents-title">
+    <div class="rj-shell">
+      <div>
+        <p class="rj-label">{{ parents.eyebrow }}</p>
+        <h2 id="rj-parents-title">{{ parents.title }}</h2>
+        <p>{{ parents.intro }}</p>
+        <div class="rj-props rj-wide">
+          {% for prop in parents.decorations %}
+            <img src="{% static 'riddlejam/'|add:prop %}" width="150" height="150" loading="lazy" alt="">
+          {% endfor %}
+        </div>
+      </div>
+      <div>
+        {% for question, answer in parents.faq %}
+          <details>
+            <summary>{{ question }}</summary>
+            <p>{{ answer }}</p>
+          </details>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <div class="rj-closing">
+    <div class="rj-shell">
+      <div>
+        <h2><span class="rj-wide">{{ closing.title }}</span><span class="rj-small">{{ closing.mobileTitle }}</span></h2>
+        <a class="rj-button" href="{{ primary.1 }}">{{ primary.0 }} <span aria-hidden="true">↑</span></a>
+      </div>
+      <div>
+        <a class="rj-brand" href="#riddlejam-top">
+          <img src="{% static 'riddlejam/'|add:hero.icon %}" alt="" width="36" height="36" loading="lazy">
+          {{ hero.brand }}
+        </a>
+        <a href="{% url 'riddlejam_privacy' %}">Privacy</a>
+        <a href="{{ links.wordier }}">{{ closing.credit }}</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block feature_strip %}{% endblock %}
+{% block extra_scripts %}
+<script src="{% static 'riddlejam/riddlejam.js' %}"></script>
+{% endblock %}

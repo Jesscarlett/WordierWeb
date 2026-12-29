@@ -1,3 +1,5 @@
+from datetime import date
+
 from django.http import HttpResponse
 from django.shortcuts import render
 import json
@@ -1092,6 +1094,29 @@ def boothkin_privacy(request):
 
 def boothkin(request):
     return render(request, "boothkin.html")
+
+def _riddlejam_content():
+    with open(os.path.join(os.path.dirname(__file__), "data", "riddlejam.json"), encoding="utf-8") as file:
+        return json.load(file)
+
+
+def riddlejam(request):
+    return render(request, "riddlejam.html", _riddlejam_content())
+
+
+def riddlejam_privacy(request):
+    # Generate the section links from the same local Markdown as the policy.
+    policy = markdown.Markdown(extensions=["meta", "attr_list", "toc"])
+    with open(os.path.join(os.path.dirname(__file__), "data", "riddlejam_privacy.md"), encoding="utf-8") as file:
+        body = policy.convert(file.read())
+    return render(request, "riddlejam_privacy.html", {
+        "policy": policy.Meta,
+        "effective_date": date.fromisoformat(policy.Meta["effective_date"][0]),
+        "sections": policy.toc_tokens,
+        "body": mark_safe(body),
+        "marketing": _riddlejam_content()["metadata"],
+    })
+
 
 def pictkin_privacy(request):
     return render(request, "pictkin_privacy.html")

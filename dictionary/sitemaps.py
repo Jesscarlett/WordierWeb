@@ -8,6 +8,9 @@ from django.urls.resolvers import URLPattern, URLResolver
 
 
 EXCLUDED_NAMES = {
+    # Awaiting approval for publication.
+    "riddlejam_privacy",
+
     # APIs / AJAX endpoints
     "gai_api",
     "get_next_word",

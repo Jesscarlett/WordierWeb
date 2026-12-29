@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ policy.title.0 }} | Wordier{% endblock %}
+{% block meta_description %}{{ policy.description.0 }}{% endblock %}
+{% block og_title %}{{ policy.title.0 }} | Wordier{% endblock %}
+{% block og_description %}{{ policy.description.0 }}{% endblock %}
+{% block og_image %}https://www.wordier.com.au{% static 'riddlejam/'|add:marketing.shareImage %}{% endblock %}
+
+{% block extra_head %}
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#045d57">
+<meta property="og:url" content="https://www.wordier.com.au{% url 'riddlejam_privacy' %}">
+<link rel="canonical" href="https://www.wordier.com.au{% url 'riddlejam_privacy' %}">
+<link rel="stylesheet" href="{% static 'riddlejam/privacy.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="rjp" lang="en-AU">
+  <header>
+    <div class="rjp-summary">
+      <div class="rjp-label">
+        <svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20" stroke="currentColor" stroke-width="1.9" fill="none"><rect x="2" y="8" width="14" height="10" rx="3"/><path d="M5 8V6a4 4 0 0 1 8 0v2M9 12v2"/></svg>
+        RiddleJam privacy
+      </div>
+      <h1>{{ policy.title.0|cut:"RiddleJam" }}<span>RiddleJam</span></h1>
+      <p>{{ policy.summary.0 }}</p>
+      <div class="rjp-actions">
+        <a href="#riddlejam-privacy-policy">Read policy <span aria-hidden="true">↓</span></a>
+        <a href="{% url 'home' %}">Back home</a>
+      </div>
+    </div>
+    <div class="rjp-art" aria-hidden="true">
+      <svg class="rjp-trail" viewBox="0 0 480 400" fill="none">
+      <path d="M-12 330C132 304 28 151 35 231S330 367 422 203Q441 170 492 174" stroke="#96bc9c" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 9"/>
+      <path fill="#ecaa21" d="M73 62q2 22 19 23-17 1-19 24-2-23-18-24 16-1 18-23M414 242q2 18 16 19-14 1-16 19-2-18-16-19 14-1 16-19M42 109l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
+      </svg>
+      <img src="{% static 'riddlejam/assets/art/detective.webp' %}" alt="" width="512" height="512">
+    </div>
+  </header>
+
+  <div class="rjp-layout">
+    <nav aria-label="Policy sections">
+      <b>On this page</b>
+      <ul>
+        {% for section in sections %}
+          <li><a href="#{{ section.id }}">{{ section.name }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+
+    <article id="riddlejam-privacy-policy" tabindex="-1" aria-label="Privacy policy">
+      <p><strong>Effective date</strong> <time datetime="{{ effective_date|date:'Y-m-d' }}">{{ effective_date|date:"j F Y" }}</time></p>
+      {{ body }}
+      <footer>
+        <a href="{{ marketing.proposedPath }}">Back to RiddleJam</a>
+        <a href="mailto:support@wordier.com.au">Email Wordier</a>
+        <a href="#main-content">Back to top ↑</a>
+      </footer>
+    </article>
+  </div>
+</div>
+{% endblock %}
+
+{% block feature_strip %}{% endblock %}

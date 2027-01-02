@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="elementary" viewBox="0 0 60 60">
+    <path d="M29 38Q6 40 4 15Q31 14 29 38" fill="#48c998"/>
+    <path d="M29 30Q26 7 55 4Q56 28 29 30" fill="#0ca585"/>
+    <path d="M29 49V29L42 17M29 38L15 25" stroke="#087665" fill="none" stroke-width="3" stroke-linecap="round"/>
+    <path d="M12 54Q15 43 30 43Q45 43 48 54Z" fill="#995e46"/>
+  </symbol>
+  <symbol id="junior" viewBox="0 0 60 60">
+    <g transform="rotate(15 30 30)">
+      <path d="M21 34L15 51L36 39Z" fill="#7c4ad7"/>
+      <path d="M5 28Q3 17 13 12L46 4Q56 4 55 15L46 45Q42 53 32 48Z" fill="#ff6986"/>
+      <path d="M17 35L48 10L25 40L15 51Z" fill="#ab335d"/>
+      <path d="M17 35L48 10L11 31Z" fill="#ffb0be"/>
+    </g>
+  </symbol>
+  <symbol id="stage-2" viewBox="0 0 60 60">
+    <g transform="rotate(40 30 30)">
+      <path d="M23 39Q21 51 30 59Q39 51 37 39" fill="#ffad26"/>
+      <path d="M22 24Q9 29 12 48L24 41H37L48 48Q51 29 38 24Z" fill="#5331b6"/>
+      <path d="M30 1Q13 16 21 42H39Q47 16 30 1" fill="#956bff"/>
+      <path d="M21 15L30 1L39 15Z" fill="#ff6986"/>
+      <circle cx="30" cy="26" r="7" fill="#43d8d2" stroke="#fff" stroke-width="3"/>
+    </g>
+  </symbol>
+  <symbol id="primary-writing" viewBox="0 0 60 60">
+    <g transform="rotate(42 30 30)">
+      <rect x="20" y="1" width="20" height="18" rx="6" fill="#ff6588"/>
+      <path d="M20 16H40V43L30 59L20 43Z" fill="#ffbb27"/>
+      <path d="M33 16H40V43H33Z" fill="#ec8521"/>
+      <path d="M20 16H26V43H20Z" fill="#ffe76c"/>
+      <path d="M20 43H40L30 59Z" fill="#f7c489"/>
+      <path d="M25 51H35L30 59ZM20 11H40V18H20Z" fill="#513584"/>
+    </g>
+  </symbol>
+  <symbol id="advanced-writing" viewBox="0 0 60 60">
+    <g transform="rotate(40 30 30)">
+      <rect x="18" y="1" width="24" height="28" rx="7" fill="#8255ed"/>
+      <path d="M33 1H36Q42 1 42 8V25H33Z" fill="#5736b9"/>
+      <path d="M20 24L16 38L30 59L44 38L40 24Z" fill="#ffbd31"/>
+      <path d="M30 59V37" stroke="#634497" stroke-width="3"/>
+      <circle cx="30" cy="37" r="4" fill="#634497"/>
+      <rect x="15" y="20" width="30" height="7" rx="3" fill="#342068"/>
+    </g>
+  </symbol>
+  <symbol id="adjectives" viewBox="0 0 60 60">
+    <path d="M31 5C-6 4-2 58 27 55C45 53 24 36 43 38C67 41 59 6 31 5Z" fill="#ffb940"/>
+    <circle cx="27" cy="16" r="6" fill="#ff6287"/><circle cx="42" cy="22" r="6" fill="#8255ed"/>
+    <circle cx="15" cy="27" r="6" fill="#307fdd"/><circle cx="19" cy="42" r="6" fill="#0ca585"/>
+  </symbol>
+  <symbol id="letters" viewBox="0 0 60 60">
+    <g transform="rotate(-12 20 21)">
+      <rect x="2" y="5" width="36" height="36" rx="8" fill="#8455ed"/>
+      <path d="M12 32L20 14L28 32M15 27H25" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(12 40 38)">
+      <rect x="23" y="21" width="34" height="34" rx="8" fill="#ffa72b"/>
+      <path d="M34 29V47H42C51 47 51 38 42 38H34H41C49 38 49 29 41 29Z" stroke="#fff" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    </g>
+  </symbol>
+  <symbol id="phone" viewBox="0 0 60 60">
+    <g transform="rotate(-12 30 30)">
+      <rect x="12" y="2" width="36" height="56" rx="9" fill="#47358c"/>
+      <rect x="15" y="5" width="30" height="50" rx="6" fill="#a68aff"/>
+      <path d="M22 4h16l-2 5H24Z" fill="#47358c"/>
+      <path d="M30 40C7 25 23 14 30 23C37 14 53 25 30 40" fill="#fff"/>
+      <path d="M25 50H35" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </symbol>
+  <symbol id="car" viewBox="0 0 60 60">
+    <path d="M9 31L17 16Q19 13 23 13H34Q38 13 40 17L47 29Z" fill="#f05b79"/>
+    <path d="M14 30L21 17H27V30ZM30 17H36L43 30H30Z" fill="#caf7ff"/>
+    <path d="M3 33Q3 28 9 28H46Q58 28 58 39V44H3Z" fill="#ff7691"/>
+    <path d="M3 41H58" stroke="#d4386c" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="15" cy="43" r="8" fill="#362865"/><circle cx="45" cy="43" r="8" fill="#362865"/>
+    <circle cx="15" cy="43" r="3.5" fill="#eee6ff"/><circle cx="45" cy="43" r="3.5" fill="#eee6ff"/>
+    <circle cx="54" cy="34" r="3" fill="#ffe985"/>
+  </symbol>
+  <symbol id="open-book" viewBox="0 0 60 60">
+    <path d="M2 15Q18 11 30 19Q44 11 58 15V50Q44 47 30 54Q15 47 2 50Z" fill="#088d89"/>
+    <path d="M5 11Q18 9 30 17Q42 9 55 11V46Q42 44 30 51Q18 44 5 46Z" fill="#38d5b2"/>
+    <path d="M9 7Q22 7 30 16Q38 7 51 7V42Q40 42 30 49Q20 42 9 42Z" fill="#fff"/>
+    <path d="M30 16Q38 7 51 7V42Q40 42 30 49Z" fill="#dbf8f5"/>
+    <path d="M15 20L24 23M15 27L24 30M36 23L45 20M36 30L45 27" stroke="#52bfb1" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M37 11L43 8V23L40 20L37 24Z" fill="#ff6588"/>
+  </symbol>
+</svg>

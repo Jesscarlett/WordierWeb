@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block reading_styles %}{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}?v=2">
+{% block page_styles %}{% endblock %}
+{% endblock %}
+
+{% block nav_cta %}
+<a class="nav-cta" href="{% block apps_page %}{% url 'home' %}{% endblock %}#apps">
+  <svg width="17" height="20" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <rect x="2" y="1" width="14" height="20" rx="3"/><path d="M7 17.5h4"/>
+  </svg>
+  <span>Get <span class="nav-article">the </span>apps</span>
+</a>
+{% endblock %}
+
+{% block feature_strip %}{% endblock %}
+{% block affiliate_disclosure %}{% endblock %}
+
+{% block footer_intro %}
+<p class="footer-title">Practise</p>
+<ul class="footer-links">
+  <li><a href="{% url 'thesaurus' %}">Synonyms and antonyms</a></li>
+  <li><a href="{% url 'fill_sentence' %}">Fill in the blank</a></li>
+  <li><a href="{% url 'paragraph' %}">Complete a sentence</a></li>
+  <li><a href="{% url 'conversations' %}">Conversation starters</a></li>
+</ul>
+{% endblock %}

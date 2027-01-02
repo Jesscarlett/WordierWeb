@@ -1,0 +1,24 @@
+{% extends 'landing.html' %}
+{% load static %}
+
+{% block page_styles %}
+<link rel="stylesheet" href="{% static 'css/vocabulary-directory.css' %}?v=5">
+{% endblock %}
+
+{% block content %}
+<section class="home-hero directory-hero">
+  <div class="site-shell home-intro">
+    <div>
+      <h1>{% block heading %}{% endblock %}</h1>
+      <p>{% block introduction %}{% endblock %}</p>
+      <div class="home-actions">
+        {% block actions %}{% endblock %}
+      </div>
+    </div>
+    <img src="{% block illustration %}{% endblock %}" width="480" height="300" alt="" fetchpriority="high">
+  </div>
+</section>
+<div class="site-shell directory">
+  {% block directory %}{% endblock %}
+</div>
+{% endblock %}

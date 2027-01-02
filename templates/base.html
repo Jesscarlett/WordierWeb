@@ -29,6 +29,7 @@
 
   <style>
     :root {
+      --heading-font: "Arial Black", "Inter", Arial, sans-serif;
       --ink: #0f172a;
       --ink-soft: #334155;
       --muted: #64748b;
@@ -88,6 +89,19 @@
     }
 
     button, input, textarea, select { font: inherit; }
+
+    /* Use the same face even where a page supplies its own heading sizes and colours. */
+    #main-content :is(h1, h2, h3, h4, h5, h6, [role="heading"], .definition-word),
+    #privacy-policy .inner-long-copy > p > strong:only-child,
+    .footer-title,
+    .drawer-label {
+      font-family: var(--heading-font);
+      font-weight: 800;
+      overflow-wrap: anywhere;
+    }
+
+    #main-content :is(h1, h2, h3) { text-wrap: pretty; }
+    #main-content h1 { font-weight: 900; }
 
     .skip-link {
       position: fixed;
@@ -455,10 +469,8 @@
     .display-title {
       margin: 0;
       color: var(--ink);
-      font-family: "Fraunces", "Inter", serif;
-      font-weight: 800;
       letter-spacing: -0.045em;
-      line-height: 0.98;
+      line-height: 1.05;
     }
 
     .section-heading h2 {
@@ -479,9 +491,7 @@
     .section-heading-compact h2 {
       margin: 0;
       color: var(--ink);
-      font-family: "Fraunces", "Inter", serif;
       font-size: clamp(1.35rem, 2.6vw, 2rem);
-      font-weight: 800;
       letter-spacing: -0.035em;
       line-height: 1.08;
     }
@@ -595,7 +605,6 @@
     .feature-card h3 {
       margin: 0 0 0.45rem;
       font-size: 1.08rem;
-      font-weight: 850;
       letter-spacing: -0.02em;
     }
 
@@ -632,19 +641,6 @@
       --feature-soft-start: rgba(99, 102, 241, 0.15);
       --feature-soft-end: rgba(139, 92, 246, 0.14);
     }
-    .feature-card h3 {
-      margin: 0 0 0.45rem;
-      font-size: 1.08rem;
-      font-weight: 500;
-      letter-spacing: -0.02em;
-    }
-
-    .feature-card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.94rem;
-    }
-
     .site-footer {
       margin-top: clamp(2rem, 5vw, 4rem);
       border-top: 1px solid var(--line);
@@ -783,7 +779,7 @@
       max-width: 850px;
       margin: 0;
       color: var(--ink);
-      font-family: "Fraunces", "Inter", serif;
+      font-family: var(--heading-font);
       font-size: clamp(2rem, 4vw, 3.4rem);
       font-weight: 800;
       letter-spacing: -0.04em;
@@ -838,7 +834,6 @@
       margin: 0.9rem 0 0.45rem;
       font-size: 1.35rem;
       line-height: 1.1;
-      font-weight: 700;
       letter-spacing: -0.035em;
     }
 
@@ -1035,7 +1030,7 @@
     /* Classic book pages - keep story text readable, not bold.
        These generated pages wrap the book in <div class="content">. */
     .main-content .content,
-    .main-content .content p,
+    .main-content .content p:not(.w3-xlarge),
     .main-content .content .w3-large {
       font-weight: 400 !important;
     }
@@ -1074,6 +1069,7 @@
       .btn-row .btn { width: 100%; }
       .mobile-drawer { width: min(94vw, 410px); }
     }
+    {% block reading_styles %}
     .bgimg-1,
     .bgimg-3 {
       position: relative;
@@ -1086,9 +1082,19 @@
     }
 
     .bgimg-1 {
+      display: grid;
+      align-items: center;
+      padding: 20px clamp(24px, 4vw, 48px);
       background-image:
         linear-gradient(135deg, rgba(76, 29, 149, 0.78), rgba(8, 145, 178, 0.62)),
         url("{% static 'primary1.png' %}");
+    }
+
+    .bgimg-1 h1 {
+      margin: 0 0 .5em;
+      font-size: clamp(1.55rem, 3.4vw, 2.4rem);
+      letter-spacing: -.04em;
+      line-height: 1.12;
     }
 
     .bgimg-3 {
@@ -1120,7 +1126,6 @@
         min-height: 330px;
       }
 
-      .bgimg-1 .w3-display-left,
       .bgimg-3 .w3-display-left {
         left: 0;
         right: 0;
@@ -1187,11 +1192,9 @@
     .reading-hero-title {
       max-width: 760px;
       margin: 0;
-      font-family: "Fraunces", "Inter", serif;
       font-size: clamp(2.35rem, 6vw, 5.3rem);
-      font-weight: 800;
       letter-spacing: -0.055em;
-      line-height: 0.98;
+      line-height: 1.05;
     }
 
     .reading-hero-copy {
@@ -1261,7 +1264,6 @@
     .reading-hero-card h2 {
       margin: 0;
       font-size: clamp(1.55rem, 3vw, 2.15rem);
-      font-weight: 900;
       letter-spacing: -0.045em;
       line-height: 1.05;
     }
@@ -1339,12 +1341,18 @@
       -webkit-backdrop-filter: blur(14px);
     }
 
+    /* Older chapter pages use top-level paragraph labels. Leave the story paragraphs alone. */
+    #main-content > .w3-row-padding > p:is(.w3-large, .w3-xlarge) > strong:only-child,
+    .reading-hero ~ .w3-row-padding > .content > p.w3-xlarge:first-child {
+      font-family: var(--heading-font);
+      font-weight: 800;
+      overflow-wrap: anywhere;
+    }
+
     .reading-hero ~ .w3-row-padding > .content > p:first-child {
       margin: 0 0 1rem;
       color: var(--ink);
-      font-family: "Fraunces", "Inter", serif;
       font-size: clamp(1.75rem, 4vw, 2.8rem) !important;
-      font-weight: 800;
       letter-spacing: -0.045em;
       line-height: 1.08;
     }
@@ -1413,7 +1421,8 @@
     .book-index-card > p.w3-large {
       margin: 2rem 0 0.75rem !important;
       color: var(--ink) !important;
-      font-family: "Fraunces", "Inter", serif;
+      font-family: var(--heading-font);
+      overflow-wrap: anywhere;
       font-size: clamp(1.45rem, 3vw, 2.2rem) !important;
       font-weight: 800 !important;
       letter-spacing: -0.04em;
@@ -1557,6 +1566,7 @@
         padding: 0.85rem;
       }
     }
+    {% endblock %}
   </style>
   {% block extra_head %}{% endblock %}
 </head>
@@ -1574,10 +1584,10 @@
       </a>
 
       <nav class="desktop-nav" aria-label="Main navigation">
-        <a class="nav-link" href="{% url 'home' %}">Home</a>
+        <a class="nav-link" href="{% url 'home' %}"{% if request.resolver_match.url_name == 'home' %} aria-current="page"{% endif %}>Home</a>
         <a class="nav-link" href="{% url 'learn_home' %}"{% if request.path|slice:":7" == '/learn/' %} aria-current="page"{% endif %}>Learn</a>
         <a class="nav-link" href="{% url 'vocabulary' %}"{% if request.resolver_match.url_name == 'vocabulary' %} aria-current="page"{% endif %}>Word library</a>
-        <a class="nav-link" href="{% url 'bookshop' %}">Bookshop</a>
+        <a class="nav-link nav-bookshop" href="{% url 'bookshop' %}">Bookshop</a>
 
 <!--        <div class="nav-group">-->
 <!--          <button class="nav-trigger" type="button">AI <i class="fa fa-angle-down" aria-hidden="true"></i></button>-->
@@ -1657,7 +1667,7 @@
                 <span class="dropdown-icon"><i class="fa fa-heart" aria-hidden="true"></i></span>
                 <span><strong>Children Classics</strong><span>Reading practice with classic stories.</span></span>
               </a>
-              <a class="dropdown-item" href="/reading/classic" role="menuitem">
+              <a class="dropdown-item" href="{% url 'classic' %}" role="menuitem">
                 <span class="dropdown-icon"><i class="fa fa-university" aria-hidden="true"></i></span>
                 <span><strong>80 Classic Books</strong><span>Classic literature for deeper reading.</span></span>
               </a>
@@ -1673,9 +1683,11 @@
           </div>
         </div>
 
-        <a class="nav-link" href="/jokes_quotes">Jokes</a>
-        <a class="nav-link" href="/about">About</a>
+        <a class="nav-link" href="/jokes_quotes"{% if request.resolver_match.url_name == 'jokes_quotes' %} aria-current="page"{% endif %}>Jokes</a>
+        <a class="nav-link" href="/about"{% if request.resolver_match.url_name == 'about' %} aria-current="page"{% endif %}>About</a>
+        {% block nav_cta %}
         <a class="nav-cta" href="/#"><i class="fa fa-magic" aria-hidden="true"></i> AI coming soon</a>
+        {% endblock %}
       </nav>
 
       <button class="menu-button" type="button" data-menu-open aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
@@ -1698,7 +1710,7 @@
     <nav aria-label="Mobile main navigation">
       <div class="drawer-section">
         <p class="drawer-label">Start</p>
-        <a class="drawer-link" href="{% url 'home' %}">Home <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+        <a class="drawer-link" href="{% url 'home' %}"{% if request.resolver_match.url_name == 'home' %} aria-current="page"{% endif %}>Home <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="{% url 'learn_home' %}">Learn vocabulary <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="{% url 'vocabulary' %}">Word library <i class="fa fa-angle-right" aria-hidden="true"></i></a>
 <!--        <a class="drawer-link" href="/chat">WordierAI <i class="fa fa-angle-right" aria-hidden="true"></i></a>-->
@@ -1714,7 +1726,7 @@
         <a class="drawer-link" href="{% url 'book' %}">450 Non-Fictions <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="{% url 'principles' %}">Lifehack Principles <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="{% url 'read' %}">Children Classics <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/reading/classic">80 Classic Books <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+        <a class="drawer-link" href="{% url 'classic' %}">80 Classic Books <i class="fa fa-angle-right" aria-hidden="true"></i></a>
       </div>
 
       <div class="drawer-section">
@@ -1731,14 +1743,14 @@
 
       <div class="drawer-section">
         <p class="drawer-label">More</p>
-        <a class="drawer-link" href="/jokes_quotes">Jokes <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+        <a class="drawer-link" href="/jokes_quotes"{% if request.resolver_match.url_name == 'jokes_quotes' %} aria-current="page"{% endif %}>Jokes <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="/quotes">Quotes <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="/choice_helper">Choice Helper <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="/conversations">Conversation Starters <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="/thesaurus">Synonyms Antonyms <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="/fill_sentence">Fill in Blank <i class="fa fa-angle-right" aria-hidden="true"></i></a>
         <a class="drawer-link" href="/paragraph">Complete Sentence <i class="fa fa-angle-right" aria-hidden="true"></i></a>
-        <a class="drawer-link" href="/about">About <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+        <a class="drawer-link" href="/about"{% if request.resolver_match.url_name == 'about' %} aria-current="page"{% endif %}>About <i class="fa fa-angle-right" aria-hidden="true"></i></a>
       </div>
     </nav>
   </aside>
@@ -1781,6 +1793,7 @@
     <div class="site-shell">
       <div class="footer-grid">
         <div>
+          {% block footer_intro %}
           <a class="brand" href="{% url 'home' %}" aria-label="Wordier home">
             <img class="brand-icon" src="{% static 'Appicon-web.png' %}" alt="" width="48" height="48">
             <span><span class="brand-word">WORDIER</span><span class="brand-tagline">Words made fun</span></span>
@@ -1794,6 +1807,7 @@
             <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa fa-twitter" aria-hidden="true"></i></a>
             <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
           </div>
+          {% endblock %}
         </div>
 
         <div>
@@ -1817,7 +1831,7 @@
             <li><a href="{% url 'book' %}">450 Non-Fictions</a></li>
             <li><a href="{% url 'principles' %}">Lifehack Principles</a></li>
             <li><a href="{% url 'read' %}">Children Classics</a></li>
-            <li><a href="/reading/classic">80 Classic Books</a></li>
+            <li><a href="{% url 'classic' %}">80 Classic Books</a></li>
           </ul>
         </div>
 
@@ -1832,14 +1846,18 @@
         </div>
       </div>
 
+      {% block footer_support %}
       <div class="footer-support" aria-label="Support Wordier">
         <p class="footer-support-copy">Wordier is free to use. If it helps your family or classroom, you can support the project with a coffee.</p>
         <a class="footer-coffee-link" href="https://buymeacoffee.com/wordier" target="_blank" rel="noopener noreferrer">
           <i class="fa fa-coffee" aria-hidden="true"></i> Buy me a coffee
         </a>
       </div>
+      {% endblock %}
       <div class="footer-bottom">
+        {% block affiliate_disclosure %}
         <p class="footer-small">Disclaimer: Wordier may contain affiliate links, which means that we may receive a commission if you make a purchase using these links in Amazon. As an Amazon Associate, we earn from qualifying purchases.</p>
+        {% endblock %}
         <p class="footer-small">© {% now "Y" %} Wordier</p>
       </div>
     </div>

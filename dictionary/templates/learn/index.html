@@ -1,48 +1,39 @@
-{% extends 'base.html' %}
+{% extends 'directory.html' %}
 {% load static %}
+
 {% block title %}Learn Vocabulary | Wordier{% endblock %}
-{% block extra_head %}
-<link rel="stylesheet" href="{% static 'learn/learn.css' %}?v=11">
-<link rel="stylesheet" href="{% static 'css/vocabulary-directory.css' %}?v=3">
+{% block meta_description %}Build your vocabulary in five-word lessons. Choose an English or writing course and pick up where you left off.{% endblock %}
+
+{% block heading %}Learn <span>vocabulary</span>{% endblock %}
+{% block introduction %}Learn five words at a time. Your progress is saved in this browser, so you can come back anytime.{% endblock %}
+{% block actions %}
+<a href="#courses">Choose a course <span aria-hidden="true">↓</span></a>
+<a href="{% url 'vocabulary' %}">Word library</a>
 {% endblock %}
-{% block content %}
-<div class="learn-page vocabulary-directory">
-  <section class="inner-hero learn-hero">
-    <div class="site-shell learn-hero-content">
-      <span class="eyebrow"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Learn vocabulary</span>
-      <h1 class="inner-title">Choose your next words.</h1>
-      <p class="inner-copy">Choose a vocabulary or writing course. Learn five words at a time and pick up where you left off.</p>
-    </div>
-  </section>
-  <section class="learn-content" aria-label="Vocabulary courses">
-    <div class="site-shell">
-      <div class="learn-course-choices">
-        {% for course in courses %}
-        {% include 'learn/includes/course_card.html' %}
-        {% endfor %}
-      </div>
-      {% if writing_courses %}
-      <section aria-labelledby="writing-courses-heading">
-        <div class="learn-writing-heading">
-          <span class="eyebrow"><i class="fa fa-pencil" aria-hidden="true"></i> Writing vocabulary</span>
-          <h2 id="writing-courses-heading">Find the words for your writing.</h2>
-          <p>Explore descriptive and persuasive vocabulary in five-word exercises, with feedback and mixed reviews.</p>
-        </div>
-        <div class="learn-course-choices learn-writing-choices">
-          {% for course in writing_courses %}
-          {% include 'learn/includes/course_card.html' %}
-          {% endfor %}
-        </div>
-      </section>
-      {% endif %}
-      <aside class="inner-highlight learn-course-library">
-        <h2>Prefer to explore?</h2>
-        <p>The Word library has reference collections for everyday words, reading and writing.</p>
-        <a class="btn btn-secondary" href="{% url 'vocabulary' %}">Browse word library</a>
-      </aside>
-      <p>Each course keeps its own progress in this browser. No sign-in needed.</p>
-    </div>
-  </section>
-</div>
+{% block illustration %}{% static 'wordier-learn.svg' %}{% endblock %}
+
+{% block directory %}
+<section id="courses" aria-labelledby="courses-title">
+  <div class="directory-title">
+    <h2 id="courses-title">Everyday vocabulary</h2>
+    {% if writing_courses %}<a href="#writing">Writing courses <span aria-hidden="true">↓</span></a>{% endif %}
+  </div>
+  <div class="directory-grid">
+    {% for course in courses %}
+      {% cycle 'mint' 'peach' 'lilac' as colour silent %}
+      {% include 'learn/includes/course_card.html' %}
+    {% endfor %}
+  </div>
+</section>
+{% if writing_courses %}
+<section id="writing" aria-labelledby="writing-title">
+  <h2 id="writing-title">Writing vocabulary</h2>
+  <div class="directory-grid">
+    {% for course in writing_courses %}
+      {% cycle 'gold' 'lilac' 'mint' as colour silent %}
+      {% include 'learn/includes/course_card.html' %}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
 {% endblock %}
-{% block feature_strip %}{% endblock %}

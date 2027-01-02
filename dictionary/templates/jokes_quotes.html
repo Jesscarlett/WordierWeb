@@ -1,51 +1,36 @@
-{% extends 'base.html' %}
+{% extends 'directory.html' %}
 {% load static %}
 
 {% block title %}Jokes | Wordier{% endblock %}
+{% block meta_description %}Try eight quick jokes, guess the punchlines and share your favourites with friends.{% endblock %}
 
-{% block content %}
-<section class="inner-hero">
-  <div class="site-shell inner-hero-grid">
-    <div>
-      <span class="eyebrow"><i class="fa fa-smile-o" aria-hidden="true"></i> Jokes</span>
-      <h1 class="inner-title">Cracking jokes for quick laughs.</h1>
-      <p class="inner-copy">Use these jokes for reading practice, classroom warm-ups or fun conversation starters.</p>
-      <div class="btn-row inner-actions">
-        <a class="btn btn-primary" href="#jokes"><i class="fa fa-arrow-down" aria-hidden="true"></i> Read jokes</a>
-        <a class="btn btn-secondary" href="/quotes"><i class="fa fa-quote-left" aria-hidden="true"></i> Quotes</a>
-      </div>
-    </div>
+{% block heading %}Just for <span>laughs</span>{% endblock %}
+{% block introduction %}Can you guess the punchline? Read each joke out loud, then tap to reveal the answer.{% endblock %}
+{% block actions %}
+<a href="#jokes">Read jokes <span aria-hidden="true">↓</span></a>
+<a href="{% url 'quotes' %}">Browse quotes</a>
+{% endblock %}
+{% block illustration %}{% static 'wordier-laugh.svg' %}{% endblock %}
 
-    <aside class="inner-highlight">
-      <span class="feature-icon"><i class="fa fa-comments-o" aria-hidden="true"></i></span>
-      <h2>Learn with laughter.</h2>
-      <p>Short jokes can make English practice feel lighter and more memorable.</p>
-    </aside>
+{% block directory %}
+<section id="jokes" aria-labelledby="jokes-title">
+  <div class="directory-title">
+    <h2 id="jokes-title">Quick jokes</h2>
+    <form action="{{ request.path }}#jokes" method="get">
+      <button type="submit"><span aria-hidden="true">↻</span> New jokes</button>
+    </form>
   </div>
-</section>
-
-<section class="section-tight" id="jokes">
-  <div class="site-shell">
-    <div class="section-heading">
-      <span class="eyebrow"><i class="fa fa-star" aria-hidden="true"></i> Joke set</span>
-      <h2>Cracking Jokes</h2>
-      <p>Refresh the page to load another set.</p>
-    </div>
-
-    <div class="feature-grid">
-      <article class="feature-card"><span class="feature-icon"><i class="fa fa-smile-o" aria-hidden="true"></i></span><h3>{{ jq1 }}</h3><p>{{ ja1 }}</p></article>
-      <article class="feature-card"><span class="feature-icon"><i class="fa fa-smile-o" aria-hidden="true"></i></span><h3>{{ jq2 }}</h3><p>{{ ja2 }}</p></article>
-      <article class="feature-card"><span class="feature-icon"><i class="fa fa-smile-o" aria-hidden="true"></i></span><h3>{{ jq3 }}</h3><p>{{ ja3 }}</p></article>
-      <article class="feature-card"><span class="feature-icon"><i class="fa fa-smile-o" aria-hidden="true"></i></span><h3>{{ jq4 }}</h3><p>{{ ja4 }}</p></article>
-      <article class="feature-card"><span class="feature-icon"><i class="fa fa-smile-o" aria-hidden="true"></i></span><h3>{{ jq5 }}</h3><p>{{ ja5 }}</p></article>
-      <article class="feature-card"><span class="feature-icon"><i class="fa fa-smile-o" aria-hidden="true"></i></span><h3>{{ jq6 }}</h3><p>{{ ja6 }}</p></article>
-      <article class="feature-card"><span class="feature-icon"><i class="fa fa-smile-o" aria-hidden="true"></i></span><h3>{{ jq7 }}</h3><p>{{ ja7 }}</p></article>
-      <article class="feature-card"><span class="feature-icon"><i class="fa fa-smile-o" aria-hidden="true"></i></span><h3>{{ jq8 }}</h3><p>{{ ja8 }}</p></article>
-    </div>
-
-    <div class="btn-row inner-actions">
-      <a href="#" onclick="location.reload(); return false;" class="btn btn-primary"><i class="fa fa-refresh" aria-hidden="true"></i> Refresh</a>
-    </div>
+  <div class="joke-grid">
+    {% for question, answer in jokes %}
+      <details class="{% cycle 'lilac' 'mint' 'gold' 'peach' 'mint' 'lilac' 'peach' 'gold' %}">
+        <summary>
+          <span class="joke-number" aria-hidden="true">{{ forloop.counter }}</span>
+          {{ question }}
+          <span class="reveal"><span>Show answer</span><span>Hide answer</span></span>
+        </summary>
+        <p>{{ answer }}</p>
+      </details>
+    {% endfor %}
   </div>
 </section>
 {% endblock %}

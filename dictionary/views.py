@@ -24,47 +24,10 @@ generation_config = {
   "response_mime_type": "text/plain",
 }
 
+
 def home(request):
-    quote = quote_func()
-    joke = joke_func()
-    w1, m1, w2, m2, w3, m3, w4, m4, w5, m5, w6, m6, w7, m7, w8, m8, w9, m9, w10, m10 = junior_random_func()
-    jq1, ja1, jq2, ja2, jq3, ja3, jq4, ja4, jq5, ja5, jq6, ja6, jq7, ja7, jq8, ja8 = joke_random_func()
-    q1, q2, q3, q4, q5, q6, q7, q8 = quote_random_func()
-    cq1, cq2, cq3, cq4, cq5, cq6, cq7, cq8 = conversation_random_func()
-    return render(request, 'home.html', {'quote': quote,
-                                         'joke': joke,
-                                         'w1': w1, 'm1': m1,
-                                         'w2': w2, 'm2': m2,
-                                         'w3': w3, 'm3': m3,
-                                         'w4': w4, 'm4': m4,
-                                         'w5': w5, 'm5': m5,
-                                         'jq1': jq1, 'ja1': ja1,
-                                         'jq2': jq2, 'ja2': ja2,
-                                         'jq3': jq3, 'ja3': ja3,
-                                         'jq4': jq4, 'ja4': ja4,
-                                         'q1': q1, 'q2': q2,
-                                         'q3': q3, 'q4': q4,
-                                         'cq1': cq1, 'cq2': cq2,
-                                         'cq3': cq3, 'cq4': cq4
-                                         })
-
-
-def quote_func():
-    with open(os.path.dirname(os.path.dirname(__file__)) + "/static/quotes.json") as file:
-        quotes_d = json.load(file)
-        i = random.randint(21879, 23145)
-        k = str(i)
-        quote = '"' + quotes_d[k]['Q'] + '"' + '\n' + '\n' + '--- ' + quotes_d[k]['A']
-    return quote
-
-
-def joke_func():
-    with open(os.path.dirname(os.path.dirname(__file__)) + "/static/jokes.json") as file:
-        jokes_d = json.load(file)
-        m = random.randint(1000, 1716)
-        n = str(m)
-        joke = "Q: " + jokes_d[n]['Q'] + '\n' + '\n' + "        " + jokes_d[n]['A']
-    return joke
+    question, answer = joke_random_func()[:2]
+    return render(request, 'home.html', {'jq1': question, 'ja1': answer})
 
 
 def dict_view(request):
@@ -73,29 +36,7 @@ def dict_view(request):
         word, result1, result2, result3 = show_data_meaning(user_input)
         return render(request, 'definition.html', {'result1': result1, 'result2': result2, 'result3': result3, 'word': word})
 
-    else:
-        quote = quote_func()
-        joke = joke_func()
-        w1, m1, w2, m2, w3, m3, w4, m4, w5, m5, w6, m6, w7, m7, w8, m8, w9, m9, w10, m10 = junior_random_func()
-        jq1, ja1, jq2, ja2, jq3, ja3, jq4, ja4, jq5, ja5, jq6, ja6, jq7, ja7, jq8, ja8 = joke_random_func()
-        q1, q2, q3, q4, q5, q6, q7, q8 = quote_random_func()
-        cq1, cq2, cq3, cq4, cq5, cq6, cq7, cq8 = conversation_random_func()
-    return render(request, 'home.html', {'quote': quote,
-                                         'joke': joke,
-                                         'w1': w1, 'm1': m1,
-                                         'w2': w2, 'm2': m2,
-                                         'w3': w3, 'm3': m3,
-                                         'w4': w4, 'm4': m4,
-                                         'w5': w5, 'm5': m5,
-                                         'jq1': jq1, 'ja1': ja1,
-                                         'jq2': jq2, 'ja2': ja2,
-                                         'jq3': jq3, 'ja3': ja3,
-                                         'jq4': jq4, 'ja4': ja4,
-                                         'q1': q1, 'q2': q2,
-                                         'q3': q3, 'q4': q4,
-                                         'cq1': cq1, 'cq2': cq2,
-                                         'cq3': cq3, 'cq4': cq4
-                                         })
+    return home(request)
 
 
 def junior_random_func():
@@ -366,49 +307,8 @@ def junior_senior_words(request):
 
 
 def jokes_quotes(request):
-    jq1, ja1, jq2, ja2, jq3, ja3, jq4, ja4, jq5, ja5, jq6, ja6, jq7, ja7, jq8, ja8 = joke_random_func()
-    q1, q2, q3, q4, q5, q6, q7, q8 = quote_random_func()
-    if request.method == 'POST':
-        key_word = request.POST.get('key_word')
-        quote1, quote2, quote3, quote4, quote5 = show_quotes(key_word)
-        return render(request, 'jokes_quotes.html', {'jq1': jq1, 'ja1': ja1,
-                                                     'jq2': jq2, 'ja2': ja2,
-                                                     'jq3': jq3, 'ja3': ja3,
-                                                     'jq4': jq4, 'ja4': ja4,
-                                                     'jq5': jq5, 'ja5': ja5,
-                                                     'jq6': jq6, 'ja6': ja6,
-                                                     'jq7': jq7, 'ja7': ja7,
-                                                     'jq8': jq8, 'ja8': ja8,
-                                                     'q1': q1, 'q2': q2,
-                                                     'q3': q3, 'q4': q4,
-                                                     'q5': q5, 'q6': q6,
-                                                     'q7': q7, 'q8': q8,
-                                                     'quote1': quote1, 'quote2': quote2,
-                                                     'quote3': quote3, 'quote4': quote4,
-                                                     'quote5': quote5
-                                                 })
-    else:
-        quote1 = ""
-        quote2 = ""
-        quote3 = ""
-        quote4 = ""
-        quote5 = ""
-        return render(request, 'jokes_quotes.html', {'jq1': jq1, 'ja1': ja1,
-                                                     'jq2': jq2, 'ja2': ja2,
-                                                     'jq3': jq3, 'ja3': ja3,
-                                                     'jq4': jq4, 'ja4': ja4,
-                                                     'jq5': jq5, 'ja5': ja5,
-                                                     'jq6': jq6, 'ja6': ja6,
-                                                     'jq7': jq7, 'ja7': ja7,
-                                                     'jq8': jq8, 'ja8': ja8,
-                                                     'q1': q1, 'q2': q2,
-                                                     'q3': q3, 'q4': q4,
-                                                     'q5': q5, 'q6': q6,
-                                                     'q7': q7, 'q8': q8,
-                                                     'quote1': quote1, 'quote2': quote2,
-                                                     'quote3': quote3, 'quote4': quote4,
-                                                     'quote5': quote5
-                                                   })
+    items = joke_random_func()
+    return render(request, 'jokes_quotes.html', {'jokes': list(zip(items[::2], items[1::2]))})
 
 
 def quotes(request):

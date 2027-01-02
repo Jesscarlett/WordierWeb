@@ -1,1490 +1,178 @@
-{% extends 'base.html' %}
+{% extends 'landing.html' %}
 {% load static %}
 
-{% block title %}Wordier | AI Vocabulary, Reading, Writing & Word Games{% endblock %}
-
-{% block extra_head %}
-<link rel="stylesheet" href="{% static 'bookshop/bookshop.css' %}">
-<style>
-  .home-hero {
-    position: relative;
-    overflow: hidden;
-    padding: clamp(1.5rem, 3vw, 3rem) 0 clamp(2.5rem, 5vw, 4.5rem);
-  }
-
-  .home-hero::before,
-  .home-hero::after {
-    content: "";
-    position: absolute;
-    border-radius: 999px;
-    pointer-events: none;
-    filter: blur(4px);
-  }
-
-  .home-hero::before {
-    width: 420px;
-    height: 420px;
-    right: -160px;
-    top: 30px;
-    background: rgba(124, 58, 237, 0.14);
-  }
-
-  .home-hero::after {
-    width: 280px;
-    height: 280px;
-    left: -110px;
-    bottom: 40px;
-    background: rgba(6, 182, 212, 0.15);
-  }
-
-  .hero-grid {
-    position: relative;
-    z-index: 1;
-    display: grid;
-    grid-template-columns: minmax(0, 1.02fr) minmax(340px, 0.98fr);
-    align-items: center;
-    gap: clamp(2rem, 5vw, 4rem);
-  }
-
-  .display-title {
-    max-width: 750px;
-    font-size: clamp(3.1rem, 8vw, 6.7rem);
-  }
-
-  .gradient-text {
-    background: linear-gradient(135deg, var(--brand), var(--pink) 52%, var(--aqua));
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-
-  .hero-copy {
-    margin: 1.25rem 0 0;
-    max-width: 650px;
-    color: var(--muted);
-    font-size: clamp(1.08rem, 2vw, 1.32rem);
-  }
-
-  .hero-actions {
-    margin-top: 1.8rem;
-  }
-
-  .store-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.85rem;
-    margin-top: 1rem;
-  }
-
-  .store-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.55rem;
-    min-height: 44px;
-    padding: 0.65rem 0.9rem;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    color: var(--ink-soft);
-    background: rgba(255, 255, 255, 0.82);
-    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
-    font-weight: 800;
-  }
-
-  .store-link:hover {
-    color: var(--brand-dark);
-    background: #fff;
-  }
-
-  .hero-stats {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.85rem;
-    margin-top: 2rem;
-    max-width: 680px;
-  }
-
-  .stat-card {
-    position: relative;
-    display: block;
-    min-height: 128px;
-    padding: 1rem;
-    overflow: hidden;
-    border: 1px solid var(--line);
-    border-radius: 20px;
-    color: var(--ink);
-    background: rgba(255, 255, 255, 0.76);
-    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
-    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-  }
-
-  .stat-card::before {
-    content: "";
-    display: block;
-    width: 100%;
-    height: 4px;
-    margin-bottom: 0.9rem;
-    border-radius: 999px;
-    background: linear-gradient(90deg, var(--brand), var(--pink), var(--aqua));
-  }
-
-  .stat-card:hover {
-    color: var(--ink);
-    border-color: rgba(124, 58, 237, 0.22);
-    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.10);
-    transform: translateY(-2px);
-  }
-
-  .stat-copy {
-    display: block;
-  }
-
-  .stat-card strong {
-    display: block;
-    color: var(--ink);
-    font-size: clamp(1.35rem, 3vw, 2rem);
-    letter-spacing: -0.04em;
-    line-height: 1;
-  }
-
-  .stat-description {
-    display: block;
-    margin-top: 0.45rem;
-    color: var(--muted);
-    font-size: 0.86rem;
-    font-weight: 750;
-    line-height: 1.35;
-  }
-
-  .stat-icon {
-    display: none;
-  }
-
-  .hero-showcase {
-    position: relative;
-    min-height: 590px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .product-carousel {
-    position: relative;
-    width: min(100%, 570px);
-    overflow: hidden;
-    padding: 0.9rem;
-    border: 1px solid rgba(255, 255, 255, 0.68);
-    border-radius: 34px;
-    background: rgba(255, 255, 255, 0.74);
-    box-shadow: var(--shadow-soft);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
-  }
-
-  .product-carousel::before {
-    content: "";
-    position: absolute;
-    width: 280px;
-    height: 280px;
-    right: -90px;
-    top: -90px;
-    border-radius: 999px;
-    background: rgba(124, 58, 237, 0.16);
-    pointer-events: none;
-  }
-
-  .product-carousel::after {
-    content: "";
-    position: absolute;
-    width: 220px;
-    height: 220px;
-    left: -90px;
-    bottom: -90px;
-    border-radius: 999px;
-    background: rgba(6, 182, 212, 0.16);
-    pointer-events: none;
-  }
-
-  .product-carousel-top {
-    position: relative;
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: 0.15rem 0.15rem 0.75rem;
-  }
-
-  .live-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    min-height: 34px;
-    padding: 0.42rem 0.75rem;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    color: var(--ink-soft);
-    background: rgba(255, 255, 255, 0.78);
-    font-size: 0.78rem;
-    font-weight: 900;
-    letter-spacing: 0.07em;
-    text-transform: uppercase;
-  }
-
-  .live-pill::before {
-    content: "";
-    width: 8px;
-    height: 8px;
-    border-radius: 999px;
-    background: var(--green);
-    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.12);
-  }
-
-  .carousel-controls {
-    display: flex;
-    gap: 0.5rem;
-  }
-
-  .carousel-button {
-    width: 40px;
-    height: 40px;
-    display: grid;
-    place-items: center;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    color: var(--ink-soft);
-    background: rgba(255, 255, 255, 0.84);
-    cursor: pointer;
-    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
-  }
-
-  .carousel-button:hover,
-  .carousel-button:focus-visible {
-    color: var(--brand-dark);
-    background: #fff;
-    transform: translateY(-2px);
-  }
-
-  .product-carousel-viewport {
-    position: relative;
-    z-index: 1;
-    overflow: hidden;
-    border-radius: 28px;
-  }
-
-  .product-carousel-track {
-    display: flex;
-    transition: transform 0.68s cubic-bezier(0.22, 1, 0.36, 1);
-    will-change: transform;
-  }
-
-  .product-slide {
-    position: relative;
-    min-width: 100%;
-    display: grid;
-    grid-template-rows: minmax(275px, 320px) auto;
-    gap: 0;
-    padding: 0.78rem;
-    overflow: hidden;
-    border-radius: 28px;
-    background: linear-gradient(135deg, rgba(124, 58, 237, 0.11), rgba(6, 182, 212, 0.10));
-    isolation: isolate;
-  }
-
-  .product-slide::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    opacity: 0.9;
-  }
-
-  .product-slide.slide-jr::before {
-    background: radial-gradient(circle at 22% 18%, rgba(236, 72, 153, 0.20), transparent 16rem), linear-gradient(135deg, #fff7ed, #eef2ff);
-  }
-
-  .product-slide.slide-books::before {
-    background: radial-gradient(circle at 18% 18%, rgba(245, 158, 11, 0.22), transparent 16rem), linear-gradient(135deg, #fffbeb, #ecfeff);
-  }
-
-  .product-slide.slide-app::before {
-    background: radial-gradient(circle at 75% 12%, rgba(6, 182, 212, 0.20), transparent 16rem), linear-gradient(135deg, #eef2ff, #fdf2f8);
-  }
-
-  .slide-art {
-    position: relative;
-    overflow: hidden;
-    border-radius: 24px;
-    background: #fff;
-    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.72), 0 16px 34px rgba(15, 23, 42, 0.12);
-  }
-
-  .slide-art::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg, transparent 55%, rgba(15, 23, 42, 0.12));
-    pointer-events: none;
-  }
-
-  .slide-art img {
-    width: 100%;
-    height: 100%;
-    min-height: 275px;
-    object-fit: cover;
-    transform: scale(1.02);
-  }
-
-  .product-slide.is-active .slide-art img {
-    animation: showcaseFloat 6s ease-in-out infinite;
-  }
-
-  .slide-content {
-    position: relative;
-    z-index: 1;
-    padding: 1.1rem 0.35rem 0.35rem;
-  }
-
-  .slide-kicker {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    min-height: 32px;
-    padding: 0.38rem 0.68rem;
-    border-radius: 999px;
-    color: var(--brand-dark);
-    background: rgba(255, 255, 255, 0.74);
-    font-size: 0.8rem;
-    font-weight: 900;
-  }
-
-  .slide-content h2 {
-    margin: 0.75rem 0 0.45rem;
-    font-size: clamp(1.55rem, 4vw, 2.25rem);
-    line-height: 1.02;
-    letter-spacing: -0.055em;
-  }
-
-  .slide-content p {
-    margin: 0;
-    color: var(--muted);
-    font-size: 0.98rem;
-  }
-
-  .slide-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.65rem;
-    margin-top: 1rem;
-  }
-
-  .btn.btn-small {
-    min-height: 40px;
-    padding: 0.55rem 0.82rem;
-    font-size: 0.9rem;
-  }
-
-  .promo-switcher {
-    position: relative;
-    z-index: 2;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.55rem;
-    margin-top: 0.8rem;
-  }
-
-  .promo-dot {
-    display: grid;
-    gap: 0.16rem;
-    min-height: 72px;
-    padding: 0.75rem;
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    color: var(--ink-soft);
-    background: rgba(255, 255, 255, 0.62);
-    text-align: left;
-    cursor: pointer;
-    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
-  }
-
-  .promo-dot:hover,
-  .promo-dot.is-active {
-    color: var(--ink);
-    border-color: rgba(124, 58, 237, 0.28);
-    background: #fff;
-    transform: translateY(-2px);
-  }
-
-  .promo-dot strong {
-    font-size: 0.86rem;
-    line-height: 1.05;
-  }
-
-  .promo-dot span {
-    color: var(--muted);
-    font-size: 0.73rem;
-    line-height: 1.25;
-  }
-
-  .carousel-progress {
-    position: relative;
-    z-index: 2;
-    height: 4px;
-    margin: 0.85rem 0.15rem 0;
-    overflow: hidden;
-    border-radius: 999px;
-    background: rgba(15, 23, 42, 0.08);
-  }
-
-  .carousel-progress span {
-    display: block;
-    width: 100%;
-    height: 100%;
-    border-radius: inherit;
-    background: linear-gradient(90deg, var(--brand), var(--pink), var(--aqua));
-    transform-origin: left center;
-    animation: carouselProgress 5.6s linear infinite;
-  }
-
-  .product-carousel:hover .carousel-progress span,
-  .product-carousel:focus-within .carousel-progress span {
-    animation-play-state: paused;
-  }
-
-  @keyframes showcaseFloat {
-    0%, 100% { transform: scale(1.02) translateY(0); }
-    50% { transform: scale(1.055) translateY(-8px); }
-  }
-
-  @keyframes carouselProgress {
-    0% { transform: scaleX(0); }
-    100% { transform: scaleX(1); }
-  }
-
-  .quick-launch {
-    padding: 0 0 clamp(2.5rem, 5vw, 4rem);
-  }
-
-  .quick-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 1rem;
-  }
-
-  .quick-card {
-    position: relative;
-    min-height: 235px;
-    padding: 1.25rem;
-    overflow: hidden;
-    border: 1px solid var(--line);
-    border-radius: 28px;
-    background: rgba(255, 255, 255, 0.80);
-    box-shadow: var(--shadow-card);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-
-  .quick-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 24px 52px rgba(15, 23, 42, 0.12);
-    color: var(--ink);
-  }
-
-  .quick-card .feature-icon { margin-bottom: 1.1rem; }
-
-  .quick-card h2 {
-    margin: 0 0 0.5rem;
-    font-size: 1.18rem;
-    font-weight: 500;
-    letter-spacing: -0.03em;
-  }
-
-  .quick-card p {
-    margin: 0;
-    color: var(--muted);
-    font-size: 0.95rem;
-  }
-
-  .quick-card .arrow {
-    position: absolute;
-    right: 1.2rem;
-    bottom: 1.1rem;
-    width: 34px;
-    height: 34px;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    color: var(--brand-dark);
-    background: var(--brand-soft);
-  }
-
-  .promo-banner {
-    padding: clamp(0.8rem, 1.5vw, 1.2rem) 0;
-  }
-
-  .promo-banner a {
-    display: block;
-    overflow: hidden;
-    border-radius: 30px;
-    box-shadow: var(--shadow-card);
-  }
-
-  .promo-banner img {
-    width: 100%;
-  }
-
-  .split-section {
-    position: relative;
-  }
-
-  .split-panel {
-    display: grid;
-    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-    gap: clamp(1.5rem, 4vw, 3rem);
-    align-items: center;
-    padding: clamp(1.1rem, 2vw, 1.5rem);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-xl);
-    background: rgba(255, 255, 255, 0.78);
-    box-shadow: var(--shadow-soft);
-  }
-
-  .split-panel.reverse {
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  }
-
-  .media-card {
-    overflow: hidden;
-    border-radius: 26px;
-    background: var(--paper-soft);
-  }
-
-  .media-card img {
-    width: 100%;
-    height: 100%;
-    min-height: 320px;
-    object-fit: cover;
-  }
-
-  .content-card {
-    padding: clamp(0.6rem, 2vw, 1.2rem);
-  }
-
-  .content-card h2 {
-    margin: 0;
-    font-family: "Fraunces", "Inter", serif;
-    font-size: clamp(1.55rem, 3vw, 2.55rem);
-    line-height: 1.08;
-    letter-spacing: -0.035em;
-  }
-
-  .content-card p {
-    color: var(--muted);
-    font-size: 1.04rem;
-  }
-
-  .audio-card {
-    display: grid;
-    gap: 0.75rem;
-    margin: 1rem 0 1.25rem;
-    padding: 1rem;
-    border: 1px solid var(--line);
-    border-radius: 22px;
-    background: var(--paper-soft);
-  }
-
-  .audio-card strong {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-  }
-
-  .audio-card audio {
-    width: 100%;
-  }
-
-  .learning-paths {
-    background:
-      linear-gradient(135deg, rgba(124, 58, 237, 0.08), rgba(6, 182, 212, 0.07)),
-      transparent;
-  }
-
-  .path-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1rem;
-  }
-
-  .path-card {
-    display: flex;
-    flex-direction: column;
-    min-height: 340px;
-    padding: 1.2rem;
-    border: 1px solid var(--line);
-    border-radius: 28px;
-    background: #fff;
-    box-shadow: var(--shadow-card);
-  }
-    .path-card:nth-child(1) {
-      --feature-start: #7c3aed;
-      --feature-end: #06b6d4;
-    }
-
-    .path-card:nth-child(2) {
-      --feature-start: #ec4899;
-      --feature-end: #f59e0b;
-    }
-
-    .path-card:nth-child(3) {
-      --feature-start: #10b981;
-      --feature-end: #06b6d4;
-    }
-  .path-card h3 {
-    margin: 1rem 0 0.5rem;
-    font-size: 1.22rem;
-    font-weight: 500;
-    letter-spacing: -0.03em;
-  }
-
-  .path-card p {
-    margin: 0;
-    color: var(--muted);
-  }
-
-  .path-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.55rem;
-    margin-top: auto;
-    padding-top: 1.2rem;
-  }
-
-  .chip {
-    display: inline-flex;
-    align-items: center;
-    min-height: 34px;
-    padding: 0.45rem 0.7rem;
-    border-radius: 999px;
-    color: var(--ink-soft);
-    background: var(--paper-soft);
-    font-size: 0.86rem;
-    font-weight: 800;
-  }
-
-  .chip:hover {
-    color: var(--brand-dark);
-    background: var(--brand-soft);
-  }
-
-  .word-list {
-    display: grid;
-    gap: 0.8rem;
-    margin: 1.2rem 0;
-  }
-
-  .word-card {
-    padding: 1rem;
-    border: 1px solid var(--line);
-    border-radius: 20px;
-    background: var(--paper-soft);
-  }
-
-  .word-card strong {
-    display: block;
-    font-size: 1.05rem;
-  }
-
-  .word-card p {
-    margin: 0.35rem 0 0;
-    font-size: 0.98rem;
-  }
-
-  .quote-panel {
-    display: grid;
-    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-    gap: clamp(1.5rem, 4vw, 3rem);
-    align-items: center;
-    padding: clamp(1.1rem, 2vw, 1.5rem);
-    border-radius: var(--radius-xl);
-    background: #111827;
-    color: #fff;
-    box-shadow: 0 24px 70px rgba(17, 24, 39, 0.28);
-  }
-
-  .quote-panel .media-card {
-    background: rgba(255,255,255,0.08);
-  }
-
-  .quote-panel h2 {
-    margin: 0;
-    font-family: "Fraunces", "Inter", serif;
-    font-size: clamp(2rem, 4vw, 3.2rem);
-    letter-spacing: -0.045em;
-    line-height: 1.02;
-  }
-
-  .quote-panel p { color: rgba(255, 255, 255, 0.76); }
-
-  .joke-list {
-    display: grid;
-    gap: 0.7rem;
-    margin: 1.2rem 0;
-  }
-
-  .joke-item {
-    padding: 0.95rem 1rem;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 18px;
-    background: rgba(255, 255, 255, 0.07);
-  }
-
-  .joke-item strong {
-    color: #fff;
-  }
-
-  .app-cta {
-    padding: clamp(2.5rem, 6vw, 5rem) 0;
-  }
-
-  .cta-panel {
-    position: relative;
-    overflow: hidden;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    gap: 1.5rem;
-    padding: clamp(1.5rem, 4vw, 3rem);
-    border-radius: var(--radius-xl);
-    color: #fff;
-    background:
-      radial-gradient(circle at 88% 15%, rgba(255,255,255,0.24), transparent 18rem),
-      linear-gradient(135deg, #6d28d9, #db2777 55%, #0891b2);
-    box-shadow: 0 24px 70px rgba(124, 58, 237, 0.28);
-  }
-
-  .cta-panel h2 {
-    margin: 0;
-    font-family: "Fraunces", "Inter", serif;
-    font-size: clamp(2rem, 5vw, 4rem);
-    letter-spacing: -0.045em;
-    line-height: 1.02;
-  }
-
-  .cta-panel p {
-    max-width: 690px;
-    margin: 0.85rem 0 0;
-    color: rgba(255, 255, 255, 0.82);
-    font-size: 1.05rem;
-  }
-
-  .cta-panel .store-link {
-    color: #fff;
-    border-color: rgba(255, 255, 255, 0.28);
-    background: rgba(255, 255, 255, 0.13);
-    box-shadow: none;
-  }
-
-  .cta-panel .store-link:hover {
-    color: #fff;
-    background: rgba(255, 255, 255, 0.20);
-  }
-
-  @media (max-width: 1050px) {
-    .hero-grid,
-    .split-panel,
-    .split-panel.reverse,
-    .quote-panel,
-    .cta-panel {
-      grid-template-columns: 1fr;
-    }
-
-    .hero-showcase {
-      min-height: auto;
-      max-width: 640px;
-      margin-inline: auto;
-      width: 100%;
-    }
-
-    .quick-grid,
-    .path-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-
-  @media (max-width: 720px) {
-    .home-hero {
-      padding-top: 1.5rem;
-    }
-
-    .display-title {
-      font-size: clamp(2.7rem, 14vw, 4.4rem);
-    }
-
-    .hero-stats,
-    .quick-grid,
-    .path-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .hero-stats {
-      gap: 0.85rem;
-      margin-top: 1.6rem;
-    }
-
-    .stat-card {
-      min-height: auto;
-      display: grid;
-      grid-template-columns: 48px 1fr;
-      align-items: center;
-      column-gap: 0.9rem;
-      padding: 1rem;
-      border-radius: 20px;
-    }
-
-    .stat-card::before {
-      display: none;
-    }
-
-    .stat-icon {
-      width: 48px;
-      height: 48px;
-      display: grid;
-      place-items: center;
-      border-radius: 16px;
-      font-size: 1.4rem;
-      line-height: 1;
-    }
-
-    .stat-icon i {
-      line-height: 1;
-    }
-
-    .stat-icon-hangman {
-      color: #6d28d9;
-      background: rgba(124, 58, 237, 0.12);
-    }
-
-    .stat-icon-books {
-      color: #b45309;
-      background: rgba(245, 158, 11, 0.16);
-    }
-
-    .stat-icon-apps {
-      color: #0891b2;
-      background: rgba(6, 182, 212, 0.15);
-    }
-
-    .stat-card strong {
-      font-size: 1.15rem;
-      letter-spacing: -0.035em;
-      line-height: 1.1;
-    }
-
-    .stat-description {
-      margin-top: 0.25rem;
-      font-size: 0.84rem;
-      line-height: 1.3;
-    }
-
-    .store-row,
-    .store-link {
-      width: 100%;
-    }
-
-    .store-link {
-      justify-content: center;
-    }
-
-    .hero-showcase {
-      min-height: auto;
-    }
-
-    .product-carousel {
-      border-radius: 28px;
-      padding: 0.7rem;
-    }
-
-    .product-carousel-top {
-      align-items: flex-start;
-    }
-
-    .product-slide {
-      grid-template-rows: minmax(210px, 240px) auto;
-      border-radius: 24px;
-    }
-
-    .slide-art {
-      border-radius: 20px;
-    }
-
-    .slide-art img {
-      min-height: 210px;
-    }
-
-    .slide-actions,
-    .slide-actions .btn {
-      width: 100%;
-    }
-
-    .slide-actions .btn {
-      justify-content: center;
-    }
-
-    .promo-switcher {
-      grid-template-columns: 1fr;
-    }
-
-    .promo-dot {
-      min-height: auto;
-    }
-
-    .split-panel,
-    .quote-panel,
-    .cta-panel {
-      border-radius: 26px;
-    }
-
-    .media-card img {
-      min-height: 240px;
-    }
-
-    .promo-banner a {
-      border-radius: 22px;
-    }
-    .quick-card-featured {
-      border-color: rgba(236, 72, 153, 0.28);
-      background:
-        radial-gradient(circle at 88% 16%, rgba(236, 72, 153, 0.16), transparent 9rem),
-        radial-gradient(circle at 12% 88%, rgba(6, 182, 212, 0.14), transparent 9rem),
-        rgba(255, 255, 255, 0.86);
-    }
-
-    .quick-badge {
-      position: absolute;
-      top: 1rem;
-      right: 1rem;
-      display: inline-flex;
-      align-items: center;
-      min-height: 28px;
-      padding: 0.3rem 0.62rem;
-      border-radius: 999px;
-      color: #fff;
-      background: linear-gradient(135deg, var(--brand), var(--pink));
-      font-size: 0.72rem;
-      font-weight: 900;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      box-shadow: 0 10px 24px rgba(124, 58, 237, 0.22);
-    }
-    .cta-panel .support-copy {
-      margin-top: 0.55rem;
-      color: rgba(255, 255, 255, 0.72);
-      font-size: 0.95rem;
-    }
-
-    .cta-panel .store-link i.fa-coffee {
-      color: #f59e0b;
-    }
-    .eyebrow-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.55rem;
-      margin-bottom: 0.9rem;
-    }
-
-    .eyebrow-row .eyebrow {
-      margin-bottom: 0;
-    }
-
-    .coffee-chip {
-      border-color: rgba(245, 158, 11, 0.28);
-      color: #92400e;
-      background: rgba(255, 251, 235, 0.88);
-    }
-
-    .coffee-chip:hover {
-      color: #78350f;
-      background: #fffbeb;
-    }
-    .hero-grid {
-      grid-template-columns: minmax(0, 1fr);
-    }
-
-    .hero-grid > *,
-    .hero-stats,
-    .hero-showcase,
-    .store-row,
-    .product-carousel,
-    .product-carousel-viewport,
-    .product-carousel-track,
-    .quick-grid,
-    .stat-card,
-    .quick-card {
-      min-width: 0;
-      max-width: 100%;
-    }
-
-    .store-link,
-    .product-carousel {
-      width: 100%;
-    }
-
-    .stat-copy,
-    .slide-content {
-      min-width: 0;
-    }
-
-    .product-slide {
-      flex: 0 0 100%;
-      width: 100%;
-      min-width: 0;
-    }
-
-    .display-title,
-    .hero-copy {
-      max-width: 100%;
-      overflow-wrap: break-word;
-    }
-  }
-</style>
-{% endblock %}
+{% block title %}Wordier | Vocabulary, Word Games, Reading &amp; Writing{% endblock %}
+{% block og_title %}Make every word count with Wordier{% endblock %}
+{% block meta_description %}Learn five words at a time with free vocabulary lessons, word games, classic stories and writing practice for every level.{% endblock %}
+{% block og_description %}Discover vocabulary lessons, word games, classic stories and writing practice with Wordier.{% endblock %}
+
+{% block apps_page %}{% endblock %}
 
 {% block content %}
 <section class="home-hero">
-  <div class="site-shell hero-grid">
+  <div class="site-shell home-intro">
     <div>
-      <span class="eyebrow"><i class="fa fa-magic" aria-hidden="true"></i> AI-powered learning hub</span>
-      <h1 class="display-title">Build better <span class="gradient-text">words</span> every day.</h1>
-      <p class="hero-copy">Supercharge vocabulary, reading and writing with Wordier. Play word games, chat with AI, explore classic literature, learn from bite-sized book summaries and laugh while you learn.</p>
-
-      <div class="btn-row hero-actions" aria-label="Start learning vocabulary">
-        <a class="btn btn-primary" href="{% url 'learn_home' %}"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Learn vocabulary</a>
-        <a class="btn btn-secondary" href="{% url 'vocabulary' %}"><i class="fa fa-book" aria-hidden="true"></i> Browse word library</a>
-      </div>
-
-      <div class="store-row" aria-label="Download apps">
-        <a class="store-link" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Wordier on iOS</a>
-        <a class="store-link" href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Wordier on Android</a>
-        <a class="store-link" href="https://apps.apple.com/au/app/wordier-jr-early-word-fun/id6744363021" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Wordier Junior</a>
-      </div>
-
-      <div class="hero-stats" aria-label="Wordier highlights">
-        <a class="stat-card" href="/hangman_junior">
-          <span class="stat-icon stat-icon-hangman" aria-hidden="true">
-            <i class="fa fa-puzzle-piece"></i>
-          </span>
-          <span class="stat-copy">
-            <strong>Hangman</strong>
-            <span class="stat-description">9 chances to guess the word</span>
-          </span>
+      <h1>Make every<br><span>word</span> count.</h1>
+      <p>Learn five words at a time. Put them to work with word games, classic stories and writing practice.</p>
+      <div class="home-actions" aria-label="Start learning vocabulary">
+        <a href="{% url 'learn_home' %}">Learn vocabulary
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12h17m-7-7 7 7-7 7"/>
+          </svg>
         </a>
-
-        <a class="stat-card" href="{% url 'book' %}">
-          <span class="stat-icon stat-icon-books" aria-hidden="true">
-            <i class="fa fa-headphones"></i>
-          </span>
-          <span class="stat-copy">
-            <strong>450 Books</strong>
-            <span class="stat-description">book summaries with audio</span>
-          </span>
-        </a>
-
-        <a class="stat-card" href="/imposter">
-          <span class="stat-icon stat-icon-apps" aria-hidden="true">
-            <i class="fa fa-user-secret"></i>
-          </span>
-          <span class="stat-copy">
-            <strong>Imposter</strong>
-            <span class="stat-description">party word game for 3–10 players</span>
-          </span>
+        <a href="{% url 'vocabulary' %}">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/>
+          </svg>
+          Word library
         </a>
       </div>
     </div>
-
-    <div class="hero-showcase" aria-label="Wordier flagship promotion">
-      <section class="product-carousel" data-product-carousel aria-roledescription="carousel" aria-label="Wordier products carousel">
-        <div class="product-carousel-top">
-          <span class="live-pill">Rotating spotlight</span>
-          <div class="carousel-controls" aria-label="Carousel controls">
-            <button class="carousel-button" type="button" data-carousel-prev aria-label="Previous promotion"><i class="fa fa-angle-left" aria-hidden="true"></i></button>
-            <button class="carousel-button" type="button" data-carousel-next aria-label="Next promotion"><i class="fa fa-angle-right" aria-hidden="true"></i></button>
-          </div>
-        </div>
-
-        <div class="product-carousel-viewport">
-          <div class="product-carousel-track" data-carousel-track>
-            <article class="product-slide slide-jr is-active" data-carousel-slide>
-              <div class="slide-art">
-                <img src="{% static 'wordierjr.png' %}" alt="Wordier Jr early learning app preview">
-              </div>
-              <div class="slide-content">
-                <span class="slide-kicker"><i class="fa fa-child" aria-hidden="true"></i> Wordier Jr</span>
-                <h2>Early word fun for little learners.</h2>
-                <p>Promote ABCs, 123s and first words with a bright app experience designed for young children.</p>
-                <div class="slide-actions">
-                  <a class="btn btn-primary btn-small" href="https://apps.apple.com/au/app/wordier-jr-early-word-fun/id6744363021" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> App Store</a>
-                  <a class="btn btn-secondary btn-small" href="https://play.google.com/store/apps/details?id=com.wordier.wordierjr" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Google Play</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="product-slide slide-books" data-carousel-slide>
-              <div class="slide-art">
-                <img src="{% static 'microlearning.png' %}" alt="450 book summaries microlearning preview">
-              </div>
-              <div class="slide-content">
-                <span class="slide-kicker"><i class="fa fa-book" aria-hidden="true"></i> 450 Books</span>
-                <h2>Read or listen to one big idea every day.</h2>
-                <p>Showcase 450 non-fiction summaries with MP3 audio, built for fast daily microlearning.</p>
-                <div class="slide-actions">
-                  <a class="btn btn-primary btn-small" href="{% url 'book' %}"><i class="fa fa-headphones" aria-hidden="true"></i> Explore summaries</a>
-                  <a class="btn btn-secondary btn-small" href="{% url 'principles' %}"><i class="fa fa-lightbulb-o" aria-hidden="true"></i> Lifehack principles</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="product-slide slide-app" data-carousel-slide>
-              <div class="slide-art">
-                <img src="{% static 'wordier.png' %}" alt="Wordier vocabulary app preview">
-              </div>
-              <div class="slide-content">
-                <span class="slide-kicker"><i class="fa fa-mobile" aria-hidden="true"></i> Wordier App</span>
-                <h2>Vocabulary games, AI help and reading tools.</h2>
-                <p>Promote the main Wordier app for learners who want stronger words, better writing and more practice.</p>
-                <div class="slide-actions">
-                  <a class="btn btn-primary btn-small" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Download iOS</a>
-                  <a class="btn btn-secondary btn-small" href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Android app</a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="promo-switcher" role="tablist" aria-label="Choose promotion">
-          <button class="promo-dot is-active" type="button" data-carousel-dot="0" aria-label="Show Wordier Jr promotion"><strong>Wordier Jr</strong><span>ABCs, 123s, first words</span></button>
-          <button class="promo-dot" type="button" data-carousel-dot="1" aria-label="Show 450 book summaries promotion"><strong>450 Books</strong><span>Summaries + audio</span></button>
-          <button class="promo-dot" type="button" data-carousel-dot="2" aria-label="Show Wordier app promotion"><strong>Wordier App</strong><span>Games + AI tools</span></button>
-        </div>
-
-        <div class="carousel-progress" aria-hidden="true"><span data-carousel-progress></span></div>
-      </section>
-    </div>
+    <img src="{% static 'wordier-book.svg' %}" width="600" height="440" alt="" fetchpriority="high">
   </div>
 </section>
 
-{% include 'includes/bookshop_promo.html' %}
-
-<section class="quick-launch" aria-label="Quick launch">
-  <div class="site-shell quick-grid">
-    <a class="quick-card" href="/#">
-      <span class="feature-icon"><i class="fa fa-cube" aria-hidden="true"></i></span>
-      <h2>Ask WordierAI Coming Soon</h2>
-      <p>Get vocabulary help, sentence ideas and writing practice for primary learners.</p>
-      <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
-
-    <a class="quick-card quick-card-featured" href="/imposter">
-      <span class="feature-icon"><i class="fa fa-user-secret" aria-hidden="true"></i></span>
-      <h2>Play Wordier Imposter</h2>
-      <p>Pass the phone, hide your word and find the imposter. A party word game for 3–10 players.</p>
-      <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
-
-    <a class="quick-card" href="{% url 'book' %}">
-      <span class="feature-icon"><i class="fa fa-book" aria-hidden="true"></i></span>
-      <h2>450 Book Summaries</h2>
-      <p>Build knowledge with one short non-fiction summary each day.</p>
-      <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
-
-    <a class="quick-card" href="{% url 'learn_home' %}">
-      <span class="feature-icon"><i class="fa fa-graduation-cap" aria-hidden="true"></i></span>
-      <h2>Learn Vocabulary</h2>
-      <p>Choose a course, learn five words at a time and revisit tricky words. Elementary lessons are ready now.</p>
-      <span class="arrow"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
-    </a>
-  </div>
-</section>
-
-<section class="promo-banner" aria-label="Book summary promotion">
-  <div class="site-shell">
-    <a href="{% url 'book' %}">
-      <picture>
-        <source media="(max-width: 700px)" srcset="{% static 'bookbanner-home-s.png' %}">
-        <img src="{% static 'bookbanner-home.png' %}" alt="Start 450 days of microlearning with Wordier book summaries">
-      </picture>
-    </a>
-  </div>
-</section>
-{% endblock %}
-
-{% block content1 %}
-<section class="section split-section" id="microlearning">
-  <div class="site-shell split-panel">
-    <div class="media-card">
-      <img src="{% static 'classic2.png' %}" alt="Book summary and reading preview">
-    </div>
-    <div class="content-card">
-      <div class="eyebrow-row">
-        <span class="eyebrow"><i class="fa fa-book" aria-hidden="true"></i> Microlearning</span>
-        <a class="eyebrow coffee-chip" href="https://buymeacoffee.com/wordier" target="_blank" rel="noopener noreferrer">
-          <i class="fa fa-coffee" aria-hidden="true"></i> Buy me a coffee
-        </a>
+<div class="site-shell home-sections">
+  <div class="home-highlights">
+    <section id="apps" aria-labelledby="apps-title">
+      <h2 id="apps-title">Download our apps</h2>
+      <svg width="0" height="0" aria-hidden="true" class="store-symbols">
+        <symbol id="apple-mark" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M17.1 1c.1 1.4-.5 2.7-1.4 3.7-.9 1.1-2.3 1.8-3.6 1.7-.1-1.3.5-2.7 1.4-3.6A5.6 5.6 0 0 1 17.1 1Zm3.7 7.6c-3.7 2.1-3.1 7.1.6 8.6-.6 1.7-1.7 3.6-3 4.9-1.7 1.8-3.3.1-5.5.1-2.4 0-3.8 1.8-5.6 0C3.8 18.8 1 11.1 5.6 7.8c2.7-2 5.3-.1 7-.1 1.9 0 5.2-2.7 8.2.9Z"/>
+        </symbol>
+        <symbol id="play-mark" viewBox="0 0 24 24">
+          <path fill="#40baff" d="M3 1.3v21.4L14 12Z"/>
+          <path fill="#33cf87" d="M3 1.3 14 12l3.5-3.4L5 1.3q-1-.6-2 0"/>
+          <path fill="#ff5265" d="M3 22.7 14 12l3.5 3.4L5 22.7q-1 .6-2 0"/>
+          <path fill="#ffce40" d="m13.8 12 3.6-3.5 4.4 2.6q1.4.9 0 1.8l-4.4 2.6Z"/>
+        </symbol>
+      </svg>
+      <div class="app-row">
+        <img src="{% static 'Appicon-web.png' %}" width="48" height="48" alt="">
+        <div>
+          <h3>Wordier</h3>
+          <p>Vocabulary &amp; games</p>
+        </div>
+        <div class="store-links">
+          <a href="https://apps.apple.com/us/app/wordier/id1600186527" aria-label="Wordier on the App Store">
+            <svg aria-hidden="true"><use href="#apple-mark"/></svg> App Store
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" aria-label="Wordier on Google Play">
+            <svg aria-hidden="true"><use href="#play-mark"/></svg> Google Play
+          </a>
+        </div>
       </div>
-      <h2>450 non-fiction summaries for 450 days of growth.</h2>
-      <p>Explore ideas from books like <strong>Atomic Habits</strong>, <strong>Deep Work</strong> and <strong>Thinking, Fast and Slow</strong>. Listen to audio and build a smarter daily routine.</p>
-
-      <div class="audio-card">
-        <strong><i class="fa fa-headphones" aria-hidden="true"></i> Sample audio: Atomic Habits</strong>
-        <audio controls>
-          <source src="{% static 'atomic_habits.mp3' %}" type="audio/mpeg">
-          Your browser does not support the audio element.
-        </audio>
+      <div class="app-row">
+        <span class="junior-icon" aria-hidden="true"></span>
+        <div>
+          <h3>Wordier Jr</h3>
+          <p>ABCs &amp; first words</p>
+        </div>
+        <div class="store-links">
+          <a href="https://apps.apple.com/au/app/wordier-jr-early-word-fun/id6744363021" aria-label="Wordier Jr on the App Store">
+            <svg aria-hidden="true"><use href="#apple-mark"/></svg> App Store
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.wordier.wordierjr" aria-label="Wordier Jr on Google Play">
+            <svg aria-hidden="true"><use href="#play-mark"/></svg> Google Play
+          </a>
+        </div>
       </div>
+    </section>
+    <section id="storybook-shop" aria-labelledby="shop-title">
+      <div>
+        <h2 id="shop-title">Storybook shop</h2>
+        <p>45 illustrated eBooks for ages 3–6, from bedtime tales to everyday adventures.</p>
+        <a href="{% url 'bookshop' %}">Shop storybooks <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="home-covers">
+        <img src="{% static 'bookshop/milo-and-the-moon.png' %}" alt="Milo and the Moon" loading="lazy">
+        <img src="{% static 'bookshop/ivy-and-the-tiny-garden-door.jpg' %}" alt="Ivy and the Tiny Garden Door" loading="lazy">
+      </div>
+    </section>
+  </div>
 
-      <div class="btn-row">
-        <a href="{% url 'book' %}" class="btn btn-dark"><i class="fa fa-th" aria-hidden="true"></i> Start Day 1 Book</a>
-        <a href="{% url 'principles' %}" class="btn btn-secondary"><i class="fa fa-lightbulb-o" aria-hidden="true"></i> Learn Lifehack Principles</a>
+  <section id="paths" aria-labelledby="explore-title">
+    <h2 id="explore-title">Explore Wordier</h2>
+    <div class="home-paths">
+      <div class="path-vocabulary">
+        <h3>
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="13" y="9" width="30" height="35" rx="5" fill="#6045cf" transform="rotate(11 28 26)"/>
+            <g transform="rotate(-10 20 22)">
+              <rect x="4" y="4" width="31" height="36" rx="5" fill="#9373ff"/>
+              <path d="M12 30l7.5-17L27 30m-12-5h9" stroke="white" stroke-width="4"/>
+            </g>
+          </svg>
+          Vocabulary
+        </h3>
+        <a class="quick-card" href="{% url 'learn_home' %}">All courses</a>
+        <a href="{% url 'elementary_course' %}">Elementary lessons</a>
+        <a href="{% url 'elementary_review' %}">Review tricky words</a>
+      </div>
+      <div class="path-games">
+        <h3>
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path fill="#07877f" d="M13 11h22q7 0 9 12l2 11c1 8-6 11-11 5l-5-6H18l-5 6C8 45 1 42 2 34l2-11q2-12 9-12"/>
+            <path fill="#20bba3" d="M13 8h22q7 0 9 12l2 11c1 8-6 11-11 5l-5-6H18l-5 6C8 42 1 39 2 31l2-11q2-12 9-12"/>
+            <path d="M9 21h10m-5-5v10" stroke="white" stroke-width="4"/>
+            <circle cx="31" cy="23" r="3" fill="#ffda65"/><circle cx="37" cy="17" r="3" fill="white"/>
+          </svg>
+          Word games
+        </h3>
+        <a href="{% url 'hangman_junior' %}">Hangman</a>
+        <a href="{% url 'imposter' %}">Imposter</a>
+        <a href="{% url 'match' %}">2048 Word Quest</a>
+      </div>
+      <div class="path-reading">
+        <h3>
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path fill="#de6c28" d="M1 11h46v28H30l-6 3-6-3H1z"/>
+            <path fill="#ffb044" d="M4 6q14 0 20 5 6-5 20-5v28q-14 0-20 5-6-5-20-5z"/>
+            <path fill="#ff9435" d="M24 11q6-5 20-5v28q-14 0-20 5z"/>
+            <path d="M10 15l8 2m-8 5 8 2m12-7 8-2m-8 9 8-2" stroke="white" stroke-width="3"/>
+          </svg>
+          Reading
+        </h3>
+        <a href="{% url 'read' %}">Children’s classics</a>
+        <a href="{% url 'classic' %}">80 classic books</a>
+        <a href="{% url 'book' %}">Book summaries</a>
+      </div>
+      <div class="path-writing">
+        <h3>
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M21 42h21" stroke="#db4881" stroke-width="4"/>
+            <g transform="rotate(42 24 24)">
+              <rect x="16" y="-1" width="16" height="36" rx="4" fill="#d84180"/>
+              <path fill="#ff81ac" d="M16 8h10v27H16z"/><path fill="#ffd090" d="M16 34h16l-8 15z"/>
+              <path fill="#432f71" d="M21 43h6l-3 6z"/><path fill="white" d="M16 6h16v4H16z"/>
+            </g>
+          </svg>
+          Writing
+        </h3>
+        <a href="{% url 'learn_course' 'primary-writing' %}">Primary writing</a>
+        <a href="{% url 'learn_course' 'advanced-writing' %}">Advanced writing</a>
+        <a href="{% url 'learn_course' 'adjectives' %}">Adjectives</a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="section learning-paths" id="paths">
-  <div class="site-shell">
-    <div class="section-heading">
-      <span class="eyebrow"><i class="fa fa-map-signs" aria-hidden="true"></i> Choose a path</span>
-      <h2>One website. Many ways to learn.</h2>
-      <p>Wordier can feel like a learning dashboard instead of a list of links. These cards guide different learner types into the right activity quickly.</p>
-    </div>
-
-    <div class="path-grid">
-      <article class="path-card">
-        <span class="feature-icon"><i class="fa fa-pencil" aria-hidden="true"></i></span>
-        <h3>Vocabulary & writing</h3>
-        <p>Start with short Elementary lessons, revisit tricky words or explore word collections for reading and writing.</p>
-        <div class="path-links">
-          <a class="chip" href="{% url 'elementary_course' %}">Elementary lessons</a>
-          <a class="chip" href="{% url 'elementary_review' %}">Review tricky words</a>
-          <a class="chip" href="{% url 'vocabulary' %}">Word library</a>
-        </div>
-      </article>
-
-      <article class="path-card">
-        <span class="feature-icon"><i class="fa fa-gamepad" aria-hidden="true"></i></span>
-        <h3>Games & challenges</h3>
-        <p>Turn vocabulary practice into quick, playful challenges where learners guess words, match meanings, improve spelling and build recall through repeated game-based practice.</p>
-        <div class="path-links">
-          <a class="chip" href="/hangman_junior">Hangman</a>
-          <a class="chip" href="/imposter">Imposter</a>
-          <a class="chip" href="/imposter">Imposter</a>
-          <a class="chip" href="/word_spy">Word Spy</a>
-          <a class="chip" href="/forbidden_word">Forbidden Word</a>
-          <a class="chip" href="/word_chain_battle">Word Chain Battle</a>
-          <a class="chip" href="/match">2048 Word Quest</a>
-          <a class="chip" href="/sixhundredgame">600 Scramble</a>
-          <a class="chip" href="/sevenhundredgame">700 Scramble</a>
-
-        </div>
-      </article>
-
-      <article class="path-card">
-        <span class="feature-icon"><i class="fa fa-comments" aria-hidden="true"></i></span>
-        <h3>Expression & conversation</h3>
-        <p>Develop stronger expression with synonyms, sentence completion, jokes, quotes and prompts that help learners speak and write with confidence.</p>
-        <div class="path-links">
-          <a class="chip" href="/thesaurus">Synonyms</a>
-          <a class="chip" href="/fill_sentence">Fill in Blank</a>
-          <a class="chip" href="/paragraph">Complete Sentence</a>
-          <a class="chip" href="/conversations">Conversation Starters</a>
-          <a class="chip" href="/jokes_quotes">Jokes</a>
-          <a class="chip" href="/quotes">Quotes</a>
-          <a class="chip" href="{% url 'read' %}">Children Classic Reading</a>
-          <a class="chip" href="{% url 'classic' %}">80 Classic Books</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!--<section class="section split-section" id="words">-->
-<!--  <div class="site-shell split-panel reverse">-->
-<!--    <div class="content-card">-->
-<!--      <span class="eyebrow"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Word of the day</span>-->
-<!--      <h2>Fresh words, clear meanings and quick practice.</h2>-->
-
-<!--      <div class="word-list">-->
-<!--        {% if w1 %}-->
-<!--        <div class="word-card">-->
-<!--          <strong>{{ w1 }}</strong>-->
-<!--          <p>{{ m1 }}</p>-->
-<!--        </div>-->
-<!--        {% endif %}-->
-<!--        {% if w2 %}-->
-<!--        <div class="word-card">-->
-<!--          <strong>{{ w2 }}</strong>-->
-<!--          <p>{{ m2 }}</p>-->
-<!--        </div>-->
-<!--        {% endif %}-->
-<!--      </div>-->
-
-<!--      <div class="btn-row">-->
-<!--        <a href="/pswords" class="btn btn-dark"><i class="fa fa-th" aria-hidden="true"></i> Learn More Words</a>-->
-<!--        <a href="/seniorwords" class="btn btn-secondary"><i class="fa fa-line-chart" aria-hidden="true"></i> Difficult Words</a>-->
-<!--      </div>-->
-<!--    </div>-->
-<!--    <div class="media-card">-->
-<!--      <img src="{% static 'primary.png' %}" alt="Primary vocabulary learning preview">-->
-<!--    </div>-->
-<!--  </div>-->
-<!--</section>-->
-
-<section class="promo-banner" aria-label="Prime promotion">
-  <div class="site-shell">
-    <a href="https://amzn.to/4wiwubk" target="_blank" rel="noopener noreferrer">
-      <picture>
-        <source media="(max-width: 700px)" srcset="{% static 'prime-s.png' %}">
-        <img src="{% static 'prime.png' %}" alt="Amazon Prime promotion">
-      </picture>
-    </a>
-  </div>
-</section>
-
-<section class="section" id="jokes">
-  <div class="site-shell quote-panel">
-    <div class="media-card">
-      <img src="{% static 'jokes.png' %}" alt="Jokes and quotes illustration">
-    </div>
+  <section id="microlearning">
     <div>
-      <span class="eyebrow"><i class="fa fa-smile-o" aria-hidden="true"></i> Jokes & quotes</span>
-      <h2>Make language memorable with humour.</h2>
-      <p>“A day without laughter is a day wasted.” short jokes, quotes and playful word moments.</p>
-
-      <div class="joke-list">
-        {% if jq1 %}<div class="joke-item"><strong>{{ jq1 }}</strong> {{ ja1 }}</div>{% endif %}
-        {% if jq2 %}<div class="joke-item"><strong>{{ jq2 }}</strong> {{ ja2 }}</div>{% endif %}
-      </div>
-
-      <a href="/jokes_quotes" class="btn btn-primary"><i class="fa fa-th" aria-hidden="true"></i> Read More Jokes and Quotes</a>
+      <h2>Read or listen</h2>
+      <p>Try a sample from <em>Atomic Habits</em> or <a href="{% url 'book' %}">explore all 450 summaries</a>.</p>
     </div>
+    <audio controls preload="none" aria-label="Atomic Habits audio sample" src="{% static 'atomic_habits.mp3' %}"></audio>
+  </section>
+
+  {% if jq1 and ja1 %}
+  <div id="jokes" class="home-joke">
+    <details>
+      <summary><strong>Quick joke</strong> {{ jq1 }} <span class="joke-toggle"><span>Show answer</span><span>Hide answer</span></span></summary>
+      <p>{{ ja1 }}</p>
+    </details>
+    <a href="{% url 'jokes_quotes' %}">More jokes <span aria-hidden="true">→</span></a>
   </div>
-</section>
+  {% endif %}
 
-<section class="promo-banner" aria-label="Children books promotion">
-  <div class="site-shell">
-    <a href="https://link.amazon/B032tmQA4" target="_blank" rel="noopener noreferrer">
-      <picture>
-        <source media="(max-width: 700px)" srcset="{% static 'children-s.png' %}">
-        <img src="{% static 'children.png' %}" alt="Children reading promotion">
-      </picture>
-    </a>
-  </div>
-</section>
-
-<section class="app-cta" id="apps">
-  <div class="site-shell cta-panel">
-    <div>
-      <span class="eyebrow"><i class="fa fa-mobile" aria-hidden="true"></i> Mobile friendly</span>
-      <h2>Learn on desktop, tablet or phone.</h2>
-      <p>The new layout stacks cleanly on small screens, turns navigation into a drawer, makes buttons thumb-friendly and keeps content cards easy to scan.</p>
-      <p class="support-copy">Wordier is free to use. If it helps your family or classroom, you can support the project with a coffee.</p>
-    </div>
-    <div class="store-row">
-      <a class="store-link" href="https://buymeacoffee.com/wordier" target="_blank" rel="noopener noreferrer">
-        <i class="fa fa-coffee" aria-hidden="true"></i> Buy me a coffee
-      </a>
-      <a class="store-link" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Wordier iOS</a>
-      <a class="store-link" href="https://play.google.com/store/apps/details?id=com.wordier.wordierjr" target="_blank" rel="noopener noreferrer"><i class="fa fa-android" aria-hidden="true"></i> Wordier Jr Android</a>
-    </div>
-  </div>
-</section>
-
-<section class="promo-banner" aria-label="Audio books promotion">
-  <div class="site-shell">
-    <a href="https://amzn.to/48PuyN6" target="_blank" rel="noopener noreferrer">
-      <picture>
-        <source media="(max-width: 700px)" srcset="{% static 'audio-s.png' %}">
-        <img src="{% static 'audio.png' %}" alt="Audio book promotion">
-      </picture>
-    </a>
-  </div>
-</section>
-{% endblock %}
-
-{% block extra_scripts %}
-<script>
-  (function () {
-    const carousel = document.querySelector('[data-product-carousel]');
-    if (!carousel) return;
-
-    const track = carousel.querySelector('[data-carousel-track]');
-    const slides = Array.from(carousel.querySelectorAll('[data-carousel-slide]'));
-    const dots = Array.from(carousel.querySelectorAll('[data-carousel-dot]'));
-    const prev = carousel.querySelector('[data-carousel-prev]');
-    const next = carousel.querySelector('[data-carousel-next]');
-    const progress = carousel.querySelector('[data-carousel-progress]');
-    let current = 0;
-    let timer;
-    const delay = 5600;
-
-    function setSlide(index) {
-      if (!track || slides.length === 0) return;
-      current = (index + slides.length) % slides.length;
-      track.style.transform = 'translateX(-' + (current * 100) + '%)';
-
-      slides.forEach(function (slide, slideIndex) {
-        const active = slideIndex === current;
-        slide.classList.toggle('is-active', active);
-        slide.setAttribute('aria-hidden', active ? 'false' : 'true');
-      });
-
-      dots.forEach(function (dot, dotIndex) {
-        const active = dotIndex === current;
-        dot.classList.toggle('is-active', active);
-        dot.setAttribute('aria-selected', active ? 'true' : 'false');
-      });
-
-      if (progress) {
-        progress.style.animation = 'none';
-        progress.offsetHeight;
-        progress.style.animation = '';
-      }
-    }
-
-    function start() {
-      stop();
-      timer = window.setInterval(function () {
-        setSlide(current + 1);
-      }, delay);
-    }
-
-    function stop() {
-      if (timer) window.clearInterval(timer);
-    }
-
-    prev && prev.addEventListener('click', function () {
-      setSlide(current - 1);
-      start();
-    });
-
-    next && next.addEventListener('click', function () {
-      setSlide(current + 1);
-      start();
-    });
-
-    dots.forEach(function (dot) {
-      dot.addEventListener('click', function () {
-        setSlide(Number(dot.dataset.carouselDot || 0));
-        start();
-      });
-    });
-
-    carousel.addEventListener('mouseenter', stop);
-    carousel.addEventListener('mouseleave', start);
-    carousel.addEventListener('focusin', stop);
-    carousel.addEventListener('focusout', start);
-
-    setSlide(0);
-    start();
-  })();
-</script>
+</div>
 {% endblock %}

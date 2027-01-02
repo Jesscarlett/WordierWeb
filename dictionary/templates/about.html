@@ -1,41 +1,61 @@
-{% extends 'base.html' %}
+{% extends 'directory.html' %}
 {% load static %}
 
-{% block title %}About Wordier | From Dad to the World{% endblock %}
+{% block title %}About Wordier | Our Story{% endblock %}
+{% block og_title %}About Wordier | Our Story{% endblock %}
+{% block meta_description %}Discover how a dad’s vocabulary app for his daughter grew into Wordier, a free place to learn English through games, reading and writing.{% endblock %}
+{% block og_description %}From word games on family car trips to free English lessons. Read the story behind Wordier.{% endblock %}
 
-{% block content %}
-<section class="inner-hero">
-  <div class="site-shell inner-hero-grid">
-    <div>
-      <span class="eyebrow"><i class="fa fa-heart" aria-hidden="true"></i> About Wordier</span>
-      <h1 class="inner-title">From a dad’s idea to a learning world.</h1>
-      <p class="inner-copy">Wordier began as a simple family project: make English vocabulary learning more playful, useful and accessible.</p>
-      <div class="btn-row inner-actions">
-        <a class="btn btn-primary" href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer"><i class="fa fa-apple" aria-hidden="true"></i> Wordier on iOS</a>
-        <a class="btn btn-secondary" href="{% url 'privacy' %}"><i class="fa fa-shield" aria-hidden="true"></i> Privacy statement</a>
-      </div>
-    </div>
-
-    <aside class="inner-highlight">
-      <span class="feature-icon"><i class="fa fa-magic" aria-hidden="true"></i></span>
-      <h2>Free, fun and educational.</h2>
-      <p>Vocabulary games, reading, writing and AI tools designed to help learners build confidence with words.</p>
-    </aside>
-  </div>
-</section>
-
-<section class="section-tight">
-  <div class="site-shell">
-      <div class="inner-long-copy">
-        <p><strong>Our Story: </strong>Wordier began with a simple idea: a dad wanted to make learning English enjoyable for his daughter. In late 2020, the first version, called Vocgo, launched on the App Store and Google Play. What started as exercises for one learner soon found its way to friends and family, encouraging us to keep building.</p>
-        <p><strong>Growing Together: </strong>As his daughter’s learning needs grew, so did Wordier. Word games such as Hangman brought extra fun to everyday learning, including long car trips. Structured vocabulary modules, starting with 500 Elementary Words, offered more focused practice for different learning stages. Today, Wordier also includes book summaries with audio, giving curious readers more ways to discover ideas and keep learning.</p>
-        <p><strong>Our Promise: </strong>Free, enjoyable, and useful—that’s what we want learning with Wordier to be. We’re committed to keeping our learning resources free and accessible, while respecting your privacy. Whether you have five minutes or an afternoon, there’s something to explore at your own pace.</p>
-        <p><strong>How We Support Wordier: </strong>You can support Wordier by <a href="{% url 'bookshop' %}">purchasing ebooks from our bookshop</a> or making a contribution through <a href="https://buymeacoffee.com/wordier" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>. Your support helps cover running costs, develop new features, and keep our learning resources free and accessible.</p>
-        <p><strong>Business Opportunities: </strong>For partnerships, collaborations, advertising, or other business enquiries, please contact us at <a href="mailto:support@wordier.com.au">support@wordier.com.au</a>.</p>
-        <p>You can find the app's <a href="{% url 'privacy' %}">privacy statement here.</a></p>
-
-      </div>
-  </div>
-</section>
-
+{% block heading %}About <span>Wordier</span>{% endblock %}
+{% block introduction %}A dad built Wordier to make learning English fun for his daughter. Now anyone can join in for free.{% endblock %}
+{% block actions %}
+<a href="#story">Our story <span aria-hidden="true">↓</span></a>
+<a href="#support">Support Wordier</a>
 {% endblock %}
+{% block illustration %}{% static 'wordier-family.svg' %}{% endblock %}
+
+{% block directory %}
+<section id="story" aria-labelledby="story-title">
+  <h2 id="story-title">How Wordier grew</h2>
+  <div class="directory-grid">
+    <article class="mint">
+      <h3><svg aria-hidden="true"><use href="{% static 'wordier-subjects.svg' %}#phone"/></svg>A family project</h3>
+      <p>In late 2020, we released our first app, Vocgo, on the <a href="https://apps.apple.com/us/app/wordier/id1600186527" target="_blank" rel="noopener noreferrer">App Store</a> and <a href="https://play.google.com/store/apps/details?id=org.jesscarlett.vocabugoapp" target="_blank" rel="noopener noreferrer">Google Play</a>. Friends and family tried the exercises we’d made for one child and encouraged us to keep going.</p>
+    </article>
+    <article class="gold">
+      <h3><svg aria-hidden="true"><use href="{% static 'wordier-subjects.svg' %}#car"/></svg>On the road</h3>
+      <p>On long family drives, a round of <a href="{% url 'hangman_junior' %}">Hangman</a> turned vocabulary practice into a game. As our first learner grew, we added more structured lessons, starting with <a href="{% url 'elementary_course' %}">500 Elementary Words</a>.</p>
+    </article>
+    <article class="lilac">
+      <h3><svg aria-hidden="true"><use href="{% static 'wordier-subjects.svg' %}#open-book"/></svg>Wordier today</h3>
+      <p>Today you can learn five words at a time, try them in a <a href="{% url 'learn_home' %}#writing">writing exercise</a> or listen to a <a href="{% url 'book' %}">book summary</a>. We’ve also added AI tools to help you practise English at your own pace.</p>
+    </article>
+  </div>
+</section>
+
+<div class="about-details">
+  <section aria-labelledby="promise-title">
+    <h2 id="promise-title">Our promise</h2>
+    <p>We’re committed to keeping Wordier’s learning resources free and accessible. We also respect your privacy. Our privacy statement explains how the app handles your information.</p>
+    <a href="{% url 'privacy' %}">Read the privacy statement <span aria-hidden="true">→</span></a>
+  </section>
+  <section id="support" aria-labelledby="support-title">
+    <h2 id="support-title">Support Wordier</h2>
+    <p>Buying an ebook or contributing through Buy Me a Coffee helps us cover running costs, build new features and keep learning free.</p>
+    <div class="practice-links">
+      <a href="{% url 'bookshop' %}">Storybook Shop</a>
+      <a href="https://buymeacoffee.com/wordier" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>
+    </div>
+  </section>
+</div>
+
+<section class="about-contact" aria-labelledby="contact-title">
+  <div>
+    <h2 id="contact-title">Get in touch</h2>
+    <p>For partnerships, advertising or other business enquiries, email us.</p>
+  </div>
+  <a href="mailto:support@wordier.com.au">support@wordier.com.au</a>
+</section>
+{% endblock %}
+
+{% block footer_support %}{% endblock %}

@@ -4,7 +4,7 @@
 .ws a:hover { color: var(--ws-rust); }
 .ws :is(a, button, input, summary):focus-visible { outline: 3px solid #a6472c; outline-offset: 5px; }
 .ws h1, .ws h2, .ws h3, .ws p { margin-top: 0; }
-.ws h1, .ws h2 { font-family: "Fraunces", Georgia, serif; letter-spacing: -.045em; font-weight: 700; }
+.ws h1, .ws h2 { letter-spacing: -.045em; }
 .ws em { font-style: normal; color: var(--ws-rust); }
 
 .ws-eyebrow {
@@ -101,8 +101,11 @@
   padding-block: 63px 69px;
 }
 
+/* Fit the three authored title lines to the copy column, including beside the book covers. */
+.ws-hero-copy, .ws-library-path-copy { container-type: inline-size; }
+
 .ws-hero h1 {
-  font-size: clamp(48px, 5.5vw, 78px);
+  font-size: clamp(28px, 9.8cqi, 60px);
   line-height: 1.06;
   margin-bottom: 23px;
 }
@@ -291,7 +294,6 @@
 
 .ws-collection-group-heading h3 {
   margin: 0 0 8px;
-  font-family: "Fraunces", Georgia, serif;
   font-size: 29px;
   line-height: 1.2;
 }
@@ -347,9 +349,7 @@
 
 .ws-collection h3 {
   margin: 18px 0 8px;
-  font-family: "Fraunces", Georgia, serif;
   font-size: 20px;
-  font-weight: 700;
   line-height: 1.25;
   letter-spacing: -.02em;
 }
@@ -471,8 +471,8 @@
 
 .ws-library-path-copy h3 {
   margin: 0 0 14px;
-  font-family: "Fraunces", Georgia, serif;
-  font-size: clamp(27px, 2.6vw, 38px);
+  font-size: clamp(22px, 13cqi, 34px);
+  letter-spacing: -.035em;
   line-height: 1.08;
 }
 
@@ -632,8 +632,6 @@
 }
 
 .ws-book h3 {
-  font-family: "Fraunces", Georgia, serif;
-  font-weight: 700;
   font-size: 22px;
   line-height: 1.2;
   letter-spacing: -.02em;
@@ -676,7 +674,6 @@
 }
 
 .ws-empty h3 {
-  font-family: "Fraunces", Georgia, serif;
   font-size: 25px;
 }
 
@@ -898,7 +895,6 @@
   .ws-subnav { align-items: flex-start; flex-direction: column; gap: 15px; }
   .ws-hero { grid-template-columns: 1fr; gap: 28px; padding-block: 40px 36px; }
   .ws-hero-copy { max-width: 540px; }
-  .ws-hero h1 { font-size: 60px; }
   .ws-hero-art { width: min(520px, 100%); justify-self: center; padding-top: 25px; }
   .ws-book-fan { height: 385px; }
   .ws-hero-caption { margin-top: 12px; }
@@ -924,7 +920,6 @@
 @media (max-width: 560px) {
   .ws-eyebrow { font-size: 10px; letter-spacing: .1em; margin-bottom: 19px; }
   .ws-subnav nav { gap: 22px; }
-  .ws-hero h1 { font-size: 51px; }
   .ws-hero-copy > p:not(.ws-eyebrow):not(.ws-note) { font-size: 14px; }
   .ws-hero .ws-actions { align-items: flex-start; flex-direction: column; gap: 18px; }
   .ws-book-fan { height: 290px; }
@@ -980,7 +975,6 @@
 }
 
 @media (max-width: 359px) {
-  .ws-hero h1 { font-size: 45px; }
   .ws-book-grid, .ws-collections { grid-template-columns: 1fr; }
   .ws-library-path { grid-template-columns: 1fr; }
   .ws-library-path-art { min-height: 245px; }
